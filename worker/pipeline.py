@@ -81,6 +81,25 @@ def normalize_story(s):
     s["captions"] = [{"t": _span(c.get("t"), total), "s": str(c.get("s", c.get("text", "")))} for c in caps if isinstance(c, dict)]
     return s
 
+
+def issue_digest(rv, n=12):
+    """Short, de-duplicated list of what review found, for the dashboard and the revision agents."""
+    seen, out = set(), []
+    for a, f in rv["files"].items():
+        for i in f["issues"]:
+            k = (i.get("timecode"), i.get("problem"))
+            if k in seen:
+                continue
+            seen.add(k); out.append({"aspect": a, **{x: i.get(x) for x in ("timecode", "problem", "owner", "severity")}})
+    return out[:n]
+
+
+def save_review(sid, ver, story, rv):
+    """Keep the story and its review in the repo (state/reviews) so every verdict is auditable after the runner is gone."""
+    d = os.path.join(ROOT, "state", "reviews"); os.makedirs(d, exist_ok=True)
+    json.dump(story, open(os.path.join(d, f"{sid}_{ver}_story.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(rv, open(os.path.join(d, f"{sid}_{ver}_review.json"), "w"), indent=1, ensure_ascii=False)
+
 class Pipeline:
     def __init__(self, offline=False):
         self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
@@ -181,7 +200,9 @@ class Pipeline:
             man = step("RENDER", os.path.join(wd, f"{sid}_{ver}_manifest.json"), lambda: render.render(sp, wd, ver))
             self.mark(sid, "REVIEW", "RUNNING", gen=self.gen(sid)); rv = review.run(sp, wd, ver, human_review)
             verdicts = {a: f["verdict"] for a, f in rv["files"].items()}
-            self.mark(sid, "REVIEW", "OK" if set(verdicts.values()) == {"PASS"} else "REVISE" if "REVISE" in verdicts.values() else "HOLD", verdicts=verdicts)
+            save_review(sid, ver, story, rv)
+            self.mark(sid, "REVIEW", "OK" if set(verdicts.values()) == {"PASS"} else "REVISE" if "REVISE" in verdicts.values() else "HOLD",
+                      verdicts=verdicts, issues=issue_digest(rv))
             if set(verdicts.values()) != {"PASS"}:
                 return self.route_revision(sid, rv)
             self.mark(sid, "QC", "RUNNING"); q = self.qc(story, rv)
@@ -265,6 +286,19 @@ if __name__ == "__main__":
             except Exception as e:
                 import traceback; traceback.print_exc()
                 print(sid, "stopped:", e)   # e.g. QuotaExhausted -> confirmed capacity is logged in state/quota.json
+    elif cmd == "rereview":
+        # Re-run review on the cached render of each story waiting for revision, to record its issues (no new generation).
+        import review
+        pl = Pipeline()
+        for sid, st in pl.p["stories"].items():
+            if st.get("stage") != "REVISION_REQUESTED":
+                continue
+            ver = f"v{pl.gen(sid) + 1}"; wd = os.path.join(ROOT, "work", sid); sp = os.path.join(wd, f"story_{ver}.json")
+            if not os.path.exists(os.path.join(wd, f"{sid}_{ver}_manifest.json")):
+                print(sid, "no cached render"); continue
+            rv = review.run(sp, wd, ver); save_review(sid, ver, json.load(open(sp)), rv)
+            st["history"][-1]["issues"] = issue_digest(rv); save("pipeline.json", pl.p)
+            print(sid, json.dumps(issue_digest(rv), ensure_ascii=False))
     elif cmd == "revise":
         pl = Pipeline(); sid = sys.argv[2]
         pl.p["stories"][sid]["gen"] = pl.gen(sid) + 1; pl.p["stories"][sid]["revision_note"] = sys.argv[3] if len(sys.argv) > 3 else ""

@@ -1,0 +1,113 @@
+{
+ "story_id": "ANT-TEST-001",
+ "version": "v1",
+ "files": {
+  "9x16": {
+   "path": "ANT-TEST-001_9x16_v1.mp4",
+   "sha256": "4065ac2b6baadf74fe8b84235f083d0b119682c4a2e157c80a555f583d35a3ea",
+   "bytes": 6000981
+  }
+ },
+ "srt": "ANT-TEST-001_v1.en.srt",
+ "layout": {
+  "9x16": [
+   {
+    "shot": "S01",
+    "crop": [
+     0,
+     0,
+     1080,
+     1920
+    ],
+    "must_see_visible": [
+     1.0
+    ],
+    "captions": [
+     {
+      "s": "[soil grains trickle in the dark]",
+      "font_px": 52,
+      "y0": 1130,
+      "y1": 1192,
+      "lines": 1
+     }
+    ]
+   },
+   {
+    "shot": "S02",
+    "crop": [
+     0,
+     0,
+     1080,
+     1920
+    ],
+    "must_see_visible": [
+     1.0
+    ],
+    "captions": [
+     {
+      "s": "[dry soil crumbles underfoot]",
+      "font_px": 52,
+      "y0": 1130,
+      "y1": 1192,
+      "lines": 1
+     }
+    ]
+   },
+   {
+    "shot": "S03",
+    "crop": [
+     0,
+     0,
+     1080,
+     1920
+    ],
+    "must_see_visible": [
+     1.0
+    ]
+   },
+   {
+    "shot": "S04",
+    "crop": [
+     0,
+     0,
+     1080,
+     1920
+    ],
+    "must_see_visible": [
+     1.0
+    ],
+    "captions": [
+     {
+      "s": "[wind moves through the grass]",
+      "font_px": 52,
+      "y0": 1130,
+      "y1": 1192,
+      "lines": 1
+     }
+    ]
+   },
+   {
+    "shot": "S05",
+    "crop": [
+     0,
+     0,
+     1080,
+     1920
+    ],
+    "must_see_visible": [
+     1.0
+    ],
+    "text": [
+     {
+      "s": "First Light",
+      "font_px": 96,
+      "y0": 560,
+      "y1": 676,
+      "lines": 1
+     }
+    ]
+   }
+  ]
+ },
+ "stills": "stills_manifest.json"
+}

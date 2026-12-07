@@ -1,0 +1,8 @@
+{
+ "stills_s": 88.5,
+ "render_s": 119.6,
+ "sound_mux_qa_s": 22.0,
+ "frames": 630,
+ "runner": "GitHub Actions 1000000002",
+ "nproc": 2
+}

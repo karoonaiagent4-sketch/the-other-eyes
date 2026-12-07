@@ -1,0 +1,62 @@
+{
+ "S01_s1.png": {
+  "prompt": "inside a narrow ant tunnel in dark moist soil, looking up a shaft toward a small round opening of bright daylight, soil grains and fine roots on the tunnel walls. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 1000,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S01_s2.png": {
+  "prompt": "inside a narrow ant tunnel in dark moist soil, looking up a shaft toward a small round opening of bright daylight, soil grains and fine roots on the tunnel walls. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 2000,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S02_s1.png": {
+  "prompt": "view from the soil surface at the rim of an ant nest hole, crumbs of excavated soil in the foreground, blades of lawn grass towering like a green forest beyond, sun behind the grass, dew drops glowing. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 1017,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S02_s2.png": {
+  "prompt": "view from the soil surface at the rim of an ant nest hole, crumbs of excavated soil in the foreground, blades of lawn grass towering like a green forest beyond, sun behind the grass, dew drops glowing. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 2031,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S03_s1.png": {
+  "prompt": "a single black garden ant standing at the rim of its nest hole in dry soil, head raised and antennae lifted toward the sky, lawn grass blades behind it, seen at the ant's eye level. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 1034,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S03_s2.png": {
+  "prompt": "a single black garden ant standing at the rim of its nest hole in dry soil, head raised and antennae lifted toward the sky, lawn grass blades behind it, seen at the ant's eye level. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 2062,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S04_s1.png": {
+  "prompt": "looking straight up from the ground between tall blades of lawn grass that converge toward a bright blue morning sky with soft white clouds, sun flare through the blades, dew drops on the grass. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 1051,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S04_s2.png": {
+  "prompt": "looking straight up from the ground between tall blades of lawn grass that converge toward a bright blue morning sky with soft white clouds, sun flare through the blades, dew drops on the grass. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 2093,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S05_s1.png": {
+  "prompt": "looking up from the ground through a circle of lawn grass blades at a huge open blue sky, a single dandelion seed drifting high above in sunlight. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 1068,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ },
+ "S05_s2.png": {
+  "prompt": "looking up from the ground through a circle of lawn grass blades at a huge open blue sky, a single dandelion seed drifting high above in sunlight. extreme macro photograph taken with a probe lens at ground level, natural morning light, shallow depth of field, photorealistic, true-to-life colours, fine detail, no text, no watermark",
+  "seed": 2124,
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 8
+ }
+}

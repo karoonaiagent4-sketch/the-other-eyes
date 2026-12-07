@@ -1,0 +1,164 @@
+{
+ "story_id": "ANT-TEST-001",
+ "title": "First Light",
+ "kind": "R&D test: photoreal POV (stills + 2.5D motion)",
+ "protagonist": {
+  "type": "animal",
+  "name": "black garden ant",
+  "pov_height_cm": 0.2
+ },
+ "central_question": "What does the world look like the first time an ant comes out of the nest?",
+ "answer": "Grass like a forest, then a sky bigger than anything.",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 3.5,
+   "scene": "ant_tunnel",
+   "pov": "Ant, 2 mm, inside the nest looking up at the exit",
+   "camera": "push",
+   "action": "the bright exit",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "soil",
+     "src": "soil grains trickling down the tunnel walls",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "close",
+     "key": false,
+     "dur": 3.5
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.3,
+     0.7,
+     0.62
+    ]
+   ]
+  },
+  {
+   "id": "S02",
+   "dur": 4.5,
+   "scene": "ant_emerge",
+   "pov": "Ant, eyes 1 mm above the soil, crawling out",
+   "camera": "crawl",
+   "action": "grass blades taller than trees",
+   "sound_cues": [
+    {
+     "t": 0.5,
+     "synth": "crumble",
+     "src": "dry soil crumbling under the ant's first steps",
+     "role": "contact",
+     "pan": 0,
+     "dist": "close",
+     "key": true,
+     "dur": 1.0
+    },
+    {
+     "t": 1.4,
+     "synth": "steps",
+     "src": "tiny steps on soil",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": false,
+     "dur": 2.9
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.3,
+     0.7,
+     0.62
+    ]
+   ]
+  },
+  {
+   "id": "S03",
+   "dur": 3.5,
+   "scene": "ant_reveal",
+   "pov": "Observer at the ant's eye level, 3 cm away",
+   "camera": "push",
+   "action": "the ant raising its antennae",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "wind",
+     "src": "breeze in the grass",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false,
+     "dur": 3.5
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.3,
+     0.7,
+     0.62
+    ]
+   ]
+  },
+  {
+   "id": "S04",
+   "dur": 5.0,
+   "scene": "ant_look_up",
+   "pov": "Ant looking straight up",
+   "camera": "tilt",
+   "action": "the sky framed by grass",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "gust",
+     "src": "wind gust through the grass as the ant looks up",
+     "role": "clue",
+     "pan": 0.1,
+     "dist": "close",
+     "key": true,
+     "dur": 1.6
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.3,
+     0.7,
+     0.62
+    ]
+   ]
+  },
+  {
+   "id": "S05",
+   "dur": 4.5,
+   "scene": "ant_sky",
+   "pov": "Ant looking up, sky everywhere",
+   "camera": "drift",
+   "action": "the open sky",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "wind",
+     "src": "open-sky wind, a seed drifting",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "far",
+     "key": false,
+     "dur": 4.5
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.3,
+     0.7,
+     0.62
+    ]
+   ]
+  }
+ ]
+}

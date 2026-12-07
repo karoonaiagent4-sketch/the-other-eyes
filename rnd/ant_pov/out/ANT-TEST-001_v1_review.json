@@ -1,0 +1,59 @@
+{
+  "story_id": "ANT-TEST-001",
+  "version": "v1",
+  "files": {
+    "9x16": {
+      "file": "ANT-TEST-001_9x16_v1.mp4",
+      "sha256": "4065ac2b6baadf74fe8b84235f083d0b119682c4a2e157c80a555f583d35a3ea",
+      "verdict": "REVISE",
+      "checks": {
+        "format": {
+          "dur": 21.0,
+          "w": 1080,
+          "h": 1920,
+          "fps": 30.0,
+          "vcodec": "h264",
+          "acodec": "aac",
+          "bytes": 6000981
+        },
+        "loudness": {
+          "integrated_lufs": -13.6,
+          "true_peak_dbfs": -2.3,
+          "lra_lu": 9.2
+        },
+        "loudness_jumps_off_cut": 0,
+        "flicker_events": 0,
+        "must_see_min_visible": 1.0,
+        "key_sound_cues_checked": 2,
+        "key_sound_cues_failed": 0
+      },
+      "issues": [
+        {
+          "timecode": "00:00:05.000",
+          "problem": "The ant is small and hard to see in the soil.",
+          "viewer_impact": "The viewer might struggle to notice the ant.",
+          "fix": "Increase the size of the ant or make it more prominent.",
+          "owner": "Visual Design",
+          "severity": "REVISE"
+        },
+        {
+          "timecode": "00:00:07.500",
+          "problem": "The text '[wind moves through the grass]' overlaps with the grass blades.",
+          "viewer_impact": "The text might be hard to read.",
+          "fix": "Move the text to a different location or make it semi-transparent.",
+          "owner": "Visual Design",
+          "severity": "REVISE"
+        },
+        {
+          "timecode": "00:00:15.000",
+          "problem": "The sun is overexposed and might be hard to see.",
+          "viewer_impact": "The viewer might not notice the sun.",
+          "fix": "Adjust the brightness or add a lens flare.",
+          "owner": "Visual Design",
+          "severity": "REVISE"
+        }
+      ],
+      "hold_reasons": []
+    }
+  }
+}

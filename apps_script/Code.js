@@ -225,6 +225,12 @@ function dispatchRevisions(res, revise) {
 // Deploy: Execute as = Me, Who has access = Only myself. Google sign-in is therefore the identity check.
 function doGet(e) {
   var view = (e.parameter.view || 'dashboard');
+  if (view === 'office') {
+    // Agent office page, made to be saved to an iPhone home screen. Data comes from getOfficeData() on each refresh.
+    return HtmlService.createHtmlOutputFromFile('Office').setTitle('The Other Eyes Office')
+      .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover')
+      .addMetaTag('apple-mobile-web-app-capable', 'yes').addMetaTag('mobile-web-app-capable', 'yes');
+  }
   if (view === 'review') {
     var v = ApprovalCore.verifyToken(hmacB64, prop('HMAC_SECRET'), e.parameter.t, now());
     var t = HtmlService.createTemplateFromFile('Review');
@@ -282,7 +288,7 @@ function publishDue() {
       var ap = s.approvals[sid];
       if (!ap || ap.status !== 'APPROVED' || ap.assetHash !== st.asset_hash) { q.status = 'HOLD'; q.why = 'approval no longer valid'; return; }
       // Before any retry, look for an existing upload so a timeout never produces a double post.
-      if (q.status !== 'QUEUED') { var found = findExisting(pf, sid); if (found) { q.status = 'PUBLISHED'; q.platformId = found.id; q.url = found.url; return; } }
+      if (q.status !== 'QUEUED') { var found = findExisting(pf, sid); if (found) { q.status = 'PUBLISHED'; q.platformId = found.id; q.url = found.url; q.doneAt = q.doneAt || new Date().toISOString(); return; } }
       if (q.attempts >= 3) { q.status = 'PUBLISH_FAILED'; return; }
       var pv = (s.previews || {})[sid];
       if (!pv || pv.assetHash !== st.asset_hash) { q.status = 'HOLD'; q.why = 'preview files missing or not the approved version'; return; }
@@ -291,6 +297,7 @@ function publishDue() {
       try {
         var r = pf === 'youtube' ? uploadYouTube(st, mode) : uploadFacebook(st, mode);
         q.platformId = r.id; q.url = r.url; q.status = r.verified ? (mode === 'live' ? 'PUBLISHED' : 'UPLOADED_PRIVATE') : 'UNCERTAIN';
+        if (r.verified) q.doneAt = new Date().toISOString();   // the office page counts today's posts from this
         q.evidence = r.evidence;
       } catch (e) { q.status = 'RETRY'; q.error = String(e.message).slice(0, 300); }
       s.log.push({ at: new Date().toISOString(), event: 'PUBLISH_ATTEMPT', key: key, status: q.status, id: q.platformId || null });
@@ -361,6 +368,13 @@ function getDashboardData() {
   var st = readJson('state/approvals.json', {}).data;
   return { approvals: st, ready: readJson('state/ready.json', { stories: [] }).data, pipeline: readJson('state/pipeline.json', {}).data,
     quota: readJson('state/quota.json', {}).data, experiments: readJson('state/experiments.json', {}).data, mode: prop('MODE', 'test') };
+}
+/** Office page data: the dashboard data plus config/settings.json (posts-per-day target, slots) and the server clock. */
+function getOfficeData() {
+  var d = getDashboardData();
+  d.settings = readJson('config/settings.json', {}).data;
+  d.serverNow = new Date().toISOString();
+  return d;
 }
 function setPaused(paused) {
   return withState(paused ? 'PAUSE publishing queue' : 'resume publishing queue', function (s) { s.paused = !!paused; return s.paused; });

@@ -142,6 +142,34 @@ CUE_SYNTH = {"rain": rain, "drop_tick": drop_tick, "toe_peel": toe_peel, "flutte
              "drag": drag, "power_down": power_down, "motor": lambda d=1.0: motor(int(d * SR)) * env(int(d * SR), 0.1, 0.1),
              "purr": lambda d=1.0: purr(int(d * SR)), "wind": lambda d=1.0: wind(int(d * SR))}
 DIST_GAIN = {"close": 1.0, "mid": 0.5, "far": 0.22, "muffled": 0.18}
+# The model names sounds freely ("ocean_current", "footstep"); map them onto the synth palette by keyword.
+SYNTH_ALIASES = [("rain", "rain"), ("storm", "thunder"), ("thunder", "thunder"), ("drip", "drop_tick"), ("drop", "drop_tick"),
+                 ("water", "wind"), ("ocean", "wind"), ("wave", "wind"), ("current", "wind"), ("sea", "wind"), ("river", "wind"),
+                 ("wind", "wind"), ("breath", "wind"), ("air", "wind"), ("wing", "flutter"), ("flap", "flutter"), ("flutter", "flutter"),
+                 ("buzz", "hum"), ("hum", "hum"), ("engine", "motor"), ("motor", "motor"), ("machine", "motor"), ("fan", "motor"),
+                 ("purr", "purr"), ("meow", "mew"), ("mew", "mew"), ("cry", "mew"), ("bird", "chirp"), ("chirp", "chirp"), ("beep", "chirp"),
+                 ("click", "tick"), ("tap", "tick"), ("knock", "tick"), ("step", "tick"), ("tick", "tick"), ("clock", "tick"),
+                 ("peel", "toe_peel"), ("stick", "toe_peel"), ("slip", "slip"), ("slide", "slip"), ("fall", "slip"),
+                 ("drag", "drag"), ("scrape", "drag"), ("rustle", "drag"), ("crawl", "drag"), ("power", "power_down"), ("silence", "silence")]
+
+
+def resolve_synth(name, src=""):
+    """Known synth id, else the first keyword match in the name then the source text, else a soft tick."""
+    name = str(name or "").strip().lower()
+    if name in CUE_SYNTH:
+        return name
+    for text in (name, str(src or "").lower()):
+        for kw, syn in SYNTH_ALIASES:
+            if kw in text:
+                return syn
+    return "tick"
+
+
+def _num(v, d):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return d
 
 
 def cue_times(story):
@@ -149,7 +177,7 @@ def cue_times(story):
     out, t0 = [], 0.0
     for sh in story["shots"]:
         for c in sh.get("sound_cues", []):
-            out.append({**c, "shot": sh["id"], "abs_t": round(t0 + c["t"], 3)})
+            out.append({**c, "shot": sh["id"], "abs_t": round(t0 + _num(c.get("t"), 0.0), 3)})
         t0 += sh.get("dur", sh.get("duration", 0))
     return out
 
@@ -200,10 +228,12 @@ def mix(story, out_wav):
         elif sc == "title" and not sh.get("sound_cues"):
             place(buf, purr(int(3 * SR)) * env(int(3 * SR), 0.4, 1.5), t0 + 0.5, 0, 0.6)
         for c in sh.get("sound_cues", []):
-            sig = CUE_SYNTH[c["synth"]](c.get("dur", 0.5))
+            c["synth"] = resolve_synth(c.get("synth"), c.get("src"))   # written back so review checks the sound actually used
+            sig = CUE_SYNTH[c["synth"]](max(0.05, min(_num(c.get("dur"), 0.5), d)))
             if c.get("dist") == "muffled":
                 sig = lp(sig, 40)
-            place(buf, sig, t0 + c["t"], c.get("pan", 0.0), DIST_GAIN.get(c.get("dist", "mid"), 0.5) * c.get("gain", 1.0))
+            place(buf, sig, t0 + min(max(_num(c.get("t"), 0.0), 0.0), d), max(-1.0, min(1.0, _num(c.get("pan"), 0.0))),
+                  DIST_GAIN.get(c.get("dist", "mid"), 0.5) * _num(c.get("gain"), 1.0))
         t0 += d
     buf = buf[: int(total * SR)]
     buf /= max(1e-6, np.abs(buf).max()) / 0.8

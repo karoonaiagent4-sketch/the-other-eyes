@@ -36,6 +36,51 @@ def bkk_now():
     return time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 7 * 3600)) + " (Asia/Bangkok)"
 
 
+
+def _f(v, d):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return d
+
+
+def _span(v, dur):
+    """[start, end] in seconds from a list, a dict {start,end} or a number."""
+    if isinstance(v, dict):
+        v = [v.get("start", v.get("from", 0)), v.get("end", v.get("to", dur))]
+    if not isinstance(v, (list, tuple)) or len(v) < 2:
+        v = [0, dur]
+    a, b = _f(v[0], 0.0), _f(v[1], dur)
+    return [max(0.0, a), max(a + 0.3, b)]
+
+
+def normalize_story(s):
+    """Coerce a model-written story to the shapes render/sound/review expect; never invents content."""
+    shots = [sh for sh in s.get("shots", []) if isinstance(sh, dict)]
+    for i, sh in enumerate(shots):
+        sh["id"] = str(sh.get("id") or f"S{i + 1:02d}")
+        sh["dur"] = max(1.0, _f(sh.get("dur", sh.get("duration", sh.get("duration_s"))), 6.0))
+        sh["scene"] = "title" if str(sh.get("scene", "")).lower() == "title" else (sh.get("scene") or "still")
+        sh["params"] = sh.get("params") if isinstance(sh.get("params"), dict) else {}
+        txt = sh.get("text") or []
+        txt = [txt] if isinstance(txt, (dict, str)) else txt
+        sh["text"] = [{"t": _span(t.get("t") if isinstance(t, dict) else None, sh["dur"]),
+                       "s": str(t.get("s", t.get("text", "")) if isinstance(t, dict) else t),
+                       "pos": (t.get("pos") if isinstance(t, dict) and t.get("pos") in ("top", "center", "bottom") else "bottom"),
+                       **({"size": t["size"]} if isinstance(t, dict) and t.get("size") else {})} for t in txt if t]
+        cues = sh.get("sound_cues") or []
+        sh["sound_cues"] = [c for c in cues if isinstance(c, dict)]
+        for c in sh["sound_cues"]:
+            import sound; c["synth"] = sound.resolve_synth(c.get("synth"), c.get("src"))
+            c["t"] = min(max(_f(c.get("t"), 0.0), 0.0), sh["dur"] - 0.05)
+        mv = sh.get("must_see") or []
+        sh["must_see"] = [b for b in mv if isinstance(b, (list, tuple)) and len(b) == 4 and all(isinstance(x, (int, float)) for x in b)] or [[0.35, 0.3, 0.65, 0.75]]   # centre if the model gave none
+    s["shots"] = shots
+    total = sum(sh["dur"] for sh in shots)
+    caps = s.get("captions") or []
+    s["captions"] = [{"t": _span(c.get("t"), total), "s": str(c.get("s", c.get("text", "")))} for c in caps if isinstance(c, dict)]
+    return s
+
 class Pipeline:
     def __init__(self, offline=False):
         self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
@@ -72,7 +117,7 @@ class Pipeline:
             return json.load(open(os.path.join(ROOT, "stories", "STORY-001.json")))
         s = self.agent("story_director", f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}", "story JSON")
         s["story_id"] = sid
-        return s
+        return normalize_story(s)
 
     def visuals(self, sid, wd, story):
         if self.offline:
@@ -132,6 +177,7 @@ class Pipeline:
             story = step("SCRIPT", os.path.join(wd, f"script_{ver}.json"), lambda: self.script(sid, wd, brief))
             story = step("VISUALS", os.path.join(wd, f"story_{ver}.json"), lambda: self.visuals(sid, wd, story))
             sp = os.path.join(wd, f"story_{ver}.json")
+            story = normalize_story(story); json.dump(story, open(sp, "w"), indent=2, ensure_ascii=False)   # also fixes runs resumed from older saves
             man = step("RENDER", os.path.join(wd, f"{sid}_{ver}_manifest.json"), lambda: render.render(sp, wd, ver))
             self.mark(sid, "REVIEW", "RUNNING", gen=self.gen(sid)); rv = review.run(sp, wd, ver, human_review)
             verdicts = {a: f["verdict"] for a, f in rv["files"].items()}
@@ -145,7 +191,7 @@ class Pipeline:
             self.publish_ready(sid, story, man, rv, q, wd)
             self.mark(sid, "READY_FOR_APPROVAL", "OK", version=ver)
         except Exception as e:   # quota stop or crash: the next run resumes from the last OK stage
-            self.mark(sid, self.p["stories"][sid]["stage"], "ERROR", error=str(e)[:300], gen=self.gen(sid))
+            self.mark(sid, self.p["stories"][sid]["stage"], "ERROR", error=f"{type(e).__name__}: {e}"[:300], gen=self.gen(sid))
             raise
 
     def route_revision(self, sid, rv, qc=None):
@@ -178,9 +224,11 @@ AGENT_OF = {"SCHEDULED": "head_producer", "RESEARCH": "research", "SCRIPT": "sto
 
 
 def next_ids(n):
+    """Resume stories that crashed or ran out of quota first (oldest first), then start new ones."""
     p = load("pipeline.json", {"stories": {}})
+    stuck = [k for k, v in sorted(p["stories"].items()) if (v.get("history") or [{}])[-1].get("status") in ("ERROR", "RUNNING")][:n]
     used = [int(k.split("-")[1]) for k in p["stories"]] or [0]
-    return [f"STORY-{max(used) + i + 1:03d}" for i in range(n)]
+    return stuck + [f"STORY-{max(used) + i + 1:03d}" for i in range(n - len(stuck))]
 
 
 if __name__ == "__main__":
@@ -213,6 +261,7 @@ if __name__ == "__main__":
             try:
                 pl.run_story(sid)
             except Exception as e:
+                import traceback; traceback.print_exc()
                 print(sid, "stopped:", e)   # e.g. QuotaExhausted -> confirmed capacity is logged in state/quota.json
     elif cmd == "revise":
         pl = Pipeline(); sid = sys.argv[2]

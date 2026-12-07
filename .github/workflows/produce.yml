@@ -35,7 +35,7 @@ jobs:
       - name: List previews (one artifact per file keeps each under the 50 MB Apps Script fetch limit)
         id: list
         run: |
-          i=0; for f in $(ls work/*/*.mp4 2>/dev/null | grep -E '_(16x9|9x16)_v[0-9]+\.mp4$' | head -4); do
+          i=0; for f in $(ls -t work/*/*.mp4 2>/dev/null | grep -E '_(16x9|9x16)_v[0-9]+\.mp4$' | head -4); do
             i=$((i+1)); echo "f$i=$f" >> $GITHUB_OUTPUT; echo "n$i=$(basename $f .mp4)" >> $GITHUB_OUTPUT; done
       - if: steps.list.outputs.f1 != ''
         uses: actions/upload-artifact@v4

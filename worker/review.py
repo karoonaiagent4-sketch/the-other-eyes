@@ -10,6 +10,7 @@ If layer 2 cannot run, the verdict can be at best HOLD — never PASS — as the
 import json, os, re, subprocess, sys
 import numpy as np
 
+SERIES_MIN_S = 60   # show bible: 60-90 s per story
 LIMITS = {"16x9": {"max_s": 120, "w": 1920, "h": 1080}, "9x16": {"max_s": 90, "w": 1080, "h": 1920}}  # FB Reels API: 3-90 s
 
 
@@ -50,6 +51,8 @@ def review_file(fn, aspect, story, manifest):
     cuts = np.cumsum([0] + [s["dur"] for s in story["shots"]])
     if p["dur"] > lim["max_s"]:
         issues.append(dict(timecode=tc(lim["max_s"]), problem=f"Runtime {p['dur']:.1f}s over {lim['max_s']}s platform limit", viewer_impact="Upload rejected or cut", fix="Trim to limit", owner="Editing & Sound", severity="REVISE"))
+    if p["dur"] < SERIES_MIN_S:
+        issues.append(dict(timecode="all", problem=f"Runtime {p['dur']:.1f}s under the {SERIES_MIN_S} s series minimum", viewer_impact="Too thin to carry a story arc; off-format for the channel", fix="Rewrite with more beats (60-90 s)", owner="Story Director", severity="REVISE"))
     if (p["w"], p["h"]) != (lim["w"], lim["h"]):
         issues.append(dict(timecode="00:00.00", problem=f"Resolution {p['w']}x{p['h']}", viewer_impact="Letterboxing/blur", fix=f"Render {lim['w']}x{lim['h']}", owner="Editing & Sound", severity="REVISE"))
     if not p["acodec"]:

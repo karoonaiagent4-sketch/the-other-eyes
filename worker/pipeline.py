@@ -150,9 +150,15 @@ class Pipeline:
     def script(self, sid, wd, brief):
         if self.offline:
             return json.load(open(os.path.join(ROOT, "stories", "STORY-001.json")))
-        s = self.agent("story_director", f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}", "story JSON")
-        s["story_id"] = sid
-        return normalize_story(s)
+        ask = f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}"
+        for attempt in range(2):
+            s = normalize_story(self.agent("story_director", ask, "story JSON")); s["story_id"] = sid
+            total = sum(sh["dur"] for sh in s["shots"])
+            if 60 <= total <= 90 and len(s["shots"]) >= 8:
+                return s
+            ask = (f"Your script runs {total:.0f} s in {len(s['shots'])} shots. It must run 60-90 s in 8-14 shots with a clear setup, "
+                   f"turn and payoff. Rewrite it in full, same schema:\n{json.dumps(s)[:7000]}")
+        return s   # still off-length: review flags it and the story stops for a person instead of looping
 
     def visuals(self, sid, wd, story):
         if self.offline:
@@ -245,6 +251,10 @@ class Pipeline:
         if any(sh["scene"] not in ("still", "title") for sh in story["shots"]):
             print(sid, "procedural animatic: needs a person's revision, not auto-revise"); return "SKIP"
         issues = revise.issues_of(rv)
+        script_level = [i for i in issues if i.get("owner") == "Story Director" and "lacks src/pan/dist" not in str(i.get("problem"))]
+        if script_level:
+            self.mark(sid, "HOLD", "HOLD", reason="script-level issues need a rewrite, not a patch", issues=[i["problem"] for i in script_level][:5])
+            return "HOLD"
         notes = revise.fix_sound(story, issues) + fill_cue_gaps(story)
         targets = revise.visual_targets(story, issues)
         st["gen"] = self.gen(sid) + 1; ver = f"v{st['gen'] + 1}"
@@ -349,7 +359,9 @@ if __name__ == "__main__":
     elif cmd == "fromdraft":
         # Produce a hand-written script (stories/*.draft.json): skips research and scripting, runs visuals onward.
         draft = json.load(open(os.path.join(ROOT, sys.argv[2])))
-        pl = Pipeline(); sid = next_ids(1)[0] if len(sys.argv) < 4 else sys.argv[3]
+        pl = Pipeline()
+        used = [int(k.split("-")[1]) for k in pl.p["stories"]] or [0]
+        sid = sys.argv[3] if len(sys.argv) > 3 else f"STORY-{max(used) + 1:03d}"   # always a fresh id: never reuse a stuck story's work
         draft["story_id"] = sid; wd = os.path.join(ROOT, "work", sid); os.makedirs(wd, exist_ok=True)
         if not pl.done(sid, "SCRIPT"):
             pl.mark(sid, "RESEARCH", "OK", source=sys.argv[2])
@@ -359,6 +371,11 @@ if __name__ == "__main__":
         pl.run_story(sid)
         if pl.p["stories"][sid]["stage"] == "REVISION_REQUESTED":
             pl.auto_revise(sid)
+    elif cmd == "withdraw":
+        # Pull a story from the approval queue (e.g. it passed on a check that was missing at the time) and hold it.
+        pl = Pipeline(); sid = sys.argv[2]; why = " ".join(sys.argv[3:]) or "withdrawn"
+        r = load("ready.json", {"stories": []}); r["stories"] = [x for x in r["stories"] if x["story_id"] != sid]; save("ready.json", r)
+        pl.mark(sid, "HOLD", "HOLD", reason=why)
     elif cmd == "rereview":
         # Re-run review on the cached render of each story waiting for revision, to record its issues (no new generation).
         import review

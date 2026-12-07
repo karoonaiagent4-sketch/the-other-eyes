@@ -276,7 +276,7 @@
       "revision_note": "S08: nest edge cut in 9:16 at start of pull-back; true peak -1.2 dBTP"
     },
     "STORY-002": {
-      "stage": "READY_FOR_APPROVAL",
+      "stage": "HOLD",
       "history": [
         {
           "at": "2026-12-07 11:03 (Asia/Bangkok)",
@@ -545,16 +545,23 @@
           "status": "OK",
           "version": "v2",
           "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:28 (Asia/Bangkok)",
+          "stage": "HOLD",
+          "status": "HOLD",
+          "reason": "28 s: under the 60 s series minimum (check added after it passed); premise duplicates STORY-004/005",
+          "gen": 1
         }
       ],
       "loops": {
         "Visual Design": 1
       },
-      "status": "OK",
+      "status": "HOLD",
       "gen": 1
     },
     "STORY-003": {
-      "stage": "VISUALS",
+      "stage": "HOLD",
       "history": [
         {
           "at": "2026-12-07 11:07 (Asia/Bangkok)",
@@ -592,13 +599,20 @@
           "status": "ERROR",
           "error": "unsupported operand type(s) for +: 'dict' and 'str'",
           "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:28 (Asia/Bangkok)",
+          "stage": "HOLD",
+          "status": "HOLD",
+          "reason": "auto script from before fixes; superseded",
+          "gen": 0
         }
       ],
       "loops": {},
-      "status": "ERROR"
+      "status": "HOLD"
     },
     "STORY-004": {
-      "stage": "REVISION_REQUESTED",
+      "stage": "HOLD",
       "history": [
         {
           "at": "2026-12-07 11:13 (Asia/Bangkok)",
@@ -737,16 +751,23 @@
               "severity": "REVISE"
             }
           ]
+        },
+        {
+          "at": "2026-12-07 12:28 (Asia/Bangkok)",
+          "stage": "HOLD",
+          "status": "HOLD",
+          "reason": "32 s, duplicate octopus premise",
+          "gen": 0
         }
       ],
       "loops": {
         "Visual Design": 1,
         "Editing & Sound": 1
       },
-      "status": "OPEN"
+      "status": "HOLD"
     },
     "STORY-005": {
-      "stage": "REVISION_REQUESTED",
+      "stage": "HOLD",
       "history": [
         {
           "at": "2026-12-07 11:19 (Asia/Bangkok)",
@@ -892,13 +913,20 @@
               "severity": "REVISE"
             }
           ]
+        },
+        {
+          "at": "2026-12-07 12:28 (Asia/Bangkok)",
+          "stage": "HOLD",
+          "status": "HOLD",
+          "reason": "duplicate octopus premise, under 60 s",
+          "gen": 0
         }
       ],
       "loops": {
         "Visual Design": 1,
         "Editing & Sound": 1
       },
-      "status": "OPEN"
+      "status": "HOLD"
     }
   },
   "agents": {
@@ -933,10 +961,10 @@
       "at": "2026-12-07 12:12 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "STORY-002",
-      "stage": "READY_FOR_APPROVAL",
-      "status": "OK",
-      "at": "2026-12-07 12:13 (Asia/Bangkok)"
+      "story": "STORY-005",
+      "stage": "HOLD",
+      "status": "HOLD",
+      "at": "2026-12-07 12:28 (Asia/Bangkok)"
     },
     "final_qc": {
       "story": "STORY-002",

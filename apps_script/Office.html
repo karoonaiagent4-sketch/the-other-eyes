@@ -377,10 +377,45 @@ function decodeSnap(x, depth = 0){
   if(typeof x === 'object'){ if(ok(x) && !x.content && !x.blob) return x; for(const k of ['blob','text','content','payload','resource','data','result']) if(k in x){ const r = decodeSnap(x[k], depth + 1); if(r) return r; } for(const v of Object.values(x)){ const r = decodeSnap(v, depth + 1); if(r) return r; } }
   return null;
 }
+const unMd = t => typeof t === 'string' ? t.replace(/\\([!-\/:-@\[-`{-~])/g, '$1') : t;
+const ERR_TH = {
+  approval_required: 'ยังไม่ได้กดอนุญาตให้หน้านี้อ่าน Google Drive',
+  not_in_manifest: 'หน้านี้ถูกปิดสิทธิ์ Google Drive ไว้',
+  needs_reauth: 'Google Drive connector หมดอายุ ต้องเชื่อมต่อใหม่ใน claude.ai Settings → Connectors',
+  server_not_connected: 'บัญชีนี้ยังไม่ได้เพิ่ม Google Drive connector (claude.ai Settings → Connectors)',
+  selection_required: 'มี Google Drive connector หลายตัว ต้องเลือกตัวที่จะใช้',
+  consent_required: 'ยังไม่ได้อนุญาตให้หน้านี้อ่าน Google Drive',
+  blocked_by_policy: 'องค์กรปิดสิทธิ์ใช้ Google Drive',
+  server_unavailable: 'Google Drive ไม่ตอบชั่วคราว',
+  tool_error: 'Google Drive อ่านไฟล์ข้อมูลไม่ได้',
+};
+let needAsk = false;
+async function callDrive(mcp, tool){
+  try { return await mcp.callTool('Google Drive', tool, {fileId: SNAP_ID}, {cache: false}); }
+  catch(e){
+    if(e && e.retryable){ await new Promise(r => setTimeout(r, Math.min(e.retryAfterMs || 1500, 5000) + Math.random() * 500)); return await mcp.callTool('Google Drive', tool, {fileId: SNAP_ID}, {cache: false}); }
+    throw e;
+  }
+}
 async function fromDrive(){
-  const mcp = await mcpP; if(!mcp) { srcErr = 'ไม่มีสิทธิ์ใช้ Google Drive connector ในหน้านี้'; return null; }
-  try { const r = await mcp.callTool('Google Drive', 'download_file_content', {fileId: SNAP_ID}); const d = decodeSnap(r && 'payload' in r ? r.payload : r) || decodeSnap(r); if(!d) srcErr = 'อ่านไฟล์ข้อมูลใน Drive ไม่ออก'; return d; }
-  catch(e){ srcErr = 'ดึงข้อมูลจาก Drive ไม่สำเร็จ: ' + (e && (e.code || e.message) || e); return null; }
+  const mcp = await mcpP; if(!mcp) { srcErr = 'หน้านี้ใช้ Google Drive ไม่ได้ (ต้องเปิดใน claude.ai ด้วยบัญชีเจ้าของ)'; return null; }
+  let firstErr = null;
+  for(const tool of ['download_file_content', 'read_file_content']){
+    try {
+      const r = await callDrive(mcp, tool);
+      const p = r && r.payload;
+      const d = decodeSnap(r && r.content) || decodeSnap(p) || (p && p.fileContent ? decodeSnap(unMd(p.fileContent)) || decodeSnap(p.fileContent) : null) || decodeSnap(r);
+      if(d){ needAsk = false; return d; }
+    } catch(e){
+      firstErr = firstErr || e;
+      const c = e && e.code;
+      if(['approval_required','consent_required','needs_reauth','server_not_connected','selection_required','blocked_by_policy','not_granted','capability_disabled'].includes(c)) break;
+    }
+  }
+  const c = firstErr && firstErr.code;
+  needAsk = c === 'approval_required' || c === 'consent_required' || c === 'upstream_error';
+  srcErr = firstErr ? (ERR_TH[c] || 'ดึงข้อมูลจาก Drive ไม่สำเร็จ') + ' [' + (c || firstErr.message || firstErr) + ']' : 'อ่านไฟล์ข้อมูลใน Drive ไม่ออก';
+  return null;
 }
 function stamp(){ if(!lastAt) return;
   if(src === 'drive' && raw && raw.serverNow){ const m = Math.round((Date.now() - Date.parse(raw.serverNow)) / 60000); $('upd').textContent = 'ข้อมูล ณ ' + hm(new Date(raw.serverNow)) + (m > 0 ? ' (' + m + ' นาทีที่แล้ว)' : ''); return; }
@@ -410,7 +445,8 @@ $('shX').addEventListener('click', () => $('sheet').classList.remove('open'));
 document.addEventListener('keydown', e => { if(e.key === 'Escape') $('sheet').classList.remove('open'); });
 
 function showDemoNote(why){
-  $('note').innerHTML = 'กำลังแสดง<b>ข้อมูลตัวอย่าง</b> ณ 7 ธ.ค. 2026' + (why ? ' (' + esc(why) + ')' : '') + ' <button class="demo" id="demo">▶ ดูตอนเอเจนต์ทำงาน</button>';
+  $('note').innerHTML = 'กำลังแสดง<b>ข้อมูลตัวอย่าง</b>' + (why ? ' (' + esc(why) + ')' : '') + ' <button class="demo" id="retry">' + (needAsk ? '🔓 อนุญาตและโหลดข้อมูลจริง' : '↻ ลองดึงข้อมูลจริงอีกครั้ง') + '</button> <button class="demo" id="demo">▶ ดูตอนเอเจนต์ทำงาน</button>';
+  $('retry').addEventListener('click', load);
   $('demo').addEventListener('click', () => {
     if(!raw) return; const base = JSON.parse(JSON.stringify(DEMO_RAW || {})); let k = 0;
     const keys = ['research','story_director','visual_design','editing_sound','post_production_review'], st = ['RESEARCH','SCRIPT','VISUALS','RENDER','REVIEW'];

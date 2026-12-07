@@ -1,0 +1,419 @@
+{
+ "story_id": "STORY-001",
+ "slug": "the-sock-collector",
+ "title": "The Sock Collector",
+ "protagonist": {
+  "type": "machine",
+  "name": "robot vacuum",
+  "pov_height_cm": 9
+ },
+ "logline": "At 2 AM a robot vacuum stops cleaning and starts stealing socks. Why?",
+ "central_question": "Why is the robot vacuum hiding socks under the sofa?",
+ "answer": "A stray kitten is shivering under the sofa; the vacuum builds it a warm nest, even if it means running out of battery.",
+ "synopsis_th": "ตีสองในคืนที่หิมะตก หุ่นยนต์ดูดฝุ่นเลิกทำความสะอาดแล้วเริ่มขนถุงเท้าไปซ่อนใต้โซฟา ใต้โซฟามีลูกแมวจรตัวสั่นอยู่ หุ่นยนต์ขนถุงเท้าทีละข้างจนเป็นที่นอน แม้แบตใกล้หมดก็เลือกขนข้างสุดท้ายแทนการกลับแท่นชาร์จ",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "Robot vacuums navigate at floor level (roughly 8-10 cm tall) and use bump/cliff and IR/optical sensors.",
+    "source": "Manufacturer product specs (Research Agent to attach per-model links in production)"
+   },
+   {
+    "claim": "Kittens cannot fully regulate body temperature in their first weeks and seek warmth.",
+    "source": "Veterinary references (Research Agent to attach in production)"
+   },
+   {
+    "claim": "Socks are a common item robot vacuums get stuck on; manufacturers advise clearing them.",
+    "source": "Manufacturer user manuals (Research Agent to attach in production)"
+   }
+  ],
+  "fiction": [
+   "The vacuum choosing to collect socks on purpose",
+   "The vacuum prioritising the kitten over docking"
+  ]
+ },
+ "runtime_target_s": 76,
+ "audio_design": "No dialogue or narration. Motor hum = the protagonist (constant in POV, panned in wides). Room tone + wind = cold night. Tiny mews locate the kitten. Battery chirps = stakes. Clock tick = time passing.",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 5,
+   "scene": "floor_pov",
+   "pov": "Robot vacuum, 9 cm, forward",
+   "camera": "steady push forward",
+   "action": "A red striped sock bunched against the bumper slides across wooden boards toward the dark gap under a sofa.",
+   "sound": "motor hum, fabric drag, room tone",
+   "params": {
+    "sock": "#c8423b",
+    "speed": 1.0,
+    "target": "sofa"
+   },
+   "must_see": [
+    [
+     0.38,
+     0.62,
+     0.62,
+     0.95
+    ],
+    [
+     0.34,
+     0.24,
+     0.66,
+     0.42
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S02",
+   "dur": 8,
+   "scene": "wide_room",
+   "pov": "Observer, low wide",
+   "camera": "slow pan right with the vacuum",
+   "action": "Wide of the night living room: the vacuum leaves the laundry basket with the sock and heads for the sofa. Snow outside.",
+   "sound": "motor hum panned L to R, wind outside, clock tick",
+   "params": {
+    "vac_from": 0.22,
+    "vac_to": 0.55,
+    "sock": "#c8423b",
+    "ring": "#55c3ff"
+   },
+   "must_see": [
+    [
+     0.17,
+     0.62,
+     0.3,
+     0.82
+    ],
+    [
+     0.5,
+     0.62,
+     0.62,
+     0.82
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      0.5,
+      7.5
+     ],
+     "s": "2:14 AM",
+     "pos": "top"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "dur": 9,
+   "scene": "under_sofa",
+   "pov": "Robot vacuum, under sofa, night-vision",
+   "camera": "slow creep forward, stop",
+   "action": "Darkness under the sofa. Two eyes open. A tiny kitten, shivering, presses into the corner.",
+   "sound": "motor slows, stops; tiny mew x2; wind",
+   "params": {
+    "socks": 0,
+    "shiver": 1.0,
+    "eyes_at": 2.5,
+    "reveal_at": 4.5,
+    "zoom_range": [
+     1.0,
+     1.12
+    ]
+   },
+   "must_see": [
+    [
+     0.38,
+     0.4,
+     0.62,
+     0.7
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S04",
+   "dur": 6,
+   "scene": "wide_room",
+   "pov": "Observer, wide",
+   "camera": "tilt from window to thermostat",
+   "action": "Frost on the window, snow falling. The thermostat reads 16°C. The heating is off.",
+   "sound": "wind gust, clock tick",
+   "params": {
+    "vac_from": 0.55,
+    "vac_to": 0.55,
+    "sock": null,
+    "ring": "#55c3ff",
+    "pan": [
+     0.3,
+     0.42
+    ],
+    "zoom": 1.25
+   },
+   "must_see": [
+    [
+     0.24,
+     0.12,
+     0.46,
+     0.46
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S05A",
+   "dur": 4,
+   "scene": "floor_pov",
+   "pov": "Robot vacuum, bathroom",
+   "camera": "fast push to sock",
+   "action": "Bathroom tiles. A yellow sock. The vacuum scoops it up.",
+   "sound": "motor, tile clatter",
+   "params": {
+    "floor": "tile",
+    "sock": "#e2b53a",
+    "speed": 1.6,
+    "target": "sock"
+   },
+   "must_see": [
+    [
+     0.38,
+     0.55,
+     0.62,
+     0.9
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S05B",
+   "dur": 4,
+   "scene": "floor_pov",
+   "pov": "Robot vacuum, bedroom carpet",
+   "camera": "fast push to sock",
+   "action": "Bedroom carpet. A blue sock half under the bed. Grabbed.",
+   "sound": "motor muffled by carpet",
+   "params": {
+    "floor": "carpet",
+    "sock": "#3f6fc9",
+    "speed": 1.6,
+    "target": "sock"
+   },
+   "must_see": [
+    [
+     0.38,
+     0.55,
+     0.62,
+     0.9
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S05C",
+   "dur": 4,
+   "scene": "floor_pov",
+   "pov": "Robot vacuum, hallway",
+   "camera": "fast push to sock",
+   "action": "Hallway boards. A green sock. Grabbed.",
+   "sound": "motor, board creak",
+   "params": {
+    "floor": "wood",
+    "sock": "#4f9a58",
+    "speed": 1.6,
+    "target": "sock"
+   },
+   "must_see": [
+    [
+     0.38,
+     0.55,
+     0.62,
+     0.9
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S06",
+   "dur": 8,
+   "scene": "under_sofa",
+   "pov": "Robot vacuum, under sofa, night-vision",
+   "camera": "static",
+   "action": "The sock pile grows. The kitten stops shivering and kneads the socks.",
+   "sound": "soft purr, fabric rustle",
+   "params": {
+    "socks": 4,
+    "shiver": 0.2,
+    "eyes_at": 0,
+    "reveal_at": 0,
+    "knead": true
+   },
+   "must_see": [
+    [
+     0.3,
+     0.4,
+     0.7,
+     0.8
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S07",
+   "dur": 10,
+   "scene": "wide_room",
+   "pov": "Observer, low wide",
+   "camera": "static wide, slow push",
+   "action": "The vacuum's light ring turns red and blinks: battery low. The glowing dock is far left. One white sock lies by the sofa. The vacuum turns away from the dock and pushes the sock under the sofa.",
+   "sound": "low-battery chirps, motor strains",
+   "params": {
+    "vac_from": 0.4,
+    "vac_to": 0.57,
+    "sock": "#eeeeee",
+    "ring": "#ff3b30",
+    "blink": true,
+    "dock_glow": true,
+    "turn_at": 3.5,
+    "zoom_range": [
+     1.0,
+     1.08
+    ]
+   },
+   "must_see": [
+    [
+     0.04,
+     0.68,
+     0.14,
+     0.82
+    ],
+    [
+     0.34,
+     0.64,
+     0.62,
+     0.84
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S08",
+   "dur": 12,
+   "scene": "nest_reveal",
+   "pov": "Observer, floor-level cross-section",
+   "camera": "slow pull back to reveal",
+   "action": "Reveal: under the sofa a nest of five socks. The kitten is asleep inside, breathing slowly. The vacuum is parked beside it. Its light fades out.",
+   "sound": "purr, motor winds down, silence, clock",
+   "params": {
+    "fade_at": 8.0,
+    "zoom_range": [
+     1.22,
+     1.0
+    ]
+   },
+   "must_see": [
+    [
+     0.3,
+     0.48,
+     0.62,
+     0.8
+    ],
+    [
+     0.66,
+     0.7,
+     0.86,
+     0.82
+    ]
+   ],
+   "text": []
+  },
+  {
+   "id": "S09",
+   "dur": 6,
+   "scene": "title",
+   "pov": "-",
+   "camera": "static",
+   "action": "Title card.",
+   "sound": "single soft purr, fade",
+   "params": {},
+   "must_see": [
+    [
+     0.36,
+     0.42,
+     0.64,
+     0.62
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      0.6,
+      6
+     ],
+     "s": "The Sock Collector",
+     "pos": "center",
+     "size": "title"
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "t": [
+    0.3,
+    4.5
+   ],
+   "s": "[soft motor hum]"
+  },
+  {
+   "t": [
+    13.5,
+    17.0
+   ],
+   "s": "[silence under the sofa]"
+  },
+  {
+   "t": [
+    17.0,
+    21.5
+   ],
+   "s": "[tiny mew]"
+  },
+  {
+   "t": [
+    22.5,
+    27.5
+   ],
+   "s": "[wind outside]"
+  },
+  {
+   "t": [
+    40.5,
+    47.5
+   ],
+   "s": "[soft purring]"
+  },
+  {
+   "t": [
+    48.5,
+    57.5
+   ],
+   "s": "[low-battery chirp]"
+  },
+  {
+   "t": [
+    64.0,
+    69.5
+   ],
+   "s": "[motor winds down]"
+  }
+ ],
+ "platform_copy": {
+  "youtube": {
+   "title": "The Sock Collector | A robot vacuum's secret night shift",
+   "description": "At 2:14 AM a robot vacuum stops cleaning and starts stealing socks. What is it hiding under the sofa?\n\nA short story told from a robot vacuum's point of view.\nThis is a work of fiction. Visuals and sound were created with AI tools and digital editing.\n\n#shorts #robotvacuum #kitten #POV",
+   "synthetic_media_disclosure": true
+  },
+  "facebook": {
+   "description": "2:14 AM. A robot vacuum stops cleaning and starts stealing socks. What is it hiding under the sofa? 🧦🐾\nFiction. Made with AI tools.",
+   "is_ai_generated": true
+  }
+ }
+}

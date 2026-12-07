@@ -1,0 +1,108 @@
+{
+ "story_id": "STORY-001",
+ "version": "v2",
+ "files": {
+  "16x9": {
+   "file": "STORY-001_16x9_v2.mp4",
+   "sha256": "bb6f6e222201255d54b5bdd7a7452f4fdae7163fead56d5a0c1d5d8693091b1e",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 76.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 24703046
+    },
+    "loudness": {
+     "integrated_lufs": -14.5,
+     "true_peak_dbfs": -1.6,
+     "lra_lu": 7.4
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0
+   },
+   "issues": [
+    {
+     "timecode": "00:00:25.000",
+     "problem": "Kitten's eyes are not visible in the darkness",
+     "viewer_impact": "The kitten is hard to see",
+     "fix": "Add glow to the kitten's eyes",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00:50.000",
+     "problem": "Sock colors are not consistent with previous shots",
+     "viewer_impact": "The socks look different",
+     "fix": "Match sock colors to previous shots",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:01:10.000",
+     "problem": "Title card text is not centered",
+     "viewer_impact": "The title card looks off-center",
+     "fix": "Center the title card text",
+     "owner": "Visual Design",
+     "severity": "NOTE"
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-001_9x16_v2.mp4",
+   "sha256": "7362f6a02b18d157c9e272a321a77eec16bb1e1016a2d37e1ca72fc62e7fa7fa",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 76.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 24663974
+    },
+    "loudness": {
+     "integrated_lufs": -14.5,
+     "true_peak_dbfs": -1.6,
+     "lra_lu": 7.4
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0
+   },
+   "issues": [
+    {
+     "timecode": "00:00",
+     "problem": "The vacuum and sock are small and hard to see on a phone screen.",
+     "viewer_impact": "The viewer may struggle to see the protagonist and key objects clearly.",
+     "fix": "Increase the size of the vacuum and sock in the opening shot.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:05",
+     "problem": "The time and temperature display are hard to read.",
+     "viewer_impact": "The viewer may miss important information about the time and temperature.",
+     "fix": "Make the time and temperature display larger and clearer.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:10",
+     "problem": "The kitten's eyes are not visible in the darkness under the sofa.",
+     "viewer_impact": "The viewer may not notice the kitten's presence.",
+     "fix": "Add a subtle glow to the kitten's eyes to make them visible in the dark.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

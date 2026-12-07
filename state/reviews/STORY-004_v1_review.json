@@ -1,0 +1,136 @@
+{
+ "story_id": "STORY-004",
+ "version": "v1",
+ "files": {
+  "16x9": {
+   "file": "STORY-004_16x9_v1.mp4",
+   "sha256": "9d1f10859c52ec86f95b6409cbd72a306afed1e1b296c389a9c8ebff45e2dc5d",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 32.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 9329377
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -1.7,
+     "lra_lu": 0.7
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0,
+    "key_sound_cues_checked": 2,
+    "key_sound_cues_failed": 2
+   },
+   "issues": [
+    {
+     "timecode": "00:17.00",
+     "problem": "Key sound 'diver bubbles' not audible above the bed (+1.5 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:22.00",
+     "problem": "Key sound 'octopus squirt' not audible above the bed (+2.6 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00:00.000",
+     "problem": "The octopus is not fully visible, cut off at the top.",
+     "viewer_impact": "The viewer may not immediately see the full protagonist.",
+     "fix": "Adjust the framing to show the octopus fully.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00:12.500",
+     "problem": "The diver's face is not clearly visible.",
+     "viewer_impact": "The viewer may struggle to see the diver's expression.",
+     "fix": "Enhance the diver's face visibility.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00:25.000",
+     "problem": "The octopus's color change is not clearly visible.",
+     "viewer_impact": "The viewer may miss the key action of the octopus changing color.",
+     "fix": "Make the color change more distinct.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-004_9x16_v1.mp4",
+   "sha256": "0e60334b7fa6491455bddd32a518f1553778446e8183221548910886b17bdedf",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 32.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 9128842
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -1.7,
+     "lra_lu": 0.7
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0,
+    "key_sound_cues_checked": 2,
+    "key_sound_cues_failed": 2
+   },
+   "issues": [
+    {
+     "timecode": "00:17.00",
+     "problem": "Key sound 'diver bubbles' not audible above the bed (+1.5 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:22.00",
+     "problem": "Key sound 'octopus squirt' not audible above the bed (+2.6 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The diver's face is not visible in the distance in S02.",
+     "viewer_impact": "The viewer may not understand the diver's approach.",
+     "fix": "Make the diver visible in S02.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00:20.000",
+     "problem": "The octopus's color change is not clear in S04.",
+     "viewer_impact": "The viewer may not understand the octopus's communication.",
+     "fix": "Make the color change more visible.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

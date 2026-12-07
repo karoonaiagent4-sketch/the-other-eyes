@@ -1,0 +1,315 @@
+{
+ "story_id": "STORY-004",
+ "slug": "octopus-communicate",
+ "title": "Octopus Communicate",
+ "protagonist": {
+  "type": "animal",
+  "name": "octopus",
+  "pov_height_cm": 30
+ },
+ "logline": "An octopus sees a diver and a school of fish. Should it hide or communicate?",
+ "central_question": "Should I hide or communicate?",
+ "answer": "The octopus changes color to communicate with the diver.",
+ "synopsis_th": "",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "Octopuses can change color to blend in with their surroundings.",
+    "source": "https://www.nationalgeographic.org/animals/invertebrates/facts/octopus"
+   },
+   {
+    "claim": "Octopuses use color change to communicate with other octopuses and with predators.",
+    "source": "https://www.sciencedaily.com/releases/2020/02/200206114337.htm"
+   }
+  ],
+  "fiction": [
+   "The octopus choosing to communicate with the diver",
+   "The diver's reaction to the octopus's color change"
+  ]
+ },
+ "runtime_target_s": 76,
+ "audio_design": "No dialogue or narration. Water sounds = environment. Octopus squirt = protagonist. Diver bubbles = diver.",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Octopus, 30 cm, forward",
+   "camera": "steady push forward",
+   "action": "A school of fish swims away. The octopus's eyes follow them.",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "fish swimming",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    },
+    {
+     "t": 2.0,
+     "synth": "tick",
+     "src": "octopus squirt",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.2,
+     0.4,
+     0.6,
+     0.8
+    ]
+   ],
+   "text": [],
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-004/S01.jpg",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S02",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Observer, low wide",
+   "camera": "slow pan right with the octopus",
+   "action": "Wide of the ocean: the diver appears in the distance.",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "diver bubbles",
+     "role": "ambient",
+     "pan": 0.5,
+     "dist": "far",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.1,
+     0.6,
+     0.3,
+     0.8
+    ]
+   ],
+   "text": [],
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-004/S02.jpg",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S03",
+   "dur": 9.0,
+   "scene": "still",
+   "pov": "Octopus, 30 cm, diver",
+   "camera": "slow zoom in",
+   "action": "The diver's face appears, looking at the octopus.",
+   "sound_cues": [
+    {
+     "t": 4.0,
+     "synth": "tick",
+     "src": "diver bubbles",
+     "role": "clue",
+     "pan": 0,
+     "dist": "mid",
+     "key": true
+    }
+   ],
+   "must_see": [
+    [
+     0.4,
+     0.3,
+     0.6,
+     0.7
+    ]
+   ],
+   "text": [],
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-004/S03.jpg",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S04",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Octopus, 30 cm, color change",
+   "camera": "color change",
+   "action": "The octopus changes color to communicate with the diver.",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "octopus squirt",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "must_see": [
+    [
+     0.2,
+     0.4,
+     0.6,
+     0.8
+    ]
+   ],
+   "text": [],
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-004/S04.jpg",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S05",
+   "dur": 4.0,
+   "scene": "still",
+   "pov": "Observer, wide",
+   "camera": "slow pan out",
+   "action": "The diver and octopus interact, the octopus changing color.",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "fish swimming",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.1,
+     0.6,
+     0.3,
+     0.8
+    ]
+   ],
+   "text": [],
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-004/S05.jpg",
+    "move": "push_in"
+   }
+  }
+ ],
+ "framing": {
+  "16x9": {
+   "S01": {
+    "fill": "fish swimming"
+   },
+   "S02": {
+    "fill": "diver in distance"
+   },
+   "S03": {
+    "fill": "diver's face"
+   },
+   "S04": {
+    "fill": "octopus color change"
+   },
+   "S05": {
+    "fill": "diver and octopus interaction"
+   }
+  },
+  "9x16": {
+   "S01": {
+    "safe": "bottom 50%"
+   },
+   "S02": {
+    "safe": "bottom 50%"
+   },
+   "S03": {
+    "safe": "bottom 50%"
+   },
+   "S04": {
+    "safe": "bottom 50%"
+   },
+   "S05": {
+    "safe": "bottom 50%"
+   }
+  }
+ },
+ "platform_copy": {
+  "youtube": {
+   "title": "Octopus Communicate",
+   "description": "An octopus must decide whether to hide or communicate with a diver."
+  },
+  "facebook": {
+   "title": "Octopus Communicate",
+   "description": "Watch as an octopus makes a surprising decision when faced with a diver and a school of fish."
+  }
+ },
+ "usage_rights": [
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic image of an octopus's POV, 30 cm from the ground, looking at a school of fish swimming away in the ocean. The octopus's eyes follow them. Sunlight filters down from above, casting a warm glow on the scene. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms, bulbous head; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: type: environment; name: ocean; shape: vast, deep, water; colors: blue, green, turquoise; light_direction: sunlight from above; time_of_day: daytime; key_objects: name: diver; shape: humanoid, scuba gear; colors: black, yellow, orange; name: school of fish; shape: various, scales; colors: silver, blue, yellow",
+   "seed": null,
+   "asset": "S01.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic wide image of the ocean, with the diver appearing in the distance. The sunlight catches the waves, creating a shimmering effect on the water's surface. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms, bulbous head; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: type: environment; name: ocean; shape: vast, deep, water; colors: blue, green, turquoise; light_direction: sunlight from above; time_of_day: daytime; key_objects: name: diver; shape: humanoid, scuba gear; colors: black, yellow, orange; name: school of fish; shape: various, scales; colors: silver, blue, yellow",
+   "seed": null,
+   "asset": "S02.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic image of the diver's face, looking at the octopus, from the octopus's POV, 30 cm from the ground. The diver's scuba gear and expression are visible. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms, bulbous head; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: type: environment; name: ocean; shape: vast, deep, water; colors: blue, green, turquoise; light_direction: sunlight from above; time_of_day: daytime; key_objects: name: diver; shape: humanoid, scuba gear; colors: black, yellow, orange; name: school of fish; shape: various, scales; colors: silver, blue, yellow",
+   "seed": null,
+   "asset": "S03.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic image of the octopus changing color to communicate with the diver, from the octopus's POV, 30 cm from the ground. The octopus's body displays a vibrant pattern. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms, bulbous head; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: type: environment; name: ocean; shape: vast, deep, water; colors: blue, green, turquoise; light_direction: sunlight from above; time_of_day: daytime; key_objects: name: diver; shape: humanoid, scuba gear; colors: black, yellow, orange; name: school of fish; shape: various, scales; colors: silver, blue, yellow",
+   "seed": null,
+   "asset": "S04.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic wide image of the diver and octopus interacting, the octopus changing color. The sunlight catches the waves, creating a shimmering effect on the water's surface. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms, bulbous head; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: type: environment; name: ocean; shape: vast, deep, water; colors: blue, green, turquoise; light_direction: sunlight from above; time_of_day: daytime; key_objects: name: diver; shape: humanoid, scuba gear; colors: black, yellow, orange; name: school of fish; shape: various, scales; colors: silver, blue, yellow",
+   "seed": null,
+   "asset": "S05.jpg"
+  },
+  {
+   "asset": "octopus",
+   "model": "generated",
+   "licence": "proprietary",
+   "source_url": "",
+   "created": "2023-02-20"
+  },
+  {
+   "asset": "ocean",
+   "model": "generated",
+   "licence": "proprietary",
+   "source_url": "",
+   "created": "2023-02-20"
+  },
+  {
+   "asset": "diver",
+   "model": "generated",
+   "licence": "proprietary",
+   "source_url": "",
+   "created": "2023-02-20"
+  },
+  {
+   "asset": "school of fish",
+   "model": "generated",
+   "licence": "proprietary",
+   "source_url": "",
+   "created": "2023-02-20"
+  }
+ ],
+ "captions": []
+}

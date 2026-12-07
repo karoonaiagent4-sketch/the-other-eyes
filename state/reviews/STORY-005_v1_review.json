@@ -1,0 +1,160 @@
+{
+ "story_id": "STORY-005",
+ "version": "v1",
+ "files": {
+  "16x9": {
+   "file": "STORY-005_16x9_v1.mp4",
+   "sha256": "d8789704226c72f2114446c110a8b33076583d2ee566b89bbc814d631758fda7",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 28.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 10475387
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -0.5,
+     "lra_lu": 1.7
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0,
+    "key_sound_cues_checked": 2,
+    "key_sound_cues_failed": 2
+   },
+   "issues": [
+    {
+     "timecode": "all",
+     "problem": "True peak -0.5 dBFS",
+     "viewer_impact": "Clipping on phones",
+     "fix": "Limit to -1.5 dBTP",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:17.00",
+     "problem": "Key sound 'octopus's color change' not audible above the bed (+2.4 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:22.00",
+     "problem": "Key sound 'diver's reaction' not audible above the bed (+1.4 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "plan",
+     "problem": "No sound marked as clue or reveal",
+     "viewer_impact": "Sound does not help the story",
+     "fix": "Mark the sound that sets up or pays off the question",
+     "owner": "Story Director",
+     "severity": "NOTE"
+    },
+    {
+     "fix": "Make sure the diver's face is visible and large enough on a phone.",
+     "owner": "Visual Design",
+     "problem": "The diver's face is not visible.",
+     "severity": "REVISE",
+     "timecode": "00:00:22.500",
+     "viewer_impact": "The viewer cannot see the diver's reaction clearly."
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-005_9x16_v1.mp4",
+   "sha256": "66479dd24a4035d529f519c30dcb9e0d671fbb99b9b4d312bab4991c6adf5d42",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 28.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 8939562
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -0.5,
+     "lra_lu": 1.7
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0,
+    "key_sound_cues_checked": 2,
+    "key_sound_cues_failed": 2
+   },
+   "issues": [
+    {
+     "timecode": "all",
+     "problem": "True peak -0.5 dBFS",
+     "viewer_impact": "Clipping on phones",
+     "fix": "Limit to -1.5 dBTP",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:17.00",
+     "problem": "Key sound 'octopus's color change' not audible above the bed (+2.4 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:22.00",
+     "problem": "Key sound 'diver's reaction' not audible above the bed (+1.4 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "plan",
+     "problem": "No sound marked as clue or reveal",
+     "viewer_impact": "Sound does not help the story",
+     "fix": "Mark the sound that sets up or pays off the question",
+     "owner": "Story Director",
+     "severity": "NOTE"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The octopus's anatomy appears slightly wrong, with suckers not clearly defined.",
+     "viewer_impact": "May cause brief confusion about the protagonist.",
+     "fix": "Refine octopus anatomy, especially suckers.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The school of fish is barely visible and not clearly defined.",
+     "viewer_impact": "May cause brief confusion about the environment.",
+     "fix": "Enhance visibility and definition of fish school.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:12.500",
+     "problem": "The diver's face is not clearly visible when the octopus changes color.",
+     "viewer_impact": "May cause brief confusion about the diver's reaction.",
+     "fix": "Adjust camera angle or lighting to show diver's face.",
+     "owner": "Visual Design",
+     "severity": "REVISE"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

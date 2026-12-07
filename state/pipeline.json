@@ -219,7 +219,51 @@
             "Editing & Sound",
             "Visual Design"
           ],
-          "gen": 1
+          "gen": 1,
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:25.000",
+              "problem": "Kitten's eyes are not visible in the darkness",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:50.000",
+              "problem": "Sock colors are not consistent with previous shots",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:01:10.000",
+              "problem": "Title card text is not centered",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The vacuum and sock are small and hard to see on a phone screen.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:05",
+              "problem": "The time and temperature display are hard to read.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:10",
+              "problem": "The kitten's eyes are not visible in the darkness under the sofa.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            }
+          ]
         }
       ],
       "loops": {
@@ -407,7 +451,58 @@
             "Editing & Sound",
             "Visual Design"
           ],
-          "gen": 0
+          "gen": 0,
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:17.00",
+              "problem": "Key sound 'diver bubbles' not audible above the bed (+1.5 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:22.00",
+              "problem": "Key sound 'octopus squirt' not audible above the bed (+2.6 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:00.000",
+              "problem": "The octopus is not fully visible, cut off at the top.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:12.500",
+              "problem": "The diver's face is not clearly visible.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:25.000",
+              "problem": "The octopus's color change is not clearly visible.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The diver's face is not visible in the distance in S02.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:20.000",
+              "problem": "The octopus's color change is not clear in S04.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            }
+          ]
         }
       ],
       "loops": {
@@ -504,7 +599,65 @@
             "Editing & Sound",
             "Visual Design"
           ],
-          "gen": 0
+          "gen": 0,
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "all",
+              "problem": "True peak -0.5 dBFS",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:17.00",
+              "problem": "Key sound 'octopus's color change' not audible above the bed (+2.4 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:22.00",
+              "problem": "Key sound 'diver's reaction' not audible above the bed (+1.4 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "plan",
+              "problem": "No sound marked as clue or reveal",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:22.500",
+              "problem": "The diver's face is not visible.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The octopus's anatomy appears slightly wrong, with suckers not clearly defined.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The school of fish is barely visible and not clearly defined.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:12.500",
+              "problem": "The diver's face is not clearly visible when the octopus changes color.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            }
+          ]
         }
       ],
       "loops": {

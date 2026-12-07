@@ -1,8 +1,8 @@
 {
   "2026-12-07": {
-    "cf_neurons": 2634.699999999999,
-    "cf_llm_requests": 19,
-    "cf_frame_reviews": 6,
+    "cf_neurons": 3192.0999999999985,
+    "cf_llm_requests": 25,
+    "cf_frame_reviews": 12,
     "cf_images": 9
   }
 }

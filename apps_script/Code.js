@@ -80,7 +80,14 @@ function tick() {
   [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, summaryIfQueueDone].forEach(function (step) {
     try { step(); } catch (e) { errors.push(step.name + ': ' + e.message); console.error(step.name, e); }
   });
-  if (errors.length) console.warn(errors.join('\n'));
+  if (errors.length) {
+    console.warn(errors.join('\n'));
+    var last = PropertiesService.getScriptProperties().getProperty('LAST_TICK_ERRORS');
+    if (last !== errors.join('\n')) {   // record a new error once in the repo (state/approvals.json log) so it can be seen remotely
+      PropertiesService.getScriptProperties().setProperty('LAST_TICK_ERRORS', errors.join('\n'));
+      try { withState('tick errors', function (s) { s.log.push({ at: new Date().toISOString(), event: 'TICK_ERROR', errors: errors }); }); } catch (e) { console.error(e); }
+    }
+  }
 }
 
 function expireStep() {
@@ -141,9 +148,14 @@ function importPreviews(st) {
   var out = {};
   ['16x9', '9x16'].forEach(function (a) {
     var art = st.artifacts[a];   // artifact id per aspect, each < 45 MB (Apps Script fetch limit 50 MB)
-    var res = UrlFetchApp.fetch('https://api.github.com/repos/' + prop('GITHUB_REPO') + '/actions/artifacts/' + art + '/zip',
-      { headers: { Authorization: 'Bearer ' + prop('GITHUB_TOKEN') }, muteHttpExceptions: true });
-    if (res.getResponseCode() >= 300) throw new Error('artifact ' + art + ' HTTP ' + res.getResponseCode());
+    // GitHub answers 302 to a signed storage URL; following it with our Authorization header makes the storage reject it,
+    // so take the Location ourselves and fetch it without the token.
+    var hop = UrlFetchApp.fetch('https://api.github.com/repos/' + prop('GITHUB_REPO') + '/actions/artifacts/' + art + '/zip',
+      { headers: { Authorization: 'Bearer ' + prop('GITHUB_TOKEN'), Accept: 'application/vnd.github+json' }, muteHttpExceptions: true, followRedirects: false });
+    var loc = hop.getHeaders()['Location'] || hop.getHeaders()['location'];
+    if (hop.getResponseCode() !== 302 || !loc) throw new Error('artifact ' + art + ' HTTP ' + hop.getResponseCode() + ' ' + hop.getContentText().slice(0, 200));
+    var res = UrlFetchApp.fetch(loc, { muteHttpExceptions: true });
+    if (res.getResponseCode() >= 300) throw new Error('artifact ' + art + ' download HTTP ' + res.getResponseCode());
     var files = Utilities.unzip(res.getBlob().setContentType('application/zip'));
     var mp4 = files.filter(function (f) { return /\.mp4$/.test(f.getName()); })[0];
     var file = folder.createFile(mp4.setName(st.story_id + '_' + a + '_' + st.version + '.mp4'));

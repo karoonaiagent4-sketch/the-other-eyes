@@ -83,7 +83,15 @@ def cf_flux(prompt, out_path, seed):
             out = llm._req(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell", body, {"Authorization": f"Bearer {tok}"})
             break
         except Exception as e:
-            print("flux retry", attempt, str(e)[:200]); time.sleep(5)
+            detail = e.read()[:600].decode("utf-8", "replace") if hasattr(e, "read") else ""
+            print("flux retry", attempt, str(e)[:200], detail); time.sleep(5)
+            if attempt == 0 and getattr(e, "code", 0) == 400:      # diagnose: does a minimal request work?
+                try:
+                    llm._req(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell", {"prompt": "a green leaf"}, {"Authorization": f"Bearer {tok}"})
+                    print("minimal request OK -> the problem is in our body (steps/seed/prompt)")
+                    body = {"prompt": prompt[:2000], "steps": 4}
+                except Exception as e2:
+                    print("minimal request also fails:", str(e2)[:200], e2.read()[:600].decode("utf-8", "replace") if hasattr(e2, "read") else "")
     else:
         raise RuntimeError("FLUX request failed 3 times")
     llm._count("cf_images"); llm._count("cf_neurons", llm.NEURONS_PER_IMAGE * 2)

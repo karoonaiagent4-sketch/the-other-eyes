@@ -236,7 +236,7 @@ function model(raw, now){
 }
 
 /* ---------- isometric scene ---------- */
-const W = 50, H = 25, N = 9, C = 4.5, RS = 1.45;
+const W = 50, H = 25, N = 9, C = 4.5, RS = 1.6;
 const P = (i, j, z = 0) => [(i - j) * W, (i + j) * H - z];
 const pts = a => a.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
 const poly = (a, f, x = '') => `<polygon points="${pts(a)}" fill="${f}" ${x}/>`;
@@ -327,7 +327,7 @@ function scene(m){
 }
 const MQ = window.matchMedia('(max-width:640px)');
 let VB = {x:-480, y:-190, w:960, h:700};
-function setVB(){ VB = MQ.matches ? {x:-418, y:-88, w:836, h:580} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
+function setVB(){ VB = MQ.matches ? {x:-392, y:-110, w:784, h:580} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
 setVB();
 (MQ.addEventListener ? MQ.addEventListener.bind(MQ, 'change') : MQ.addListener.bind(MQ))(() => { setVB(); if(raw) render(raw, raw.serverNow ? new Date(raw.serverNow) : new Date()); });
 const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y - VB.y) / VB.h * 100).toFixed(2)}%`;
@@ -338,7 +338,7 @@ function render(raw, now){
   M = model(raw, now);
   $('svg').innerHTML = scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 155))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 170))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
     <div class="stat s-${a.s}" style="${pct(P(ci + .3, cj + .9, -8))}">${esc(a.line)}</div>`; }).join('');
   $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;

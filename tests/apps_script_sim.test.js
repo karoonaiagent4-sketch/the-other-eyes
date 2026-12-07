@@ -22,7 +22,7 @@ function makeWorld(startIso) {
     t.reply = text => { const m = mkMsg(OWNER, text, 'Re', { thread: t.id, labels: ['SENT'] }); t.msgs.push(m); W.sent.push({ to: OWNER, subject: 'reply', body: text }); }; W.threads[t.id] = t; return t; };
   W.reply = (threadId, from, body, extra = {}) => { const t = W.threads[threadId]; const first = t.msgs[0];
     t.msgs.push(mkMsg(from, body, 'Re: ' + first.subject, { thread: threadId, headers: { 'In-Reply-To': first.getHeader('Message-ID'), ...extra.headers }, labels: extra.labels })); };
-  const resp = (code, obj) => ({ getResponseCode: () => code, getContentText: () => (obj === undefined ? '' : JSON.stringify(obj)), getBlob: () => ({ ...obj, setContentType() { return this; } }) });
+  const resp = (code, obj, headers = {}) => ({ getResponseCode: () => code, getHeaders: () => headers, getContentText: () => (obj === undefined ? '' : JSON.stringify(obj)), getBlob: () => ({ ...obj, setContentType() { return this; } }) });
   const ctx = {
     console, JSON, Math, Object, Array, String, Number, Buffer, encodeURIComponent,
     Date: class extends Date { constructor(...a) { a.length ? super(...a) : super(W.now); } static now() { return W.now; } static parse(s) { return Date.parse(s); } static UTC(...a) { return Date.UTC(...a); } },
@@ -52,7 +52,14 @@ function makeWorld(startIso) {
           W.files[fp] = { content: body.content, sha: crypto.randomUUID() }; return resp(200, { content: { sha: W.files[fp].sha } });
         }
         if (p === '/dispatches') { W.dispatches.push(JSON.parse(o.payload)); return resp(204); }
-        if (p.includes('/actions/artifacts/')) return resp(200, { name: p.split('/')[3] + '.mp4' });
+        if (p.includes('/actions/artifacts/')) {   // like GitHub: 302 to signed storage; must be fetched without the token
+          if (o.followRedirects !== false) return resp(400, { error: 'auth header forwarded to storage' });
+          return resp(302, undefined, { Location: 'https://storage.example/sas/' + p.split('/')[3] });
+        }
+      }
+      if (url.startsWith('https://storage.example/sas/')) {
+        if (o.headers && o.headers.Authorization) return resp(400, {});
+        return resp(200, { name: url.split('/').pop() + '.mp4' });
       }
       if (url.includes('graph.facebook.com') && url.includes('video_reels') && o.payload && o.payload.upload_phase === 'start') return resp(200, { video_id: 'FBV' + (W.uploads.fb.length + 1), upload_url: 'x' });
       if (url.includes('rupload.facebook.com')) { W.uploads.fb.push(url.split('/').pop()); return resp(200, { success: true }); }

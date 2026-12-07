@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#faf3e7">
 <title>The Other Eyes Office</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a friendly studio you glance at on your phone; calm, light, a little playful.
    IDEA: an isometric pastel studio floor like a toy diorama, with the series' "other eye" as the hub.
@@ -100,7 +100,32 @@ ul{list-style:none;margin:0;padding:0}
 @keyframes look{0%,100%{transform:translate(0,0)}20%{transform:translate(9px,1px)}45%{transform:translate(-8px,2px)}70%{transform:translate(2px,-3px)}}
 .ring{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}
 .led{animation:scr .9s steps(2) infinite}
-@media (prefers-reduced-motion:reduce){.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
+
+.hbtns{display:flex;gap:8px;justify-content:flex-end}.theme{padding:0 12px}.theme .ti{display:grid}
+/* ARCADE theme: an original neon maze arcade, black field, glowing double-line walls, pellet trails as data flow, pixel robots. */
+body.arcade{--bg:#05060c;--card:#0a0d1c;--line:#1f2f8f;--ink:#f8ebd6;--mute:#9aa3c7;--acc:#ffb347;--ok:#7dffa0;--hold:#ff8aa4;--err:#ff5e6e;--wait:#c3a6ff;color-scheme:dark}
+@media(max-width:640px){body.arcade .brand b{font-size:12px;letter-spacing:0}body.arcade .upd{font-size:11px}}
+body.arcade .brand b{color:#ffd23f;font-family:Silkscreen,ui-monospace,monospace;letter-spacing:.5px;text-shadow:0 0 8px rgba(255,210,63,.45)}
+body.arcade .refresh{background:#000;border:2px solid #2b4dff;box-shadow:0 0 10px rgba(43,77,255,.55),inset 0 0 6px rgba(43,77,255,.4);color:#ffd23f}
+body.arcade .scenewrap{background:#000;border:2px solid #2b4dff;box-shadow:0 0 18px rgba(43,77,255,.35)}
+body.arcade .today{display:none;background:rgba(0,0,0,.85);border:2px solid #2b4dff;box-shadow:0 0 10px rgba(43,77,255,.5)}
+body.arcade .today b{color:#ffd23f;font-family:Silkscreen,"IBM Plex Sans Thai",monospace}
+body.arcade .today small{color:#9aa3c7}
+body.arcade .card{background:#000;border:2px solid #2b4dff;box-shadow:0 0 12px rgba(43,77,255,.35)}
+body.arcade .card .big{color:#ffd23f;font-family:Silkscreen,"IBM Plex Sans Thai",monospace;text-shadow:0 0 8px rgba(255,210,63,.35)}
+body.arcade .card .bar{background:#11163a}body.arcade .card .bar span{background:#1b2257}body.arcade .card .bar span.on{background:#ffd23f}
+body.arcade .panel{background:#000;border:2px solid #2b4dff;box-shadow:0 0 12px rgba(43,77,255,.3)}
+body.arcade .panel h2{color:#ffd23f}
+body.arcade .who{background:#1b2257;color:#ffd23f;border:1px solid #2b4dff}
+body.arcade .crew button{background:#000;border:2px solid #2b4dff}
+body.arcade .tag{background:#2a1d05;color:#ffb347}body.arcade .tag.hold,body.arcade .tag.err{background:#3a0d16;color:#ff8aa4}body.arcade .tag.wait{background:#1d1438;color:#c3a6ff}body.arcade .tag.ok{background:#0b2a17;color:#7dffa0}
+body.arcade .demo{background:#000;border:2px solid #2b4dff;color:#ffd23f}
+body.arcade .sheet{background:#0a0d1c;border-top:2px solid #2b4dff}
+body.arcade .stat{background:rgba(0,0,0,.85);border:1px solid #2b4dff;color:#f8ebd6}
+body.arcade .stat.s-working{color:#ffb347}body.arcade .stat.s-done{color:#7dffa0}body.arcade .stat.s-hold,body.arcade .stat.s-error{color:#ff8aa4}
+.pp{animation:scr .8s steps(2) infinite}.err-blink{animation:scr .6s steps(2) infinite}
+body.arcade .chip{width:8%;height:12%}
+@media (prefers-reduced-motion:reduce){.pp,.err-blink,.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.scenewrap{margin:0 calc(-1 * max(env(safe-area-inset-left),14px));border-radius:0;border-left:0;border-right:0}.stat,.chip .nm{display:none}.crew{display:grid}
  .today{left:8px;top:auto;bottom:8px;padding:5px 10px;border-radius:12px}.today small{font-size:11px}.today #todaySub{display:none}.today b{font-size:17px}
@@ -112,8 +137,8 @@ ul{list-style:none;margin:0;padding:0}
     <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#062b35"/><path d="M5 22c5-8 11-12 17-12s12 4 17 12c-5 8-11 12-17 12S10 30 5 22z" fill="#fff" stroke="#6c5fc4" stroke-width="2"/><circle cx="22" cy="22" r="7" fill="#f5a030"/><circle cx="22" cy="22" r="3" fill="#3f3a66"/><circle cx="25" cy="19" r="1.6" fill="#fff"/></svg>
     <div><b>The Other Eyes Office</b><small>ห้องทำงานของทีม AI agent · เรื่องเล่าจากสายตาที่ไม่ใช่มนุษย์</small></div>
   </div>
-  <div><button class="refresh" id="refresh" aria-label="รีเฟรชข้อมูล"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg><span>รีเฟรช</span></button>
-  <div class="upd" id="upd">กำลังโหลด…</div></div>
+  <div><div class="hbtns"><button class="refresh theme" id="theme" aria-label="สลับธีม" title="สลับธีม"><span class="ti"></span></button><button class="refresh" id="refresh" aria-label="รีเฟรชข้อมูล"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg><span>รีเฟรช</span></button>
+  </div><div class="upd" id="upd">กำลังโหลด…</div></div>
 </header>
 
 <div class="scenewrap">
@@ -324,9 +349,78 @@ function scene(m){
     + Array.from({length:N/2+1}, (_, k) => `<path d="M${pts([P(N,k*2)])} L${pts([P(N,k*2,40)])} M${pts([P(k*2,N)])} L${pts([P(k*2,N,40)])}" stroke="#ffffff" stroke-width="2" opacity=".8"/>`).join('');
   return defs + sky + slab + grid + walls + rugs + cables(m) + items.map(x => x[1]).join('') + rail;
 }
+
+/* ---------- ARCADE theme scene ---------- */
+const AX = [50,220,400,580,750], AY = [50,180,300,420,570];
+const ARC_AT = {research:[400,50], story_director:[50,180], visual_design:[50,420], editing_sound:[220,570], post_production_review:[400,570], head_producer:[580,570], approval:[750,420], publisher:[750,180]};
+const ARC_BODY = ['#ff5e7a','#ffb347','#5ee6ff','#ff8ad8','#9dff6a','#ffd23f','#b08cff','#6aa8ff'];
+const ACOL = {working:'#ffb347', done:'#7dffa0', hold:'#ff8aa4', error:'#ff4d5e', idle:'#8d95b8', wait:'#c3a6ff'};
+const SPRITE = ['.....aa.....','.....kk.....','..kkkkkkkk..','.kbbbbbbbbk.','kbddddddddbk','kbdeeddeedbk','kbdeeddeedbk','kbddddddddbk','.kbbbbbbbbk.','..kbbbbbbk..','.kbbllllbbk.','.kbbllllbbk.','.kbbbbbbbbk.','..kk....kk..'];
+const inHub = (x1, y1, x2, y2) => (x1 === x2 && x1 === 400 && Math.min(y1,y2) >= 180 && Math.max(y1,y2) <= 420 && !(Math.min(y1,y2) === 180 && Math.max(y1,y2) === 180)) || (y1 === y2 && y1 === 300 && Math.min(x1,x2) >= 220 && Math.max(x1,x2) <= 580);
+function arcEdges(){ const e = [];
+  for(const y of AY) for(let k = 0; k < AX.length - 1; k++) if(!inHub(AX[k], y, AX[k+1], y)) e.push([AX[k], y, AX[k+1], y]);
+  for(const x of AX) for(let k = 0; k < AY.length - 1; k++) if(!inHub(x, AY[k], x, AY[k+1])) e.push([x, AY[k], x, AY[k+1]]);
+  return e; }
+function arcPath(from, to, edges){ const key = p => p[0] + ',' + p[1], adj = {};
+  edges.forEach(([a, b, c, d]) => { (adj[a+','+b] = adj[a+','+b] || []).push([c, d]); (adj[c+','+d] = adj[c+','+d] || []).push([a, b]); });
+  const prev = {[key(from)]: null}, q = [from];
+  while(q.length){ const u = q.shift(); if(key(u) === key(to)) break; for(const v of adj[key(u)] || []) if(!(key(v) in prev)){ prev[key(v)] = u; q.push(v); } }
+  const out = []; let u = to; while(u){ out.unshift(u); u = prev[key(u)]; } return out; }
+function sprite(a, n, x, y){
+  const px = 6, ox = x - 36, oy = y - 56, c = ACOL[a.s], body = ARC_BODY[n];
+  const fill = {k:'#0b0f24', b:body, d:'#0b0f24', e:c, a:c, l:c};
+  let r = '';
+  SPRITE.forEach((row, ry) => { let cx = 0; while(cx < row.length){ const ch = row[cx]; let L = 1; while(row[cx + L] === ch) L++; if(ch !== '.') r += `<rect x="${ox + cx*px}" y="${oy + ry*px}" width="${L*px}" height="${px}" fill="${fill[ch]}"/>`; cx += L; } });
+  r += `<text x="${x}" y="${oy + 11.6*px}" text-anchor="middle" font-family="Silkscreen,ui-monospace,monospace" font-size="13" font-weight="700" fill="#0b0f24">${a.L}</text>`;
+  const cls = a.s === 'working' ? 'bob' : a.s === 'error' ? 'err-blink' : '';
+  return `<g shape-rendering="crispEdges"><ellipse cx="${x}" cy="${y + 30}" rx="26" ry="5" fill="${c}" opacity=".25"/><g class="${cls}" style="animation-delay:-${(n*.4).toFixed(1)}s">${r}</g></g>`;
+}
+function arcadeScene(m){
+  const edges = arcEdges(), W2 = 30;
+  const wall = (x, y, w, h, r = 12) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="none" stroke="#2b4dff" stroke-width="3"/><rect x="${x+6}" y="${y+6}" width="${w-12}" height="${h-12}" rx="${Math.max(r-5,3)}" fill="none" stroke="#2b4dff" stroke-width="1.6" opacity=".8"/>`;
+  let walls = wall(20, 20, 760, 580, 18).replace(/<rect x="26"[^>]*\/>/, '') ;
+  walls = `<rect x="20" y="20" width="760" height="580" rx="18" fill="none" stroke="#2b4dff" stroke-width="3"/><rect x="12" y="12" width="776" height="596" rx="24" fill="none" stroke="#2b4dff" stroke-width="1.6" opacity=".8"/>`;
+  for(let ci = 0; ci < 4; ci++) for(let ri = 0; ri < 4; ri++){ if(ci >= 1 && ci <= 2 && ri >= 1 && ri <= 2) continue;
+    walls += wall(AX[ci] + W2, AY[ri] + W2, AX[ci+1] - AX[ci] - 2*W2, AY[ri+1] - AY[ri] - 2*W2); }
+  // hub
+  const hx = 250, hy = 210, hw = 300, hh = 180;
+  walls += `<path d="M370 ${hy} H${hx+10} Q${hx} ${hy} ${hx} ${hy+10} V${hy+hh-10} Q${hx} ${hy+hh} ${hx+10} ${hy+hh} H${hx+hw-10} Q${hx+hw} ${hy+hh} ${hx+hw} ${hy+hh-10} V${hy+10} Q${hx+hw} ${hy} ${hx+hw-10} ${hy} H430" fill="none" stroke="#2b4dff" stroke-width="3"/>
+    <path d="M370 ${hy+7} H${hx+13} Q${hx+7} ${hy+7} ${hx+7} ${hy+13} V${hy+hh-13} Q${hx+7} ${hy+hh-7} ${hx+13} ${hy+hh-7} H${hx+hw-13} Q${hx+hw-7} ${hy+hh-7} ${hx+hw-7} ${hy+hh-13} V${hy+13} Q${hx+hw-7} ${hy+7} ${hx+hw-13} ${hy+7} H430" fill="none" stroke="#2b4dff" stroke-width="1.6" opacity=".8"/>
+    <rect x="370" y="${hy}" width="60" height="7" fill="#f5a030"/>`;
+  const occupied = new Set(m.agents.map(a => ARC_AT[a.k].join(',')));
+  let dots = '';
+  edges.forEach(([x1, y1, x2, y2]) => { const L = Math.hypot(x2 - x1, y2 - y1), n = Math.round(L / 22);
+    for(let k = 0; k <= n; k++){ const x = x1 + (x2 - x1) * k / n, y = y1 + (y2 - y1) * k / n;
+      if([...occupied].some(o => { const [ox, oy] = o.split(',').map(Number); return Math.abs(ox - x) < 34 && Math.abs(oy - y) < 34; })) continue;
+      dots += `<rect x="${(x-2.5).toFixed(1)}" y="${(y-2.5).toFixed(1)}" width="5" height="5" fill="#f8ebd6" opacity=".75"/>`; } });
+  const dedupe = new Set(); dots = dots.replace(/<rect x="([\d.]+)" y="([\d.]+)"[^>]*\/>/g, (t, x, y) => { const k = x + ',' + y; if(dedupe.has(k)) return ''; dedupe.add(k); return t; });
+  const power = [[50,50],[750,50],[50,570],[750,570]].map(([x, y]) => `<circle class="pp" cx="${x}" cy="${y}" r="10" fill="#f8ebd6"/>`).join('');
+  // data flow trails
+  let trails = '', movers = '';
+  m.agents.forEach((a, n) => {
+    const pts2 = arcPath(ARC_AT[a.k], [400, 180], edges).concat([[400, 232]]);
+    const d = 'M' + pts2.map(p => p.join(' ')).join(' L'), c = ACOL[a.s], hot = a.s === 'working';
+    trails += `<path id="ap${n}" d="${d}" fill="none" stroke="${c}" stroke-width="${hot ? 3 : 1.5}" stroke-opacity="${hot ? .55 : .22}" stroke-dasharray="${hot ? '2 6' : '1 9'}" stroke-linecap="round"/>`;
+    if(a.s === 'error') return;
+    const k = hot ? 4 : 1, dur = hot ? 2.2 : 7;
+    for(let i = 0; i < k; i++) movers += `<g class="pulse"><rect x="-4" y="-4" width="8" height="8" fill="${c}" opacity="${hot ? 1 : .6}"/><animateMotion dur="${dur}s" begin="-${(i*dur/k + n*.7).toFixed(2)}s" repeatCount="indefinite"><mpath href="#ap${n}" xlink:href="#ap${n}"/></animateMotion></g>`;
+  });
+  const busy = m.agents.filter(a => a.s === 'working');
+  const focus = busy[0] || m.agents.filter(a => a.when).sort((x, y) => y.when - x.when)[0];
+  const hubTxt = `<text x="400" y="252" text-anchor="middle" font-family="Silkscreen,ui-monospace,monospace" font-size="15" fill="#f5a030" letter-spacing="2">THE OTHER EYES</text>
+    <text x="400" y="306" text-anchor="middle" font-family="Silkscreen,'IBM Plex Sans Thai',monospace" font-size="40" font-weight="700" fill="#ffd23f">${esc(m.todayN)}</text>
+    <text x="400" y="330" text-anchor="middle" font-family="'IBM Plex Sans Thai',sans-serif" font-size="14" fill="#9aa3c7">งานวันนี้</text>
+    <text x="400" y="362" text-anchor="middle" font-family="Silkscreen,'IBM Plex Sans Thai',monospace" font-size="13" fill="${busy.length ? '#ffb347' : '#7dffa0'}">${busy.length ? 'WORKING ' + esc(focus.story || '') : 'STANDBY'}</text>`;
+  const robots = m.agents.map((a, n) => { const [x, y] = ARC_AT[a.k]; return sprite(a, n, x, y); }).join('');
+  return `<defs><filter id="neon" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <rect x="0" y="0" width="800" height="620" fill="#000"/><g filter="url(#neon)">${walls}</g>${dots}${power}${trails}${movers}${hubTxt}${robots}`;
+}
+const ICON_A = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M12 13V7"/><circle cx="12" cy="5" r="2.5" fill="currentColor"/><path d="M7 16.5h2M15 16.5h2"/></svg>', ICON_O = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 10l9-6 9 6-9 6z"/><path d="M3 10v6l9 6 9-6v-6"/></svg>';
+let THEME = (() => { try { return localStorage.getItem('toeTheme') || 'arcade'; } catch(e){ return 'arcade'; } })();
+const arcade = () => THEME === 'arcade';
 const MQ = window.matchMedia('(max-width:640px)');
 let VB = {x:-480, y:-190, w:960, h:700};
-function setVB(){ VB = MQ.matches ? {x:-392, y:-150, w:784, h:610} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
+function setVB(){ document.body.classList.toggle('arcade', arcade()); VB = arcade() ? {x:0, y:0, w:800, h:620} : MQ.matches ? {x:-392, y:-150, w:784, h:610} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
 setVB();
 (MQ.addEventListener ? MQ.addEventListener.bind(MQ, 'change') : MQ.addListener.bind(MQ))(() => { setVB(); if(raw) render(raw, raw.serverNow ? new Date(raw.serverNow) : new Date()); });
 const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y - VB.y) / VB.h * 100).toFixed(2)}%`;
@@ -335,10 +429,10 @@ const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y
 let M = null;
 function render(raw, now){
   M = model(raw, now);
-  $('svg').innerHTML = scene(M);
+  $('svg').innerHTML = arcade() ? arcadeScene(M) : scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + .15, cj + .15, 100))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
-    <div class="stat s-${a.s}" style="${pct(P(ci + .15, cj + .15, 30))}">${esc(a.n)} · ${esc(a.line)}</div>`; }).join('');
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${arcade() ? pct([ARC_AT[a.k][0], ARC_AT[a.k][1] - 12]) : pct(P(ci + .15, cj + .15, 100))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
+    <div class="stat s-${a.s}" style="${arcade() ? pct([ARC_AT[a.k][0], ARC_AT[a.k][1] > 500 ? ARC_AT[a.k][1] - 86 : ARC_AT[a.k][1] + 36]) + (ARC_AT[a.k][0] < 100 ? ';transform:translate(-12%,0)' : ARC_AT[a.k][0] > 700 ? ';transform:translate(-88%,0)' : '') : pct(P(ci + .15, cj + .15, 30))}">${esc(a.n)} · ${esc(a.line)}</div>`; }).join('');
   $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;
   $('todayN').textContent = M.todayN + ' งาน';
@@ -431,6 +525,8 @@ function load(){
   });
 }
 $('refresh').addEventListener('click', load);
+$('theme').addEventListener('click', () => { THEME = arcade() ? 'office' : 'arcade'; try { localStorage.setItem('toeTheme', THEME); } catch(e){} $('theme').querySelector('.ti').innerHTML = arcade() ? ICON_O : ICON_A; $('theme').setAttribute('aria-label', arcade() ? 'สลับเป็นออฟฟิศ 3 มิติ' : 'สลับเป็นธีมเกมตู้'); setVB(); if(raw) render(raw, src === 'drive' || !raw.serverNow ? new Date() : new Date(raw.serverNow)); });
+$('theme').querySelector('.ti').innerHTML = arcade() ? ICON_O : ICON_A; $('theme').setAttribute('aria-label', arcade() ? 'สลับเป็นออฟฟิศ 3 มิติ' : 'สลับเป็นธีมเกมตู้');
 setInterval(() => { stamp(); }, 15000);
 setInterval(() => { if(!document.hidden) load(); }, 60000);
 document.addEventListener('visibilitychange', () => { if(!document.hidden && lastAt && Date.now() - lastAt > 15000) load(); });

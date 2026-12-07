@@ -1,3 +1,46 @@
 {
-  "stories": []
+  "stories": [
+    {
+      "story_id": "ANT-TEST-001",
+      "title": "First Light",
+      "synopsis_th": "[ทดสอบระบบโพสต์] คลิป R&D 21 วินาที: มดคลานออกจากรูใต้ดินและเห็นท้องฟ้าครั้งแรก ไม่ใช่ตอนจริงของซีรีส์ (สั้นกว่าเกณฑ์ 60 วินาที) อนุมัติแล้วจะขึ้น YouTube แบบ Private และ Facebook แบบ Draft เท่านั้น ไม่มีใครเห็นนอกจากเจ้าของ",
+      "version": "v2",
+      "test": true,
+      "asset_hash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
+      "copy_hash": "d23f50cc4487038e9575974f1b69a5a6af4cebfd0b6e9f938bd38dbd04168985",
+      "copy": {
+        "youtube": {
+          "title": "First Light | An ant sees the sky for the first time",
+          "description": "A test film from The Other Eyes: an ant leaves the dark of its tunnel and looks up at the open sky.\n\nImages are AI-generated stills with camera motion; sound is synthesized.\n\nFacebook: https://www.facebook.com/profile.php?id=61597257962865",
+          "tags": []
+        },
+        "facebook": {
+          "description": "An ant leaves the dark of its tunnel and looks up at the open sky. A test film from The Other Eyes. AI-generated images, synthesized sound."
+        }
+      },
+      "review": "PASS",
+      "review_note": "File checks (format, loudness -13.6 LUFS, true peak -2.3 dBTP, black frames, flicker, frozen picture) pass on both files; only finding is runtime 21 s < 60 s series minimum, accepted for this posting test. 16:9 is a blurred-fill version of the 9:16 render. Vision review passed on the R&D run of the 9:16 render.",
+      "review_by_file": {
+        "16x9": "PASS",
+        "9x16": "PASS"
+      },
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "ANT-TEST-001_16x9_v2.mp4",
+        "9x16": "ANT-TEST-001_9x16_v2.mp4"
+      },
+      "sha256": {
+        "16x9": "f1c6d3f1c5ff70faabc08c8c0f4a560422c40240f17bb72c5293c26b5c932d8a",
+        "9x16": "48a90f32c5eb1c41cf61cdc2151991f7c6558420d4ff43dcaba9bbb13a6b402a"
+      },
+      "artifacts": {
+        "16x9": 16040281013,
+        "9x16": 16040495593
+      },
+      "status": "READY_FOR_APPROVAL"
+    }
+  ]
 }

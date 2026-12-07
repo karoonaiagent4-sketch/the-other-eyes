@@ -59,8 +59,10 @@ function withState(message, fn) {
   lock.waitLock(30000);
   try {
     var s = readJson('state/approvals.json', { requests: {}, approvals: {}, publish: {}, log: [], paused: false });
+    var before = JSON.stringify(s.data);
     var out = fn(s.data);
     if (s.data.log && s.data.log.length > 2000) s.data.log = s.data.log.slice(-2000);
+    if (s.sha && JSON.stringify(s.data) === before) return out;   // nothing changed: no commit
     writeJson('state/approvals.json', s.data, s.sha, message);
     return out;
   } finally { lock.releaseLock(); }

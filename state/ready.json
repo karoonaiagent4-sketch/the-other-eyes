@@ -7,15 +7,15 @@
       "version": "v2",
       "test": true,
       "asset_hash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
-      "copy_hash": "d23f50cc4487038e9575974f1b69a5a6af4cebfd0b6e9f938bd38dbd04168985",
+      "copy_hash": "04f828497fcfaaf8a3e1f48a0bb99aa7354a4aeb2c025ff715e80b550d892292",
       "copy": {
         "youtube": {
           "title": "First Light | An ant sees the sky for the first time",
-          "description": "A test film from The Other Eyes: an ant leaves the dark of its tunnel and looks up at the open sky.\n\nImages are AI-generated stills with camera motion; sound is synthesized.\n\nFacebook: https://www.facebook.com/profile.php?id=61597257962865",
+          "description": "A test film from The Other Eyes: an ant leaves the dark of its tunnel and looks up at the open sky.\n\nImages are AI-generated stills with camera motion; sound is synthesized.\n\nFacebook: https://www.facebook.com/profile.php?id=61597257962865\n\nImages: AI-generated with FLUX.1 [schnell] by Black Forest Labs (Apache-2.0), run on Cloudflare Workers AI - https://huggingface.co/black-forest-labs/FLUX.1-schnell",
           "tags": []
         },
         "facebook": {
-          "description": "An ant leaves the dark of its tunnel and looks up at the open sky. A test film from The Other Eyes. AI-generated images, synthesized sound."
+          "description": "An ant leaves the dark of its tunnel and looks up at the open sky. A test film from The Other Eyes. AI-generated images, synthesized sound.\n\nImages: AI-generated with FLUX.1 [schnell] by Black Forest Labs (Apache-2.0), run on Cloudflare Workers AI - https://huggingface.co/black-forest-labs/FLUX.1-schnell"
         }
       },
       "review": "PASS",

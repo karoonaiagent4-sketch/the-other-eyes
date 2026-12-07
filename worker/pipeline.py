@@ -11,7 +11,7 @@ Run:  python worker/pipeline.py daily        (2 new stories)
       python worker/pipeline.py pilot        (offline: renders STORY-001 with no API keys)
       python worker/pipeline.py smoke        (checks the Cloudflare account: 1 agent call, 1 image, 1 vision call)
 """
-import hashlib, json, os, shutil, sys, time
+import hashlib, json, os, re, shutil, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -114,6 +114,52 @@ def fill_cue_gaps(story):
                 notes.append(f"{sh['id']}: filled {','.join(miss)} for '{c['src']}'")
     return notes
 
+
+FLUX_CREDIT = ("Images: AI-generated with FLUX.1 [schnell] by Black Forest Labs (Apache-2.0), run on Cloudflare Workers AI - "
+               "https://huggingface.co/black-forest-labs/FLUX.1-schnell")
+URL_RE = re.compile(r"https?://[^\s)\]>,;]+")
+
+
+def source_urls(story):
+    """Every web link the research cited, in order, de-duplicated."""
+    facts = (story.get("fiction_vs_fact") or {}).get("fact", []) if isinstance(story.get("fiction_vs_fact"), dict) else []
+    out = []
+    for f in facts:
+        for u in URL_RE.findall(str(f.get("source", "")) if isinstance(f, dict) else str(f)):
+            u = u.rstrip(".")
+            if u not in out:
+                out.append(u)
+    return out
+
+
+def credits_block(story):
+    """Sources and image credits as full links, appended to every post caption (owner rule, 2026-12-07)."""
+    lines = []
+    urls = source_urls(story)
+    if urls:
+        lines.append("Sources:"); lines += [f"- {u}" for u in urls]
+    models = {str(r.get("model", "")) for r in story.get("usage_rights", []) if isinstance(r, dict)}
+    if any("flux" in m for m in models) or any(sh.get("scene") == "still" for sh in story.get("shots", [])):
+        lines.append(FLUX_CREDIT)
+    return "\n".join(lines)
+
+
+def add_credits(copy, story):
+    block = credits_block(story)
+    if not block:
+        return copy
+    for pf in ("youtube", "facebook"):
+        d = copy.get(pf, {}).get("description", "")
+        if block not in d:
+            copy.setdefault(pf, {})["description"] = (d.rstrip() + "\n\n" + block).strip()
+    return copy
+
+
+def credit_issues(copy, story):
+    """QC: every cited source link and the image credit must be in both captions."""
+    need = source_urls(story) + ([FLUX_CREDIT.split(" - ")[-1]] if FLUX_CREDIT in credits_block(story) else [])
+    return {pf: [f"caption missing link {u}" for u in need if u not in copy.get(pf, {}).get("description", "")] for pf in ("youtube", "facebook")}
+
 class Pipeline:
     def __init__(self, offline=False):
         self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
@@ -188,6 +234,7 @@ class Pipeline:
         return story
 
     def qc(self, story, review):
+        story["platform_copy"] = add_credits(story.get("platform_copy", {}), story)
         yt, fb = story["platform_copy"]["youtube"], story["platform_copy"]["facebook"]
         out = {"youtube": {"verdict": "PASS", "issues": []}, "facebook": {"verdict": "PASS", "issues": []}}
         if len(yt["title"]) > 100: out["youtube"]["issues"].append("title > 100 chars")
@@ -197,6 +244,8 @@ class Pipeline:
         if review["files"]["9x16"]["checks"]["format"]["dur"] > 90: out["facebook"]["issues"].append("Reels > 90 s")
         if not self.offline:
             out = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+        for p, iss in credit_issues(story["platform_copy"], story).items():   # rule check after the model's opinion, never overridden by it
+            out[p]["issues"] = list(out[p].get("issues", [])) + iss
         for p in ("youtube", "facebook"):
             if out[p]["issues"]: out[p]["verdict"] = "FAIL"
         return out

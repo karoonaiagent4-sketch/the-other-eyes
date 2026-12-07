@@ -8,11 +8,11 @@
   "copy": {
     "youtube": {
       "title": "First Light | An ant sees the sky for the first time",
-      "description": "A test film from The Other Eyes: an ant leaves the dark of its tunnel and looks up at the open sky.\n\nImages are AI-generated stills with camera motion; sound is synthesized.\n\nFacebook: https://www.facebook.com/profile.php?id=61597257962865",
+      "description": "A test film from The Other Eyes: an ant leaves the dark of its tunnel and looks up at the open sky.\n\nImages are AI-generated stills with camera motion; sound is synthesized.\n\nFacebook: https://www.facebook.com/profile.php?id=61597257962865\n\nImages: AI-generated with FLUX.1 [schnell] by Black Forest Labs (Apache-2.0), run on Cloudflare Workers AI - https://huggingface.co/black-forest-labs/FLUX.1-schnell",
       "tags": []
     },
     "facebook": {
-      "description": "An ant leaves the dark of its tunnel and looks up at the open sky. A test film from The Other Eyes. AI-generated images, synthesized sound."
+      "description": "An ant leaves the dark of its tunnel and looks up at the open sky. A test film from The Other Eyes. AI-generated images, synthesized sound.\n\nImages: AI-generated with FLUX.1 [schnell] by Black Forest Labs (Apache-2.0), run on Cloudflare Workers AI - https://huggingface.co/black-forest-labs/FLUX.1-schnell"
     }
   }
 }

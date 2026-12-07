@@ -1,0 +1,750 @@
+{
+  "story_id": "STORY-002",
+  "status": "DRAFT (script + shot list only; nothing rendered)",
+  "slug": "wet-glass",
+  "title": "Wet Glass",
+  "protagonist": {
+    "type": "animal",
+    "name": "house gecko",
+    "pov_height_cm": 0.5,
+    "senses": [
+      "sees colour in dim light (documented in a nocturnal gecko)",
+      "grip from toe pads"
+    ]
+  },
+  "logline": "A gecko hunts a moth on a lit window. Then the rain starts, and wet glass stops holding its feet.",
+  "central_question": "Will the gecko catch the moth before the rain makes the glass too slippery to hold?",
+  "answer": "It gives up the chase and waits on the dry frame; the rain drives the moth to the same dry spot.",
+  "synopsis_th": "กลางคืน ตุ๊กแกตัวเล็กไต่กระจกหน้าต่างครัวที่เปิดไฟ ไล่ตามผีเสื้อกลางคืน ฝนเริ่มตกจากด้านขวา กระจกเปียกทำให้นิ้วเท้ายึดไม่อยู่ ตุ๊กแกลื่นเกือบตก ต้องเลือกระหว่างอาหารบนกระจกเปียก หรือขอบไม้แห้งใต้ชายคา มันเลือกขอบไม้แล้วรอ ฝนไล่ผีเสื้อมาเกาะที่เดียวกันพอดี",
+  "pov_test": {
+    "differs_from_human": "Clings to vertical glass with toe pads; a raindrop is the size of its head; sees colour in moonlight.",
+    "how_it_changes_event_or_ending": "Rain turns the glass from a road into a trap, so the decision (food vs grip) and the ending (waiting in the dry) only exist at gecko scale.",
+    "new_event_or_reveal_vs_archive": "Archive: STORY-001 (indoor robot, socks). New: outdoor weather, vertical world, predator choice, ending by patience.",
+    "lost_if_human": "A human would not notice wet glass at all; the whole conflict disappears."
+  },
+  "fiction_vs_fact": {
+    "fact": [
+      {
+        "claim": "Gecko grip on wet hydrophilic glass is far weaker than on dry glass (about 5.4 N vs 17.1 N shear adhesion in tokay geckos).",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644 (Stark et al., PNAS 2013)",
+        "accessed": "2026-12-06"
+      },
+      {
+        "claim": "A nocturnal gecko (helmet gecko) can tell blue from grey in dim light where humans cannot.",
+        "source": "https://www.sciencenews.org/article/color-night-geckos-can-distinguish-hues-dim-moonlight (Roth & Kelber, Biol. Lett. 2004)",
+        "accessed": "2026-12-06"
+      },
+      {
+        "claim": "Most geckos have no movable eyelids and lick the clear scale over the eye.",
+        "source": "https://reptilesmagazine.com/herp-queries-when-geckos-lick-their-eyeballs-are-they-cleaning-them/",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "fiction": [
+      "The gecko's deliberate decision to wait",
+      "The moth landing on the same spot",
+      "Sound of toe pads is stylised, not recorded"
+    ]
+  },
+  "runtime_target_s": 78,
+  "audio_design": "No dialogue, no narration, no music until the title. Protagonist = toe-pad peel on glass vs tap on wood (material change is audible). Rain is the antagonist: grows from right, far to close; heard muffled once the gecko is under the eave (POV change). Clue sounds: moth flutter, first drop by the eye, thunder.",
+  "shots": [
+    {
+      "id": "S01",
+      "dur": 4,
+      "scene": "still",
+      "pov": "Gecko, eye on the glass, 1 cm from it",
+      "camera": "locked macro, slight breathing drift",
+      "action": "Blue-grey moth wings tap the lit glass, huge at this scale. Kitchen light glows through.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "hum",
+          "src": "fridge hum through the glass",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 4
+        },
+        {
+          "t": 0.3,
+          "synth": "flutter",
+          "src": "moth wings tapping glass",
+          "role": "clue",
+          "pan": -0.3,
+          "dist": "close",
+          "key": true,
+          "dur": 1.2
+        },
+        {
+          "t": 2.6,
+          "synth": "thunder",
+          "src": "thunder far off",
+          "role": "clue",
+          "pan": 0.8,
+          "dist": "far",
+          "key": false,
+          "dur": 1.4
+        }
+      ],
+      "framing": {
+        "16x9": "Wing fills left half; gecko eye edge out of focus right.",
+        "9x16": "Wing pattern centred at 40-60% height; nothing in top 14% or bottom 35%."
+      },
+      "must_see": [
+        [
+          0.3,
+          0.3,
+          0.6,
+          0.62
+        ]
+      ]
+    },
+    {
+      "id": "S02",
+      "dur": 6,
+      "scene": "still",
+      "pov": "Observer outside, 40 cm from the window",
+      "camera": "slow pull-out",
+      "action": "Reveal: a small gecko head-down on the outside of a lit kitchen window. The moth is at the top-left of the pane.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "hum",
+          "src": "fridge hum",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 6
+        },
+        {
+          "t": 1.0,
+          "synth": "toe_peel",
+          "src": "toe pads peel from glass",
+          "role": "protagonist",
+          "pan": 0,
+          "dist": "mid",
+          "key": true,
+          "dur": 0.08
+        },
+        {
+          "t": 1.5,
+          "synth": "toe_peel",
+          "src": "second step",
+          "role": "protagonist",
+          "pan": 0,
+          "dist": "mid",
+          "key": false,
+          "dur": 0.5
+        },
+        {
+          "t": 4.0,
+          "synth": "thunder",
+          "src": "thunder, closer",
+          "role": "clue",
+          "pan": 0.8,
+          "dist": "far",
+          "key": false,
+          "dur": 1.6
+        }
+      ],
+      "framing": {
+        "16x9": "Whole pane, gecko lower-right third, moth upper-left: the distance between them is the story.",
+        "9x16": "Crop to the pane's vertical: gecko at 60%, moth at 20% (just below the 14% line)."
+      },
+      "must_see": [
+        [
+          0.55,
+          0.55,
+          0.66,
+          0.72
+        ],
+        [
+          0.25,
+          0.18,
+          0.36,
+          0.3
+        ]
+      ]
+    },
+    {
+      "id": "S03",
+      "dur": 7,
+      "scene": "still",
+      "pov": "Macro on the gecko's front foot",
+      "camera": "tilt up following the foot",
+      "action": "Toe pads lift and press, lift and press. The gecko climbs toward the moth.",
+      "sound_cues": [
+        {
+          "t": 0.5,
+          "synth": "toe_peel",
+          "src": "toe peel",
+          "role": "contact",
+          "pan": 0.1,
+          "dist": "close",
+          "key": true,
+          "dur": 0.08
+        },
+        {
+          "t": 1.6,
+          "synth": "toe_peel",
+          "src": "toe peel",
+          "role": "contact",
+          "pan": -0.1,
+          "dist": "close",
+          "key": false,
+          "dur": 0.5
+        },
+        {
+          "t": 2.7,
+          "synth": "toe_peel",
+          "src": "toe peel",
+          "role": "contact",
+          "pan": 0.1,
+          "dist": "close",
+          "key": true,
+          "dur": 0.08
+        },
+        {
+          "t": 3.8,
+          "synth": "toe_peel",
+          "src": "toe peel",
+          "role": "contact",
+          "pan": -0.1,
+          "dist": "close",
+          "key": false,
+          "dur": 0.5
+        },
+        {
+          "t": 5.0,
+          "synth": "flutter",
+          "src": "moth ahead",
+          "role": "clue",
+          "pan": -0.4,
+          "dist": "mid",
+          "key": false,
+          "dur": 1.0
+        }
+      ],
+      "framing": {
+        "16x9": "Foot and lamellae large, glass reflections left.",
+        "9x16": "Foot climbs up the frame centre, from 70% to 40% height."
+      },
+      "must_see": [
+        [
+          0.4,
+          0.4,
+          0.62,
+          0.7
+        ]
+      ]
+    },
+    {
+      "id": "S04",
+      "dur": 6,
+      "scene": "still",
+      "pov": "Gecko, eye level",
+      "camera": "locked, micro-shake on impact",
+      "action": "A raindrop as big as the gecko's head smacks the glass right beside its eye and slides down, leaving a shiny trail. The gecko freezes.",
+      "sound_cues": [
+        {
+          "t": 1.2,
+          "synth": "drop_tick",
+          "src": "raindrop hits glass by the eye",
+          "role": "clue",
+          "pan": 0.5,
+          "dist": "close",
+          "key": true,
+          "dur": 0.12
+        },
+        {
+          "t": 1.3,
+          "synth": "silence",
+          "src": "gecko holds still",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "close",
+          "key": false,
+          "dur": 1.5
+        },
+        {
+          "t": 3.5,
+          "synth": "rain",
+          "src": "first scattered drops",
+          "role": "ambient",
+          "pan": 0.7,
+          "dist": "far",
+          "key": false,
+          "dur": 2.5
+        }
+      ],
+      "framing": {
+        "16x9": "Drop lands in right third next to the eye.",
+        "9x16": "Eye at 45% height, drop lands just above it, trail runs down to 60%."
+      },
+      "must_see": [
+        [
+          0.45,
+          0.35,
+          0.7,
+          0.65
+        ]
+      ]
+    },
+    {
+      "id": "S05",
+      "dur": 8,
+      "scene": "still",
+      "pov": "Observer, wide on the pane",
+      "camera": "slow push-in",
+      "action": "The rain line moves across the glass from the right: wet, shining streaks spread. The moth lands in the middle, on wet glass.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain on glass growing from the right",
+          "role": "ambient",
+          "pan": 0.6,
+          "dist": "mid",
+          "key": false,
+          "dur": 8
+        },
+        {
+          "t": 4.5,
+          "synth": "flutter",
+          "src": "moth lands on wet glass",
+          "role": "clue",
+          "pan": 0,
+          "dist": "mid",
+          "key": true,
+          "dur": 0.8
+        }
+      ],
+      "framing": {
+        "16x9": "Wet zone (right) vs dry zone (left) clearly split; gecko on dry edge, moth inside wet.",
+        "9x16": "Split reads top-to-bottom: moth in wet band at 45%, gecko on dry band at 62%."
+      },
+      "must_see": [
+        [
+          0.4,
+          0.4,
+          0.55,
+          0.55
+        ],
+        [
+          0.6,
+          0.55,
+          0.72,
+          0.7
+        ]
+      ]
+    },
+    {
+      "id": "S06",
+      "dur": 7,
+      "scene": "still",
+      "pov": "Gecko, foot on wet glass",
+      "camera": "handheld-style lurch down 5% then hold",
+      "action": "The gecko steps onto the wet glass. Its foot skids. The whole view lurches down. It clamps back onto a dry patch.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain, closer",
+          "role": "ambient",
+          "pan": 0.4,
+          "dist": "mid",
+          "key": false,
+          "dur": 7
+        },
+        {
+          "t": 2.0,
+          "synth": "slip",
+          "src": "foot skids on wet glass",
+          "role": "protagonist",
+          "pan": 0,
+          "dist": "close",
+          "key": true,
+          "dur": 0.35
+        },
+        {
+          "t": 2.5,
+          "synth": "toe_peel",
+          "src": "grabs dry glass",
+          "role": "contact",
+          "pan": -0.2,
+          "dist": "close",
+          "key": true,
+          "dur": 0.08
+        }
+      ],
+      "framing": {
+        "16x9": "Wet foot centre-frame, streaks across the frame.",
+        "9x16": "Foot at 50%; the lurch moves frame content down, never into the bottom 35%."
+      },
+      "must_see": [
+        [
+          0.4,
+          0.4,
+          0.62,
+          0.66
+        ]
+      ]
+    },
+    {
+      "id": "S07",
+      "dur": 6,
+      "scene": "still",
+      "pov": "Gecko, looking left then right",
+      "camera": "slow pan between moth and dark wooden frame",
+      "action": "Choice: the moth, close but on wet glass. Or the dry wooden frame under the eave, away from the food.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain ducks to near silence for the decision",
+          "role": "ambient",
+          "pan": 0.4,
+          "dist": "far",
+          "key": false,
+          "dur": 6,
+          "gain": 0.4
+        },
+        {
+          "t": 1.0,
+          "synth": "silence",
+          "src": "held breath beat",
+          "role": "clue",
+          "pan": 0,
+          "dist": "close",
+          "key": false,
+          "dur": 2.5
+        },
+        {
+          "t": 4.2,
+          "synth": "thunder",
+          "src": "thunder breaks the pause",
+          "role": "ambient",
+          "pan": 0.7,
+          "dist": "mid",
+          "key": false,
+          "dur": 1.6
+        }
+      ],
+      "framing": {
+        "16x9": "Pan from moth (centre) to frame (top-left).",
+        "9x16": "Pan is vertical-friendly: moth at 45%, frame enters from top at 18%."
+      },
+      "must_see": [
+        [
+          0.4,
+          0.4,
+          0.55,
+          0.55
+        ],
+        [
+          0.1,
+          0.12,
+          0.3,
+          0.3
+        ]
+      ]
+    },
+    {
+      "id": "S08",
+      "dur": 8,
+      "scene": "still",
+      "pov": "Observer close",
+      "camera": "follow up-left",
+      "action": "The gecko turns away from the moth and climbs onto the dry wooden frame. Behind it the rain hits the glass hard.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "heavy rain on glass behind",
+          "role": "ambient",
+          "pan": 0.6,
+          "dist": "mid",
+          "key": false,
+          "dur": 8,
+          "gain": 0.3
+        },
+        {
+          "t": 1.5,
+          "synth": "tick",
+          "src": "toe taps on dry wood",
+          "role": "contact",
+          "pan": -0.3,
+          "dist": "close",
+          "key": true,
+          "dur": 0.1,
+          "gain": 2.2
+        },
+        {
+          "t": 2.4,
+          "synth": "tick",
+          "src": "toe on wood",
+          "role": "contact",
+          "pan": -0.3,
+          "dist": "close",
+          "key": false,
+          "dur": 0.5,
+          "gain": 2.2
+        },
+        {
+          "t": 3.3,
+          "synth": "tick",
+          "src": "toe on wood",
+          "role": "contact",
+          "pan": -0.3,
+          "dist": "close",
+          "key": false,
+          "dur": 0.5,
+          "gain": 2.2
+        }
+      ],
+      "framing": {
+        "16x9": "Gecko small on the frame, wet glass glowing behind it.",
+        "9x16": "Gecko at 50% on a vertical strip of frame; glass on the right."
+      },
+      "must_see": [
+        [
+          0.2,
+          0.3,
+          0.4,
+          0.6
+        ]
+      ]
+    },
+    {
+      "id": "S09",
+      "dur": 8,
+      "scene": "still",
+      "pov": "Gecko, under the eave, dry",
+      "camera": "locked",
+      "action": "Dry under the eave. Rain is now a curtain in front. The gecko waits, still. Somewhere in the rain, wings.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain heard from shelter",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 8
+        },
+        {
+          "t": 4.0,
+          "synth": "flutter",
+          "src": "moth struggling in the rain, right to left",
+          "role": "clue",
+          "pan": 0.7,
+          "dist": "mid",
+          "key": true,
+          "dur": 1.2
+        },
+        {
+          "t": 6.0,
+          "synth": "flutter",
+          "src": "closer",
+          "role": "clue",
+          "pan": 0.2,
+          "dist": "close",
+          "key": false,
+          "dur": 1.0
+        }
+      ],
+      "framing": {
+        "16x9": "Curtain of rain across the lower frame, gecko upper-left in the dry.",
+        "9x16": "Gecko at 30-45% height under the eave line; rain curtain below."
+      },
+      "must_see": [
+        [
+          0.15,
+          0.2,
+          0.35,
+          0.42
+        ]
+      ]
+    },
+    {
+      "id": "S10",
+      "dur": 8,
+      "scene": "still",
+      "pov": "Gecko, eye level",
+      "camera": "locked, one fast push-in on the strike",
+      "action": "The soaked moth lands on the dry wood, right in front of the gecko. In the dim light, the blue on its wing is clear to the gecko. Strike: cut on the motion.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain from shelter",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 8
+        },
+        {
+          "t": 1.0,
+          "synth": "flutter",
+          "src": "moth lands on wood",
+          "role": "clue",
+          "pan": 0.1,
+          "dist": "close",
+          "key": true,
+          "dur": 0.6
+        },
+        {
+          "t": 5.5,
+          "synth": "toe_peel",
+          "src": "the strike",
+          "role": "protagonist",
+          "pan": 0,
+          "dist": "close",
+          "key": true,
+          "dur": 0.08,
+          "gain": 1.6
+        }
+      ],
+      "framing": {
+        "16x9": "Moth centre, gecko head entering from left.",
+        "9x16": "Moth at 50% height; gecko head enters from the top-left at 30%."
+      },
+      "must_see": [
+        [
+          0.4,
+          0.4,
+          0.62,
+          0.62
+        ]
+      ]
+    },
+    {
+      "id": "S11",
+      "dur": 6,
+      "scene": "still",
+      "pov": "Observer, close on the gecko's face",
+      "camera": "slow pull-out",
+      "action": "The gecko licks its own eye. Behind the glass, the kitchen light clicks off.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain from shelter",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 6
+        },
+        {
+          "t": 1.0,
+          "synth": "drag",
+          "src": "tiny lick",
+          "role": "protagonist",
+          "pan": 0,
+          "dist": "close",
+          "key": true,
+          "dur": 0.25
+        },
+        {
+          "t": 4.0,
+          "synth": "tick",
+          "src": "light switch behind the glass",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 0.5
+        }
+      ],
+      "framing": {
+        "16x9": "Face right third, dark window left.",
+        "9x16": "Face at 45%."
+      },
+      "must_see": [
+        [
+          0.45,
+          0.35,
+          0.68,
+          0.6
+        ]
+      ]
+    },
+    {
+      "id": "S12",
+      "dur": 4,
+      "scene": "title",
+      "pov": "-",
+      "camera": "-",
+      "action": "Title: Wet Glass. Rain continues.",
+      "sound_cues": [
+        {
+          "t": 0,
+          "synth": "rain",
+          "src": "rain fades",
+          "role": "ambient",
+          "pan": 0,
+          "dist": "muffled",
+          "key": false,
+          "dur": 4
+        }
+      ],
+      "framing": {
+        "16x9": "Title centre.",
+        "9x16": "Title at 45%."
+      },
+      "must_see": []
+    }
+  ],
+  "captions": [
+    {
+      "t": [
+        0.3,
+        2.5
+      ],
+      "s": "[wings tapping glass]"
+    },
+    {
+      "t": [
+        18.2,
+        20.5
+      ],
+      "s": "[a drop hits the glass]"
+    },
+    {
+      "t": [
+        33.0,
+        35.0
+      ],
+      "s": "[foot slips]"
+    },
+    {
+      "t": [
+        56.0,
+        58.5
+      ],
+      "s": "[wings in the rain]"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title_options": [
+        "Wet Glass | A gecko, a moth and the first drop of rain",
+        "The Gecko Who Couldn't Hold On"
+      ],
+      "thumbnail_concept": "Gecko's eye in sharp focus on lit glass, one huge raindrop just above it, moth blurred at the top. No text or 2 words max. Reveal (dry frame, moth landing) kept out.",
+      "description": "A gecko hunts a moth on a lit kitchen window. Then the rain starts, and wet glass stops holding its feet.\n\nA short story told from a gecko's point of view.\nThis is a work of fiction. Visuals and sound were created with AI tools and digital editing.",
+      "tags": [],
+      "synthetic_media_disclosure": true
+    },
+    "facebook": {
+      "description": "A gecko, a moth, and the first drop of rain. What happens when your feet stop sticking? 🦎🌧️\nFiction. Made with AI tools.",
+      "is_ai_generated": true
+    }
+  }
+}

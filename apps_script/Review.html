@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><base target="_top"><meta charset="utf-8">
+<style>body{font-family:-apple-system,Roboto,'Noto Sans Thai',sans-serif;margin:16px;color:#1b1b1f}button{font-size:17px;padding:14px;border-radius:10px;border:0;width:100%;margin-top:10px}
+.ok{background:#1a7f37;color:#fff}.rv{background:#b35900;color:#fff}.card{border:1px solid #ddd;border-radius:12px;padding:12px;margin:10px 0}</style></head><body>
+<? if (!tokenOk) { ?>
+  <h3>ลิงก์ใช้ไม่ได้</h3><p>เหตุผล: <?= reason ?> สถานะไม่ได้ถูกเปลี่ยน</p>
+<? } else { ?>
+  <div style="color:#666;font-size:13px"><?= payload.r ?></div>
+  <h3><?= payload.a === 'APPROVE' ? 'ยืนยันการอนุมัติ' : 'ส่งกลับไปแก้' ?>: <?= payload.s === 'ALL' ? 'ทั้งชุด' : payload.s ?></h3>
+  <? Object.keys((state && state.items) || {}).filter(function(k){ return payload.s === 'ALL' || k === payload.s; }).forEach(function (k) { var it = state.items[k]; ?>
+    <div class="card"><b><?= k ?></b> · เวอร์ชัน <?= it.assetVersion ?> · สถานะ <?= it.status ?></div>
+  <? }) ?>
+  <? if (payload.a === 'REVISE') { ?><textarea id="note" rows="4" style="width:100%;font-size:16px" placeholder="หมายเหตุสิ่งที่ต้องแก้"></textarea><? } ?>
+  <button class="<?= payload.a === 'APPROVE' ? 'ok' : 'rv' ?>" onclick="go()">กดยืนยัน</button>
+  <p id="out"></p>
+  <script>
+    function go(){ var n=document.getElementById('note'); document.querySelector('button').disabled=true;
+      google.script.run.withSuccessHandler(function(r){ document.getElementById('out').textContent = JSON.stringify(r.outcomes||r.error); })
+        .withFailureHandler(function(e){ document.getElementById('out').textContent='ผิดพลาด: '+e.message; })
+        .confirmDecision(<?= JSON.stringify(token) ?>, n ? n.value : ''); }
+  </script>
+<? } ?>
+</body></html>

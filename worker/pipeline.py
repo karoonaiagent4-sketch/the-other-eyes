@@ -1,0 +1,190 @@
+"""Head Producer / Orchestrator: daily run, resumable state machine.
+
+Stages (per story):  SCHEDULED > RESEARCH > SCRIPT > VISUALS > RENDER > REVIEW > QC > READY_FOR_APPROVAL
+Apps Script then moves it: EMAIL_SENT > AWAITING_APPROVAL > APPROVED > SCHEDULED_FOR_PUBLISHING > PUBLISHED
+Side states: REVISION_REQUESTED, HOLD, APPROVAL_EXPIRED, PUBLISH_FAILED.
+
+Each stage writes its output under work/<STORY>/ and records success in state/pipeline.json, so a
+re-run (after a crash, timeout or quota stop) resumes at the first stage that has not succeeded.
+Run:  python worker/pipeline.py daily        (2 new stories)
+      python worker/pipeline.py revise STORY-007 "note"
+      python worker/pipeline.py pilot        (offline: renders STORY-001 with no API keys)
+"""
+import hashlib, json, os, shutil, sys, time
+sys.path.insert(0, os.path.dirname(__file__))
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+STATE = os.path.join(ROOT, "state")
+PROMPTS = json.load(open(os.path.join(ROOT, "agents", "prompts.json")))
+SETTINGS = json.load(open(os.path.join(ROOT, "config", "settings.json")))
+STAGES = ["RESEARCH", "SCRIPT", "VISUALS", "RENDER", "REVIEW", "QC", "READY_FOR_APPROVAL"]
+MAX_LOOPS = 2
+
+
+def load(name, d):
+    p = os.path.join(STATE, name)
+    return json.load(open(p)) if os.path.exists(p) else d
+
+
+def save(name, data):
+    os.makedirs(STATE, exist_ok=True)
+    json.dump(data, open(os.path.join(STATE, name), "w"), indent=2, ensure_ascii=False)
+
+
+def bkk_now():
+    return time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 7 * 3600)) + " (Asia/Bangkok)"
+
+
+class Pipeline:
+    def __init__(self, offline=False):
+        self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
+        self.p = load("pipeline.json", {"stories": {}, "agents": {}})
+
+    def mark(self, sid, stage, status, **kw):
+        st = self.p["stories"].setdefault(sid, {"stage": "SCHEDULED", "history": [], "loops": {}})
+        st["stage"], st["status"] = stage, status
+        kw.setdefault("gen", st.get("gen", 0))
+        st["history"].append({"at": bkk_now(), "stage": stage, "status": status, **kw})
+        self.p["agents"][AGENT_OF[stage]] = {"story": sid, "stage": stage, "status": status, "at": bkk_now()}
+        save("pipeline.json", self.p)
+
+    def done(self, sid, stage):
+        return any(h["stage"] == stage and h["status"] == "OK" for h in self.p["stories"].get(sid, {}).get("history", [])
+                   if h.get("gen", 0) == self.p["stories"][sid].get("gen", 0))
+
+    def gen(self, sid):
+        return self.p["stories"].get(sid, {}).get("gen", 0)
+
+    # ------------------------------------------------------------------ agents
+    def agent(self, role, user, schema):
+        import llm
+        return llm.chat_json(PROMPTS["_shared"] + "\n\n" + PROMPTS[role]["system"], user, schema)
+
+    def research(self, sid, wd):
+        if self.offline:
+            return json.load(open(os.path.join(ROOT, "stories", "STORY-001.json")))["fiction_vs_fact"]
+        archive = [s.get("title") for s in load("archive.json", {"episodes": []})["episodes"]]
+        return self.agent("research", f"Archive: {archive}. Give 3 ideas; protagonist type wanted: {self.p['stories'][sid].get('type', 'any')}.", '{"ideas":[...]}')
+
+    def script(self, sid, wd, brief):
+        if self.offline:
+            return json.load(open(os.path.join(ROOT, "stories", "STORY-001.json")))
+        s = self.agent("story_director", f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}", "story JSON")
+        s["story_id"] = sid
+        return s
+
+    def visuals(self, sid, wd, story):
+        if self.offline:
+            return story   # pilot uses procedural scenes (animatic)
+        import llm
+        plan = self.agent("visual_design", json.dumps(story)[:8000], '{"reference_sheet":"","shots":[{"id":"","prompt":"","seed":0}],"usage_rights":[]}')
+        rights = []
+        for sp in plan["shots"]:
+            shot = next(s for s in story["shots"] if s["id"] == sp["id"])
+            if shot["scene"] == "title":
+                continue
+            img = os.path.join(wd, f"{sp['id']}.jpg")
+            if not os.path.exists(img):
+                rights.append({**llm.cf_image(plan["reference_sheet"] + " " + sp["prompt"], img, sp.get("seed")), "asset": os.path.basename(img)})
+            shot["scene"] = "still"; shot["params"] = {"image": img, "move": shot.get("params", {}).get("move", "push_in")}
+        story["usage_rights"] = rights + plan.get("usage_rights", [])
+        return story
+
+    def qc(self, story, review):
+        yt, fb = story["platform_copy"]["youtube"], story["platform_copy"]["facebook"]
+        out = {"youtube": {"verdict": "PASS", "issues": []}, "facebook": {"verdict": "PASS", "issues": []}}
+        if len(yt["title"]) > 100: out["youtube"]["issues"].append("title > 100 chars")
+        if len(yt["description"]) > 5000: out["youtube"]["issues"].append("description > 5000 chars")
+        if not yt.get("synthetic_media_disclosure"): out["youtube"]["issues"].append("synthetic media disclosure missing")
+        if not fb.get("is_ai_generated"): out["facebook"]["issues"].append("AI self-declaration missing")
+        if review["files"]["9x16"]["checks"]["format"]["dur"] > 90: out["facebook"]["issues"].append("Reels > 90 s")
+        if not self.offline:
+            out = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+        for p in ("youtube", "facebook"):
+            if out[p]["issues"]: out[p]["verdict"] = "FAIL"
+        return out
+
+    # ------------------------------------------------------------------ run one story
+    def run_story(self, sid, story_seed=None, human_review=None):
+        import render, review
+        wd = os.path.join(ROOT, "work", sid); os.makedirs(wd, exist_ok=True)
+        ver = f"v{self.gen(sid) + 1}"
+        def step(stage, path, fn):
+            """Resume: reuse a stage's saved output for this version instead of re-running it."""
+            if os.path.exists(path) and self.done(sid, stage):
+                return json.load(open(path))
+            self.mark(sid, stage, "RUNNING", gen=self.gen(sid)); out = fn()
+            json.dump(out, open(path, "w"), indent=2, ensure_ascii=False)
+            self.mark(sid, stage, "OK", gen=self.gen(sid)); return out
+        try:
+            brief = step("RESEARCH", os.path.join(wd, f"brief_{ver}.json"), lambda: story_seed or self.research(sid, wd))
+            story = step("SCRIPT", os.path.join(wd, f"script_{ver}.json"), lambda: self.script(sid, wd, brief))
+            story = step("VISUALS", os.path.join(wd, f"story_{ver}.json"), lambda: self.visuals(sid, wd, story))
+            sp = os.path.join(wd, f"story_{ver}.json")
+            man = step("RENDER", os.path.join(wd, f"{sid}_{ver}_manifest.json"), lambda: render.render(sp, wd, ver))
+            self.mark(sid, "REVIEW", "RUNNING", gen=self.gen(sid)); rv = review.run(sp, wd, ver, human_review)
+            verdicts = {a: f["verdict"] for a, f in rv["files"].items()}
+            self.mark(sid, "REVIEW", "OK" if set(verdicts.values()) == {"PASS"} else "REVISE" if "REVISE" in verdicts.values() else "HOLD", verdicts=verdicts)
+            if set(verdicts.values()) != {"PASS"}:
+                return self.route_revision(sid, rv)
+            self.mark(sid, "QC", "RUNNING"); q = self.qc(story, rv)
+            if q["youtube"]["verdict"] != "PASS" or q["facebook"]["verdict"] != "PASS":
+                self.mark(sid, "QC", "FAIL", qc=q); return self.route_revision(sid, {"files": {}}, qc=q)
+            self.mark(sid, "QC", "OK")
+            self.publish_ready(sid, story, man, rv, q, wd)
+            self.mark(sid, "READY_FOR_APPROVAL", "OK", version=ver)
+        except Exception as e:   # quota stop or crash: the next run resumes from the last OK stage
+            self.mark(sid, self.p["stories"][sid]["stage"], "ERROR", error=str(e)[:300], gen=self.gen(sid))
+            raise
+
+    def route_revision(self, sid, rv, qc=None):
+        owners = {i["owner"] for f in rv["files"].values() for i in f["issues"] if i.get("severity") == "REVISE"}
+        st = self.p["stories"][sid]
+        for o in owners:
+            st["loops"][o] = st["loops"].get(o, 0) + 1
+        if any(n > MAX_LOOPS for n in st["loops"].values()):
+            self.mark(sid, "HOLD", "HOLD", reason="revision loop limit reached", owners=sorted(owners)); return "HOLD"
+        if not owners:
+            self.mark(sid, "HOLD", "HOLD", reason="review could not verify quality (HOLD)"); return "HOLD"
+        self.mark(sid, "REVISION_REQUESTED", "OPEN", owners=sorted(owners)); return "REVISE"
+
+    def publish_ready(self, sid, story, man, rv, q, wd):
+        copy = story["platform_copy"]
+        copy_hash = hashlib.sha256(json.dumps(copy, sort_keys=True).encode()).hexdigest()
+        asset_hash = hashlib.sha256((man["files"]["16x9"]["sha256"] + man["files"]["9x16"]["sha256"]).encode()).hexdigest()
+        ready = load("ready.json", {"stories": []})
+        ready["stories"] = [s for s in ready["stories"] if s["story_id"] != sid]
+        ready["stories"].append({"story_id": sid, "title": story["title"], "synopsis_th": story.get("synopsis_th", ""), "version": man["version"],
+            "asset_hash": asset_hash, "copy_hash": copy_hash, "copy": copy, "review": "PASS",
+            "review_by_file": {a: f["verdict"] for a, f in rv["files"].items()}, "qc": {p: q[p]["verdict"] for p in ("youtube", "facebook")},
+            "files": {a: m["path"] for a, m in man["files"].items()}, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
+        save("ready.json", ready)
+
+
+AGENT_OF = {"SCHEDULED": "head_producer", "RESEARCH": "research", "SCRIPT": "story_director", "VISUALS": "visual_design",
+            "RENDER": "editing_sound", "REVIEW": "post_production_review", "QC": "final_qc", "READY_FOR_APPROVAL": "head_producer",
+            "REVISION_REQUESTED": "head_producer", "HOLD": "head_producer"}
+
+
+def next_ids(n):
+    p = load("pipeline.json", {"stories": {}})
+    used = [int(k.split("-")[1]) for k in p["stories"]] or [0]
+    return [f"STORY-{max(used) + i + 1:03d}" for i in range(n)]
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "daily"
+    if cmd == "pilot":
+        hr = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else None
+        print(Pipeline(offline=True).run_story("STORY-001", human_review=hr))
+    elif cmd == "daily":
+        pl = Pipeline()
+        for sid in next_ids(SETTINGS["stories_per_day"]):
+            try:
+                pl.run_story(sid)
+            except Exception as e:
+                print(sid, "stopped:", e)   # e.g. QuotaExhausted -> confirmed capacity is logged in state/quota.json
+    elif cmd == "revise":
+        pl = Pipeline(); sid = sys.argv[2]
+        pl.p["stories"][sid]["gen"] = pl.gen(sid) + 1; pl.p["stories"][sid]["revision_note"] = sys.argv[3] if len(sys.argv) > 3 else ""
+        pl.run_story(sid)

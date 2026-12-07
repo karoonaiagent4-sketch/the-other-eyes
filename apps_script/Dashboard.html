@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Other Eyes control room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Noto+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a production call sheet for a night shoot — clipped, factual, glanceable on a phone.
+   IDEA: the clapperboard/call sheet: each story is a slate, each stage a box ticked on set.
+   PICTURE: two story slates with a 13-stage rail; the rail is the picture.
+   COLOUR and TYPE: white sheet, near-black ink, sock-red accent for action/hold, steel blue for done. Archivo + Noto Sans Thai.
+   LAYOUT: one column on phones; slates side by side from 900px; tables below. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#15171b,#eceae6);--mute:light-dark(#62656d,#a3a6ad);
+--line:light-dark(#e3e3e6,#2b2d33);--card:light-dark(#f7f7f8,#1a1c20);--red:#d2402f;--blue:light-dark(#2f5fb8,#7fa6ee);--ok:light-dark(#1f7a3a,#5fcf86);--amber:light-dark(#a55a00,#f0a84a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans Thai","Archivo",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Noto Sans Thai",sans-serif;margin:0;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(26px,5vw,40px);font-weight:800}h2{font-size:22px;font-weight:700;margin-bottom:12px}h3{font-size:19px;font-weight:700}
+.band{padding:clamp(18px,3.5vw,40px) max(4vw,16px);max-width:1240px;margin:auto}
+header.band{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;border-bottom:3px solid var(--ink)}
+.meta{color:var(--mute);font-size:14px}
+.badge{display:inline-block;font:700 13px Archivo,sans-serif;padding:3px 9px;border-radius:6px;border:1.5px solid currentColor}
+.pause{min-height:52px;padding:0 22px;border-radius:12px;border:0;font:700 17px "Noto Sans Thai",Archivo,sans-serif;cursor:pointer;background:var(--red);color:#fff}
+.pause.resumed{background:var(--ok)}.pause:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.slates{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:900px){.slates{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.slate{border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--card)}
+.slate .top{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;background:var(--ink);color:var(--bg);font:700 14px Archivo,sans-serif}
+.stripes{height:10px;background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,var(--bg) 14px 28px)}
+.slate .body{padding:14px}
+.rail{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:3px;margin:12px 0 6px}
+.rail i{height:12px;border-radius:3px;background:var(--line)}.rail i.done{background:var(--blue)}.rail i.now{background:var(--amber)}.rail i.bad{background:var(--red)}
+.stage{font-size:14px;color:var(--mute)}.stage b{color:var(--ink)}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px;margin-top:10px}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.v{font:700 13px Archivo,sans-serif;padding:1px 7px;border-radius:5px;color:#fff;white-space:nowrap}
+.PASS,.APPROVED,.PUBLISHED,.OK{background:var(--ok)}.HOLD,.QUEUED,.AWAITING,.UPLOADED_PRIVATE,.RUNNING{background:var(--amber)}
+.REVISE,.FAIL,.PUBLISH_FAILED,.EXPIRED,.REVISION_REQUESTED,.ERROR{background:var(--red)}.NONE,.IDLE,.WAITING{background:#7d8089}
+a{color:var(--blue)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a,.links span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;text-decoration:none;font-size:15px}
+.links span{color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font:700 13px Archivo,sans-serif;color:var(--mute)}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:5px}.bar i{display:block;height:100%;background:var(--blue)}
+.q{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}@media(min-width:700px){.q{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.qn{font-size:14px}.qn small{color:var(--mute);display:block}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.scroll{overflow-x:auto}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}@media(min-width:900px){.grid2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<header class="band">
+  <div><div class="meta" id="date">The Other Eyes</div><h1>ห้องควบคุมการผลิต</h1>
+    <div class="meta" style="margin-top:6px"><span class="badge" id="mode">TEST</span> <span id="src"></span></div></div>
+  <button class="pause" id="pause" type="button">หยุดคิวโพสต์ทั้งหมด</button>
+</header>
+<section class="band"><h2>2 เรื่องประจำวัน</h2><div class="slates" id="slates"></div></section>
+<section class="band grid2">
+  <div><h2>คิวโพสต์</h2><table class="stack" id="queue"><thead><tr><th>เรื่อง/แพลตฟอร์ม</th><th>เวลาโพสต์</th><th>สถานะ</th><th>ลิงก์</th></tr></thead><tbody></tbody></table>
+    <h2 style="margin-top:28px">งานค้างและพักไว้</h2><table class="stack" id="holds"><thead><tr><th>เรื่อง</th><th>สถานะ</th><th>สาเหตุ</th></tr></thead><tbody></tbody></table></div>
+  <div><h2>สถานะ Agent</h2><table class="stack" id="agents"><thead><tr><th>Agent</th><th>งาน</th><th>สถานะ</th></tr></thead><tbody></tbody></table></div>
+</section>
+<section class="band"><h2>โควตาฟรีที่ตรวจสอบได้</h2><div class="q" id="quota"></div>
+  <p class="note">ตัวเลขเพดานมาจากเอกสารทางการ (ดูลิงก์ใต้แต่ละรายการ) ส่วนที่ใช้ไปมาจาก state/quota.json ของระบบเอง</p></section>
+<section class="band"><h2>การทดลอง</h2><table class="stack" id="exp"><thead><tr><th>การทดลอง</th><th>ปัจจัยที่เปลี่ยน</th><th>ตัวชี้วัด</th><th>สถานะ</th></tr></thead><tbody></tbody></table></section>
+<script>
+{
+const STAGES=["Scheduled","Research","Script & Shot List","Visuals","Edit & Render","Post-Production Review","Final QC","Email Sent","Awaiting Approval","Approved","Scheduled for Publishing","Published","Analytics"];
+const MAP={SCHEDULED:0,RESEARCH:1,SCRIPT:2,VISUALS:3,RENDER:4,REVIEW:5,QC:6,READY_FOR_APPROVAL:6,EMAIL_SENT:7,AWAITING_APPROVAL:8,APPROVED:9,QUEUED:10,PUBLISHED:11,ANALYTICS:12,HOLD:5,REVISION_REQUESTED:5};
+const AGENTS={head_producer:"Head Producer",research:"Research",story_director:"Story Director",visual_design:"Visual Design",editing_sound:"Editing & Sound",post_production_review:"Post-Production Review",final_qc:"Final QC",publishing:"Publishing",analytics:"Analytics",learning:"Learning & Experimentation"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const v=s=>`<span class="v ${esc(String(s||'NONE').replace(/[^A-Z_]/g,''))}">${esc(s||'—')}</span>`;
+const safeUrl=u=>/^https:\/\//.test(u||"")?esc(u):"";
+/* Sample = the real pilot state on 6 Dec 2026 before any account is connected. */
+const DEMO={mode:"test",sample:true,paused:false,
+ stories:[{id:"STORY-001",title:"The Sock Collector",stage:"HOLD",version:"v2",review:{"16x9":"HOLD","9x16":"HOLD"},qc:{youtube:"PASS",facebook:"PASS"},approval:"ยังไม่ส่ง (รอผลตรวจ PASS)",previews:{},why:"ภาพเป็น animatic ยังไม่ใช่ภาพเสมือนจริง; ยังไม่มีโมเดลตรวจภาพเคลื่อนไหว"},
+          {id:"STORY-002",title:"(รอเชื่อม Gemini + Cloudflare)",stage:"SCHEDULED",version:"-",review:{},qc:{},approval:"-",previews:{},why:"ยังไม่มี API key"}],
+ agents:{head_producer:["STORY-001","HOLD"],research:["STORY-001","OK"],story_director:["STORY-001","OK"],visual_design:["STORY-001","OK"],editing_sound:["STORY-001","OK"],post_production_review:["STORY-001","HOLD"],final_qc:["STORY-001","OK"],publishing:["-","IDLE"],analytics:["-","WAITING"],learning:["-","WAITING"]},
+ queue:[],holds:[["STORY-001","HOLD","ต้องสร้างภาพเสมือนจริงและตรวจด้วยโมเดลภาพก่อน PASS"]],
+ quota:[["Gemini API (ข้อความ+ตรวจวิดีโอ)",0,null,"ครั้ง/วัน","เพดาน RPD ดูได้ใน AI Studio เท่านั้น","https://aistudio.google.com/rate-limit"],
+        ["Cloudflare Workers AI",0,10000,"neurons/วัน","ฟรี 10,000/วัน","https://developers.cloudflare.com/workers-ai/platform/pricing/"],
+        ["GitHub Actions (private repo)",0,2000,"นาที/เดือน","$12 ÷ $0.006/นาที","https://docs.github.com/en/billing/concepts/product-billing/github-actions"],
+        ["Apps Script trigger runtime",0,90,"นาที/วัน","บัญชี Gmail ทั่วไป","https://developers.google.com/apps-script/guides/services/quotas"],
+        ["Gmail ส่งผ่าน Apps Script",0,100,"ผู้รับ/วัน","บัญชี Gmail ทั่วไป","https://developers.google.com/apps-script/guides/services/quotas"],
+        ["Facebook Reels API",0,30,"โพสต์/24 ชม./เพจ","Reels Publishing API","https://developers.facebook.com/docs/video-api/guides/reels-publishing"]],
+ experiments:[["EXP-01 เปิดด้วยเสียง vs เปิดด้วยการกระทำ","ช็อตเปิด 3 วินาทีแรก","อัตราดูถึงวินาทีที่ 5","รอข้อมูล (ต้องมีอย่างน้อย 10 คลิป/กลุ่ม)"]]};
+function fromLive(d){ // shape the Apps Script data like DEMO
+ const ap=d.approvals||{},ready=(d.ready||{}).stories||[],pl=(d.pipeline||{}).stories||{};
+ const ids=[...new Set([...ready.map(s=>s.story_id),...Object.keys(pl)])].sort().slice(-2);
+ return {mode:d.mode,paused:!!ap.paused,stories:ids.map(id=>{const r=ready.find(s=>s.story_id===id)||{},p=pl[id]||{},a=(ap.approvals||{})[id];
+   return {id,title:r.title||id,stage:a&&a.status==="APPROVED"?"APPROVED":(p.stage||"SCHEDULED"),version:r.version||"-",review:r.review_by_file||{},qc:r.qc||{},
+     approval:a?a.status+" · "+a.method+" · "+a.at:"รออนุมัติ",previews:((ap.previews||{})[id]||{}).links||{},why:(p.history||[]).slice(-1)[0]?.reason||""}}),
+  agents:Object.fromEntries(Object.entries((d.pipeline||{}).agents||{}).map(([k,x])=>[k,[x.story,x.status]])),
+  queue:Object.entries(ap.publish||{}).map(([k,q])=>[k,q.slot,q.status,q.url]),
+  holds:Object.entries(pl).filter(([k,p])=>["HOLD","REVISION_REQUESTED","ERROR"].includes(p.status)||p.stage==="HOLD").map(([k,p])=>[k,p.stage,(p.history||[]).slice(-1)[0]?.reason||""]),
+  quota:DEMO.quota.map(q=>{const t=Object.values(d.quota||{}).slice(-1)[0]||{};const m={0:t.gemini_requests,1:t.cf_neurons};return [q[0],m[DEMO.quota.indexOf(q)]||0,...q.slice(2)]}),
+  experiments:((d.experiments||{}).experiments||[]).map(e=>[e.id+" "+e.hypothesis,e.factor,e.metric,e.status])};
+}
+function render(d){
+ document.getElementById("date").textContent="The Other Eyes · "+new Date().toLocaleDateString("th-TH",{dateStyle:"full",timeZone:"Asia/Bangkok"});
+ document.getElementById("mode").textContent=d.mode==="live"?"LIVE":"TEST MODE";
+ document.getElementById("src").textContent=d.sample?"ข้อมูลตัวอย่างจากการทดสอบนำร่อง ยังไม่เชื่อมบัญชี":"ข้อมูลสดจาก GitHub state";
+ const b=document.getElementById("pause");b.textContent=d.paused?"เปิดคิวโพสต์อีกครั้ง":"หยุดคิวโพสต์ทั้งหมด";b.classList.toggle("resumed",d.paused);b.dataset.paused=d.paused?"1":"";
+ document.getElementById("slates").innerHTML=d.stories.map(s=>{const k=MAP[s.stage]??0,bad=["HOLD","REVISION_REQUESTED"].includes(s.stage);
+  return `<article class="slate"><div class="top"><span>${esc(s.id)}</span><span>${esc(s.version)}</span></div><div class="stripes"></div><div class="body">
+  <h3>${esc(s.title)}</h3><div class="rail" aria-label="ขั้นตอน">${STAGES.map((n,i)=>`<i title="${esc(n)}" class="${i<k?'done':i===k?(bad?'bad':'now'):''}"></i>`).join("")}</div>
+  <div class="stage">ขั้นปัจจุบัน: <b>${esc(STAGES[k])}</b> ${bad?v(s.stage):""}</div>
+  <dl class="kv"><dt>ตรวจตัดต่อ 16:9</dt><dd>${v(s.review["16x9"])}</dd><dt>ตรวจตัดต่อ 9:16</dt><dd>${v(s.review["9x16"])}</dd>
+  <dt>Final QC</dt><dd>YouTube ${v(s.qc.youtube)} · Facebook ${v(s.qc.facebook)}</dd><dt>อนุมัติ</dt><dd>${esc(s.approval)}</dd>${s.why?`<dt>หมายเหตุ</dt><dd>${esc(s.why)}</dd>`:""}</dl>
+  <div class="links">${["16x9","9x16"].map(a=>s.previews[a]&&safeUrl(s.previews[a].url)?`<a href="${safeUrl(s.previews[a].url)}">ดูพรีวิว ${a.replace("x",":")}</a>`:`<span>พรีวิว ${a.replace("x",":")} ยังไม่มี</span>`).join("")}</div></div></article>`}).join("");
+ const rows=(id,arr,f)=>{document.querySelector("#"+id+" tbody").innerHTML=arr.length?arr.map(f).join(""):`<tr><td colspan="4" style="color:var(--mute)">ยังไม่มีรายการ</td></tr>`};
+ rows("queue",d.queue,q=>`<tr><td>${esc(q[0])}</td><td>${esc(q[1])}</td><td>${v(q[2])}</td><td>${safeUrl(q[3])?`<a href="${safeUrl(q[3])}">เปิดโพสต์</a>`:""}</td></tr>`);
+ rows("holds",d.holds,h=>`<tr><td>${esc(h[0])}</td><td>${v(h[1])}</td><td>${esc(h[2])}</td></tr>`);
+ rows("agents",Object.keys(AGENTS).map(k=>[AGENTS[k],...(d.agents[k]||["-","IDLE"])]),a=>`<tr><td>${esc(a[0])}</td><td>${esc(a[1])}</td><td>${v(a[2])}</td></tr>`);
+ rows("exp",d.experiments,e=>`<tr><td>${esc(e[0])}</td><td>${esc(e[1])}</td><td>${esc(e[2])}</td><td>${esc(e[3])}</td></tr>`);
+ document.getElementById("quota").innerHTML=d.quota.map(q=>`<div class="qn"><b>${esc(q[0])}</b> — ${esc(q[1])}${q[2]?" / "+esc(q[2].toLocaleString()):""} ${esc(q[3])}
+  <div class="bar"><i style="width:${q[2]?Math.min(100,q[1]/q[2]*100):0}%"></i></div><small>${esc(q[4])} · <a href="${safeUrl(q[5])}">เอกสาร</a></small></div>`).join("");
+}
+const live=typeof google!=="undefined"&&google.script&&google.script.run;
+if(live){google.script.run.withSuccessHandler(d=>render(fromLive(d))).getDashboardData();}else{render(DEMO);}
+document.getElementById("pause").addEventListener("click",e=>{const p=!e.currentTarget.dataset.paused;
+ if(live){e.currentTarget.disabled=true;google.script.run.withSuccessHandler(x=>{e.currentTarget.disabled=false;google.script.run.withSuccessHandler(d=>render(fromLive(d))).getDashboardData()}).setPaused(p);}
+ else{DEMO.paused=p;render(DEMO);document.getElementById("src").textContent="ตัวอย่าง: ปุ่มนี้ในระบบจริงจะบันทึกสถานะหยุดคิวลง GitHub";}});
+}
+</script>
+</body></html>

@@ -1,0 +1,42 @@
+{
+  "timezone": "Asia/Bangkok",
+  "stories_per_day": 2,
+  "runtime_target_s": [
+    60,
+    90
+  ],
+  "runtime_max_s": {
+    "youtube": 120,
+    "facebook": 90
+  },
+  "production_start_bkk": "08:00",
+  "email_time": "17:00",
+  "approval_ttl_hours": 36,
+  "post_slots": "12:00,19:00",
+  "post_slots_by_platform": {
+    "youtube": [
+      "12:00",
+      "19:00"
+    ],
+    "facebook": [
+      "12:30",
+      "19:30"
+    ]
+  },
+  "mode": "test",
+  "max_publish_attempts": 3,
+  "max_revision_loops_per_owner": 2,
+  "text_model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "vision_review": "frame grid every 2.5 s, Llama 4 Scout",
+  "cf_daily_neurons": 10000,
+  "gemini_model_optional": "gemini-2.5-flash",
+  "image_model": "@cf/black-forest-labs/flux-1-schnell",
+  "loudness_lufs": -14,
+  "true_peak_dbtp": -1.5,
+  "channels": {
+    "facebook_page_url": "https://www.facebook.com/profile.php?id=61597443713549",
+    "facebook_page_id": "61597443713549",
+    "youtube_handle": "@theothereyesstories",
+    "youtube_channel_id": "UCZrZxhBh30lu16sNkjsMpRA"
+  }
+}

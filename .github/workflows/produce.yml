@@ -1,0 +1,58 @@
+# Cloud worker + scheduler (GitHub-hosted runner). Runs with the owner's computer off.
+name: produce
+on:
+  schedule:
+    - cron: "0 1 * * *"          # 08:00 Asia/Bangkok — produce 2 stories
+  repository_dispatch:
+    types: [revise]               # sent by Apps Script when the owner asks for changes
+  workflow_dispatch:
+    inputs:
+      command: {description: "daily | pilot | revise STORY-xxx note", default: "daily"}
+concurrency: {group: produce, cancel-in-progress: false}
+permissions: {contents: write, actions: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional; leave unset to run on Cloudflare only
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
+      - run: pip install numpy pillow
+      - name: Restore work dir so a crashed or quota-stopped run resumes at its last OK stage
+        uses: actions/cache@v4
+        with: {path: work, key: "work-${{ github.run_id }}", restore-keys: "work-"}
+      - name: Produce
+        run: |
+          if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
+            python worker/pipeline.py revise "${{ github.event.client_payload.story_id }}" "${{ github.event.client_payload.note }}"
+          else
+            python worker/pipeline.py ${{ inputs.command || 'daily' }}
+          fi
+      - name: List previews (one artifact per file keeps each under the 50 MB Apps Script fetch limit)
+        id: list
+        run: |
+          i=0; for f in $(ls work/*/*.mp4 2>/dev/null | grep -E '_(16x9|9x16)_v[0-9]+\.mp4$' | head -4); do
+            i=$((i+1)); echo "f$i=$f" >> $GITHUB_OUTPUT; echo "n$i=$(basename $f .mp4)" >> $GITHUB_OUTPUT; done
+      - if: steps.list.outputs.f1 != ''
+        uses: actions/upload-artifact@v4
+        with: {name: "${{ steps.list.outputs.n1 }}", path: "${{ steps.list.outputs.f1 }}", retention-days: 3}
+      - if: steps.list.outputs.f2 != ''
+        uses: actions/upload-artifact@v4
+        with: {name: "${{ steps.list.outputs.n2 }}", path: "${{ steps.list.outputs.f2 }}", retention-days: 3}
+      - if: steps.list.outputs.f3 != ''
+        uses: actions/upload-artifact@v4
+        with: {name: "${{ steps.list.outputs.n3 }}", path: "${{ steps.list.outputs.f3 }}", retention-days: 3}
+      - if: steps.list.outputs.f4 != ''
+        uses: actions/upload-artifact@v4
+        with: {name: "${{ steps.list.outputs.n4 }}", path: "${{ steps.list.outputs.f4 }}", retention-days: 3}
+      - name: Commit state (audit trail)
+        run: |
+          python worker/attach_artifacts.py "${{ github.run_id }}"
+          git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"
+          git add state/ && git commit -m "pipeline run ${{ github.run_id }}" || true
+          git pull --rebase && git push
+        env: {GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}"}

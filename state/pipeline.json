@@ -1,0 +1,197 @@
+{
+  "stories": {
+    "STORY-001": {
+      "stage": "HOLD",
+      "history": [
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:29 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "REVISE",
+          "verdicts": {
+            "16x9": "HOLD",
+            "9x16": "REVISE"
+          },
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "REVISION_REQUESTED",
+          "status": "OPEN",
+          "owners": [
+            "Story Director"
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:34 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:40 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:40 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:40 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "HOLD",
+          "verdicts": {
+            "16x9": "HOLD",
+            "9x16": "HOLD"
+          },
+          "gen": 1
+        },
+        {
+          "at": "2026-12-06 17:40 (Asia/Bangkok)",
+          "stage": "HOLD",
+          "status": "HOLD",
+          "reason": "review could not verify quality (HOLD)",
+          "gen": 1
+        }
+      ],
+      "loops": {
+        "Story Director": 1
+      },
+      "status": "HOLD",
+      "gen": 1,
+      "revision_note": "S08: nest edge cut in 9:16 at start of pull-back; true peak -1.2 dBTP"
+    }
+  },
+  "agents": {
+    "research": {
+      "story": "STORY-001",
+      "stage": "RESEARCH",
+      "status": "OK",
+      "at": "2026-12-06 17:34 (Asia/Bangkok)"
+    },
+    "story_director": {
+      "story": "STORY-001",
+      "stage": "SCRIPT",
+      "status": "OK",
+      "at": "2026-12-06 17:34 (Asia/Bangkok)"
+    },
+    "visual_design": {
+      "story": "STORY-001",
+      "stage": "VISUALS",
+      "status": "OK",
+      "at": "2026-12-06 17:34 (Asia/Bangkok)"
+    },
+    "editing_sound": {
+      "story": "STORY-001",
+      "stage": "RENDER",
+      "status": "OK",
+      "at": "2026-12-06 17:40 (Asia/Bangkok)"
+    },
+    "post_production_review": {
+      "story": "STORY-001",
+      "stage": "REVIEW",
+      "status": "HOLD",
+      "at": "2026-12-06 17:40 (Asia/Bangkok)"
+    },
+    "head_producer": {
+      "story": "STORY-001",
+      "stage": "HOLD",
+      "status": "HOLD",
+      "at": "2026-12-06 17:40 (Asia/Bangkok)"
+    }
+  }
+}

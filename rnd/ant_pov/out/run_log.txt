@@ -1,0 +1,15 @@
+CF_ACCOUNT_ID set: yes; CF_API_TOKEN set: yes
+flux retry 0 HTTP Error 400: Bad Request
+flux retry 1 HTTP Error 400: Bad Request
+flux retry 2 HTTP Error 400: Bad Request
+Traceback (most recent call last):
+  File "/home/runner/work/the-other-eyes/the-other-eyes/rnd/ant_pov/make.py", line 310, in <module>
+    gen_stills(); t1 = time.time()
+    ~~~~~~~~~~^^
+  File "/home/runner/work/the-other-eyes/the-other-eyes/rnd/ant_pov/make.py", line 69, in gen_stills
+    cf_flux(f"{sh['prompt']}. {STYLE}", fn, seed)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/the-other-eyes/the-other-eyes/rnd/ant_pov/make.py", line 88, in cf_flux
+    raise RuntimeError("FLUX request failed 3 times")
+RuntimeError: FLUX request failed 3 times
+exit 1

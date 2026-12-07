@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#faf3e7">
 <title>The Other Eyes Office</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a friendly studio you glance at on your phone; calm, light, a little playful.
    IDEA: an isometric pastel studio floor like a toy diorama, with the series' "other eye" as the hub.
@@ -100,7 +100,12 @@ ul{list-style:none;margin:0;padding:0}
 @keyframes look{0%,100%{transform:translate(0,0)}20%{transform:translate(9px,1px)}45%{transform:translate(-8px,2px)}70%{transform:translate(2px,-3px)}}
 .ring{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}
 .led{animation:scr .9s steps(2) infinite}
-@media (prefers-reduced-motion:reduce){.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
+
+/* RETRO scene: an original 90s girder-and-ladder arcade floor; pixel robots stand on red girders, cyan ladders link the floors, data packets climb down the pipeline. */
+.scenewrap.retro{background:#000;border-color:#000}.scenewrap.retro .today{display:none}
+.scenewrap.retro .chip{width:9%;height:14%}
+.err-blink{animation:scr .6s steps(2) infinite}
+@media (prefers-reduced-motion:reduce){.err-blink,.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.scenewrap{margin:0 calc(-1 * max(env(safe-area-inset-left),14px));border-radius:0;border-left:0;border-right:0}.stat,.chip .nm{display:none}.crew{display:grid}
  .today{left:8px;top:auto;bottom:8px;padding:5px 10px;border-radius:12px}.today small{font-size:11px}.today #todaySub{display:none}.today b{font-size:17px}
@@ -324,9 +329,68 @@ function scene(m){
     + Array.from({length:N/2+1}, (_, k) => `<path d="M${pts([P(N,k*2)])} L${pts([P(N,k*2,40)])} M${pts([P(k*2,N)])} L${pts([P(k*2,N,40)])}" stroke="#ffffff" stroke-width="2" opacity=".8"/>`).join('');
   return defs + sky + slab + grid + walls + rugs + cables(m) + items.map(x => x[1]).join('') + rail;
 }
+
+/* ---------- RETRO girder scene ---------- */
+const RETRO = true;
+const RY0 = [158, 288, 418, 548], RSL = 16;
+const gTop = (k, x) => RY0[k] + (k % 2 ? -1 : 1) * RSL * (x - 400) / 720;
+const RET_AT = {research:[0,190], story_director:[0,520], visual_design:[1,580], editing_sound:[1,250], post_production_review:[2,190], head_producer:[2,520], approval:[3,580], publisher:[3,250]};
+const retXY = a => { const [k, x] = RET_AT[a.k]; return [x, gTop(k, x)]; };
+const RBODY = ['#ff5e7a','#ffb347','#5ee6ff','#ff8ad8','#9dff6a','#ffd23f','#b08cff','#6aa8ff'];
+const RCOL = {working:'#ffb347', done:'#7dffa0', hold:'#ff8aa4', error:'#ff4d5e', idle:'#8d95b8', wait:'#c3a6ff'};
+const SPR = ['.....aa.....','.....kk.....','..kkkkkkkk..','.kbbbbbbbbk.','kbddddddddbk','kbdeeddeedbk','kbdeeddeedbk','kbddddddddbk','.kbbbbbbbbk.','..kbbbbbbk..','.kbbllllbbk.','.kbbllllbbk.','.kbbbbbbbbk.','.ffff..ffff.'];
+function rsprite(a, n, x, yb){
+  const px = 6, ox = x - 36, oy = yb - SPR.length * px, c = RCOL[a.s];
+  const fill = {k:'#3a4066', b:RBODY[n], d:'#0b0f24', e:c, a:c, l:c, f:'#c9c3bb'};
+  let r = '';
+  SPR.forEach((row, ry) => { let cx = 0; while(cx < row.length){ const ch = row[cx]; let L = 1; while(row[cx + L] === ch) L++; if(ch !== '.') r += `<rect x="${ox + cx*px}" y="${oy + ry*px}" width="${L*px}" height="${px}" fill="${fill[ch]}"/>`; cx += L; } });
+  r += `<text x="${x}" y="${oy + 11.6*px}" text-anchor="middle" font-family="Silkscreen,ui-monospace,monospace" font-size="13" font-weight="700" fill="#0b0f24">${a.L}</text>`;
+  const cls = a.s === 'working' ? 'bob' : a.s === 'error' ? 'err-blink' : '';
+  return `<g shape-rendering="crispEdges"><g class="${cls}" style="animation-delay:-${(n*.4).toFixed(1)}s">${r}</g></g>`;
+}
+function girder(k){
+  let g = '';
+  for(let x = 30; x < 770; x += 20){ const y = gTop(k, x + 10);
+    g += `<rect x="${x}" y="${y.toFixed(1)}" width="20.5" height="14" fill="url(#truss)"/>`; }
+  return g;
+}
+function ladder(x, y1, y2, broken){
+  let l = `<rect x="${x-13}" y="${y1}" width="3" height="${y2-y1}" fill="#3fd6ff"/><rect x="${x+10}" y="${y1}" width="3" height="${y2-y1}" fill="#3fd6ff"/>`;
+  for(let y = y1 + 8; y < y2 - 2; y += 11) if(!(broken && y > y1 + (y2-y1)*.35 && y < y1 + (y2-y1)*.6)) l += `<rect x="${x-13}" y="${y}" width="26" height="3" fill="#3fd6ff"/>`;
+  return `<g shape-rendering="crispEdges">${l}</g>`;
+}
+function retroScene(m){
+  const pix = (t, x, y, sz, col, anc = 'start') => `<text x="${x}" y="${y}" text-anchor="${anc}" font-family="Silkscreen,ui-monospace,monospace" font-size="${sz}" font-weight="700" fill="${col}">${t}</text>`;
+  const defs = `<defs><pattern id="truss" width="20" height="14" patternUnits="userSpaceOnUse"><rect width="20" height="14" fill="#d8283f"/><rect width="20" height="2" fill="#ff6b81"/><rect y="12" width="20" height="2" fill="#8f1428"/><path d="M0 2 L10 12 L20 2" stroke="#ff8d9e" stroke-width="2" fill="none"/></pattern></defs>`;
+  let lad = ladder(700, gTop(1,700) + 14, gTop(0,700)+0 > gTop(1,700) ? gTop(1,700) : gTop(0, 700) + 14, false);
+  const L = (x, a, b, br) => ladder(x, gTop(a, x) + 14, gTop(b, x), br);
+  lad = L(705, 0, 1) + L(95, 1, 2) + L(705, 2, 3) + L(385, 0, 1, true) + L(400, 1, 2, true) + L(415, 2, 3, true) + ladder(640, 28, gTop(0, 640), false);
+  const floors = [0,1,2,3].map(girder).join('');
+  // pipeline path through agents, top to bottom
+  const order = ['research','story_director','visual_design','editing_sound','post_production_review','head_producer','approval','publisher'];
+  const A = Object.fromEntries(m.agents.map(a => [a.k, a]));
+  const on = (k, x) => [x, gTop(k, x) - 8];
+  const way = [on(0,190), on(0,520), on(0,705), on(1,705), on(1,580), on(1,250), on(1,95), on(2,95), on(2,190), on(2,520), on(2,705), on(3,705), on(3,580), on(3,250), on(3,60)];
+  const d = 'M' + way.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L');
+  const busy = m.agents.filter(a => a.s === 'working').length;
+  let movers = `<path id="rpath" d="${d}" fill="none" stroke="#ffd23f" stroke-opacity=".18" stroke-width="2" stroke-dasharray="2 8"/>`;
+  const nm = 3 + busy * 2, dur = busy ? 9 : 16;
+  for(let i = 0; i < nm; i++) movers += `<g class="pulse"><rect x="-5" y="-5" width="10" height="10" fill="${busy ? '#ffb347' : '#ffd23f'}" shape-rendering="crispEdges"/><rect x="-2" y="-2" width="4" height="4" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(i*dur/nm).toFixed(2)}s" repeatCount="indefinite"><mpath href="#rpath" xlink:href="#rpath"/></animateMotion></g>`;
+  // goal: ON AIR sign at the end of the bottom floor
+  const ex = 60, ey = gTop(3, 60);
+  const onair = `<g shape-rendering="crispEdges"><rect x="${ex-26}" y="${ey-58}" width="52" height="40" fill="#0b0f24" stroke="#ff4d5e" stroke-width="3"/>${pix('ON', ex, ey-42, 11, '#ff4d5e', 'middle')}${pix('AIR', ex, ey-28, 11, '#ff4d5e', 'middle')}<rect x="${ex-2}" y="${ey-18}" width="4" height="18" fill="#8d95b8"/></g>`;
+  // idea lamp at the start (top)
+  const lamp = `<g shape-rendering="crispEdges"><rect x="602" y="12" width="76" height="16" fill="url(#truss)"/>${pix('IDEAS', 596, 26, 10, '#3fd6ff', 'end')}</g>`;
+  const pad = v => String(v).padStart(2, '0');
+  const hud = pix('TODAY', 30, 30, 14, '#ff4d5e') + pix(pad(m.todayN), 30, 54, 20, '#fff')
+    + pix('POSTED', 400, 30, 14, '#ff4d5e', 'middle') + pix(pad(m.posted) + '/' + pad(m.target), 400, 54, 20, '#fff', 'middle')
+    + `<g shape-rendering="crispEdges"><rect x="700" y="16" width="84" height="44" fill="none" stroke="#3fd6ff" stroke-width="3"/></g>` + pix('QUEUE', 742, 34, 11, '#3fd6ff', 'middle') + pix(pad(m.queued), 742, 54, 16, '#ffd23f', 'middle');
+  const robots = m.agents.map((a, n) => { const [x, y] = retXY(a); return rsprite(a, n, x, y); }).join('');
+  return defs + `<rect width="800" height="620" fill="#000"/>` + hud + lamp + lad + floors + onair + movers + robots;
+}
 const MQ = window.matchMedia('(max-width:640px)');
 let VB = {x:-480, y:-190, w:960, h:700};
-function setVB(){ VB = MQ.matches ? {x:-392, y:-150, w:784, h:610} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
+function setVB(){ document.querySelector('.scenewrap').classList.toggle('retro', RETRO); VB = RETRO ? {x:0, y:0, w:800, h:620} : MQ.matches ? {x:-392, y:-150, w:784, h:610} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
 setVB();
 (MQ.addEventListener ? MQ.addEventListener.bind(MQ, 'change') : MQ.addListener.bind(MQ))(() => { setVB(); if(raw) render(raw, raw.serverNow ? new Date(raw.serverNow) : new Date()); });
 const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y - VB.y) / VB.h * 100).toFixed(2)}%`;
@@ -335,10 +399,10 @@ const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y
 let M = null;
 function render(raw, now){
   M = model(raw, now);
-  $('svg').innerHTML = scene(M);
+  $('svg').innerHTML = RETRO ? retroScene(M) : scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + .15, cj + .15, 100))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
-    <div class="stat s-${a.s}" style="${pct(P(ci + .15, cj + .15, 30))}">${esc(a.n)} · ${esc(a.line)}</div>`; }).join('');
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${RETRO ? pct([retXY(a)[0], retXY(a)[1] - 44]) : pct(P(ci + .15, cj + .15, 100))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
+    <div class="stat s-${a.s}" style="${RETRO ? pct([retXY(a)[0], retXY(a)[1] + 16]) : pct(P(ci + .15, cj + .15, 30))}">${esc(a.n)} · ${esc(a.line)}</div>`; }).join('');
   $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;
   $('todayN').textContent = M.todayN + ' งาน';

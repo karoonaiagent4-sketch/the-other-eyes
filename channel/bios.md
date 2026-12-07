@@ -20,7 +20,7 @@ Channel description (max 1,000 characters):
 >
 > All stories are fiction. Pictures are made with AI image tools and edited by hand; sound is designed from scratch. Realistic AI content is labelled on every video.
 >
-> New stories every day. Vertical versions on Facebook: https://www.facebook.com/profile.php?id=61597443713549
+> New stories every day. Vertical versions on Facebook: https://www.facebook.com/profile.php?id=61597257962865
 
 Links (Customization → Basic info → Links):
-> Title: Facebook   URL: https://www.facebook.com/profile.php?id=61597443713549
+> Title: Facebook   URL: https://www.facebook.com/profile.php?id=61597257962865

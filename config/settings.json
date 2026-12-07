@@ -34,9 +34,10 @@
   "loudness_lufs": -14,
   "true_peak_dbtp": -1.5,
   "channels": {
-    "facebook_page_url": "https://www.facebook.com/profile.php?id=61597443713549",
-    "facebook_page_id": "61597443713549",
+    "facebook_page_url": "https://www.facebook.com/profile.php?id=61597257962865",
     "youtube_handle": "@theothereyesstories",
-    "youtube_channel_id": "UCZrZxhBh30lu16sNkjsMpRA"
+    "youtube_channel_id": "UCZrZxhBh30lu16sNkjsMpRA",
+    "facebook_page_profile_id": "61597257962865",
+    "facebook_graph_page_id": "1482186928317292"
   }
 }

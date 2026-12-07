@@ -79,14 +79,24 @@ class Pipeline:
             return story   # pilot uses procedural scenes (animatic)
         import llm
         plan = self.agent("visual_design", json.dumps(story)[:8000], '{"reference_sheet":"","shots":[{"id":"","prompt":"","seed":0}],"usage_rights":[]}')
+        def text(v):   # the model sometimes returns objects where the schema says string
+            if isinstance(v, str):
+                return v
+            if isinstance(v, dict):
+                return "; ".join(f"{k}: {text(x)}" for k, x in v.items())
+            if isinstance(v, list):
+                return "; ".join(text(x) for x in v)
+            return "" if v is None else str(v)
+        ref = text(plan.get("reference_sheet"))
         rights = []
-        for sp in plan["shots"]:
-            shot = next(s for s in story["shots"] if s["id"] == sp["id"])
-            if shot["scene"] == "title":
+        for sp in plan.get("shots", []):
+            shot = next((s for s in story["shots"] if s["id"] == sp.get("id")), None)
+            if shot is None or shot["scene"] == "title":
                 continue
             img = os.path.join(wd, f"{sp['id']}.jpg")
             if not os.path.exists(img):
-                rights.append({**llm.cf_image(plan["reference_sheet"] + " " + sp["prompt"], img, sp.get("seed")), "asset": os.path.basename(img)})
+                prompt = (text(sp.get("prompt")) + " | " + ref)[:2000]   # shot first so truncation keeps it; FLUX caps prompt length
+                rights.append({**llm.cf_image(prompt, img, sp.get("seed")), "asset": os.path.basename(img)})
             shot["scene"] = "still"; shot["params"] = {"image": img, "move": shot.get("params", {}).get("move", "push_in")}
         story["usage_rights"] = rights + plan.get("usage_rights", [])
         return story

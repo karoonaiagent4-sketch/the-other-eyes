@@ -318,32 +318,144 @@
       ],
       "loops": {},
       "status": "ERROR"
+    },
+    "STORY-004": {
+      "stage": "RENDER",
+      "history": [
+        {
+          "at": "2026-12-07 11:13 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:15 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:15 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:16 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:16 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:18 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:18 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:19 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "ERROR",
+          "error": "None",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "ERROR"
+    },
+    "STORY-005": {
+      "stage": "RENDER",
+      "history": [
+        {
+          "at": "2026-12-07 11:19 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:20 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:20 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:21 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:21 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:22 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:22 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:24 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "ERROR",
+          "error": "'ocean_current'",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "ERROR"
     }
   },
   "agents": {
     "research": {
-      "story": "STORY-003",
+      "story": "STORY-005",
       "stage": "RESEARCH",
       "status": "OK",
-      "at": "2026-12-07 11:08 (Asia/Bangkok)"
+      "at": "2026-12-07 11:20 (Asia/Bangkok)"
     },
     "story_director": {
-      "story": "STORY-003",
+      "story": "STORY-005",
       "stage": "SCRIPT",
       "status": "OK",
-      "at": "2026-12-07 11:10 (Asia/Bangkok)"
+      "at": "2026-12-07 11:21 (Asia/Bangkok)"
     },
     "visual_design": {
-      "story": "STORY-003",
+      "story": "STORY-005",
       "stage": "VISUALS",
-      "status": "ERROR",
-      "at": "2026-12-07 11:11 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-07 11:22 (Asia/Bangkok)"
     },
     "editing_sound": {
-      "story": "STORY-001",
+      "story": "STORY-005",
       "stage": "RENDER",
-      "status": "OK",
-      "at": "2026-12-07 10:08 (Asia/Bangkok)"
+      "status": "ERROR",
+      "at": "2026-12-07 11:24 (Asia/Bangkok)"
     },
     "post_production_review": {
       "story": "STORY-001",

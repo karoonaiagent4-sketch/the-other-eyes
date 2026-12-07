@@ -2,8 +2,9 @@
 
 1. Stills: FLUX.1 [schnell] on Cloudflare Workers AI (free tier), 2 seeds per shot, 8 steps.
    OFFLINE=1 draws placeholder gradients instead (to test the pipeline without a key).
-2. Motion: each still is moved with sub-pixel affine transforms (push-in, tilt-up, crawl bob),
-   rendered frame by frame with Pillow and piped to ffmpeg. No 3D, no generated video.
+2. Motion (v2): camera window = affine (push-in, tilt-up, crawl bob) + per-pixel motion from motion.py:
+   Depth Anything V2 Small parallax, wind field on the grass (synced to the wind sound), pollen, handheld drift.
+   One cv2.remap per frame, piped to ffmpeg. Still not generated video: nothing new appears that isn't in the still.
 3. Sound: event-driven synthesis (numpy), linear gain to -14 LUFS + true-peak limiter.
 4. Captions burned in + SRT; story JSON + manifest; the team's worker/review.py, unchanged.
 
@@ -13,13 +14,15 @@ Usage (repo root):  python3 rnd/ant_pov/make.py            # generate + render
 import glob, hashlib, json, math, os, re, subprocess, sys, time, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import motion
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out"); STILLS = os.path.join(OUT, "stills")
 os.makedirs(STILLS, exist_ok=True)
 sys.path.insert(0, os.path.join(ROOT, "worker"))
-SID, V = os.environ.get("SID", "ANT-TEST-001"), "v1"
+SID, V = os.environ.get("SID", "ANT-TEST-001"), os.environ.get("VER", "v2")
 W, H, FPS = 1080, 1920, 30
 OFFLINE = os.environ.get("OFFLINE") == "1"
 
@@ -145,7 +148,27 @@ def render_frame(base, sh, t):
     c, s = math.cos(rot), math.sin(rot)
     # affine: output (x,y) -> base (a*(c*(x-W/2) - s*(y-H/2)) + cx, ...)
     coeffs = (a * c, -a * s, cx - a * c * W / 2 + a * s * H / 2, a * s, a * c, cy - a * s * W / 2 - a * c * H / 2)
-    return base.transform((W, H), Image.AFFINE, coeffs, resample=Image.BICUBIC)
+    return coeffs
+
+
+def parallax(sh, t):
+    """How far near pixels move relative to the median depth (base px; z = extra zoom for near pixels)."""
+    k = (t - sh["start"]) / (sh["end"] - sh["start"]); e = ease(k)
+    m = sh["move"]
+    if m == "push":   return dict(z=(0.10 if sh["id"] == "S01" else 0.07) * e)
+    if m == "crawl":  return dict(x=70 * (e - 0.5), y=12 * math.sin(2 * math.pi * 3.0 * (t - sh["start"])) * (1 - e), z=0.04 * e)
+    if m == "tilt":   return dict(y=-50 * (ease(k * 1.25) - 0.5))
+    if m == "drift":  return dict(x=45 * math.sin(k * math.pi - math.pi / 2), z=0.02 * e)
+    return {}
+
+
+def wind_at(t):
+    """Gust envelope shared by the grass sway, pollen and (by timing) the wind sound cue at look_up."""
+    if t < SHOTS[1]["start"]: return 0.0
+    g = EV["look_up"]
+    w = 0.35
+    if t >= g - 0.3: w += 0.65 * min(1, (t - g + 0.3) / 0.5) * math.exp(-max(0, t - g - 0.8) / 2.5)
+    return w
 
 
 def overlay(img, t, layout):
@@ -180,24 +203,31 @@ def grade(arr, t, sh):
 
 
 VIG = None
+TIMES = {}
 
 
 def render_video(path):
     global VIG
     yy, xx = np.mgrid[0:H, 0:W]
     VIG = (1 - 0.28 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2) / 2).astype(np.float32)
-    bases = {sh["id"]: prepare_base(sh["use"]) for sh in SHOTS}
+    t0 = time.time()
+    warp = {sh["id"]: motion.Warper(prepare_base(sh["use"]), motion.depth_for(sh["use"]), W, H) for sh in SHOTS}
+    TIMES["depth_s"] = round(time.time() - t0, 1)
+    for l in motion.LOG: print("  ", l)
+    pollen = motion.Pollen(W, H)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
     n = int(DUR * FPS)
     for i in range(n):
         t = i / FPS
         sh = next(s for s in SHOTS if s["start"] <= t < s["end"]) if t < DUR else SHOTS[-1]
-        img = render_frame(bases[sh["id"]], sh, t)
+        wd = wind_at(t)
+        img = Image.fromarray(warp[sh["id"]].frame(render_frame(warp[sh["id"]].sz, sh, t), parallax(sh, t), wd, t))
         # whip between ground and sky (S03 -> S04): 5 frames of vertical motion blur
         if sh["id"] == "S04" and t - sh["start"] < 5 / FPS:
             img = img.filter(ImageFilter.BoxBlur(6))
         arr = grade(np.asarray(img), t, sh)
+        if sh["id"] != "S01": arr = pollen.draw(arr, t, wd, alpha=min(1, (t - 3.6) / 1.0))
         img = overlay(Image.fromarray(arr), t, None)
         ff.stdin.write(img.tobytes())
     ff.stdin.close(); ff.wait()
@@ -332,6 +362,6 @@ if __name__ == "__main__":
         ims = [Image.open(f).resize((384, 384)) for f in sh["files"]]
         o = Image.new("RGB", (776, 384)); [o.paste(im, (i * 392, 0)) for i, im in enumerate(ims)]; o.save(os.path.join(STILLS, f"{sh['id']}_pick.jpg"), quality=85)
     package(mp4); t3 = time.time()
-    json.dump({"stills_s": round(t1 - t0, 1), "render_s": round(t2 - t1, 1), "sound_mux_qa_s": round(t3 - t2, 1), "frames": int(DUR * FPS),
+    json.dump({"stills_s": round(t1 - t0, 1), "render_s": round(t2 - t1, 1), "sound_mux_qa_s": round(t3 - t2, 1), **TIMES, "frames": int(DUR * FPS),
                "runner": os.environ.get("RUNNER_NAME", "local"), "nproc": os.cpu_count()}, open(os.path.join(OUT, "timings.json"), "w"), indent=1)
     print("done", json.load(open(os.path.join(OUT, "timings.json"))))

@@ -5,7 +5,7 @@ name: rnd-ant-pov
 on:
   push:
     branches: [rnd/ant-pov]
-    paths: ["rnd/ant_pov/make.py", "rnd/ant_pov/pick.txt", ".github/workflows/rnd-ant-pov.yml"]
+    paths: ["rnd/ant_pov/make.py", "rnd/ant_pov/motion.py", "rnd/ant_pov/pick.txt", ".github/workflows/rnd-ant-pov.yml"]
   workflow_dispatch:
 concurrency: {group: rnd-ant-pov, cancel-in-progress: true}
 permissions: {contents: write}
@@ -20,7 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
-      - run: pip install numpy pillow
+      - run: pip install numpy pillow opencv-python-headless onnxruntime
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/toe, key: depth-anything-v2-small-onnx}
       - name: Make clip
         run: |
           mkdir -p rnd/ant_pov/out

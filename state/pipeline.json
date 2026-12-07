@@ -320,7 +320,7 @@
       "status": "ERROR"
     },
     "STORY-004": {
-      "stage": "RENDER",
+      "stage": "REVISION_REQUESTED",
       "history": [
         {
           "at": "2026-12-07 11:13 (Asia/Bangkok)",
@@ -370,13 +370,54 @@
           "status": "ERROR",
           "error": "None",
           "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:31 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:33 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:33 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:34 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "REVISE",
+          "verdicts": {
+            "16x9": "REVISE",
+            "9x16": "REVISE"
+          },
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:34 (Asia/Bangkok)",
+          "stage": "REVISION_REQUESTED",
+          "status": "OPEN",
+          "owners": [
+            "Editing & Sound",
+            "Visual Design"
+          ],
+          "gen": 0
         }
       ],
-      "loops": {},
-      "status": "ERROR"
+      "loops": {
+        "Visual Design": 1,
+        "Editing & Sound": 1
+      },
+      "status": "OPEN"
     },
     "STORY-005": {
-      "stage": "RENDER",
+      "stage": "REVISION_REQUESTED",
       "history": [
         {
           "at": "2026-12-07 11:19 (Asia/Bangkok)",
@@ -426,10 +467,51 @@
           "status": "ERROR",
           "error": "'ocean_current'",
           "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:34 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:36 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:36 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:36 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "REVISE",
+          "verdicts": {
+            "16x9": "REVISE",
+            "9x16": "REVISE"
+          },
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 11:36 (Asia/Bangkok)",
+          "stage": "REVISION_REQUESTED",
+          "status": "OPEN",
+          "owners": [
+            "Editing & Sound",
+            "Visual Design"
+          ],
+          "gen": 0
         }
       ],
-      "loops": {},
-      "status": "ERROR"
+      "loops": {
+        "Visual Design": 1,
+        "Editing & Sound": 1
+      },
+      "status": "OPEN"
     }
   },
   "agents": {
@@ -454,20 +536,20 @@
     "editing_sound": {
       "story": "STORY-005",
       "stage": "RENDER",
-      "status": "ERROR",
-      "at": "2026-12-07 11:24 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-07 11:36 (Asia/Bangkok)"
     },
     "post_production_review": {
-      "story": "STORY-001",
+      "story": "STORY-005",
       "stage": "REVIEW",
       "status": "REVISE",
-      "at": "2026-12-07 10:09 (Asia/Bangkok)"
+      "at": "2026-12-07 11:36 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "STORY-001",
+      "story": "STORY-005",
       "stage": "REVISION_REQUESTED",
       "status": "OPEN",
-      "at": "2026-12-07 10:09 (Asia/Bangkok)"
+      "at": "2026-12-07 11:36 (Asia/Bangkok)"
     }
   }
 }

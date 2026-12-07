@@ -110,7 +110,7 @@ ul{list-style:none;margin:0;padding:0}
 <header>
   <div class="brand">
     <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#062b35"/><path d="M5 22c5-8 11-12 17-12s12 4 17 12c-5 8-11 12-17 12S10 30 5 22z" fill="#fff" stroke="#6c5fc4" stroke-width="2"/><circle cx="22" cy="22" r="7" fill="#f5a030"/><circle cx="22" cy="22" r="3" fill="#3f3a66"/><circle cx="25" cy="19" r="1.6" fill="#fff"/></svg>
-    <div><b>The Other Eyes Office <span class="badge" id="mode">TEST</span></b><small>ห้องทำงานของทีม AI agent · เรื่องเล่าจากสายตาที่ไม่ใช่มนุษย์</small></div>
+    <div><b>The Other Eyes Office</b><small>ห้องทำงานของทีม AI agent · เรื่องเล่าจากสายตาที่ไม่ใช่มนุษย์</small></div>
   </div>
   <div><button class="refresh" id="refresh" aria-label="รีเฟรชข้อมูล"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg><span>รีเฟรช</span></button>
   <div class="upd" id="upd">กำลังโหลด…</div></div>
@@ -342,7 +342,7 @@ function render(raw, now){
   const busy = M.agents.filter(a => a.s === 'working').length;
   $('todayN').textContent = M.todayN + ' งาน';
   $('todaySub').textContent = busy ? 'เอเจนต์ทำงานอยู่ ' + busy + ' ตัว' : 'ทีมพร้อมรับงาน ' + M.agents.filter(a => a.s === 'idle' || a.s === 'done').length + '/8';
-  $('mode').textContent = M.mode === 'live' ? 'LIVE' : 'TEST'; $('mode').className = 'badge' + (M.mode === 'live' ? ' live' : '');
+
   const segs = Array.from({length: M.target}, (_, k) => `<span class="${k < M.posted ? 'on' : ''}"></span>`).join('');
   $('cards').innerHTML = `
    <div class="card cy"><h3>โพสต์วันนี้${M.testMode ? ' (โหมดทดสอบ)' : ''}</h3><div class="big">${M.posted} <small>/ ${M.target} คลิป</small></div><div class="bar">${segs}</div>

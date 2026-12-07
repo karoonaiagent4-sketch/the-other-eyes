@@ -183,8 +183,12 @@ def cf_image(prompt, out_path, seed=None, model=None):
     _budget(NEURONS_PER_IMAGE)
     model = model or os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
     body = {"prompt": prompt, "steps": 4}
-    if seed is not None:
+    # FLUX.1 [schnell] on Workers AI rejects a seed (error 5006 "Additional properties '/seed' not allowed"),
+    # so only send it to models whose schema has one. The returned seed is None when it was not applied.
+    if seed is not None and "flux-1-schnell" not in model:
         body["seed"] = seed
+    else:
+        seed = None
     out = _req(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}", body, {"Authorization": f"Bearer {tok}"})
     _count("cf_images"); _count("cf_neurons", NEURONS_PER_IMAGE)
     open(out_path, "wb").write(base64.b64decode(out["result"]["image"]))

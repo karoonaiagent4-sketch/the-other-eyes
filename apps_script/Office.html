@@ -418,7 +418,7 @@ async function fromDrive(){
   return null;
 }
 function stamp(){ if(!lastAt) return;
-  if(src === 'drive' && raw && raw.serverNow){ const m = Math.round((Date.now() - Date.parse(raw.serverNow)) / 60000); $('upd').textContent = 'ข้อมูล ณ ' + hm(new Date(raw.serverNow)) + (m > 0 ? ' (' + m + ' นาทีที่แล้ว)' : ''); return; }
+  if(src === 'drive' && raw && raw.serverNow){ $('upd').textContent = 'เช็กล่าสุด ' + hm(new Date(lastAt)) + ' · งานเปลี่ยนล่าสุด ' + hm(new Date(raw.serverNow)); return; }
   const s = Math.round((Date.now() - lastAt) / 1000); $('upd').textContent = (s < 60 ? 'อัปเดตเมื่อสักครู่' : 'อัปเดต ' + Math.round(s / 60) + ' นาทีที่แล้ว') + (src === 'demo' ? ' · ข้อมูลตัวอย่าง' : ''); }
 function load(){
   const b = $('refresh'); b.classList.add('spin'); b.disabled = true;

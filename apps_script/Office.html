@@ -33,14 +33,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 @keyframes spin{to{transform:rotate(360deg)}}
 .upd{color:var(--mute);font-size:12px;text-align:right;white-space:nowrap}
 .scenewrap{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(120% 80% at 50% 0%,#2b3a7c 0%,#151d45 45%,#0b1026 100%)}
-.scroller{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.scroller::-webkit-scrollbar{display:none}
-.scene{position:relative;width:100%;aspect-ratio:1280/860}
+.scene{position:relative;width:100%;aspect-ratio:1230/835}
 .scene>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .today{position:absolute;left:14px;top:14px;padding:10px 14px;border-radius:16px;background:rgba(11,16,38,.72);border:1px solid #2c3870;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .today small{color:var(--mute);font-size:12px;display:block}
 .today b{font-size:28px;line-height:1.1;color:var(--cy)}
-.hint{display:none;position:absolute;right:12px;bottom:10px;font-size:12px;color:var(--mute);background:rgba(11,16,38,.7);padding:3px 10px;border-radius:99px}
+.crew{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:10px}
+.crew button{display:grid;grid-template-columns:24px minmax(0,1fr);gap:2px 8px;align-items:center;text-align:left;min-height:44px;padding:6px 8px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.crew .who{width:24px;height:24px;font-size:12px;border-radius:7px;grid-row:span 2}
+.crew b{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crew small{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crew .s-working small{color:var(--cy)}.crew .s-hold small{color:var(--hold)}.crew .s-error small{color:var(--err)}.crew .s-done small{color:var(--ok)}.crew .s-wait small{color:#c4b5fd}
 .chip{position:absolute;transform:translate(-50%,-100%);display:flex;align-items:center;gap:6px;padding:3px 10px 3px 4px;border-radius:99px;background:rgba(10,14,34,.86);border:1px solid #33407a;font-size:13px;font-weight:600;white-space:nowrap;min-height:28px}
 .chip i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#24306a;color:var(--cy);font-size:12px}
 .chip .d{width:8px;height:8px;border-radius:50%;background:var(--idle)}
@@ -98,7 +101,7 @@ ul{list-style:none;margin:0;padding:0}
 .led{animation:scr .9s steps(2) infinite}
 @media (prefers-reduced-motion:reduce){.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.scene{width:720px}.hint{display:block}.brand b{font-size:17px}.brand small{display:none}.refresh span{display:none}.refresh{padding:0 12px}.today b{font-size:22px}.cards{gap:10px}.card{padding:12px}}
+@media(max-width:640px){.stat,.chip .nm{display:none}.chip{padding:2px 6px 2px 2px;gap:4px;min-height:0;font-size:11px}.chip i{width:18px;height:18px;font-size:11px}.crew{display:grid}.today{left:8px;top:8px;padding:6px 10px;border-radius:12px}.today small{font-size:11px}.brand b{font-size:17px}.brand small{display:none}.refresh span{display:none}.refresh{padding:0 12px}.today b{font-size:18px}.cards{gap:10px}.card{padding:12px}}
 </style></head><body>
 <div class="app">
 <header>
@@ -111,10 +114,10 @@ ul{list-style:none;margin:0;padding:0}
 </header>
 
 <div class="scenewrap">
-  <div class="scroller" id="scroller"><div class="scene" id="scene"><svg id="svg" viewBox="-640 -210 1280 860" role="img" aria-label="ออฟฟิศของทีม AI agent"></svg><div id="chips"></div></div></div>
+  <div id="scroller"><div class="scene" id="scene"><svg id="svg" viewBox="-615 -195 1230 835" role="img" aria-label="ออฟฟิศของทีม AI agent"></svg><div id="chips"></div></div></div>
   <div class="today"><small>งานวันนี้</small><b id="todayN">–</b><small id="todaySub"></small></div>
-  <div class="hint">ปัดซ้าย-ขวาเพื่อดูทั้งออฟฟิศ</div>
 </div>
+<div class="crew" id="crew"></div>
 
 <section class="cards" id="cards"></section>
 <section class="panels">
@@ -315,7 +318,7 @@ function scene(m){
     + Array.from({length:N/2+1}, (_, k) => `<path d="M${pts([P(N,k*2)])} L${pts([P(N,k*2,42)])} M${pts([P(k*2,N)])} L${pts([P(k*2,N,42)])}" stroke="#d6e6ff" stroke-width="1.5" opacity=".45"/>`).join('');
   return defs + sky + slab + grid + walls + rugs + cables(m) + items.map(x => x[1]).join('') + rail;
 }
-const VB = {x:-640, y:-210, w:1280, h:860};
+const VB = {x:-615, y:-195, w:1230, h:835};
 const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y - VB.y) / VB.h * 100).toFixed(2)}%`;
 
 /* ---------- render ---------- */
@@ -324,8 +327,9 @@ function render(raw, now){
   M = model(raw, now);
   $('svg').innerHTML = scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 108))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i>${esc(a.n)}<span class="d"></span></button>
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 108))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
     <div class="stat s-${a.s}" style="${pct(P(ci + .3, cj + .9, -6))}">${esc(a.line)}</div>`; }).join('');
+  $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;
   $('todayN').textContent = M.todayN + ' งาน';
   $('todaySub').textContent = busy ? 'เอเจนต์ทำงานอยู่ ' + busy + ' ตัว' : 'ทีมพร้อมรับงาน ' + M.agents.filter(a => a.s === 'idle' || a.s === 'done').length + '/8';
@@ -361,11 +365,12 @@ setInterval(() => { stamp(); }, 15000);
 setInterval(() => { if(!document.hidden) load(); }, 120000);
 document.addEventListener('visibilitychange', () => { if(!document.hidden && lastAt && Date.now() - lastAt > 60000) load(); });
 
-$('chips').addEventListener('click', e => {
-  const c = e.target.closest('.chip'); if(!c || !M) return; const a = M.agents[+c.dataset.n];
+const openAgent = e => {
+  const c = e.target.closest('[data-n]'); if(!c || !M) return; const a = M.agents[+c.dataset.n];
   $('shBody').innerHTML = `<h4 id="shT">${a.L} · ${esc(a.n)}</h4><p>${esc(a.r)}</p><dl><dt>สถานะ</dt><dd>${esc(ST_TXT[a.s])}</dd><dt>ตอนนี้</dt><dd>${esc(a.line)}</dd>${a.story ? `<dt>เรื่อง</dt><dd>${esc(a.story)}</dd>` : ''}${a.when ? `<dt>อัปเดตล่าสุด</dt><dd>${esc(dayTh(a.when) + ' ' + hm(a.when))}</dd>` : ''}${a.note ? `<dt>หมายเหตุ</dt><dd>${esc(a.note)}</dd>` : ''}</dl>`;
   $('sheet').classList.add('open');
-});
+};
+$('chips').addEventListener('click', openAgent); $('crew').addEventListener('click', openAgent);
 $('shX').addEventListener('click', () => $('sheet').classList.remove('open'));
 document.addEventListener('keydown', e => { if(e.key === 'Escape') $('sheet').classList.remove('open'); });
 
@@ -383,7 +388,6 @@ if(!live){
     $('scroller').scrollIntoView({behavior:'smooth',block:'start'}); tick(); clearInterval(window._demo); window._demo = setInterval(tick, 3500);
   });
 }
-const sc = $('scroller'); requestAnimationFrame(() => { sc.scrollLeft = (sc.scrollWidth - sc.clientWidth) / 2; });
 load();
 }
 </script>

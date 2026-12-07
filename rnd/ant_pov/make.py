@@ -153,7 +153,7 @@ def overlay(img, t, layout):
     for c in CAPTIONS:
         if c["start"] <= t <= c["end"]:
             al = min(1, (t - c["start"]) / 0.15, (c["end"] - t) / 0.2)
-            f = font(52); tw = d.textlength(c["s"], font=f); x = (W - 140 - tw) / 2 + 30; y = 1130
+            f = font(52); tw = d.textlength(c["s"], font=f); x = (W - 140 - tw) / 2 + 30; y = 1480
             d.rounded_rectangle([x - 22, y - 10, x + tw + 22, y + 62], 14, fill=(0, 0, 0, int(140 * al)))
             d.text((x, y), c["s"], font=f, fill=(255, 255, 255, int(255 * al)))
     if t >= TITLE["start"]:
@@ -304,7 +304,7 @@ def package(mp4):
     for s in SHOTS:
         row = {"shot": s["id"], "crop": [0, 0, W, H], "must_see_visible": [1.0]}
         cs = [c for c in CAPTIONS if s["start"] <= c["start"] < s["end"]]
-        if cs: row["captions"] = [{"s": c["s"], "font_px": 52, "y0": 1130, "y1": 1192, "lines": 1} for c in cs]
+        if cs: row["captions"] = [{"s": c["s"], "font_px": 52, "y0": 1480, "y1": 1542, "lines": 1} for c in cs]
         if s["id"] == "S05": row["text"] = [{"s": TITLE["s"], "font_px": 96, "y0": 1080, "y1": 1196, "lines": 1}]
         layout.append(row)
     man = {"story_id": SID, "version": V, "files": {"9x16": {"path": os.path.basename(mp4), "sha256": hashlib.sha256(open(mp4, "rb").read()).hexdigest(), "bytes": os.path.getsize(mp4)}},

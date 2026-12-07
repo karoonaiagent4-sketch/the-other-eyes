@@ -115,50 +115,42 @@ def fill_cue_gaps(story):
     return notes
 
 
-FLUX_CREDIT = ("Images: AI-generated with FLUX.1 [schnell] by Black Forest Labs (Apache-2.0), run on Cloudflare Workers AI - "
-               "https://huggingface.co/black-forest-labs/FLUX.1-schnell")
 URL_RE = re.compile(r"https?://[^\s)\]>,;]+")
+CREDIT_LINE = re.compile(r"^\s*(sources?|references?|credits?|image credits?|images?)\s*:", re.I)
 
 
 def source_urls(story):
-    """Every web link the research cited, in order, de-duplicated."""
+    """Web links the research cited (kept in the story record for fact-checking, never in captions)."""
     facts = (story.get("fiction_vs_fact") or {}).get("fact", []) if isinstance(story.get("fiction_vs_fact"), dict) else []
-    out = []
-    for f in facts:
-        for u in URL_RE.findall(str(f.get("source", "")) if isinstance(f, dict) else str(f)):
-            u = u.rstrip(".")
-            if u not in out:
-                out.append(u)
-    return out
+    return [u.rstrip(".") for f in facts for u in URL_RE.findall(str(f.get("source", "")) if isinstance(f, dict) else str(f))]
 
 
-def credits_block(story):
-    """Sources and image credits as full links, appended to every post caption (owner rule, 2026-12-07)."""
-    lines = []
-    urls = source_urls(story)
-    if urls:
-        lines.append("Sources:"); lines += [f"- {u}" for u in urls]
-    models = {str(r.get("model", "")) for r in story.get("usage_rights", []) if isinstance(r, dict)}
-    if any("flux" in m for m in models) or any(sh.get("scene") == "still" for sh in story.get("shots", [])):
-        lines.append(FLUX_CREDIT)
-    return "\n".join(lines)
-
-
-def add_credits(copy, story):
-    block = credits_block(story)
-    if not block:
-        return copy
+def strip_credits(copy, story):
+    """Owner rule (2026-12-07): captions carry no source/reference/credit links. Remove credit lines and cited source links."""
+    srcs = set(source_urls(story))
     for pf in ("youtube", "facebook"):
-        d = copy.get(pf, {}).get("description", "")
-        if block not in d:
-            copy.setdefault(pf, {})["description"] = (d.rstrip() + "\n\n" + block).strip()
+        d = copy.get(pf, {}).get("description")
+        if not d:
+            continue
+        keep = []
+        for ln in d.split("\n"):
+            if CREDIT_LINE.match(ln) or (ln.strip().startswith("-") and any(u in ln for u in srcs)):
+                continue
+            for u in srcs:
+                ln = ln.replace(u, "").rstrip()
+            keep.append(ln)
+        copy[pf]["description"] = re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip()
     return copy
 
 
 def credit_issues(copy, story):
-    """QC: every cited source link and the image credit must be in both captions."""
-    need = source_urls(story) + ([FLUX_CREDIT.split(" - ")[-1]] if FLUX_CREDIT in credits_block(story) else [])
-    return {pf: [f"caption missing link {u}" for u in need if u not in copy.get(pf, {}).get("description", "")] for pf in ("youtube", "facebook")}
+    """QC: no caption may contain a cited source link or a sources/credits line."""
+    srcs = set(source_urls(story)); out = {}
+    for pf in ("youtube", "facebook"):
+        d = copy.get(pf, {}).get("description", "")
+        out[pf] = [f"caption contains source link {u}" for u in srcs if u in d] + \
+                  ["caption contains a sources/credits line" for ln in d.split("\n") if CREDIT_LINE.match(ln)][:1]
+    return out
 
 class Pipeline:
     def __init__(self, offline=False):
@@ -234,7 +226,7 @@ class Pipeline:
         return story
 
     def qc(self, story, review):
-        story["platform_copy"] = add_credits(story.get("platform_copy", {}), story)
+        story["platform_copy"] = strip_credits(story.get("platform_copy", {}), story)
         yt, fb = story["platform_copy"]["youtube"], story["platform_copy"]["facebook"]
         out = {"youtube": {"verdict": "PASS", "issues": []}, "facebook": {"verdict": "PASS", "issues": []}}
         if len(yt["title"]) > 100: out["youtube"]["issues"].append("title > 100 chars")

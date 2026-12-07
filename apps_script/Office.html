@@ -5,7 +5,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Other Eyes">
-<meta name="theme-color" content="#f6f1fa">
+<meta name="theme-color" content="#f2efeb">
 <title>The Other Eyes Office</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,31 +15,31 @@
    PICTURE: eight round robots at desks, floor cables carrying light pulses between pipeline steps.
    COLOUR and TYPE: pastel lavender, cream and sky; status in soft blue, mint, apricot, rose; IBM Plex Sans Thai.
    LAYOUT: header, scene fitting the screen width, crew cards on phones, stat cards, tasks beside the log. */
-:root{color-scheme:light;--bg:#f6f1fa;--card:#fff;--line:#e7def3;--ink:#2e2a4a;--mute:#77718f;--acc:#2f7fb3;--ok:#33946a;--hold:#b86a10;--err:#c4425a;--wait:#7257c9;--soft:#efe8fb}
+:root{color-scheme:light;--bg:#f2efeb;--card:#fff;--line:#e2ddd6;--ink:#2b292e;--mute:#706b72;--acc:#2f7fb3;--ok:#33946a;--hold:#b86a10;--err:#c4425a;--wait:#7257c9;--soft:#efe8fb}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans Thai",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 .app{max-width:1280px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 12px) max(env(safe-area-inset-right),14px) calc(env(safe-area-inset-bottom) + 24px) max(env(safe-area-inset-left),14px)}
 header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .brand{display:flex;align-items:center;gap:12px;flex:1}
 .brand svg{flex:none}
-.brand b{display:block;font-size:20px;line-height:1.1}
+.brand b{display:block;font-size:20px;line-height:1.1;color:#2b292e}
 .brand small{color:var(--mute);font-size:13px}
 .badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;background:#dff0fb;color:var(--acc);vertical-align:2px;margin-left:6px}
 .badge.live{background:#dcf5e8;color:var(--ok)}
 button{font:inherit;color:inherit;cursor:pointer}
-.refresh{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid #ddd2f0;background:#fff;color:#5b4fa8;font-weight:600;box-shadow:0 2px 0 #e7def3}
+.refresh{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid #3a3740;background:#2e2c33;color:#fff;font-weight:600;box-shadow:0 2px 0 #c9c3bb}
 .refresh:focus-visible,.chip:focus-visible,.demo:focus-visible,.crew button:focus-visible{outline:2px solid #8f7ee0;outline-offset:2px}
 .refresh.spin svg{animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .upd{color:var(--mute);font-size:12px;text-align:right;white-space:nowrap}
 .scenewrap{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(180deg,#cfe6ff 0%,#e6dcff 55%,#ffe2ee 100%)}
-.scene{position:relative;width:100%;aspect-ratio:1040/760}
+.scene{position:relative;width:100%;aspect-ratio:960/700}
 .scene>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .today{position:absolute;left:14px;top:14px;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.82);border:1px solid #e3d9f3;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .today small{color:var(--mute);font-size:12px;display:block}
-.today b{font-size:28px;line-height:1.1;color:#5b4fa8}
+.today b{font-size:28px;line-height:1.1;color:#2b292e}
 .chip{position:absolute;transform:translate(-50%,-100%);display:flex;align-items:center;gap:6px;padding:3px 10px 3px 4px;border-radius:99px;background:rgba(255,255,255,.94);border:1.5px solid #e1d7f2;color:var(--ink);font-size:13px;font-weight:600;white-space:nowrap;min-height:28px;box-shadow:0 2px 6px rgba(90,70,150,.12)}
-.chip i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#ece5fb;color:#5b4fa8;font-size:12px}
+.chip i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#2e2c33;color:#fff;font-size:12px}
 .chip .d{width:8px;height:8px;border-radius:50%;background:#c3bddb}
 .stat{position:absolute;transform:translate(-50%,0);padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.88);font-size:12px;color:var(--mute);white-space:nowrap;max-width:200px;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
 .s-working .d{background:#5bb8e6;box-shadow:0 0 0 0 #5bb8e6;animation:ping 1.4s infinite}.chip.s-working{border-color:#8fd0f0}
@@ -57,12 +57,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
 .card h3{margin:0 0 2px;font-size:13px;font-weight:500;color:var(--mute);display:flex;align-items:center;gap:7px}
 .card h3:before{content:"";width:8px;height:8px;border-radius:50%;background:#6cc79a}
+.card:first-child{background:#2e2c33;border-color:#2e2c33;color:#fff}.card:first-child h3,.card:first-child .sub,.card:first-child .big small{color:#cfcad3}.card:first-child .bar{background:#46424c}.card:first-child .bar span{background:#55515c}.card:first-child .bar span.on{background:linear-gradient(90deg,#8fd3f5,#c3a6f5)}
 .card.amber h3:before{background:#f2a65a}.card.cy h3:before{background:#5bb8e6}.card.vi h3:before{background:#a993ec}
 .big{font-size:clamp(26px,3.4vw,36px);font-weight:700;line-height:1.15;white-space:nowrap}
 .big small{font-size:.5em;color:var(--mute);font-weight:500}
 .sub{color:var(--mute);font-size:13px}
-.bar{height:8px;border-radius:99px;background:#efe9f8;margin:8px 0 6px;overflow:hidden;display:flex;gap:2px}
-.bar span{flex:1;background:#e6def3}.bar span.on{background:linear-gradient(90deg,#8fd3f5,#c3a6f5)}
+.bar{height:8px;border-radius:99px;background:#ece8e2;margin:8px 0 6px;overflow:hidden;display:flex;gap:2px}
+.bar span{flex:1;background:#e2ddd6}.bar span.on{background:linear-gradient(90deg,#8fd3f5,#c3a6f5)}
 .panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
 .panel h2{margin:0 0 8px;font-size:17px;display:flex;justify-content:space-between;align-items:baseline}
@@ -70,7 +71,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 ul{list-style:none;margin:0;padding:0}
 .task{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;padding:10px 0;border-top:1px solid var(--line);align-items:start}
 .task:first-child{border-top:0}
-.who{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#ece5fb;color:#5b4fa8;font-weight:700;font-size:13px}
+.who{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#3a3740;color:#fff;font-weight:700;font-size:13px}
 .task b{font-weight:600}.task p{margin:2px 0 0;color:var(--mute);font-size:13px}
 .tag{font-size:12px;padding:2px 8px;border-radius:99px;white-space:nowrap;background:#dff0fb;color:var(--acc)}
 .tag.hold{background:#fdebd6;color:var(--hold)}.tag.err{background:#fbe0e5;color:var(--err)}.tag.wait{background:#ece5fb;color:var(--wait)}.tag.ok{background:#dcf5e8;color:var(--ok)}
@@ -82,7 +83,7 @@ ul{list-style:none;margin:0;padding:0}
 .log .day{display:block;grid-column:1/-1;color:var(--mute);font-size:12px;padding-top:10px}
 .empty{color:var(--mute);padding:10px 0}
 .note{margin-top:12px;color:var(--mute);font-size:12px}
-.demo{min-height:36px;margin-left:8px;padding:0 12px;border-radius:12px;border:1px solid #ddd2f0;background:#fff;color:#5b4fa8;font-size:13px}
+.demo{min-height:36px;margin-left:8px;padding:0 12px;border-radius:12px;border:1px solid #3a3740;background:#2e2c33;color:#fff;font-size:13px}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:9;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility 0s .25s;background:#fff;border-top:1px solid var(--line);border-radius:20px 20px 0 0;padding:16px 20px calc(env(safe-area-inset-bottom) + 20px);max-width:560px;margin:0 auto;box-shadow:0 -10px 40px rgba(90,70,150,.18)}
 .sheet.open{transform:none;visibility:visible;transition:transform .25s}
 .sheet h4{margin:0;font-size:18px}.sheet p{margin:6px 0;color:var(--mute)}.sheet dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;margin:10px 0 0}.sheet dt{color:var(--mute)}.sheet dd{margin:0;overflow-wrap:anywhere}
@@ -108,7 +109,7 @@ ul{list-style:none;margin:0;padding:0}
 <div class="app">
 <header>
   <div class="brand">
-    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ece5fb"/><path d="M5 22c5-8 11-12 17-12s12 4 17 12c-5 8-11 12-17 12S10 30 5 22z" fill="#fff" stroke="#6c5fc4" stroke-width="2"/><circle cx="22" cy="22" r="7" fill="#8fd3f5"/><circle cx="22" cy="22" r="3" fill="#3f3a66"/><circle cx="25" cy="19" r="1.6" fill="#fff"/></svg>
+    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#2e2c33"/><path d="M5 22c5-8 11-12 17-12s12 4 17 12c-5 8-11 12-17 12S10 30 5 22z" fill="#fff" stroke="#6c5fc4" stroke-width="2"/><circle cx="22" cy="22" r="7" fill="#8fd3f5"/><circle cx="22" cy="22" r="3" fill="#3f3a66"/><circle cx="25" cy="19" r="1.6" fill="#fff"/></svg>
     <div><b>The Other Eyes <span class="badge" id="mode">TEST</span></b><small>AI creative office · เรื่องเล่าจากสายตาที่ไม่ใช่มนุษย์</small></div>
   </div>
   <div><button class="refresh" id="refresh" aria-label="รีเฟรชข้อมูล"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg><span>รีเฟรช</span></button>
@@ -116,7 +117,7 @@ ul{list-style:none;margin:0;padding:0}
 </header>
 
 <div class="scenewrap">
-  <div id="scroller"><div class="scene" id="scene"><svg id="svg" viewBox="-525 -190 1050 760" role="img" aria-label="ออฟฟิศของทีม AI agent"></svg><div id="chips"></div></div></div>
+  <div id="scroller"><div class="scene" id="scene"><svg id="svg" viewBox="-480 -190 960 700" role="img" aria-label="ออฟฟิศของทีม AI agent"></svg><div id="chips"></div></div></div>
   <div class="today"><small>งานวันนี้</small><b id="todayN">–</b><small id="todaySub"></small></div>
 </div>
 <div class="crew" id="crew"></div>
@@ -135,14 +136,14 @@ ul{list-style:none;margin:0;padding:0}
 const DEMO_RAW = null; /*DEMO*/
 const TZ = 'Asia/Bangkok';
 const AGENTS = [
-  {k:'research',L:'A',n:'นักหาไอเดีย',r:'หาเรื่องใหม่ + ทดสอบมุมมองที่ไม่ใช่มนุษย์ (POV test)',stage:'RESEARCH',prop:'shelf',at:[1.8,1.8]},
-  {k:'story_director',L:'B',n:'ผู้กำกับเรื่อง',r:'เขียนบท, shot list และ sound cues',stage:'SCRIPT',prop:'board',at:[1.8,5]},
-  {k:'visual_design',L:'C',n:'ฝ่ายภาพ',r:'สร้างภาพด้วย FLUX บน Cloudflare',stage:'VISUALS',prop:'green',at:[1.8,8.2]},
-  {k:'editing_sound',L:'D',n:'ตัดต่อ & เสียง',r:'เรนเดอร์ 16:9 / 9:16 และมิกซ์เสียง',stage:'RENDER',prop:'speak',at:[5,8.2]},
-  {k:'post_production_review',L:'E',n:'ตรวจคุณภาพ',r:'ดูเฟรมทุก 2.5 วิ + ฟังเสียง ตัดสิน PASS / REVISE / HOLD',stage:'REVIEW',prop:'plant',at:[8.2,8.2]},
-  {k:'head_producer',L:'F',n:'หัวหน้าโปรดิวเซอร์',r:'ตัดสินส่งต่อ, ส่งกลับแก้ หรือพักงาน',stage:'HOLD',prop:'plant2',at:[8.2,5]},
-  {k:'approval',L:'G',n:'ฝ่ายขออนุมัติ',r:'ส่งอีเมลขออนุมัติ 17:00 และอ่านคำตอบ (Apps Script)',stage:'APPROVAL',prop:'mail',at:[8.2,1.8]},
-  {k:'publisher',L:'H',n:'ฝ่ายโพสต์',r:'โพสต์ YouTube 12:00/19:00 · Facebook 12:30/19:30',stage:'PUBLISH',prop:'rack',at:[5,1.8]}
+  {k:'research',L:'A',n:'นักหาไอเดีย',r:'หาเรื่องใหม่ + ทดสอบมุมมองที่ไม่ใช่มนุษย์ (POV test)',stage:'RESEARCH',prop:'shelf',at:[1.55,1.55]},
+  {k:'story_director',L:'B',n:'ผู้กำกับเรื่อง',r:'เขียนบท, shot list และ sound cues',stage:'SCRIPT',prop:'board',at:[1.55,4.5]},
+  {k:'visual_design',L:'C',n:'ฝ่ายภาพ',r:'สร้างภาพด้วย FLUX บน Cloudflare',stage:'VISUALS',prop:'green',at:[1.55,7.45]},
+  {k:'editing_sound',L:'D',n:'ตัดต่อ & เสียง',r:'เรนเดอร์ 16:9 / 9:16 และมิกซ์เสียง',stage:'RENDER',prop:'speak',at:[4.5,7.45]},
+  {k:'post_production_review',L:'E',n:'ตรวจคุณภาพ',r:'ดูเฟรมทุก 2.5 วิ + ฟังเสียง ตัดสิน PASS / REVISE / HOLD',stage:'REVIEW',prop:'plant',at:[7.45,7.45]},
+  {k:'head_producer',L:'F',n:'หัวหน้าโปรดิวเซอร์',r:'ตัดสินส่งต่อ, ส่งกลับแก้ หรือพักงาน',stage:'HOLD',prop:'plant2',at:[7.45,4.5]},
+  {k:'approval',L:'G',n:'ฝ่ายขออนุมัติ',r:'ส่งอีเมลขออนุมัติ 17:00 และอ่านคำตอบ (Apps Script)',stage:'APPROVAL',prop:'mail',at:[7.45,1.55]},
+  {k:'publisher',L:'H',n:'ฝ่ายโพสต์',r:'โพสต์ YouTube 12:00/19:00 · Facebook 12:30/19:30',stage:'PUBLISH',prop:'rack',at:[4.5,1.55]}
 ];
 const STAGE_AGENT = {RESEARCH:'A',SCRIPT:'B',VISUALS:'C',RENDER:'D',REVIEW:'E',HOLD:'F',REVISION_REQUESTED:'F',DONE:'F',READY:'F'};
 const ST_TXT = {working:'กำลังทำ',done:'เสร็จแล้ว',hold:'พักงาน',error:'ผิดพลาด',idle:'ว่าง',wait:'รอคิว'};
@@ -233,39 +234,39 @@ function model(raw, now){
 }
 
 /* ---------- isometric scene ---------- */
-const W = 50, H = 25, N = 10, C = 5, RS = 1.25;
+const W = 50, H = 25, N = 9, C = 4.5, RS = 1.45;
 const P = (i, j, z = 0) => [(i - j) * W, (i + j) * H - z];
 const pts = a => a.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
 const poly = (a, f, x = '') => `<polygon points="${pts(a)}" fill="${f}" ${x}/>`;
-const OL = 'stroke="#6f5f9e" stroke-opacity=".28" stroke-width="1.2" stroke-linejoin="round"';
+const OL = 'stroke="#3a3536" stroke-opacity=".3" stroke-width="1.2" stroke-linejoin="round"';
 function box(i, j, w, d, h, c, z = 0){
   const t = [P(i,j,z+h),P(i+w,j,z+h),P(i+w,j+d,z+h),P(i,j+d,z+h)];
   return poly([P(i+w,j,z),P(i+w,j+d,z),P(i+w,j+d,z+h),P(i+w,j,z+h)], c[2], OL) + poly([P(i,j+d,z),P(i+w,j+d,z),P(i+w,j+d,z+h),P(i,j+d,z+h)], c[1], OL) + poly(t, c[0], OL);
 }
 const COL = {working:'#5bb8e6', done:'#6cc79a', hold:'#f2a65a', error:'#ec7c8f', idle:'#bdb5dc', wait:'#a993ec'};
 const RUG = ['#ffd9e6','#d6f2e4','#dbe6ff','#fff0c6','#e9ddff','#ffe2d1','#d4f0f4','#f6dcf3'];
-function plant(i, j, s = 1){ const [x, y] = P(i, j); return box(i-.22,j-.22,.44,.44,18,['#ffffff','#f1e4f6','#e3d2ee']) + `<g transform="translate(${x},${y-18})"><circle cx="-9" cy="-10" r="${11*s}" fill="#8fd4a8"/><circle cx="8" cy="-12" r="${10*s}" fill="#a6e0b9"/><circle cx="0" cy="-24" r="${12*s}" fill="#b9ebc9"/><circle cx="-4" cy="-28" r="${5*s}" fill="#e2f8e8"/></g>`; }
+function plant(i, j, s = 1){ const [x, y] = P(i, j); return box(i-.22,j-.22,.44,.44,18,['#5a5560','#45414a','#36333a']) + `<g transform="translate(${x},${y-18})"><circle cx="-9" cy="-10" r="${11*s}" fill="#8fd4a8"/><circle cx="8" cy="-12" r="${10*s}" fill="#a6e0b9"/><circle cx="0" cy="-24" r="${12*s}" fill="#b9ebc9"/><circle cx="-4" cy="-28" r="${5*s}" fill="#e2f8e8"/></g>`; }
 function prop(a){
-  const [ci, cj] = a.at, i = ci - 1.65, j = cj - .6;
-  if(a.prop === 'shelf') return box(i, j-.2, .45, 1.4, 92, ['#fff6e8','#f0d9b8','#e2c69f']) + [0,1,2].map(n => poly([P(i+.45,j-.05,20+n*26),P(i+.45,j+1.05,20+n*26),P(i+.45,j+1.05,36+n*26),P(i+.45,j-.05,36+n*26)], ['#f7a8b8','#9fd8c4','#ffd98a'][n])).join('');
+  const [ci, cj] = a.at, i = ci - 1.5, j = cj - .6;
+  if(a.prop === 'shelf') return box(i, j-.2, .45, 1.4, 92, ['#c69c74','#9c7252','#82593d']) + [0,1,2].map(n => poly([P(i+.45,j-.05,20+n*26),P(i+.45,j+1.05,20+n*26),P(i+.45,j+1.05,36+n*26),P(i+.45,j-.05,36+n*26)], ['#f7a8b8','#9fd8c4','#ffd98a'][n])).join('');
   if(a.prop === 'board') return poly([P(i+.3,j-.2,30),P(i+.3,j+1.2,30),P(i+.3,j+1.2,100),P(i+.3,j-.2,100)], '#ffffff', 'stroke="#cbbfe6" stroke-width="3"') + [[.1,80,'#ffe08a'],[.6,82,'#a8e2f5'],[.3,55,'#f8b4cc'],[.9,58,'#bfeeb0']].map(([dj,z,c]) => poly([P(i+.3,j+dj,z),P(i+.3,j+dj+.3,z),P(i+.3,j+dj+.3,z+14),P(i+.3,j+dj,z+14)], c)).join('');
-  if(a.prop === 'green') return poly([P(i+.2,j-.4,0),P(i+.2,j+1.5,0),P(i+.2,j+1.5,110),P(i+.2,j-.4,110)], '#b5ebd2', OL) + box(i+.5,j+1.4,.16,.16,70,['#8a84b0','#6f6a96','#5d5884']) + `<circle cx="${P(i+.58,j+1.48,78)[0]}" cy="${P(i+.58,j+1.48,78)[1]}" r="10" fill="#fff3b8" stroke="#f2d77a" stroke-width="2"/>`;
-  if(a.prop === 'speak') return box(i+.1,j,.4,.4,52,['#d9cff3','#b9abe3','#a493d6']) + box(i+.1,j+.8,.4,.4,52,['#d9cff3','#b9abe3','#a493d6']) + [j+.2, j+1].map(jj => `<circle cx="${P(i+.5,jj+.2,26)[0]}" cy="${P(i+.5,jj+.2,26)[1]}" r="6" fill="#fff" stroke="#7d6cc0" stroke-width="2"/>`).join('');
+  if(a.prop === 'green') return poly([P(i+.2,j-.4,0),P(i+.2,j+1.5,0),P(i+.2,j+1.5,110),P(i+.2,j-.4,110)], '#b5ebd2', OL) + box(i+.5,j+1.4,.16,.16,70,['#5a5560','#45414a','#36333a']) + `<circle cx="${P(i+.58,j+1.48,78)[0]}" cy="${P(i+.58,j+1.48,78)[1]}" r="10" fill="#fff3b8" stroke="#f2d77a" stroke-width="2"/>`;
+  if(a.prop === 'speak') return box(i+.1,j,.4,.4,52,['#4f4b55','#3c3941','#2e2c33']) + box(i+.1,j+.8,.4,.4,52,['#4f4b55','#3c3941','#2e2c33']) + [j+.2, j+1].map(jj => `<circle cx="${P(i+.5,jj+.2,26)[0]}" cy="${P(i+.5,jj+.2,26)[1]}" r="6" fill="#2e2c33" stroke="#bdb8c4" stroke-width="2"/>`).join('');
   if(a.prop === 'mail') return box(i+.2,j+.2,.6,.6,44,['#c6d8ff','#a9c2f5','#92ade8']) + poly([P(i+.8,j+.3,30),P(i+.8,j+.7,30),P(i+.8,j+.7,38),P(i+.8,j+.3,38)], '#fff');
-  if(a.prop === 'rack') return [0,.7].map(dj => box(i-.1,j+dj-.2,.55,.55,118,['#e6e0f7','#c9bfe9','#b5a9de']) + [0,1,2,3,4,5].map(n => `<circle class="led" style="animation-delay:${(n*0.17+dj).toFixed(2)}s" cx="${P(i+.45,j+dj+.07,20+n*16)[0]}" cy="${P(i+.45,j+dj+.07,20+n*16)[1]}" r="2.6" fill="${n%3 ? '#5bb8e6' : '#6cc79a'}"/>`).join('')).join('');
+  if(a.prop === 'rack') return [0,.7].map(dj => box(i-.1,j+dj-.2,.55,.55,118,['#9a96a0','#7b7782','#66626c']) + [0,1,2,3,4,5].map(n => `<circle class="led" style="animation-delay:${(n*0.17+dj).toFixed(2)}s" cx="${P(i+.45,j+dj+.07,20+n*16)[0]}" cy="${P(i+.45,j+dj+.07,20+n*16)[1]}" r="2.6" fill="${n%3 ? '#5bb8e6' : '#6cc79a'}"/>`).join('')).join('');
   return plant(i + .4, j + .4, a.prop === 'plant2' ? 1.2 : 1);
 }
 function desk(a){
   const [ci, cj] = a.at, c = COL[a.s], w = a.s === 'working' ? ' w' : '';
   const sc = [P(ci-.85,cj-.32,28),P(ci+.85,cj-.32,28),P(ci+.85,cj-.32,64),P(ci-.85,cj-.32,64)];
   const lines = [0,1,2].map(n => { const y = 54 - n*9, l = [.9,.6,.75][n]; return `<polyline class="scr" style="animation-delay:${n*0.2}s" points="${pts([P(ci-.65,cj-.33,y),P(ci-.65+l*1.3,cj-.33,y)])}" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`; }).join('');
-  return `<g class="desk${w}">` + box(ci-1.1, cj-.55, 2.2, 1.1, 24, ['#ffffff','#f6dccd','#ecc8b5']) + box(ci-.1, cj-.4, .2, .12, 6, ['#cfc6e8','#b5a9de','#a093d0'], 24) + poly(sc, '#3f3a66', `stroke="${c}" stroke-width="3" stroke-linejoin="round"`) + lines + poly([P(ci-.3,cj+.05,24.5),P(ci+.3,cj+.05,24.5),P(ci+.3,cj+.35,24.5),P(ci-.3,cj+.35,24.5)], '#e3dcf3') + `</g>`;
+  return `<g class="desk${w}">` + box(ci-1.1, cj-.55, 2.2, 1.1, 24, ['#d9b48f','#b08562','#94694b']) + box(ci-.1, cj-.4, .2, .12, 6, ['#5a5560','#45414a','#36333a'], 24) + poly(sc, '#2e2c33', `stroke="${c}" stroke-width="3" stroke-linejoin="round"`) + lines + poly([P(ci-.3,cj+.05,24.5),P(ci+.3,cj+.05,24.5),P(ci+.3,cj+.35,24.5),P(ci-.3,cj+.35,24.5)], '#4a4650') + `</g>`;
 }
 function robot(a, n){
   const [ci, cj] = a.at, [x, y] = P(ci + 1.55, cj + .35), c = COL[a.s];
   return `<g transform="translate(${x},${y}) scale(${RS})"><ellipse cx="0" cy="0" rx="17" ry="6" fill="#6f5f9e" opacity=".16"/><ellipse cx="0" cy="0" rx="9" ry="3" fill="${c}" opacity=".55"/>
   <g class="bob" style="animation-delay:-${(n*0.4).toFixed(1)}s" stroke="#6f5f9e" stroke-opacity=".3" stroke-width="1"><path d="M-15 -30 q0 -28 15 -28 q15 0 15 28 q0 8 -15 8 q-15 0 -15 -8z" fill="#ffffff"/><path d="M-15 -30 q0 8 15 8 q15 0 15 -8 v-3 q-15 8 -30 0z" fill="#e6def6"/>
-  <circle cx="0" cy="-36" r="5" fill="${c}"/><rect x="-21" y="-88" width="42" height="34" rx="15" fill="#ffffff"/><rect x="-16" y="-82" width="32" height="22" rx="10" fill="#3f3a66" stroke="none"/>
+  <circle cx="0" cy="-36" r="5" fill="${c}"/><rect x="-21" y="-88" width="42" height="34" rx="15" fill="#ffffff"/><rect x="-16" y="-82" width="32" height="22" rx="10" fill="#2e2c33" stroke="none"/>
   <g class="eyes" stroke="none"><rect x="-11" y="-77" width="8" height="11" rx="4" fill="${c}"/><rect x="3" y="-77" width="8" height="11" rx="4" fill="${c}"/></g>
   <circle cx="-15" cy="-60" r="3" fill="#ffc6d6" stroke="none"/><circle cx="15" cy="-60" r="3" fill="#ffc6d6" stroke="none"/>
   <rect x="-25" y="-77" width="5" height="12" rx="2.5" fill="#e6def6"/><rect x="20" y="-77" width="5" height="12" rx="2.5" fill="#e6def6"/>
@@ -273,9 +274,9 @@ function robot(a, n){
 }
 function hub(){
   const [x, y] = P(C, C), e = (r, z, f, o = '') => `<ellipse cx="${x}" cy="${y - z}" rx="${r*W*1.414}" ry="${r*H*1.414}" fill="${f}" ${o}/>`;
-  return e(1.6,0,'#d8ccef') + e(1.6,8,'#ffffff','stroke="#cbbfe6" stroke-width="2"') + e(1.2,8,'url(#hubG)') + e(1.2,8,'none','stroke="#7cc4ea" stroke-width="2" stroke-dasharray="4 8" class="ring"') +
+  return e(1.6,0,'#8f8a93') + e(1.6,8,'#ffffff','stroke="#cbbfe6" stroke-width="2"') + e(1.2,8,'url(#hubG)') + e(1.2,8,'none','stroke="#7cc4ea" stroke-width="2" stroke-dasharray="4 8" class="ring"') +
   `<polygon points="${x-50},${y-10} ${x+50},${y-10} ${x+32},${y-105} ${x-32},${y-105}" fill="url(#cone)"/>` +
-  `<g transform="translate(${x},${y-90})"><path d="M-48 0 q48 -38 96 0 q-48 38 -96 0z" fill="#ffffff" stroke="#6c5fc4" stroke-width="3"/><g class="iris"><circle r="17" fill="#8fd3f5"/><circle r="7.5" fill="#3f3a66"/><circle cx="5" cy="-5" r="3" fill="#fff"/></g>
+  `<g transform="translate(${x},${y-90})"><path d="M-48 0 q48 -38 96 0 q-48 38 -96 0z" fill="#ffffff" stroke="#6c5fc4" stroke-width="3"/><g class="iris"><circle r="17" fill="#8fd3f5"/><circle r="7.5" fill="#2e2c33"/><circle cx="5" cy="-5" r="3" fill="#fff"/></g>
   <ellipse rx="64" ry="15" fill="none" stroke="#a993ec" stroke-opacity=".7" stroke-width="2" stroke-dasharray="3 7" class="ring"/></g>`;
 }
 const port = a => { const [ci, cj] = a.at, f = v => Math.abs(C - v) > 1 ? v + Math.sign(C - v) * 1.15 : v; return [f(ci), f(cj)]; };
@@ -301,20 +302,20 @@ function scene(m){
   const T = 30, defs = `<defs><radialGradient id="hubG"><stop offset="0" stop-color="#8fd3f5" stop-opacity=".75"/><stop offset="1" stop-color="#c3a6f5" stop-opacity=".15"/></radialGradient>
   <linearGradient id="cone" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a6e3ff" stop-opacity=".55"/><stop offset="1" stop-color="#a6e3ff" stop-opacity="0"/></linearGradient>
   <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset="1" stop-color="#d9e6ff" stop-opacity=".3"/></linearGradient>
-  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf4"/><stop offset="1" stop-color="#f7eee3"/></linearGradient></defs>`;
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3efe9"/><stop offset="1" stop-color="#e6e0d8"/></linearGradient></defs>`;
   const sky = [[-430,-110,150,42],[410,-140,170,48],[-470,360,190,50],[470,330,160,46],[0,-175,220,34],[-250,520,210,44],[300,540,180,40]].map(([x,y,rx,ry]) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#fff" opacity=".7"/><ellipse cx="${x + rx*.35}" cy="${y - ry*.5}" rx="${rx*.5}" ry="${ry*.8}" fill="#fff" opacity=".7"/>`).join('');
-  const slab = poly([P(N,0),P(N,N),P(N,N,-T),P(N,0,-T)], '#c9bbea', OL) + poly([P(0,N),P(N,N),P(N,N,-T),P(0,N,-T)], '#ddd2f4', OL) + poly([P(0,0),P(N,0),P(N,N),P(0,N)], 'url(#floor)', OL)
+  const slab = poly([P(N,0),P(N,N),P(N,N,-T),P(N,0,-T)], '#8f8a93', OL) + poly([P(0,N),P(N,N),P(N,N,-T),P(0,N,-T)], '#aaa5ad', OL) + poly([P(0,0),P(N,0),P(N,N),P(0,N)], 'url(#floor)', OL)
     + poly([P(N,0,-T),P(N,N,-T),P(N,N,-T-5),P(N,0,-T-5)], '#a9dcf3') + poly([P(0,N,-T),P(N,N,-T),P(N,N,-T-5),P(0,N,-T-5)], '#a9dcf3');
-  let grid = ''; for(let k = 1; k < N; k++) grid += `<path d="M${pts([P(k,0)])} L${pts([P(k,N)])} M${pts([P(0,k)])} L${pts([P(N,k)])}" stroke="#eadfce" stroke-width="1"/>`;
+  let grid = ''; for(let k = 1; k < N; k++) grid += `<path d="M${pts([P(k,0)])} L${pts([P(k,N)])} M${pts([P(0,k)])} L${pts([P(N,k)])}" stroke="#d6cfc5" stroke-width="1"/>`;
   const WH = 170, walls = poly([P(0,0),P(N,0),P(N,0,WH),P(0,0,WH)], 'url(#glass)') + poly([P(0,0),P(0,N),P(0,N,WH),P(0,0,WH)], 'url(#glass)')
-    + Array.from({length:N/2+1}, (_, k) => `<path d="M${pts([P(k*2,0)])} L${pts([P(k*2,0,WH)])} M${pts([P(0,k*2)])} L${pts([P(0,k*2,WH)])}" stroke="#ffffff" stroke-width="5"/>`).join('')
-    + `<path d="M${pts([P(0,N,WH)])} L${pts([P(0,0,WH)])} L${pts([P(N,0,WH)])}" stroke="#ffffff" stroke-width="8" fill="none"/><path d="M${pts([P(0,N,2)])} L${pts([P(0,0,2)])} L${pts([P(N,0,2)])}" stroke="#cbbfe6" stroke-width="3" fill="none"/>`;
+    + Array.from({length:N/2+1}, (_, k) => `<path d="M${pts([P(k*2,0)])} L${pts([P(k*2,0,WH)])} M${pts([P(0,k*2)])} L${pts([P(0,k*2,WH)])}" stroke="#5a5560" stroke-width="5"/>`).join('')
+    + `<path d="M${pts([P(0,N,WH)])} L${pts([P(0,0,WH)])} L${pts([P(N,0,WH)])}" stroke="#4a4650" stroke-width="8" fill="none"/><path d="M${pts([P(0,N,2)])} L${pts([P(0,0,2)])} L${pts([P(N,0,2)])}" stroke="#cbbfe6" stroke-width="3" fill="none"/>`;
   const rugs = m.agents.map((a, n) => { const [ci, cj] = a.at; return `<ellipse cx="${P(ci+.4,cj+.1)[0]}" cy="${P(ci+.4,cj+.1)[1]}" rx="${1.75*W*1.414}" ry="${1.75*H*1.414}" fill="${RUG[n]}" opacity=".85"/>`; }).join('')
     + `<ellipse cx="${P(C,C)[0]}" cy="${P(C,C)[1]}" rx="${2.6*W*1.414}" ry="${2.6*H*1.414}" fill="none" stroke="#c3a6f5" stroke-opacity=".6" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>`;
   const items = [];
   m.agents.forEach((a, n) => { const [ci, cj] = a.at; items.push([ci + cj - 1.4, prop(a)], [ci + cj, desk(a)], [ci + cj + 1.9, robot(a, n)]); });
   items.push([2 * C, hub()]);
-  [[.6,9.4],[9.4,.6],[9.5,9.5],[6.6,9.5],[9.5,6.6],[.6,6.8],[6.8,.6]].forEach(([i, j]) => items.push([i + j, plant(i, j, 1.05)]));
+  [[.5,8.5],[8.5,.5],[8.55,8.55],[6,8.55],[8.55,6],[.5,6.1],[6.1,.5]].forEach(([i, j]) => items.push([i + j, plant(i, j, 1.05)]));
   items.sort((a, b) => a[0] - b[0]);
   const rail = poly([P(N,0),P(N,N),P(N,N,40),P(N,0,40)], '#ffffff', 'opacity=".28"') + poly([P(0,N),P(N,N),P(N,N,40),P(0,N,40)], '#ffffff', 'opacity=".28"')
     + `<path d="M${pts([P(0,N,40)])} L${pts([P(N,N,40)])} L${pts([P(N,0,40)])}" stroke="#ffffff" stroke-width="4" fill="none"/>`
@@ -322,8 +323,8 @@ function scene(m){
   return defs + sky + slab + grid + walls + rugs + cables(m) + items.map(x => x[1]).join('') + rail;
 }
 const MQ = window.matchMedia('(max-width:640px)');
-let VB = {x:-525, y:-190, w:1050, h:760};
-function setVB(){ VB = MQ.matches ? {x:-468, y:-62, w:936, h:600} : {x:-525, y:-190, w:1050, h:760}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
+let VB = {x:-480, y:-190, w:960, h:700};
+function setVB(){ VB = MQ.matches ? {x:-418, y:-88, w:836, h:580} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
 setVB();
 (MQ.addEventListener ? MQ.addEventListener.bind(MQ, 'change') : MQ.addListener.bind(MQ))(() => { setVB(); if(raw) render(raw, raw.serverNow ? new Date(raw.serverNow) : new Date()); });
 const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y - VB.y) / VB.h * 100).toFixed(2)}%`;
@@ -334,7 +335,7 @@ function render(raw, now){
   M = model(raw, now);
   $('svg').innerHTML = scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 136))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 155))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
     <div class="stat s-${a.s}" style="${pct(P(ci + .3, cj + .9, -8))}">${esc(a.line)}</div>`; }).join('');
   $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;

@@ -227,7 +227,10 @@ function doGet(e) {
   var view = (e.parameter.view || 'dashboard');
   if (view === 'office') {
     // Agent office page, made to be saved to an iPhone home screen. Data comes from getOfficeData() on each refresh.
-    return HtmlService.createHtmlOutputFromFile('Office').setTitle('The Other Eyes Office')
+    // The page lives in Drive (OFFICE_DRIVE_FILE_ID) so it can be updated without editing this project; else the bundled Office.html.
+    var officeId = prop('OFFICE_DRIVE_FILE_ID', '');
+    var page = officeId ? HtmlService.createHtmlOutput(DriveApp.getFileById(officeId).getBlob().getDataAsString('UTF-8')) : HtmlService.createHtmlOutputFromFile('Office');
+    return page.setTitle('The Other Eyes Office')
       .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover')
       .addMetaTag('apple-mobile-web-app-capable', 'yes').addMetaTag('mobile-web-app-capable', 'yes');
   }
@@ -371,6 +374,8 @@ function getDashboardData() {
 }
 /** Office page data: the dashboard data plus config/settings.json (posts-per-day target, slots) and the server clock. */
 function getOfficeData() {
+  var miss = missingSetup();
+  if (miss.indexOf('GITHUB_REPO') >= 0 || miss.indexOf('GITHUB_TOKEN') >= 0) return { setupMissing: miss, serverNow: new Date().toISOString(), mode: prop('MODE', 'test') };
   var d = getDashboardData();
   d.settings = readJson('config/settings.json', {}).data;
   d.serverNow = new Date().toISOString();

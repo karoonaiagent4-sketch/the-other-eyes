@@ -367,7 +367,7 @@ let lastAt = null, raw = null;
 function stamp(){ if(!lastAt) return; const s = Math.round((Date.now() - lastAt) / 1000); $('upd').textContent = (s < 60 ? 'อัปเดตเมื่อสักครู่' : 'อัปเดต ' + Math.round(s / 60) + ' นาทีที่แล้ว') + (live ? '' : ' · ข้อมูลตัวอย่าง'); }
 function load(){
   const b = $('refresh'); b.classList.add('spin'); b.disabled = true;
-  const done = d => { raw = d; lastAt = Date.now(); render(d, d.serverNow ? new Date(d.serverNow) : new Date()); b.classList.remove('spin'); b.disabled = false; stamp(); };
+  const done = d => { raw = d; lastAt = Date.now(); if(d && d.setupMissing) $('note').textContent = 'ยังไม่ได้ตั้งค่า Script Properties: ' + d.setupMissing.join(', ') + ' · หน้านี้จะแสดงข้อมูลจริงเมื่อใส่ค่าเหล่านี้ครบ'; render(d, d.serverNow ? new Date(d.serverNow) : new Date()); b.classList.remove('spin'); b.disabled = false; stamp(); };
   if(live) google.script.run.withSuccessHandler(done).withFailureHandler(err => { b.classList.remove('spin'); b.disabled = false; $('upd').textContent = 'โหลดไม่สำเร็จ: ' + (err && err.message || err); }).getOfficeData();
   else setTimeout(() => done(DEMO_RAW || {}), 350);
 }

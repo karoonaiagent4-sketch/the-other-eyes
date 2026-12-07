@@ -1,37 +1,7 @@
 CF_ACCOUNT_ID set: yes; CF_API_TOKEN set: yes
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (0a827455-062b-485f-b8cf-4b7ae5e29c88)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S01_s1.png seed 1000
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (cc86f17a-0e9e-47e1-972f-f09adb6bc6e8)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S01_s2.png seed 2000
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (2ad882a9-2585-408e-8eb7-0736d9ad2daa)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S02_s1.png seed 1017
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (87686ef4-377a-4adf-8ce5-d88bbdbb9c99)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S02_s2.png seed 2031
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (6e13a876-ccb1-46c1-befd-5dc1c0c56e8c)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S03_s1.png seed 1034
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (9699525c-97c1-4a37-8627-85a068863ba3)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S03_s2.png seed 2062
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (e89fa1f2-0792-4e73-9198-f1f093cae83c)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S04_s1.png seed 1051
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (c83938eb-9de4-41a4-b9ec-e861e0835d99)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S04_s2.png seed 2093
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (28404aa6-8a56-48ec-893c-b8d69534ff95)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S05_s1.png seed 1068
-flux retry 0 HTTP Error 400: Bad Request {"errors":[{"message":"AiError: Bad input: Error: Additional or unevaluated properties '/seed' at '/' not allowed (25c87a06-2a59-4505-818f-215658c76257)","code":5006}],"success":false,"result":{},"messages":[]}
-minimal request OK -> the problem is in our body (steps/seed/prompt)
-still S05_s2.png seed 2124
 9x16 REVISE {"integrated_lufs": -13.6, "true_peak_dbfs": -2.3, "lra_lu": 9.2} key cues 2 failed 0
-   REVISE 00:00:05.000 The ant is small and hard to see in the soil.
-   REVISE 00:00:07.500 The text '[wind moves through the grass]' overlaps with the grass blades.
-   REVISE 00:00:15.000 The sun is overexposed and might be hard to see.
-done {'stills_s': 88.5, 'render_s': 119.6, 'sound_mux_qa_s': 22.0, 'frames': 630, 'runner': 'GitHub Actions 1000000002', 'nproc': 2}
+   REVISE 00:00:02.500 Text '[soil grains trickle in the dark]' overlaps with tunnel exit
+   REVISE 00:00:07.500 Ant's antennae are slightly bent
+   REVISE 00:00:12.500 Text '[wind moves through the grass]' partially cuts off
+done {'stills_s': 0.0, 'render_s': 108.5, 'sound_mux_qa_s': 38.1, 'frames': 630, 'runner': 'GitHub Actions 1000000005', 'nproc': 2}
 exit 0

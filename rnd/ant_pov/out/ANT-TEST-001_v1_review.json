@@ -4,7 +4,7 @@
   "files": {
     "9x16": {
       "file": "ANT-TEST-001_9x16_v1.mp4",
-      "sha256": "4065ac2b6baadf74fe8b84235f083d0b119682c4a2e157c80a555f583d35a3ea",
+      "sha256": "bbbd160d3f88e890580b5e8934b8709e3c13e444b70367fa3d5bb6a2730f5e10",
       "verdict": "REVISE",
       "checks": {
         "format": {
@@ -14,7 +14,7 @@
           "fps": 30.0,
           "vcodec": "h264",
           "acodec": "aac",
-          "bytes": 6000981
+          "bytes": 6109030
         },
         "loudness": {
           "integrated_lufs": -13.6,
@@ -29,26 +29,26 @@
       },
       "issues": [
         {
-          "timecode": "00:00:05.000",
-          "problem": "The ant is small and hard to see in the soil.",
-          "viewer_impact": "The viewer might struggle to notice the ant.",
-          "fix": "Increase the size of the ant or make it more prominent.",
+          "timecode": "00:00:02.500",
+          "problem": "Text '[soil grains trickle in the dark]' overlaps with tunnel exit",
+          "viewer_impact": "Distracts from the bright exit",
+          "fix": "Move text to not overlap with tunnel",
           "owner": "Visual Design",
           "severity": "REVISE"
         },
         {
           "timecode": "00:00:07.500",
-          "problem": "The text '[wind moves through the grass]' overlaps with the grass blades.",
-          "viewer_impact": "The text might be hard to read.",
-          "fix": "Move the text to a different location or make it semi-transparent.",
+          "problem": "Ant's antennae are slightly bent",
+          "viewer_impact": "Anatomy error",
+          "fix": "Correct ant anatomy",
           "owner": "Visual Design",
           "severity": "REVISE"
         },
         {
-          "timecode": "00:00:15.000",
-          "problem": "The sun is overexposed and might be hard to see.",
-          "viewer_impact": "The viewer might not notice the sun.",
-          "fix": "Adjust the brightness or add a lens flare.",
+          "timecode": "00:00:12.500",
+          "problem": "Text '[wind moves through the grass]' partially cuts off",
+          "viewer_impact": "Hard to read",
+          "fix": "Adjust text position to be fully visible",
           "owner": "Visual Design",
           "severity": "REVISE"
         }

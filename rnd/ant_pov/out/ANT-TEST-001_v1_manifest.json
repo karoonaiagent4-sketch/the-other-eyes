@@ -4,8 +4,8 @@
  "files": {
   "9x16": {
    "path": "ANT-TEST-001_9x16_v1.mp4",
-   "sha256": "4065ac2b6baadf74fe8b84235f083d0b119682c4a2e157c80a555f583d35a3ea",
-   "bytes": 6000981
+   "sha256": "bbbd160d3f88e890580b5e8934b8709e3c13e444b70367fa3d5bb6a2730f5e10",
+   "bytes": 6109030
   }
  },
  "srt": "ANT-TEST-001_v1.en.srt",
@@ -101,8 +101,8 @@
      {
       "s": "First Light",
       "font_px": 96,
-      "y0": 560,
-      "y1": 676,
+      "y0": 1080,
+      "y1": 1196,
       "lines": 1
      }
     ]

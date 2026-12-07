@@ -29,16 +29,16 @@ SHOTS = [
     dict(id="S01", start=0.0, end=3.5, scene="tunnel", move="push", focus=(0.5, 0.42), z=(1.0, 1.35),
          prompt="inside a narrow ant tunnel in dark moist soil, looking up a shaft toward a small round opening of bright daylight, soil grains and fine roots on the tunnel walls",
          pov="Ant, 2 mm, inside the nest looking up at the exit", look="the bright exit"),
-    dict(id="S02", start=3.5, end=8.0, scene="emerge", move="crawl", focus=(0.5, 0.55), z=(1.12, 1.0),
+    dict(id="S02", start=3.5, end=8.0, scene="emerge", move="crawl", focus=(0.5, 0.52), z=(1.0, 1.18),
          prompt="view from the soil surface at the rim of an ant nest hole, crumbs of excavated soil in the foreground, blades of lawn grass towering like a green forest beyond, sun behind the grass, dew drops glowing",
          pov="Ant, eyes 1 mm above the soil, crawling out", look="grass blades taller than trees"),
-    dict(id="S03", start=8.0, end=11.5, scene="reveal", move="push", focus=(0.5, 0.45), z=(1.0, 1.18),
+    dict(id="S03", start=8.0, end=11.5, scene="reveal", move="push", focus=(0.5, 0.55), z=(1.0, 1.25),
          prompt="a single black garden ant standing at the rim of its nest hole in dry soil, head raised and antennae lifted toward the sky, lawn grass blades behind it, seen at the ant's eye level",
          pov="Observer at the ant's eye level, 3 cm away", look="the ant raising its antennae"),
     dict(id="S04", start=11.5, end=16.5, scene="look_up", move="tilt", focus=(0.5, 0.5), z=(1.0, 1.0),
          prompt="looking straight up from the ground between tall blades of lawn grass that converge toward a bright blue morning sky with soft white clouds, sun flare through the blades, dew drops on the grass",
          pov="Ant looking straight up", look="the sky framed by grass"),
-    dict(id="S05", start=16.5, end=21.0, scene="sky", move="drift", focus=(0.5, 0.45), z=(1.0, 1.1),
+    dict(id="S05", start=16.5, end=21.0, scene="sky", move="drift", focus=(0.5, 0.64), z=(1.0, 1.1),
          prompt="looking up from the ground through a circle of lawn grass blades at a huge open blue sky, a single dandelion seed drifting high above in sunlight",
          pov="Ant looking up, sky everywhere", look="the open sky"),
 ]
@@ -68,7 +68,7 @@ def gen_stills():
                 else:
                     cf_flux(f"{sh['prompt']}. {STYLE}", fn, seed)
             sh["files"].append(fn)
-            meta[os.path.basename(fn)] = dict(prompt=sh["prompt"] + ". " + STYLE, seed=seed, model="@cf/black-forest-labs/flux-1-schnell" if not OFFLINE else "placeholder", steps=8)
+            meta[os.path.basename(fn)] = dict(prompt=sh["prompt"] + ". " + STYLE, seed=None, model="@cf/black-forest-labs/flux-1-schnell" if not OFFLINE else "placeholder", steps=8)
         sh["use"] = sh["files"][int(picks.get(sh["id"], "1")) - 1]
     json.dump(meta, open(os.path.join(OUT, "stills_manifest.json"), "w"), indent=1)
 
@@ -77,7 +77,9 @@ def cf_flux(prompt, out_path, seed):
     import base64, llm
     acct, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     llm._budget(llm.NEURONS_PER_IMAGE * 2)
-    body = {"prompt": prompt, "steps": 8, "seed": seed}
+    # Workers AI's FLUX.1 schnell schema rejects "seed" (error 5006, checked 2026-12-07), so stills cannot be
+    # re-made identically: keep the generated files as assets and pick between candidates instead.
+    body = {"prompt": prompt, "steps": 8}
     for attempt in range(3):
         try:
             out = llm._req(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell", body, {"Authorization": f"Bearer {tok}"})
@@ -85,7 +87,7 @@ def cf_flux(prompt, out_path, seed):
         except Exception as e:
             detail = e.read()[:600].decode("utf-8", "replace") if hasattr(e, "read") else ""
             print("flux retry", attempt, str(e)[:200], detail); time.sleep(5)
-            if attempt == 0 and getattr(e, "code", 0) == 400:      # diagnose: does a minimal request work?
+            if False and attempt == 0 and getattr(e, "code", 0) == 400:      # diagnose: does a minimal request work?
                 try:
                     llm._req(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell", {"prompt": "a green leaf"}, {"Authorization": f"Bearer {tok}"})
                     print("minimal request OK -> the problem is in our body (steps/seed/prompt)")
@@ -157,8 +159,11 @@ def overlay(img, t, layout):
     if t >= TITLE["start"]:
         al = min(1, (t - TITLE["start"]) / 0.6); f = font(96, True)
         tw = d.textlength(TITLE["s"], font=f); x = (W - tw) / 2
-        d.text((x + 3, 563), TITLE["s"], font=f, fill=(0, 0, 0, int(120 * al)))
-        d.text((x, 560), TITLE["s"], font=f, fill=(255, 255, 255, int(255 * al)))
+        y = 1080                                     # over the dark grass, not the sun
+        sh_ = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh_).text((x, y + 4), TITLE["s"], font=f, fill=(0, 0, 0, int(200 * al)))
+        img.paste(sh_.filter(ImageFilter.GaussianBlur(10)), (0, 0), sh_.filter(ImageFilter.GaussianBlur(10)))
+        d = ImageDraw.Draw(img, "RGBA")
+        d.text((x, y), TITLE["s"], font=f, fill=(255, 255, 255, int(255 * al)))
     return img
 
 
@@ -300,7 +305,7 @@ def package(mp4):
         row = {"shot": s["id"], "crop": [0, 0, W, H], "must_see_visible": [1.0]}
         cs = [c for c in CAPTIONS if s["start"] <= c["start"] < s["end"]]
         if cs: row["captions"] = [{"s": c["s"], "font_px": 52, "y0": 1130, "y1": 1192, "lines": 1} for c in cs]
-        if s["id"] == "S05": row["text"] = [{"s": TITLE["s"], "font_px": 96, "y0": 560, "y1": 676, "lines": 1}]
+        if s["id"] == "S05": row["text"] = [{"s": TITLE["s"], "font_px": 96, "y0": 1080, "y1": 1196, "lines": 1}]
         layout.append(row)
     man = {"story_id": SID, "version": V, "files": {"9x16": {"path": os.path.basename(mp4), "sha256": hashlib.sha256(open(mp4, "rb").read()).hexdigest(), "bytes": os.path.getsize(mp4)}},
            "srt": f"{SID}_{V}.en.srt", "layout": {"9x16": layout}, "stills": "stills_manifest.json"}

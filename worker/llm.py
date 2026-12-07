@@ -60,7 +60,7 @@ def _req(url, body=None, headers=None, method=None, raw=False):
                 raise QuotaExhausted(e.read()[:300])
             if e.code >= 500 and attempt < 2:
                 time.sleep(5 * (attempt + 1)); continue
-            raise
+            raise RuntimeError(f"HTTP {e.code} from {url.split('?')[0][-80:]}: {e.read()[:400].decode('utf-8', 'replace')}") from None
 
 
 def _parse_json(txt):
@@ -182,10 +182,8 @@ def cf_image(prompt, out_path, seed=None, model=None):
     acct, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     _budget(NEURONS_PER_IMAGE)
     model = model or os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
-    body = {"prompt": prompt, "steps": 4}
-    if seed is not None:
-        body["seed"] = seed
+    body = {"prompt": prompt, "steps": 4}   # FLUX.1 schnell on Workers AI rejects a "seed" field (error 5006, seen 2026-12-07)
     out = _req(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}", body, {"Authorization": f"Bearer {tok}"})
     _count("cf_images"); _count("cf_neurons", NEURONS_PER_IMAGE)
     open(out_path, "wb").write(base64.b64decode(out["result"]["image"]))
-    return {"model": model, "licence": "Apache-2.0 (FLUX.1 [schnell])" if "schnell" in model else "see model card", "prompt": prompt, "seed": seed}
+    return {"model": model, "licence": "Apache-2.0 (FLUX.1 [schnell])" if "schnell" in model else "see model card", "prompt": prompt, "seed": None}

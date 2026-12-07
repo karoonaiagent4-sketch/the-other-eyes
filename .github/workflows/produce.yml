@@ -55,5 +55,6 @@ jobs:
           python worker/attach_artifacts.py "${{ github.run_id }}"
           git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"
           git add state/ && git commit -m "pipeline run ${{ github.run_id }}" || true
-          git pull --rebase && git push
+          # another run may have committed state meanwhile: replay ours on top, our files win on conflict
+          git pull --rebase -X theirs && git push
         env: {GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}"}

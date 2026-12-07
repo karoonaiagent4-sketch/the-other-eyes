@@ -38,7 +38,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .today{position:absolute;left:14px;top:14px;padding:10px 14px;border-radius:16px;background:rgba(6,43,53,.9);border:1px solid #174a57;color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .today small{color:#d9cdb6;font-size:12px;display:block}
 .today b{font-size:28px;line-height:1.1;color:#f5a030}
-.chip{position:absolute;transform:translate(-50%,-100%);display:flex;align-items:center;gap:6px;padding:3px 10px 3px 4px;border-radius:99px;background:rgba(6,43,53,.93);border:1.5px solid #174a57;color:#fff;font-size:13px;font-weight:600;white-space:nowrap;min-height:28px;box-shadow:0 2px 6px rgba(90,70,150,.12)}
+.chip{position:absolute;transform:translate(-50%,-50%);width:9%;height:20%;padding:0;border:0;border-radius:40%;background:transparent;cursor:pointer}.chip>*{display:none!important}
 .chip i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:#062b35;font-size:12px}
 .chip .d{width:8px;height:8px;border-radius:50%;background:#c3bddb}
 .stat{position:absolute;transform:translate(-50%,0);padding:2px 10px;border-radius:99px;background:rgba(6,43,53,.85);font-size:12px;color:#e8dcc4;white-space:nowrap;max-width:200px;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
@@ -102,7 +102,7 @@ ul{list-style:none;margin:0;padding:0}
 .led{animation:scr .9s steps(2) infinite}
 @media (prefers-reduced-motion:reduce){.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.scenewrap{margin:0 calc(-1 * max(env(safe-area-inset-left),14px));border-radius:0;border-left:0;border-right:0}.stat,.chip .nm{display:none}.chip{padding:2px 6px 2px 2px;gap:4px;min-height:0;font-size:11px}.chip i{width:18px;height:18px;font-size:11px}.crew{display:grid}
+@media(max-width:640px){.scenewrap{margin:0 calc(-1 * max(env(safe-area-inset-left),14px));border-radius:0;border-left:0;border-right:0}.stat,.chip .nm{display:none}.crew{display:grid}
  .today{left:8px;top:auto;bottom:8px;padding:5px 10px;border-radius:12px}.today small{font-size:11px}.today #todaySub{display:none}.today b{font-size:17px}
  .brand b{font-size:17px}.brand small{display:none}.refresh span{display:none}.refresh{padding:0 12px}.cards{gap:10px}.card{padding:12px}}
 </style></head><body>
@@ -268,7 +268,7 @@ function robot(a, n){
   const [ci, cj] = a.at, [x, y] = P(ci + .15, cj + .15), c = COL[a.s];
   return `<g transform="translate(${x},${y}) scale(${RS})"><ellipse cx="0" cy="0" rx="17" ry="6" fill="#6f5f9e" opacity=".16"/><ellipse cx="0" cy="0" rx="9" ry="3" fill="${c}" opacity=".55"/>
   <g class="bob" style="animation-delay:-${(n*0.4).toFixed(1)}s" stroke="#6f5f9e" stroke-opacity=".3" stroke-width="1"><path d="M-15 -30 q0 -28 15 -28 q15 0 15 28 q0 8 -15 8 q-15 0 -15 -8z" fill="#ffffff"/><path d="M-15 -30 q0 8 15 8 q15 0 15 -8 v-3 q-15 8 -30 0z" fill="#e6def6"/>
-  <circle cx="0" cy="-36" r="5" fill="${c}"/><rect x="-21" y="-88" width="42" height="34" rx="15" fill="#ffffff"/><rect x="-16" y="-82" width="32" height="22" rx="10" fill="#062b35" stroke="none"/>
+  <circle cx="0" cy="-37" r="9.5" fill="${c}"/><text x="0" y="-33.3" text-anchor="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#062b35" stroke="none">${a.L}</text><rect x="-21" y="-88" width="42" height="34" rx="15" fill="#ffffff"/><rect x="-16" y="-82" width="32" height="22" rx="10" fill="#062b35" stroke="none"/>
   <g class="eyes" stroke="none"><rect x="-11" y="-77" width="8" height="11" rx="4" fill="${c}"/><rect x="3" y="-77" width="8" height="11" rx="4" fill="${c}"/></g>
   <circle cx="-15" cy="-60" r="3" fill="#ffc6d6" stroke="none"/><circle cx="15" cy="-60" r="3" fill="#ffc6d6" stroke="none"/>
   <rect x="-25" y="-77" width="5" height="12" rx="2.5" fill="#e6def6"/><rect x="20" y="-77" width="5" height="12" rx="2.5" fill="#e6def6"/>
@@ -337,8 +337,8 @@ function render(raw, now){
   M = model(raw, now);
   $('svg').innerHTML = scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + .15, cj + .15, 190))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
-    <div class="stat s-${a.s}" style="${pct(P(ci + .15, cj + .15, 30))}">${esc(a.line)}</div>`; }).join('');
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + .15, cj + .15, 100))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
+    <div class="stat s-${a.s}" style="${pct(P(ci + .15, cj + .15, 30))}">${esc(a.n)} · ${esc(a.line)}</div>`; }).join('');
   $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;
   $('todayN').textContent = M.todayN + ' งาน';

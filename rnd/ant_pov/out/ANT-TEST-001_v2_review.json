@@ -4,8 +4,8 @@
   "files": {
     "9x16": {
       "file": "ANT-TEST-001_9x16_v2.mp4",
-      "sha256": "1687e6d330c77a53d6ccd510e92e10198e0d53a59e1c886f07c550fadf90adf1",
-      "verdict": "REVISE",
+      "sha256": "7425ef23050c5ef025dac8dcbe2806a468d42f4cd857edf2bf45f1e2641cd904",
+      "verdict": "PASS",
       "checks": {
         "format": {
           "dur": 21.0,
@@ -14,7 +14,7 @@
           "fps": 30.0,
           "vcodec": "h264",
           "acodec": "aac",
-          "bytes": 6850982
+          "bytes": 6647965
         },
         "loudness": {
           "integrated_lufs": -13.6,
@@ -27,24 +27,7 @@
         "key_sound_cues_checked": 2,
         "key_sound_cues_failed": 0
       },
-      "issues": [
-        {
-          "timecode": "00:00:07.500",
-          "problem": "Ant's antennae are not fully visible",
-          "viewer_impact": "The ant's action is not clear",
-          "fix": "Increase ant's antennae visibility",
-          "owner": "Visual Design",
-          "severity": "REVISE"
-        },
-        {
-          "timecode": "00:00:15.000",
-          "problem": "Text overlaps with grass blades",
-          "viewer_impact": "The text is hard to read",
-          "fix": "Adjust text position",
-          "owner": "Visual Design",
-          "severity": "REVISE"
-        }
-      ],
+      "issues": [],
       "hold_reasons": []
     }
   }

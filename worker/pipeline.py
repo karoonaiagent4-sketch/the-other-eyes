@@ -224,9 +224,11 @@ AGENT_OF = {"SCHEDULED": "head_producer", "RESEARCH": "research", "SCRIPT": "sto
 
 
 def next_ids(n):
-    """Resume stories that crashed or ran out of quota first (oldest first), then start new ones."""
+    """Resume stories that crashed or ran out of quota first, then start new ones."""
     p = load("pipeline.json", {"stories": {}})
-    stuck = [k for k, v in sorted(p["stories"].items()) if (v.get("history") or [{}])[-1].get("status") in ("ERROR", "RUNNING")][:n]
+    stuck = [k for k, v in p["stories"].items() if (v.get("history") or [{}])[-1].get("status") in ("ERROR", "RUNNING")]
+    stage = lambda k: STAGES.index(p["stories"][k]["stage"]) if p["stories"][k].get("stage") in STAGES else -1
+    stuck = sorted(stuck, key=lambda k: (-stage(k), k))[:n]   # furthest along first: closest to an approvable clip
     used = [int(k.split("-")[1]) for k in p["stories"]] or [0]
     return stuck + [f"STORY-{max(used) + i + 1:03d}" for i in range(n - len(stuck))]
 

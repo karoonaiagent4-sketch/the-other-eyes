@@ -310,13 +310,16 @@ function hub(m){
 const HUB_TOP = () => { const [x, y] = P(C, C, 60); return [x, y - 42]; };
 const port = a => { const [ci, cj] = a.at; return [ci + .15 + (C - ci) * .12, cj + .15 + (C - cj) * .12]; };
 function cables(m){
-  const [hx, hy] = HUB_TOP(); let out = '', pulse = '';
+  const [hx, hy] = HUB_TOP(); let out = '<defs><filter id="neonB" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs>', pulse = '';
   m.agents.forEach((a, n) => {
-    const [ci, cj] = a.at, [rx, ry] = P(ci + .15, cj + .15, 160), c = COL[a.s], hot = a.s === 'working';
-    const cx = (hx + rx) / 2, cy = Math.min(hy, ry) - 70, d = `M${hx} ${hy} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${rx.toFixed(1)} ${ry.toFixed(1)}`, id = 'wl' + n;
-    out += `<path id="${id}" d="${d}" fill="none" stroke="${hot ? c : '#ffffff'}" stroke-width="${hot ? 2.6 : 2}" stroke-opacity="${hot ? .95 : .8}" stroke-dasharray="${hot ? '3 7' : '2 9'}" stroke-linecap="round" class="flow${hot ? '' : ' slow'}"/>`;
-    const k = hot ? 3 : 1, dur = hot ? 1.8 : 5;
-    if(a.s !== 'error') for(let i = 0; i < k; i++) pulse += `<g class="pulse"><circle r="${hot ? 5 : 3.4}" fill="${hot ? c : '#ffffff'}" opacity="${hot ? .45 : .5}"/><circle r="${hot ? 2.4 : 1.6}" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(i*dur/k + n*.6).toFixed(2)}s" repeatCount="indefinite"><mpath href="#${id}" xlink:href="#${id}"/></animateMotion></g>`;
+    const [ci, cj] = a.at, [ax, ay] = P(ci + .15, cj + .15, 198), rx = ax + 18, ry = ay, hot = a.s === 'working', bad = a.s === 'error';
+    const side = Math.abs(rx - hx) < 60 ? 90 : 0, cx = (hx + rx) / 2 + side, cy = Math.min(hy, ry) - 60, d = `M${hx} ${hy} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${rx.toFixed(1)} ${ry.toFixed(1)}`, id = 'wl' + n;
+    const glow = bad ? '#ff4d6a' : '#00e5ff', core = bad ? '#ffb3c0' : '#b8fbff';
+    out += `<path d="${d}" fill="none" stroke="${glow}" stroke-width="${hot ? 9 : 6}" stroke-opacity="${bad ? .25 : hot ? .7 : .45}" filter="url(#neonB)"/>`
+      + `<path id="${id}" d="${d}" fill="none" stroke="${core}" stroke-width="${hot ? 2.6 : 1.8}" stroke-opacity="${bad ? .5 : .95}" stroke-linecap="round"/>`
+      + `<path d="${d}" fill="none" stroke="#ffffff" stroke-width="${hot ? 2.6 : 1.8}" stroke-linecap="round" stroke-dasharray="${hot ? '10 16' : '6 22'}" class="flow${hot ? '' : ' slow'}"/>`;
+    const k = hot ? 3 : 1, dur = hot ? 1.6 : 4.5;
+    if(!bad) for(let i = 0; i < k; i++) pulse += `<g class="pulse"><circle r="${hot ? 8 : 6}" fill="#00e5ff" opacity=".45" filter="url(#neonB)"/><circle r="${hot ? 3 : 2.2}" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(i*dur/k + n*.6).toFixed(2)}s" repeatCount="indefinite"><mpath href="#${id}" xlink:href="#${id}"/></animateMotion></g>`;
   });
   return out + pulse;
 }

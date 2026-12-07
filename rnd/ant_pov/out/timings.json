@@ -1,8 +1,8 @@
 {
  "stills_s": 0.0,
- "render_s": 108.5,
- "sound_mux_qa_s": 38.1,
+ "render_s": 177.3,
+ "sound_mux_qa_s": 40.3,
  "frames": 630,
- "runner": "GitHub Actions 1000000005",
+ "runner": "GitHub Actions 1000000007",
  "nproc": 2
 }

@@ -4,7 +4,7 @@
   "files": {
     "9x16": {
       "file": "ANT-TEST-001_9x16_v1.mp4",
-      "sha256": "bbbd160d3f88e890580b5e8934b8709e3c13e444b70367fa3d5bb6a2730f5e10",
+      "sha256": "230315f043fede162654f703bf85eeb170e189c5b943ca2be962a81bb3ac3295",
       "verdict": "REVISE",
       "checks": {
         "format": {
@@ -14,7 +14,7 @@
           "fps": 30.0,
           "vcodec": "h264",
           "acodec": "aac",
-          "bytes": 6109030
+          "bytes": 6025341
         },
         "loudness": {
           "integrated_lufs": -13.6,
@@ -30,25 +30,25 @@
       "issues": [
         {
           "timecode": "00:00:02.500",
-          "problem": "Text '[soil grains trickle in the dark]' overlaps with tunnel exit",
-          "viewer_impact": "Distracts from the bright exit",
-          "fix": "Move text to not overlap with tunnel",
+          "problem": "Caption text overlaps with key action",
+          "viewer_impact": "Hard to read caption and see ant exit at the same time",
+          "fix": "Move caption below the frame or use a different font style",
           "owner": "Visual Design",
           "severity": "REVISE"
         },
         {
           "timecode": "00:00:07.500",
-          "problem": "Ant's antennae are slightly bent",
-          "viewer_impact": "Anatomy error",
-          "fix": "Correct ant anatomy",
+          "problem": "Ant's antennae are slightly blurry",
+          "viewer_impact": "Slightly unclear ant's movement",
+          "fix": "Sharpen the image or increase ant's size",
           "owner": "Visual Design",
-          "severity": "REVISE"
+          "severity": "NOTE"
         },
         {
-          "timecode": "00:00:12.500",
-          "problem": "Text '[wind moves through the grass]' partially cuts off",
-          "viewer_impact": "Hard to read",
-          "fix": "Adjust text position to be fully visible",
+          "timecode": "00:00:15.000",
+          "problem": "Sky and sun might be overexposed",
+          "viewer_impact": "Details in the sky are hard to see",
+          "fix": "Adjust brightness and contrast",
           "owner": "Visual Design",
           "severity": "REVISE"
         }

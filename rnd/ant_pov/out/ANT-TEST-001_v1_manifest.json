@@ -4,8 +4,8 @@
  "files": {
   "9x16": {
    "path": "ANT-TEST-001_9x16_v1.mp4",
-   "sha256": "bbbd160d3f88e890580b5e8934b8709e3c13e444b70367fa3d5bb6a2730f5e10",
-   "bytes": 6109030
+   "sha256": "230315f043fede162654f703bf85eeb170e189c5b943ca2be962a81bb3ac3295",
+   "bytes": 6025341
   }
  },
  "srt": "ANT-TEST-001_v1.en.srt",
@@ -26,8 +26,8 @@
      {
       "s": "[soil grains trickle in the dark]",
       "font_px": 52,
-      "y0": 1130,
-      "y1": 1192,
+      "y0": 1480,
+      "y1": 1542,
       "lines": 1
      }
     ]
@@ -47,8 +47,8 @@
      {
       "s": "[dry soil crumbles underfoot]",
       "font_px": 52,
-      "y0": 1130,
-      "y1": 1192,
+      "y0": 1480,
+      "y1": 1542,
       "lines": 1
      }
     ]
@@ -80,8 +80,8 @@
      {
       "s": "[wind moves through the grass]",
       "font_px": 52,
-      "y0": 1130,
-      "y1": 1192,
+      "y0": 1480,
+      "y1": 1542,
       "lines": 1
      }
     ]

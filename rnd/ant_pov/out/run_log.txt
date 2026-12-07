@@ -1,7 +1,7 @@
 CF_ACCOUNT_ID set: yes; CF_API_TOKEN set: yes
 9x16 REVISE {"integrated_lufs": -13.6, "true_peak_dbfs": -2.3, "lra_lu": 9.2} key cues 2 failed 0
-   REVISE 00:00:02.500 Text '[soil grains trickle in the dark]' overlaps with tunnel exit
-   REVISE 00:00:07.500 Ant's antennae are slightly bent
-   REVISE 00:00:12.500 Text '[wind moves through the grass]' partially cuts off
-done {'stills_s': 0.0, 'render_s': 108.5, 'sound_mux_qa_s': 38.1, 'frames': 630, 'runner': 'GitHub Actions 1000000005', 'nproc': 2}
+   REVISE 00:00:02.500 Caption text overlaps with key action
+   NOTE 00:00:07.500 Ant's antennae are slightly blurry
+   REVISE 00:00:15.000 Sky and sun might be overexposed
+done {'stills_s': 0.0, 'render_s': 177.3, 'sound_mux_qa_s': 40.3, 'frames': 630, 'runner': 'GitHub Actions 1000000007', 'nproc': 2}
 exit 0

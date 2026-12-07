@@ -50,6 +50,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with: {name: "${{ steps.list.outputs.n4 }}", path: "${{ steps.list.outputs.f4 }}", retention-days: 3}
       - name: Commit state (audit trail)
+        if: always()
         run: |
           python worker/attach_artifacts.py "${{ github.run_id }}"
           git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"

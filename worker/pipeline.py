@@ -9,6 +9,7 @@ re-run (after a crash, timeout or quota stop) resumes at the first stage that ha
 Run:  python worker/pipeline.py daily        (2 new stories)
       python worker/pipeline.py revise STORY-007 "note"
       python worker/pipeline.py pilot        (offline: renders STORY-001 with no API keys)
+      python worker/pipeline.py smoke        (checks the Cloudflare account: 1 agent call, 1 image, 1 vision call)
 """
 import hashlib, json, os, shutil, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
@@ -177,7 +178,26 @@ if __name__ == "__main__":
     if cmd == "pilot":
         hr = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else None
         print(Pipeline(offline=True).run_story("STORY-001", human_review=hr))
+    elif cmd == "smoke":
+        # Proves the Cloudflare account works end to end with ~250 neurons: one agent call, one image, one vision check.
+        import llm
+        rep = {"at": bkk_now(), "provider": llm.provider()}
+        try:
+            rep["llm"] = llm.chat_json("Return JSON only.", "Give a one-line English logline for a short film told by a house gecko.", '{"logline":""}')
+            os.makedirs(os.path.join(ROOT, "work", "smoke"), exist_ok=True)
+            img = os.path.join(ROOT, "work", "smoke", "gecko.jpg")
+            rep["image"] = llm.cf_image("Photoreal macro, night, a small house gecko on the outside of a lit kitchen window, raindrops on glass", img, 7)
+            rep["image"]["bytes"] = os.path.getsize(img)
+            rep["vision"] = llm.cf_chat_json("Return JSON only.", "What animal is in this image and where is it?", '{"animal":"","where":""}', images=[open(img, "rb").read()], max_tokens=200)
+            rep["ok"] = True
+        except Exception as e:
+            rep["ok"] = False; rep["error"] = f"{type(e).__name__}: {str(e)[:400]}"
+        rep["neurons_today"] = llm.neurons_today()
+        save("smoke.json", rep); print(json.dumps(rep, indent=2, ensure_ascii=False))
+        sys.exit(0 if rep["ok"] else 1)
     elif cmd == "daily":
+        if not load("smoke.json", {}).get("ok"):
+            print("daily skipped: run 'smoke' first and get ok=true (state/smoke.json)"); sys.exit(0)
         pl = Pipeline()
         for sid in next_ids(SETTINGS["stories_per_day"]):
             try:

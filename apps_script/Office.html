@@ -90,6 +90,8 @@ ul{list-style:none;margin:0;padding:0}
 .sheet .x{position:absolute;right:12px;top:10px;width:44px;height:44px;border:0;background:none;font-size:22px;color:var(--mute)}
 .bob{animation:bob 3.2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px)}}
+.sig{animation:sig 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes sig{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
 .roll{animation:roll 2.4s linear infinite;transform-box:fill-box;transform-origin:center}
 @keyframes roll{0%{transform:translateX(-7px);opacity:0}20%,80%{opacity:1}100%{transform:translateX(7px);opacity:0}}
 .eyes{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
@@ -102,7 +104,7 @@ ul{list-style:none;margin:0;padding:0}
 @keyframes look{0%,100%{transform:translate(0,0)}20%{transform:translate(9px,1px)}45%{transform:translate(-8px,2px)}70%{transform:translate(2px,-3px)}}
 .ring{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}
 .led{animation:scr .9s steps(2) infinite}
-@media (prefers-reduced-motion:reduce){.roll,.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
+@media (prefers-reduced-motion:reduce){.sig{animation:none;opacity:0}.roll,.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.scenewrap{margin:0 calc(-1 * max(env(safe-area-inset-left),14px));border-radius:0;border-left:0;border-right:0}.stat,.chip .nm{display:none}.crew{display:grid}
  .today{left:8px;top:auto;bottom:8px;padding:5px 10px;border-radius:12px}.today small{font-size:11px}.today #todaySub{display:none}.today b{font-size:17px}
@@ -292,32 +294,33 @@ function robot(a, n){
    <g class="eyes"><rect x="-7" y="-91.2" width="14" height="3.4" rx="1.7" fill="${c}"/></g>
   </g></g>`;
 }
-function hub(){
+function hub(m){
   const [x, y] = P(C, C), e = (r, z, f, o = '') => `<ellipse cx="${x}" cy="${y - z}" rx="${r*W*1.414}" ry="${r*H*1.414}" fill="${f}" ${o}/>`;
-  return e(1.6,0,'#062b35') + e(1.6,8,'#ffffff','stroke="#cbbfe6" stroke-width="2"') + e(1.2,8,'url(#hubG)') + e(1.2,8,'none','stroke="#f5a030" stroke-width="2" stroke-dasharray="4 8" class="ring"') +
-  '';
+  const base = e(1.5,0,'#6e7b6a') + e(1.5,6,'#c9cfc2','stroke="#8a9484" stroke-width="2"') + e(1.15,6,'url(#hubG)') + e(1.15,6,'none','stroke="#f5a030" stroke-width="2" stroke-dasharray="4 8" class="ring"');
+  const body = box(C-.75, C-.75, 1.5, 1.5, 54, ['#e4e9f0','#b8c2d0','#8e9bb0'], 6);
+  const t = 60, sc = [P(C-.58,C-.58,t),P(C+.58,C-.58,t),P(C+.58,C+.58,t),P(C-.58,C+.58,t)];
+  const leds = (m ? m.agents : []).map((a, n) => { const k = n % 4, r = Math.floor(n / 4), [lx, ly] = P(C - .39 + k * .26, C - .16 + r * .32, t + 1);
+    return `<ellipse cx="${lx}" cy="${ly}" rx="5.5" ry="3.1" fill="${COL[a.s]}"${a.s === 'working' ? ' class="led"' : ''}/>`; }).join('');
+  const [mx, my] = P(C, C, t), top = my - 42;
+  const mast = `<rect x="${mx-3}" y="${top}" width="6" height="42" fill="#8e9bb0" stroke="#3a3536" stroke-opacity=".3"/>
+    <ellipse cx="${mx}" cy="${top}" rx="15" ry="15" fill="#062b35"/><path d="M${mx-11} ${top} q11 -9 22 0 q-11 9 -22 0z" fill="#fff"/><circle cx="${mx}" cy="${top}" r="4.6" fill="#f5a030"/><rect x="${mx-.8}" y="${top-3.6}" width="1.6" height="7.2" fill="#062b35"/>
+    <ellipse class="sig" cx="${mx}" cy="${top}" rx="22" ry="22" fill="none" stroke="#f5a030" stroke-width="2"/><ellipse class="sig" style="animation-delay:-1.2s" cx="${mx}" cy="${top}" rx="22" ry="22" fill="none" stroke="#f5a030" stroke-width="2"/>`;
+  return base + body + poly(sc, '#062b35', 'stroke="#3a3536" stroke-opacity=".4"') + leds + mast;
 }
+const HUB_TOP = () => { const [x, y] = P(C, C, 60); return [x, y - 42]; };
 const port = a => { const [ci, cj] = a.at; return [ci + .15 + (C - ci) * .12, cj + .15 + (C - cj) * .12]; };
 function cables(m){
-  const A = m.agents, out = [], pulse = [];
-  const link = (p, q, state, id) => {
-    const d = 'M' + pts([P(...p)]) + ' L' + pts([P(...q)]);
-    const hot = state === 'working', c = COL[state] || COL.working;
-    const lc = hot ? c : '#f5a030';
-    out.push(`<path d="${d}" stroke="#062b35" stroke-width="6" stroke-opacity=".55" stroke-linecap="round" fill="none"/><path d="${d}" stroke="${lc}" stroke-width="${hot ? 7 : 5}" stroke-linecap="round" fill="none" opacity="${hot ? .35 : .18}"/><path id="${id}" d="${d}" stroke="${lc}" stroke-width="${hot ? 2.2 : 1.5}" stroke-linecap="round" fill="none" class="flow${hot ? '' : ' slow'}"/>`);
-    const n = hot ? 3 : 2, dur = hot ? 1.6 : 4.5;
-    for(let k = 0; k < n; k++) pulse.push(`<g class="pulse"><circle r="${hot ? 6 : 4.5}" fill="${lc}" opacity=".35"/><circle r="${hot ? 3 : 2.2}" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(k*dur/n + id.length*0.37).toFixed(2)}s" repeatCount="indefinite"><mpath href="#${id}" xlink:href="#${id}"/></animateMotion></g>`);
-  };
-  const ang = a => { const [i, j] = a.at; return Math.atan2(j - C, i - C); };
-  const ring = A.map((a, n) => n).sort((x, y) => ang(A[x]) - ang(A[y]));
-  ring.forEach((n, r) => {
-    const a = A[n], pp = port(a), nx = A[ring[(r + 1) % ring.length]];
-    link(pp, port(nx), nx.s, 'rg' + n);
-    const dx = pp[0] - C, dy = pp[1] - C, L = Math.hypot(dx, dy) || 1;
-    link(pp, [C + dx / L * 1.35, C + dy / L * 1.35], a.s === 'working' ? 'working' : 'idle', 'hb' + n);
+  const [hx, hy] = HUB_TOP(); let out = '', pulse = '';
+  m.agents.forEach((a, n) => {
+    const [ci, cj] = a.at, [rx, ry] = P(ci + .15, cj + .15, 160), c = COL[a.s], hot = a.s === 'working';
+    const cx = (hx + rx) / 2, cy = Math.min(hy, ry) - 70, d = `M${hx} ${hy} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${rx.toFixed(1)} ${ry.toFixed(1)}`, id = 'wl' + n;
+    out += `<path id="${id}" d="${d}" fill="none" stroke="${hot ? c : '#ffffff'}" stroke-width="${hot ? 2.6 : 2}" stroke-opacity="${hot ? .95 : .8}" stroke-dasharray="${hot ? '3 7' : '2 9'}" stroke-linecap="round" class="flow${hot ? '' : ' slow'}"/>`;
+    const k = hot ? 3 : 1, dur = hot ? 1.8 : 5;
+    if(a.s !== 'error') for(let i = 0; i < k; i++) pulse += `<g class="pulse"><circle r="${hot ? 5 : 3.4}" fill="${hot ? c : '#ffffff'}" opacity="${hot ? .45 : .5}"/><circle r="${hot ? 2.4 : 1.6}" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(i*dur/k + n*.6).toFixed(2)}s" repeatCount="indefinite"><mpath href="#${id}" xlink:href="#${id}"/></animateMotion></g>`;
   });
-  return out.join('') + pulse.join('');
+  return out + pulse;
 }
+
 function scene(m){
   const T = 30, defs = `<defs><radialGradient id="hubG"><stop offset="0" stop-color="#f5a030" stop-opacity=".6"/><stop offset="1" stop-color="#f8ebd6" stop-opacity=".15"/></radialGradient>
   <linearGradient id="cone" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffc970" stop-opacity=".5"/><stop offset="1" stop-color="#ffc970" stop-opacity="0"/></linearGradient>
@@ -336,12 +339,12 @@ function scene(m){
     + `<ellipse cx="${P(C,C)[0]}" cy="${P(C,C)[1]}" rx="${2.6*W*1.414}" ry="${2.6*H*1.414}" fill="none" stroke="#c3a6f5" stroke-opacity=".6" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>`;
   const items = [];
   m.agents.forEach((a, n) => { const [ci, cj] = a.at; items.push([ci + cj + .3, robot(a, n)]); });
-  items.push([2 * C, hub()]);
+  items.push([2 * C, hub(m)]);
   [[.35,.35,1.15],[.3,3.3,1],[.35,6.3,1.05],[.4,8.6,.95],[3.3,.3,1.05],[6.3,.35,1],[8.6,.4,1.1]].forEach(([i, j, z], k) => items.push([i + j, tree(i, j, z, k)]));
   [[8.55,8.55],[6,8.55],[8.55,6],[3.2,8.6],[8.6,3.2]].forEach(([i, j]) => items.push([i + j, bush(i, j, 1)]));
   items.sort((a, b) => a[0] - b[0]);
   const rail = '';
-  return defs + sky + hills + slab + grid + walls + rugs + cables(m) + items.map(x => x[1]).join('') + rail;
+  return defs + sky + hills + slab + grid + walls + rugs + items.map(x => x[1]).join('') + cables(m) + rail;
 }
 const MQ = window.matchMedia('(max-width:640px)');
 let VB = {x:-480, y:-190, w:960, h:700};

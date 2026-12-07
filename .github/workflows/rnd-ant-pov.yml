@@ -1,11 +1,8 @@
-# R&D test: photoreal ant POV. Runs only on the rnd/ant-pov branch, never on main.
+# R&D test: photoreal ant POV. Manual runs only (shares the Cloudflare free quota with production). Runs only on the rnd/ant-pov branch, never on main.
 # Uses the same Cloudflare secrets as produce.yml (FLUX.1 schnell stills + Llama 4 Scout review)
 # and commits the outputs back to this branch so they can be reviewed without Actions artifacts.
 name: rnd-ant-pov
 on:
-  push:
-    branches: [rnd/ant-pov]
-    paths: ["rnd/ant_pov/make.py", "rnd/ant_pov/motion.py", "rnd/ant_pov/pick.txt", ".github/workflows/rnd-ant-pov.yml"]
   workflow_dispatch:
 concurrency: {group: rnd-ant-pov, cancel-in-progress: true}
 permissions: {contents: write}

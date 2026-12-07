@@ -77,7 +77,7 @@ function tick() {
   var miss = missingSetup();
   if (miss.length) { console.log('Not configured yet, skipping: ' + miss.join(', ')); return; }   // no emails, no API calls until setup is complete
   var errors = [];
-  [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, summaryIfQueueDone].forEach(function (step) {
+  [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, summaryIfQueueDone, writeOfficeSnapshot].forEach(function (step) {
     try { step(); } catch (e) { errors.push(step.name + ': ' + e.message); console.error(step.name, e); }
   });
   if (errors.length) console.warn(errors.join('\n'));
@@ -228,7 +228,7 @@ function doGet(e) {
   if (view === 'office') {
     // Agent office page, made to be saved to an iPhone home screen. Data comes from getOfficeData() on each refresh.
     // The page lives in Drive (OFFICE_DRIVE_FILE_ID) so it can be updated without editing this project; else the bundled Office.html.
-    var officeId = prop('OFFICE_DRIVE_FILE_ID', '');
+    var officeId = prop('OFFICE_DRIVE_FILE_ID', '1zhs6_KxHu_vL2mMgxguVBq3g5dnkHsiH');
     var page = officeId ? HtmlService.createHtmlOutput(DriveApp.getFileById(officeId).getBlob().getDataAsString('UTF-8')) : HtmlService.createHtmlOutputFromFile('Office');
     return page.setTitle('The Other Eyes Office')
       .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover')
@@ -380,6 +380,11 @@ function getOfficeData() {
   d.settings = readJson('config/settings.json', {}).data;
   d.serverNow = new Date().toISOString();
   return d;
+}
+/** Copy of getOfficeData() in a Drive file (OFFICE_SNAPSHOT_FILE_ID) so the Claude artifact version of the office can read it through the Google Drive connector. */
+function writeOfficeSnapshot() {
+  var id = prop('OFFICE_SNAPSHOT_FILE_ID', '1ClwGdWceUnU61Iq7W4S4ibuLR1lh5NwZ');
+  if (id) DriveApp.getFileById(id).setContent(JSON.stringify(getOfficeData()));
 }
 function setPaused(paused) {
   return withState(paused ? 'PAUSE publishing queue' : 'resume publishing queue', function (s) { s.paused = !!paused; return s.paused; });

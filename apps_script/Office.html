@@ -103,14 +103,14 @@ ul{list-style:none;margin:0;padding:0}
 @media (prefers-reduced-motion:reduce){.bob,.eyes,.flow,.iris,.ring,.led,.w .scr,.s-working .d{animation:none}.pulse{display:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.scenewrap{margin:0 calc(-1 * max(env(safe-area-inset-left),14px));border-radius:0;border-left:0;border-right:0}.stat,.chip .nm{display:none}.chip{padding:2px 6px 2px 2px;gap:4px;min-height:0;font-size:11px}.chip i{width:18px;height:18px;font-size:11px}.crew{display:grid}
- .today{left:8px;top:8px;padding:5px 10px;border-radius:12px}.today small{font-size:11px}.today #todaySub{display:none}.today b{font-size:17px}
+ .today{left:8px;top:auto;bottom:8px;padding:5px 10px;border-radius:12px}.today small{font-size:11px}.today #todaySub{display:none}.today b{font-size:17px}
  .brand b{font-size:17px}.brand small{display:none}.refresh span{display:none}.refresh{padding:0 12px}.cards{gap:10px}.card{padding:12px}}
 </style></head><body>
 <div class="app">
 <header>
   <div class="brand">
     <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#062b35"/><path d="M5 22c5-8 11-12 17-12s12 4 17 12c-5 8-11 12-17 12S10 30 5 22z" fill="#fff" stroke="#6c5fc4" stroke-width="2"/><circle cx="22" cy="22" r="7" fill="#f5a030"/><circle cx="22" cy="22" r="3" fill="#3f3a66"/><circle cx="25" cy="19" r="1.6" fill="#fff"/></svg>
-    <div><b>The Other Eyes <span class="badge" id="mode">TEST</span></b><small>AI creative office · เรื่องเล่าจากสายตาที่ไม่ใช่มนุษย์</small></div>
+    <div><b>The Other Eyes Office <span class="badge" id="mode">TEST</span></b><small>ห้องทำงานของทีม AI agent · เรื่องเล่าจากสายตาที่ไม่ใช่มนุษย์</small></div>
   </div>
   <div><button class="refresh" id="refresh" aria-label="รีเฟรชข้อมูล"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg><span>รีเฟรช</span></button>
   <div class="upd" id="upd">กำลังโหลด…</div></div>
@@ -236,7 +236,7 @@ function model(raw, now){
 }
 
 /* ---------- isometric scene ---------- */
-const W = 50, H = 25, N = 9, C = 4.5, RS = 1.6;
+const W = 50, H = 25, N = 9, C = 4.5, RS = 1.75;
 const P = (i, j, z = 0) => [(i - j) * W, (i + j) * H - z];
 const pts = a => a.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
 const poly = (a, f, x = '') => `<polygon points="${pts(a)}" fill="${f}" ${x}/>`;
@@ -265,7 +265,7 @@ function desk(a){
   return `<g class="desk${w}">` + box(ci-1.1, cj-.55, 2.2, 1.1, 24, ['#d9b48f','#b08562','#94694b']) + box(ci-.1, cj-.4, .2, .12, 6, ['#1d5563','#0b3642','#04222a'], 24) + poly(sc, '#062b35', `stroke="${c}" stroke-width="3" stroke-linejoin="round"`) + lines + poly([P(ci-.3,cj+.05,24.5),P(ci+.3,cj+.05,24.5),P(ci+.3,cj+.35,24.5),P(ci-.3,cj+.35,24.5)], '#174a57') + `</g>`;
 }
 function robot(a, n){
-  const [ci, cj] = a.at, [x, y] = P(ci + 1.55, cj + .35), c = COL[a.s];
+  const [ci, cj] = a.at, [x, y] = P(ci + .15, cj + .15), c = COL[a.s];
   return `<g transform="translate(${x},${y}) scale(${RS})"><ellipse cx="0" cy="0" rx="17" ry="6" fill="#6f5f9e" opacity=".16"/><ellipse cx="0" cy="0" rx="9" ry="3" fill="${c}" opacity=".55"/>
   <g class="bob" style="animation-delay:-${(n*0.4).toFixed(1)}s" stroke="#6f5f9e" stroke-opacity=".3" stroke-width="1"><path d="M-15 -30 q0 -28 15 -28 q15 0 15 28 q0 8 -15 8 q-15 0 -15 -8z" fill="#ffffff"/><path d="M-15 -30 q0 8 15 8 q15 0 15 -8 v-3 q-15 8 -30 0z" fill="#e6def6"/>
   <circle cx="0" cy="-36" r="5" fill="${c}"/><rect x="-21" y="-88" width="42" height="34" rx="15" fill="#ffffff"/><rect x="-16" y="-82" width="32" height="22" rx="10" fill="#062b35" stroke="none"/>
@@ -277,9 +277,7 @@ function robot(a, n){
 function hub(){
   const [x, y] = P(C, C), e = (r, z, f, o = '') => `<ellipse cx="${x}" cy="${y - z}" rx="${r*W*1.414}" ry="${r*H*1.414}" fill="${f}" ${o}/>`;
   return e(1.6,0,'#062b35') + e(1.6,8,'#ffffff','stroke="#cbbfe6" stroke-width="2"') + e(1.2,8,'url(#hubG)') + e(1.2,8,'none','stroke="#f5a030" stroke-width="2" stroke-dasharray="4 8" class="ring"') +
-  `<polygon points="${x-50},${y-10} ${x+50},${y-10} ${x+32},${y-105} ${x-32},${y-105}" fill="url(#cone)"/>` +
-  `<g transform="translate(${x},${y-92})"><path d="M-56 12 C-30 -34 30 -40 58 -18 C40 22 -10 34 -56 12z" fill="#f5a030" stroke="#062b35" stroke-width="4" stroke-linejoin="round"/><g class="iris"><path d="M0 -26 C10 -10 10 10 0 26 C-10 10 -10 -10 0 -26z" fill="#062b35"/><rect x="-2" y="-14" width="4" height="7" fill="#f8ebd6"/></g>
-  <ellipse rx="70" ry="16" fill="none" stroke="#062b35" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 7" class="ring"/></g>`;
+  '';
 }
 const port = a => { const [ci, cj] = a.at, f = v => Math.abs(C - v) > 1 ? v + Math.sign(C - v) * 1.15 : v; return [f(ci), f(cj)]; };
 function cables(m){
@@ -294,7 +292,7 @@ function cables(m){
   };
   A.forEach((a, n) => {
     const [ci, cj] = a.at, pp = port(a);
-    link([ci, cj + .6], pp, a.s, 'dk' + n);
+    link([ci, cj], pp, a.s, 'dk' + n);
     if(n < A.length - 1) link(pp, port(A[n+1]), A[n+1].s, 'rg' + n);
     const hb = [C + Math.sign(pp[0] - C) * 1.3, C + Math.sign(pp[1] - C) * 1.3];
     link(pp, hb, a.s === 'working' ? 'working' : 'idle', 'hb' + n);
@@ -316,7 +314,7 @@ function scene(m){
   const rugs = m.agents.map((a, n) => { const [ci, cj] = a.at; return `<ellipse cx="${P(ci+.4,cj+.1)[0]}" cy="${P(ci+.4,cj+.1)[1]}" rx="${1.75*W*1.414}" ry="${1.75*H*1.414}" fill="${RUG[n]}" opacity=".85"/>`; }).join('')
     + `<ellipse cx="${P(C,C)[0]}" cy="${P(C,C)[1]}" rx="${2.6*W*1.414}" ry="${2.6*H*1.414}" fill="none" stroke="#c3a6f5" stroke-opacity=".6" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>`;
   const items = [];
-  m.agents.forEach((a, n) => { const [ci, cj] = a.at; items.push([ci + cj - 1.4, prop(a)], [ci + cj, desk(a)], [ci + cj + 1.9, robot(a, n)]); });
+  m.agents.forEach((a, n) => { const [ci, cj] = a.at; items.push([ci + cj + .3, robot(a, n)]); });
   items.push([2 * C, hub()]);
   [[.5,8.5],[8.5,.5],[8.55,8.55],[6,8.55],[8.55,6],[.5,6.1],[6.1,.5]].forEach(([i, j]) => items.push([i + j, plant(i, j, 1.05)]));
   items.sort((a, b) => a[0] - b[0]);
@@ -327,7 +325,7 @@ function scene(m){
 }
 const MQ = window.matchMedia('(max-width:640px)');
 let VB = {x:-480, y:-190, w:960, h:700};
-function setVB(){ VB = MQ.matches ? {x:-392, y:-110, w:784, h:580} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
+function setVB(){ VB = MQ.matches ? {x:-392, y:-150, w:784, h:610} : {x:-480, y:-190, w:960, h:700}; $('svg').setAttribute('viewBox', [VB.x, VB.y, VB.w, VB.h].join(' ')); $('scene').style.aspectRatio = VB.w + '/' + VB.h; }
 setVB();
 (MQ.addEventListener ? MQ.addEventListener.bind(MQ, 'change') : MQ.addListener.bind(MQ))(() => { setVB(); if(raw) render(raw, raw.serverNow ? new Date(raw.serverNow) : new Date()); });
 const pct = ([x, y]) => `left:${((x - VB.x) / VB.w * 100).toFixed(2)}%;top:${((y - VB.y) / VB.h * 100).toFixed(2)}%`;
@@ -338,8 +336,8 @@ function render(raw, now){
   M = model(raw, now);
   $('svg').innerHTML = scene(M);
   $('chips').innerHTML = M.agents.map((a, n) => { const [ci, cj] = a.at;
-    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + 1.55, cj + .35, 170))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
-    <div class="stat s-${a.s}" style="${pct(P(ci + .3, cj + .9, -8))}">${esc(a.line)}</div>`; }).join('');
+    return `<button class="chip s-${a.s}" data-n="${n}" style="${pct(P(ci + .15, cj + .15, 190))}" aria-label="${esc(a.L + ' ' + a.n + ': ' + ST_TXT[a.s])}"><i>${a.L}</i><span class="nm">${esc(a.n)}</span><span class="d"></span></button>
+    <div class="stat s-${a.s}" style="${pct(P(ci + .5, cj + .5, -6))}">${esc(a.line)}</div>`; }).join('');
   $('crew').innerHTML = M.agents.map((a, n) => `<button class="s-${a.s}" data-n="${n}"><span class="who">${a.L}</span><b>${esc(a.n)}</b><small>${esc(a.line)}</small></button>`).join('');
   const busy = M.agents.filter(a => a.s === 'working').length;
   $('todayN').textContent = M.todayN + ' งาน';
@@ -363,13 +361,38 @@ function render(raw, now){
 
 /* ---------- data source + refresh ---------- */
 const live = typeof google !== 'undefined' && google.script && google.script.run;
-let lastAt = null, raw = null;
-function stamp(){ if(!lastAt) return; const s = Math.round((Date.now() - lastAt) / 1000); $('upd').textContent = (s < 60 ? 'อัปเดตเมื่อสักครู่' : 'อัปเดต ' + Math.round(s / 60) + ' นาทีที่แล้ว') + (live ? '' : ' · ข้อมูลตัวอย่าง'); }
+const SNAP_ID = '1ClwGdWceUnU61Iq7W4S4ibuLR1lh5NwZ';   // Drive file Apps Script rewrites every 10 minutes
+const mcpP = live ? Promise.resolve(null) : (window.claude && window.claude.use ? window.claude.use('mcp').catch(() => null) : Promise.resolve(null));
+let lastAt = null, raw = null, src = live ? 'apps' : 'demo', srcErr = '';
+function decodeSnap(x, depth = 0){
+  if(x == null || depth > 6) return null;
+  const ok = o => o && typeof o === 'object' && (o.pipeline || o.approvals || o.setupMissing || o.note) ? o : null;
+  if(typeof x === 'string'){
+    const t = x.trim();
+    if(t[0] === '{'){ try { return ok(JSON.parse(t)); } catch(e){} }
+    if(t.length > 8 && /^[A-Za-z0-9+/=\s]+$/.test(t)){ try { const b = atob(t.replace(/\s/g, '')); const u = new TextDecoder().decode(Uint8Array.from(b, c => c.charCodeAt(0))); return ok(JSON.parse(u)); } catch(e){} }
+    return null;
+  }
+  if(Array.isArray(x)){ for(const v of x){ const r = decodeSnap(v, depth + 1); if(r) return r; } return null; }
+  if(typeof x === 'object'){ if(ok(x) && !x.content && !x.blob) return x; for(const k of ['blob','text','content','payload','resource','data','result']) if(k in x){ const r = decodeSnap(x[k], depth + 1); if(r) return r; } for(const v of Object.values(x)){ const r = decodeSnap(v, depth + 1); if(r) return r; } }
+  return null;
+}
+async function fromDrive(){
+  const mcp = await mcpP; if(!mcp) { srcErr = 'ไม่มีสิทธิ์ใช้ Google Drive connector ในหน้านี้'; return null; }
+  try { const r = await mcp.callTool('Google Drive', 'download_file_content', {fileId: SNAP_ID}); const d = decodeSnap(r && 'payload' in r ? r.payload : r) || decodeSnap(r); if(!d) srcErr = 'อ่านไฟล์ข้อมูลใน Drive ไม่ออก'; return d; }
+  catch(e){ srcErr = 'ดึงข้อมูลจาก Drive ไม่สำเร็จ: ' + (e && (e.code || e.message) || e); return null; }
+}
+function stamp(){ if(!lastAt) return;
+  if(src === 'drive' && raw && raw.serverNow){ const m = Math.round((Date.now() - Date.parse(raw.serverNow)) / 60000); $('upd').textContent = 'ข้อมูล ณ ' + hm(new Date(raw.serverNow)) + (m > 0 ? ' (' + m + ' นาทีที่แล้ว)' : ''); return; }
+  const s = Math.round((Date.now() - lastAt) / 1000); $('upd').textContent = (s < 60 ? 'อัปเดตเมื่อสักครู่' : 'อัปเดต ' + Math.round(s / 60) + ' นาทีที่แล้ว') + (src === 'demo' ? ' · ข้อมูลตัวอย่าง' : ''); }
 function load(){
   const b = $('refresh'); b.classList.add('spin'); b.disabled = true;
   const done = d => { raw = d; lastAt = Date.now(); if(d && d.setupMissing) $('note').textContent = 'ยังไม่ได้ตั้งค่า Script Properties: ' + d.setupMissing.join(', ') + ' · หน้านี้จะแสดงข้อมูลจริงเมื่อใส่ค่าเหล่านี้ครบ'; render(d, d.serverNow ? new Date(d.serverNow) : new Date()); b.classList.remove('spin'); b.disabled = false; stamp(); };
   if(live) google.script.run.withSuccessHandler(done).withFailureHandler(err => { b.classList.remove('spin'); b.disabled = false; $('upd').textContent = 'โหลดไม่สำเร็จ: ' + (err && err.message || err); }).getOfficeData();
-  else setTimeout(() => done(DEMO_RAW || {}), 350);
+  else fromDrive().then(d => {
+    if(d && !d.note){ src = 'drive'; $('note').textContent = 'ข้อมูลจริงจาก Apps Script ซึ่งอัปเดตไฟล์ใน Google Drive ทุก 10 นาที · กดรีเฟรชเพื่อดึงรอบล่าสุด'; done(d); }
+    else { src = 'demo'; showDemoNote(d && d.note ? 'Apps Script ยังไม่ได้เขียนข้อมูลรอบแรก' : srcErr); done(DEMO_RAW || {}); }
+  });
 }
 $('refresh').addEventListener('click', load);
 setInterval(() => { stamp(); }, 15000);
@@ -385,8 +408,8 @@ $('chips').addEventListener('click', openAgent); $('crew').addEventListener('cli
 $('shX').addEventListener('click', () => $('sheet').classList.remove('open'));
 document.addEventListener('keydown', e => { if(e.key === 'Escape') $('sheet').classList.remove('open'); });
 
-if(!live){
-  $('note').innerHTML = 'หน้านี้แสดง<b>ข้อมูลตัวอย่าง</b>จากสถานะจริงของระบบ ณ 7 ธ.ค. 2026 · เวอร์ชันที่เปิดผ่าน Apps Script จะดึงข้อมูลสดจาก repo ทุกครั้งที่กดรีเฟรช <button class="demo" id="demo">▶ ดูตอนเอเจนต์ทำงาน</button>';
+function showDemoNote(why){
+  $('note').innerHTML = 'กำลังแสดง<b>ข้อมูลตัวอย่าง</b> ณ 7 ธ.ค. 2026' + (why ? ' (' + esc(why) + ')' : '') + ' <button class="demo" id="demo">▶ ดูตอนเอเจนต์ทำงาน</button>';
   $('demo').addEventListener('click', () => {
     if(!raw) return; const base = JSON.parse(JSON.stringify(DEMO_RAW || {})); let k = 0;
     const keys = ['research','story_director','visual_design','editing_sound','post_production_review'], st = ['RESEARCH','SCRIPT','VISUALS','RENDER','REVIEW'];

@@ -215,7 +215,7 @@ def run(story_path, out_dir, version="v1", human_review=None):
             checks["key_sound_cues_failed"] = len(si)
         ai = ai_review(fn, aspect, story)
         if ai:
-            issues += ai
+            issues += [{**i, "source": "vision"} for i in ai]
         hold = []
         if ai is None:
             hold.append("Vision-model review not run (no CF_API_TOKEN): AI artefacts, continuity and muted comprehension not machine-verified.")

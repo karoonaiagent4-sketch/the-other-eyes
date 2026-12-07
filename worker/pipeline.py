@@ -100,6 +100,20 @@ def save_review(sid, ver, story, rv):
     json.dump(story, open(os.path.join(d, f"{sid}_{ver}_story.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(rv, open(os.path.join(d, f"{sid}_{ver}_review.json"), "w"), indent=1, ensure_ascii=False)
 
+
+def fill_cue_gaps(story):
+    """Complete cues the director left half-specified, so the plan check judges the sound, not the paperwork."""
+    notes = []
+    for sh in story["shots"]:
+        for c in sh.get("sound_cues", []):
+            miss = [k for k in ("src", "pan", "dist") if c.get(k) in (None, "")]
+            if miss:
+                c.setdefault("src", c.get("synth")); c["src"] = c["src"] or c.get("synth") or "sound"
+                c["pan"] = c.get("pan") if c.get("pan") not in (None, "") else 0.0
+                c["dist"] = c.get("dist") or "mid"
+                notes.append(f"{sh['id']}: filled {','.join(miss)} for '{c['src']}'")
+    return notes
+
 class Pipeline:
     def __init__(self, offline=False):
         self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
@@ -129,6 +143,8 @@ class Pipeline:
         if self.offline:
             return json.load(open(os.path.join(ROOT, "stories", "STORY-001.json")))["fiction_vs_fact"]
         archive = [s.get("title") for s in load("archive.json", {"episodes": []})["episodes"]]
+        d = os.path.join(ROOT, "state", "reviews")   # stories already in production count too, or every run picks the same idea
+        archive += sorted({json.load(open(os.path.join(d, f))).get("title") for f in os.listdir(d) if f.endswith("_story.json")} if os.path.isdir(d) else [])
         return self.agent("research", f"Archive: {archive}. Give 3 ideas; protagonist type wanted: {self.p['stories'][sid].get('type', 'any')}.", '{"ideas":[...]}')
 
     def script(self, sid, wd, brief):
@@ -158,10 +174,10 @@ class Pipeline:
             if shot is None or shot["scene"] == "title":
                 continue
             img = os.path.join(wd, f"{sp['id']}.jpg")
+            prompt = (text(sp.get("prompt")) + " | " + ref)[:2000]   # shot first so truncation keeps it; FLUX caps prompt length
             if not os.path.exists(img):
-                prompt = (text(sp.get("prompt")) + " | " + ref)[:2000]   # shot first so truncation keeps it; FLUX caps prompt length
                 rights.append({**llm.cf_image(prompt, img, sp.get("seed")), "asset": os.path.basename(img)})
-            shot["scene"] = "still"; shot["params"] = {"image": img, "move": shot.get("params", {}).get("move", "push_in")}
+            shot["scene"] = "still"; shot["params"] = {"image": img, "prompt": prompt, "move": shot.get("params", {}).get("move", "push_in")}
         story["usage_rights"] = rights + plan.get("usage_rights", [])
         return story
 
@@ -199,6 +215,9 @@ class Pipeline:
             story = normalize_story(story); json.dump(story, open(sp, "w"), indent=2, ensure_ascii=False)   # also fixes runs resumed from older saves
             man = step("RENDER", os.path.join(wd, f"{sid}_{ver}_manifest.json"), lambda: render.render(sp, wd, ver))
             self.mark(sid, "REVIEW", "RUNNING", gen=self.gen(sid)); rv = review.run(sp, wd, ver, human_review)
+            if self.p["stories"][sid].get("loops", {}).get("Visual Design", 0) >= 1:
+                import revise
+                revise.downgrade_vision(rv, "vision issues left after a targeted visual revision go to the approver")
             verdicts = {a: f["verdict"] for a, f in rv["files"].items()}
             save_review(sid, ver, story, rv)
             self.mark(sid, "REVIEW", "OK" if set(verdicts.values()) == {"PASS"} else "REVISE" if "REVISE" in verdicts.values() else "HOLD",
@@ -214,6 +233,41 @@ class Pipeline:
         except Exception as e:   # quota stop or crash: the next run resumes from the last OK stage
             self.mark(sid, self.p["stories"][sid]["stage"], "ERROR", error=f"{type(e).__name__}: {e}"[:300], gen=self.gen(sid))
             raise
+
+    def auto_revise(self, sid):
+        """Fix the last review's issues in place: rule-based sound fixes, regenerate only flagged shots, re-render, re-review."""
+        import llm, revise, shutil
+        st = self.p["stories"][sid]; old = f"v{self.gen(sid) + 1}"; wd = os.path.join(ROOT, "work", sid)
+        rvp = os.path.join(ROOT, "state", "reviews", f"{sid}_{old}_review.json"); spp = os.path.join(wd, f"story_{old}.json")
+        if not (os.path.exists(rvp) and os.path.exists(spp)):
+            print(sid, "cannot auto-revise: missing", rvp if not os.path.exists(rvp) else spp); return "SKIP"
+        rv, story = json.load(open(rvp)), normalize_story(json.load(open(spp)))
+        if any(sh["scene"] not in ("still", "title") for sh in story["shots"]):
+            print(sid, "procedural animatic: needs a person's revision, not auto-revise"); return "SKIP"
+        issues = revise.issues_of(rv)
+        notes = revise.fix_sound(story, issues) + fill_cue_gaps(story)
+        targets = revise.visual_targets(story, issues)
+        st["gen"] = self.gen(sid) + 1; ver = f"v{st['gen'] + 1}"
+        for sid_shot, probs in targets.items():
+            sh = next(x for x in story["shots"] if x["id"] == sid_shot)
+            base = sh["params"].get("prompt") or f"{sh.get('action', '')} {sh.get('pov', '')}"
+            fix = " Must show clearly: " + "; ".join(p.replace("not ", "") for p in probs)
+            img = os.path.join(wd, f"{sid_shot}_{ver}.jpg")
+            r = llm.cf_image((base + fix + " No human faces, no text, no logos.")[:2000], img)
+            sh["params"]["image"] = img; sh["params"]["prompt"] = base
+            story.setdefault("usage_rights", []).append({**r, "asset": os.path.basename(img)})
+            notes.append(f"{sid_shot}: regenerated ({'; '.join(probs)[:120]})")
+        for stage, name in (("RESEARCH", "brief"), ("SCRIPT", "script")):
+            src = os.path.join(wd, f"{name}_{old}.json")
+            if os.path.exists(src):
+                shutil.copy(src, os.path.join(wd, f"{name}_{ver}.json"))
+            else:   # cache lost: the revised story itself is the record of both
+                json.dump(story if name == "script" else {"reused_from": old}, open(os.path.join(wd, f"{name}_{ver}.json"), "w"))
+            self.mark(sid, stage, "OK", gen=st["gen"], reused=old)
+        json.dump(story, open(os.path.join(wd, f"story_{ver}.json"), "w"), indent=2, ensure_ascii=False)
+        self.mark(sid, "VISUALS", "OK", gen=st["gen"], revision_of=old, changes=notes)
+        print(sid, old, "->", ver, notes)
+        return self.run_story(sid)
 
     def route_revision(self, sid, rv, qc=None):
         owners = {i["owner"] for f in rv["files"].values() for i in f["issues"] if i.get("severity") == "REVISE"}
@@ -280,12 +334,31 @@ if __name__ == "__main__":
         if not load("smoke.json", {}).get("ok"):
             print("daily skipped: run 'smoke' first and get ok=true (state/smoke.json)"); sys.exit(0)
         pl = Pipeline()
+        for sid, st in list(pl.p["stories"].items()):
+            if st.get("stage") == "REVISION_REQUESTED" and not st.get("revision_note"):
+                try:
+                    pl.auto_revise(sid)
+                except Exception as e:
+                    import traceback; traceback.print_exc(); print(sid, "revision stopped:", e)
         for sid in next_ids(SETTINGS["stories_per_day"]):
             try:
                 pl.run_story(sid)
             except Exception as e:
                 import traceback; traceback.print_exc()
                 print(sid, "stopped:", e)   # e.g. QuotaExhausted -> confirmed capacity is logged in state/quota.json
+    elif cmd == "fromdraft":
+        # Produce a hand-written script (stories/*.draft.json): skips research and scripting, runs visuals onward.
+        draft = json.load(open(os.path.join(ROOT, sys.argv[2])))
+        pl = Pipeline(); sid = next_ids(1)[0] if len(sys.argv) < 4 else sys.argv[3]
+        draft["story_id"] = sid; wd = os.path.join(ROOT, "work", sid); os.makedirs(wd, exist_ok=True)
+        if not pl.done(sid, "SCRIPT"):
+            pl.mark(sid, "RESEARCH", "OK", source=sys.argv[2])
+            json.dump(draft.get("facts", {}), open(os.path.join(wd, "brief_v1.json"), "w"))
+            json.dump(normalize_story(draft), open(os.path.join(wd, "script_v1.json"), "w"), indent=2, ensure_ascii=False)
+            pl.mark(sid, "SCRIPT", "OK", source=sys.argv[2])
+        pl.run_story(sid)
+        if pl.p["stories"][sid]["stage"] == "REVISION_REQUESTED":
+            pl.auto_revise(sid)
     elif cmd == "rereview":
         # Re-run review on the cached render of each story waiting for revision, to record its issues (no new generation).
         import review

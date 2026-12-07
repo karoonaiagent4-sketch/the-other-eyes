@@ -387,17 +387,18 @@ function stamp(){ if(!lastAt) return;
   const s = Math.round((Date.now() - lastAt) / 1000); $('upd').textContent = (s < 60 ? 'อัปเดตเมื่อสักครู่' : 'อัปเดต ' + Math.round(s / 60) + ' นาทีที่แล้ว') + (src === 'demo' ? ' · ข้อมูลตัวอย่าง' : ''); }
 function load(){
   const b = $('refresh'); b.classList.add('spin'); b.disabled = true;
-  const done = d => { raw = d; lastAt = Date.now(); if(d && d.setupMissing) $('note').textContent = 'ยังไม่ได้ตั้งค่า Script Properties: ' + d.setupMissing.join(', ') + ' · หน้านี้จะแสดงข้อมูลจริงเมื่อใส่ค่าเหล่านี้ครบ'; render(d, d.serverNow ? new Date(d.serverNow) : new Date()); b.classList.remove('spin'); b.disabled = false; stamp(); };
+  const done = d => { raw = d; lastAt = Date.now(); if(d && d.setupMissing) $('note').textContent = 'ยังไม่ได้ตั้งค่า Script Properties: ' + d.setupMissing.join(', ') + ' · หน้านี้จะแสดงข้อมูลจริงเมื่อใส่ค่าเหล่านี้ครบ'; render(d, src === 'drive' || !d.serverNow ? new Date() : new Date(d.serverNow)); b.classList.remove('spin'); b.disabled = false; stamp(); };
   if(live) google.script.run.withSuccessHandler(done).withFailureHandler(err => { b.classList.remove('spin'); b.disabled = false; $('upd').textContent = 'โหลดไม่สำเร็จ: ' + (err && err.message || err); }).getOfficeData();
   else fromDrive().then(d => {
-    if(d && !d.note){ src = 'drive'; $('note').textContent = 'ข้อมูลจริงจาก Apps Script ซึ่งอัปเดตไฟล์ใน Google Drive ทุก 10 นาที · กดรีเฟรชเพื่อดึงรอบล่าสุด'; done(d); }
+    if(d && !d.note){ src = 'drive'; $('note').textContent = 'ข้อมูลจริงจาก Apps Script · ระบบเช็กทุก 1 นาทีและอัปเดตทันทีเมื่อมีงานเปลี่ยน'; done(d); }
     else { src = 'demo'; showDemoNote(d && d.note ? 'Apps Script ยังไม่ได้เขียนข้อมูลรอบแรก' : srcErr); done(DEMO_RAW || {}); }
   });
 }
 $('refresh').addEventListener('click', load);
 setInterval(() => { stamp(); }, 15000);
-setInterval(() => { if(!document.hidden) load(); }, 120000);
-document.addEventListener('visibilitychange', () => { if(!document.hidden && lastAt && Date.now() - lastAt > 60000) load(); });
+setInterval(() => { if(!document.hidden) load(); }, 60000);
+document.addEventListener('visibilitychange', () => { if(!document.hidden && lastAt && Date.now() - lastAt > 15000) load(); });
+window.addEventListener('pageshow', e => { if(e.persisted) load(); });
 
 const openAgent = e => {
   const c = e.target.closest('[data-n]'); if(!c || !M) return; const a = M.agents[+c.dataset.n];

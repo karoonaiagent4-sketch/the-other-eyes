@@ -21,6 +21,7 @@ function now() { return Date.now(); }
 function setup() {
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('tick').timeBased().everyMinutes(10).create();
+  ScriptApp.newTrigger('officeSnapshotIfChanged').timeBased().everyMinutes(1).create();
   ScriptApp.newTrigger('dailyAnalytics').timeBased().atHour(6).everyDays(1).inTimezone('Asia/Bangkok').create();
   if (!prop('HMAC_SECRET', null)) P.setProperty('HMAC_SECRET', Utilities.getUuid() + Utilities.getUuid());
   var miss = missingSetup();
@@ -77,7 +78,7 @@ function tick() {
   var miss = missingSetup();
   if (miss.length) { console.log('Not configured yet, skipping: ' + miss.join(', ')); return; }   // no emails, no API calls until setup is complete
   var errors = [];
-  [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, summaryIfQueueDone, writeOfficeSnapshot].forEach(function (step) {
+  [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, summaryIfQueueDone, officeSnapshotIfChanged].forEach(function (step) {
     try { step(); } catch (e) { errors.push(step.name + ': ' + e.message); console.error(step.name, e); }
   });
   if (errors.length) console.warn(errors.join('\n'));
@@ -385,6 +386,22 @@ function getOfficeData() {
 function writeOfficeSnapshot() {
   var id = prop('OFFICE_SNAPSHOT_FILE_ID', '1ClwGdWceUnU61Iq7W4S4ibuLR1lh5NwZ');
   if (id) DriveApp.getFileById(id).setContent(JSON.stringify(getOfficeData()));
+}
+/** Every minute: one cheap GitHub call for the latest commit; rewrite the office snapshot only when the repo state changed. */
+function officeSnapshotIfChanged() {
+  if (missingSetup().length) return;
+  var r = gh('get', '/commits/HEAD');
+  if (r.code >= 300 || !r.json) return;
+  var c = CacheService.getScriptCache();
+  if (c.get('officeSnapSha') === r.json.sha) return;
+  writeOfficeSnapshot();
+  c.put('officeSnapSha', r.json.sha, 21600);
+}
+/** Run once from the editor to add only the 1-minute office trigger, without touching the other triggers. */
+function installOfficeTrigger() {
+  var has = ScriptApp.getProjectTriggers().some(function (t) { return t.getHandlerFunction() === 'officeSnapshotIfChanged'; });
+  if (!has) ScriptApp.newTrigger('officeSnapshotIfChanged').timeBased().everyMinutes(1).create();
+  return has ? 'already installed' : 'installed';
 }
 function setPaused(paused) {
   return withState(paused ? 'PAUSE publishing queue' : 'resume publishing queue', function (s) { s.paused = !!paused; return s.paused; });

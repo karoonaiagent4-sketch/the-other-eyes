@@ -371,6 +371,22 @@ if __name__ == "__main__":
         pl.run_story(sid)
         if pl.p["stories"][sid]["stage"] == "REVISION_REQUESTED":
             pl.auto_revise(sid)
+    elif cmd == "testpackage":
+        # Queue an already-rendered test clip (test_assets/<id>) for the approval email, so the email -> approve -> private/draft
+        # post path can be tested end to end. Hashes are of these exact files; the package is labelled TEST in the email.
+        sid = sys.argv[2]; src = os.path.join(ROOT, "test_assets", sid); pk = json.load(open(os.path.join(src, "package.json")))
+        wd = os.path.join(ROOT, "work", sid); os.makedirs(wd, exist_ok=True); import shutil
+        files, shas = {}, {}
+        for a in ("16x9", "9x16"):
+            fn = f"{sid}_{a}_{pk['version']}.mp4"; shutil.copy(os.path.join(src, fn), os.path.join(wd, fn)); os.utime(os.path.join(wd, fn))
+            files[a] = fn; shas[a] = hashlib.sha256(open(os.path.join(wd, fn), "rb").read()).hexdigest()
+        r = load("ready.json", {"stories": []}); r["stories"] = [x for x in r["stories"] if x["story_id"] != sid]
+        r["stories"].append({"story_id": sid, "title": pk["title"], "synopsis_th": pk["synopsis_th"], "version": pk["version"], "test": True,
+            "asset_hash": hashlib.sha256((shas["16x9"] + shas["9x16"]).encode()).hexdigest(),
+            "copy_hash": hashlib.sha256(json.dumps(pk["copy"], sort_keys=True).encode()).hexdigest(), "copy": pk["copy"],
+            "review": "PASS", "review_note": pk["review_note"], "review_by_file": {"16x9": "PASS", "9x16": "PASS"},
+            "qc": {"youtube": "PASS", "facebook": "PASS"}, "files": files, "sha256": shas, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
+        save("ready.json", r); print(json.dumps(r["stories"][-1], ensure_ascii=False)[:600])
     elif cmd == "withdraw":
         # Pull a story from the approval queue (e.g. it passed on a check that was missing at the time) and hold it.
         pl = Pipeline(); sid = sys.argv[2]; why = " ".join(sys.argv[3:]) or "withdrawn"

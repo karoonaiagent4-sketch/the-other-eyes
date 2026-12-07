@@ -1,0 +1,64 @@
+{
+ "16x9": {
+  "checks": {
+   "format": {
+    "dur": 21.0,
+    "w": 1920,
+    "h": 1080,
+    "fps": 30.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "bytes": 5760461
+   },
+   "loudness": {
+    "integrated_lufs": -13.6,
+    "true_peak_dbfs": -2.3,
+    "lra_lu": 9.2
+   },
+   "loudness_jumps_off_cut": 0,
+   "flicker_events": 0,
+   "must_see_min_visible": 1.0
+  },
+  "issues": [
+   {
+    "timecode": "all",
+    "problem": "Runtime 21.0s under the 60 s series minimum",
+    "viewer_impact": "Too thin to carry a story arc; off-format for the channel",
+    "fix": "Rewrite with more beats (60-90 s)",
+    "owner": "Story Director",
+    "severity": "REVISE"
+   }
+  ]
+ },
+ "9x16": {
+  "checks": {
+   "format": {
+    "dur": 21.0,
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "bytes": 6653840
+   },
+   "loudness": {
+    "integrated_lufs": -13.6,
+    "true_peak_dbfs": -2.3,
+    "lra_lu": 9.2
+   },
+   "loudness_jumps_off_cut": 0,
+   "flicker_events": 0,
+   "must_see_min_visible": 1.0
+  },
+  "issues": [
+   {
+    "timecode": "all",
+    "problem": "Runtime 21.0s under the 60 s series minimum",
+    "viewer_impact": "Too thin to carry a story arc; off-format for the channel",
+    "fix": "Rewrite with more beats (60-90 s)",
+    "owner": "Story Director",
+    "severity": "REVISE"
+   }
+  ]
+ }
+}

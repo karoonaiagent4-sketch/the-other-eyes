@@ -3,5 +3,6 @@
   "approvals": {},
   "publish": {},
   "log": [],
-  "paused": false
+  "paused": false,
+  "seen": {}
 }

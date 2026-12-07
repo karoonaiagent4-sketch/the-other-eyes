@@ -1,0 +1,143 @@
+{
+ "story_id": "STORY-002",
+ "version": "v2",
+ "files": {
+  "16x9": {
+   "file": "STORY-002_16x9_v2.mp4",
+   "sha256": "5d732388d9779c34dc0e0fd2e54a7655236fa995b920032ebbfa920340c7c899",
+   "verdict": "PASS",
+   "checks": {
+    "format": {
+     "dur": 28.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 9194117
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -3.0,
+     "lra_lu": 0.2
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0
+   },
+   "issues": [
+    {
+     "timecode": "00:00:00.000",
+     "problem": "AI reviewer (for approver): The octopus is small and far from the camera, making it hard to see details.",
+     "viewer_impact": "The viewer might struggle to see the octopus's features clearly.",
+     "fix": "Increase the size of the octopus or bring it closer to the camera.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00:02.500",
+     "problem": "AI reviewer (for approver): The octopus's eyes are not clearly visible.",
+     "viewer_impact": "The viewer might find it hard to understand the octopus's actions.",
+     "fix": "Enhance the visibility of the octopus's eyes.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00:05.000",
+     "problem": "AI reviewer (for approver): The diver is visible in the background but is small and not clearly defined.",
+     "viewer_impact": "The viewer might not notice the diver at first glance.",
+     "fix": "Make the diver more prominent or introduce them more clearly in a later shot.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00:10.000",
+     "problem": "AI reviewer (for approver): The octopus's color change is not dramatic enough.",
+     "viewer_impact": "The viewer might not notice the color change.",
+     "fix": "Increase the contrast of the color change.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00:15.000",
+     "problem": "AI reviewer (for approver): The octopus's interaction with the diver is not clear.",
+     "viewer_impact": "The viewer might not understand what is happening.",
+     "fix": "Make the interaction more visible or add a caption to explain.",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "source": "vision"
+    }
+   ],
+   "hold_reasons": [],
+   "downgraded": "vision issues left after a targeted visual revision go to the approver"
+  },
+  "9x16": {
+   "file": "STORY-002_9x16_v2.mp4",
+   "sha256": "e3a1b5fae602108284829561ad571e7d9654dd051a78a8aa2734459c5abf3cee",
+   "verdict": "PASS",
+   "checks": {
+    "format": {
+     "dur": 28.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 8490579
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -3.0,
+     "lra_lu": 0.2
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0
+   },
+   "issues": [
+    {
+     "timecode": "00:00",
+     "problem": "AI reviewer (for approver): The octopus's eyes are not clearly visible in the first frame.",
+     "viewer_impact": "The viewer may have difficulty understanding the octopus's actions.",
+     "fix": "Increase the size of the octopus's eyes or improve the lighting.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:02.5",
+     "problem": "AI reviewer (for approver): The school of fish is not clearly visible.",
+     "viewer_impact": "The viewer may not understand the environment.",
+     "fix": "Improve the visibility of the fish or remove them if not essential.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:10",
+     "problem": "AI reviewer (for approver): The octopus's color change is not dramatic enough.",
+     "viewer_impact": "The viewer may not notice the color change.",
+     "fix": "Increase the contrast of the color change.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:20",
+     "problem": "AI reviewer (for approver): The diver's face is partially visible and not essential to the story.",
+     "viewer_impact": "The viewer may focus on the diver instead of the octopus.",
+     "fix": "Crop the diver's face or make it less visible.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision"
+    }
+   ],
+   "hold_reasons": [],
+   "downgraded": "vision issues left after a targeted visual revision go to the approver"
+  }
+ }
+}

@@ -276,7 +276,7 @@
       "revision_note": "S08: nest edge cut in 9:16 at start of pull-back; true peak -1.2 dBTP"
     },
     "STORY-002": {
-      "stage": "VISUALS",
+      "stage": "READY_FOR_APPROVAL",
       "history": [
         {
           "at": "2026-12-07 11:03 (Asia/Bangkok)",
@@ -314,10 +314,244 @@
           "status": "ERROR",
           "error": "unsupported operand type(s) for +: 'dict' and 'str'",
           "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:06 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:07 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:07 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:09 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:09 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:09 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "REVISE",
+          "verdicts": {
+            "16x9": "REVISE",
+            "9x16": "REVISE"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:00",
+              "problem": "The octopus is small and far from the camera. It is hard to see.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:12.500",
+              "problem": "The octopus changes color but the change is not very clear.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:22.500",
+              "problem": "The diver and octopus are close but the interaction is not clear.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The diver is not visible in the shot where the octopus first notices it (S02).",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The octopus's color change in S03 is not clearly visible as a communication attempt.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "The diver's reaction to the octopus's color change in S04 is not clearly visible.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:09 (Asia/Bangkok)",
+          "stage": "REVISION_REQUESTED",
+          "status": "OPEN",
+          "owners": [
+            "Visual Design"
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-07 12:10 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 1,
+          "reused": "v1"
+        },
+        {
+          "at": "2026-12-07 12:10 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 1,
+          "reused": "v1"
+        },
+        {
+          "at": "2026-12-07 12:10 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 1,
+          "revision_of": "v1",
+          "changes": [
+            "S02: regenerated (The octopus changes color but the change is not very clear.; The diver is not visible in the shot where the octopus firs)",
+            "S04: regenerated (The diver and octopus are close but the interaction is not clear.; The diver's reaction to the octopus's color change in)",
+            "S03: regenerated (The octopus's color change in S03 is not clearly visible as a communication attempt.)"
+          ]
+        },
+        {
+          "at": "2026-12-07 12:10 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:11 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:11 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:12 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:00.000",
+              "problem": "AI reviewer (for approver): The octopus is small and far from the camera, making it hard to see details.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:02.500",
+              "problem": "AI reviewer (for approver): The octopus's eyes are not clearly visible.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:05.000",
+              "problem": "AI reviewer (for approver): The diver is visible in the background but is small and not clearly defined.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:10.000",
+              "problem": "AI reviewer (for approver): The octopus's color change is not dramatic enough.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:15.000",
+              "problem": "AI reviewer (for approver): The octopus's interaction with the diver is not clear.",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "AI reviewer (for approver): The octopus's eyes are not clearly visible in the first frame.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:02.5",
+              "problem": "AI reviewer (for approver): The school of fish is not clearly visible.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:10",
+              "problem": "AI reviewer (for approver): The octopus's color change is not dramatic enough.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:20",
+              "problem": "AI reviewer (for approver): The diver's face is partially visible and not essential to the story.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:12 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:13 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "gen": 1
+        },
+        {
+          "at": "2026-12-07 12:13 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v2",
+          "gen": 1
         }
       ],
-      "loops": {},
-      "status": "ERROR"
+      "loops": {
+        "Visual Design": 1
+      },
+      "status": "OK",
+      "gen": 1
     },
     "STORY-003": {
       "stage": "VISUALS",
@@ -669,40 +903,46 @@
   },
   "agents": {
     "research": {
-      "story": "STORY-005",
+      "story": "STORY-002",
       "stage": "RESEARCH",
       "status": "OK",
-      "at": "2026-12-07 11:20 (Asia/Bangkok)"
+      "at": "2026-12-07 12:10 (Asia/Bangkok)"
     },
     "story_director": {
-      "story": "STORY-005",
+      "story": "STORY-002",
       "stage": "SCRIPT",
       "status": "OK",
-      "at": "2026-12-07 11:21 (Asia/Bangkok)"
+      "at": "2026-12-07 12:10 (Asia/Bangkok)"
     },
     "visual_design": {
-      "story": "STORY-005",
+      "story": "STORY-002",
       "stage": "VISUALS",
       "status": "OK",
-      "at": "2026-12-07 11:22 (Asia/Bangkok)"
+      "at": "2026-12-07 12:10 (Asia/Bangkok)"
     },
     "editing_sound": {
-      "story": "STORY-005",
+      "story": "STORY-002",
       "stage": "RENDER",
       "status": "OK",
-      "at": "2026-12-07 11:36 (Asia/Bangkok)"
+      "at": "2026-12-07 12:11 (Asia/Bangkok)"
     },
     "post_production_review": {
-      "story": "STORY-005",
+      "story": "STORY-002",
       "stage": "REVIEW",
-      "status": "REVISE",
-      "at": "2026-12-07 11:36 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-07 12:12 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "STORY-005",
-      "stage": "REVISION_REQUESTED",
-      "status": "OPEN",
-      "at": "2026-12-07 11:36 (Asia/Bangkok)"
+      "story": "STORY-002",
+      "stage": "READY_FOR_APPROVAL",
+      "status": "OK",
+      "at": "2026-12-07 12:13 (Asia/Bangkok)"
+    },
+    "final_qc": {
+      "story": "STORY-002",
+      "stage": "QC",
+      "status": "OK",
+      "at": "2026-12-07 12:13 (Asia/Bangkok)"
     }
   }
 }

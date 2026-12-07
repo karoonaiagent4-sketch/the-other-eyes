@@ -1,0 +1,114 @@
+{
+ "story_id": "STORY-002",
+ "version": "v1",
+ "files": {
+  "16x9": {
+   "file": "STORY-002_16x9_v1.mp4",
+   "sha256": "9ba933f7538c434dc5d06aa513db54b35a92c2137643431cc96e26c5edb9dad4",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 28.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 9748719
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -2.6,
+     "lra_lu": 0.3
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0
+   },
+   "issues": [
+    {
+     "timecode": "00:00",
+     "problem": "The octopus is small and far from the camera. It is hard to see.",
+     "viewer_impact": "The viewer might not notice the octopus at the beginning.",
+     "fix": "Make the octopus larger or closer to the camera in the first frame.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00:12.500",
+     "problem": "The octopus changes color but the change is not very clear.",
+     "viewer_impact": "The viewer might not see the color change clearly.",
+     "fix": "Make the color change more distinct or add a zoom to highlight it.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00:22.500",
+     "problem": "The diver and octopus are close but the interaction is not clear.",
+     "viewer_impact": "The viewer might not understand what is happening between the diver and the octopus.",
+     "fix": "Add more detail to show the interaction, such as the diver reaching out or the octopus moving towards the diver.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-002_9x16_v1.mp4",
+   "sha256": "71f781ac24044c695a23a434fcd5e4074f0e98f5e5cafcabef3349c749e9ce4b",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 28.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 8704048
+    },
+    "loudness": {
+     "integrated_lufs": -14.1,
+     "true_peak_dbfs": -2.6,
+     "lra_lu": 0.3
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0
+   },
+   "issues": [
+    {
+     "timecode": "00:00",
+     "problem": "The diver is not visible in the shot where the octopus first notices it (S02).",
+     "viewer_impact": "Confusion about when the diver appears.",
+     "fix": "Make the diver visible in S02.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The octopus's color change in S03 is not clearly visible as a communication attempt.",
+     "viewer_impact": "Unclear motivation for the octopus's action.",
+     "fix": "Enhance the visual difference between the octopus's normal and changed colors.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The diver's reaction to the octopus's color change in S04 is not clearly visible.",
+     "viewer_impact": "Unclear response of the diver to the octopus's communication.",
+     "fix": "Make the diver's reaction (e.g., smile) more visible.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

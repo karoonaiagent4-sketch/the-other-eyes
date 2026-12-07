@@ -1,0 +1,177 @@
+{
+ "story_id": "STORY-002",
+ "slug": "octopus-decision",
+ "title": "The Octopus's Dilemma",
+ "protagonist": {
+  "type": "animal",
+  "name": "octopus",
+  "pov_height_cm": 30
+ },
+ "logline": "An octopus must decide whether to change color to blend in with a school of fish or to communicate with a diver.",
+ "central_question": "How do I avoid being eaten?",
+ "answer": "The octopus changes color to communicate with the diver.",
+ "synopsis_th": "",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "Octopuses can change color to blend in with their surroundings.",
+    "source": "https://www.nationalgeographic.org/animals/invertebrates/facts/octopus"
+   },
+   {
+    "claim": "Octopuses use color change to communicate with other octopuses and predators.",
+    "source": "https://www.sciencedaily.com/releases/2020/02/200206114337.htm"
+   }
+  ],
+  "fiction": [
+   "The octopus choosing to communicate with the diver over blending in"
+  ]
+ },
+ "runtime_target_s": 80,
+ "audio_design": "No dialogue or narration. Water sounds = environment. Octopus color changes = visual cues. Diver's presence = bubbles and equipment sounds.",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Octopus, 30 cm, forward",
+   "camera": "steady push forward",
+   "action": "A school of fish swims by. The octopus watches, its eyes moving.",
+   "sound": "water flow, fish sounds",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-002/S01.jpg",
+    "prompt": "A photorealistic image of a school of small fish swimming by a mottled brown octopus on the ocean floor, with the octopus's eyes moving to follow them. The camera is at the octopus's eye height, 30 cm, looking forward. The scene is lit with soft, diffused light from above. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.3,
+     0.4,
+     0.6,
+     0.7
+    ]
+   ],
+   "text": [],
+   "sound_cues": []
+  },
+  {
+   "id": "S02",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Observer, wide",
+   "camera": "slow pan right",
+   "action": "A diver appears in the distance, bubbles rising. The octopus notices.",
+   "sound": "bubbles, diver's equipment",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-002/S02.jpg",
+    "prompt": "A photorealistic image of a diver in the distance, with bubbles rising, and the octopus noticing in the foreground. The camera is at observer's height, looking wide. The scene is lit with soft, diffused light from above. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.2,
+     0.5,
+     0.4,
+     0.8
+    ]
+   ],
+   "text": [],
+   "sound_cues": []
+  },
+  {
+   "id": "S03",
+   "dur": 9.0,
+   "scene": "still",
+   "pov": "Octopus, close-up",
+   "camera": "slow zoom in",
+   "action": "The octopus changes color to a bright pattern. It looks at the diver.",
+   "sound": "no sound",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-002/S03.jpg",
+    "prompt": "A photorealistic close-up image of the octopus changing color to a bright blue and yellow pattern as it looks at the diver. The camera is at the octopus's eye height, 30 cm, zoomed in. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.4,
+     0.3,
+     0.6,
+     0.6
+    ]
+   ],
+   "text": [],
+   "sound_cues": []
+  },
+  {
+   "id": "S04",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Diver, reaction",
+   "camera": "slow smile",
+   "action": "The diver sees the octopus and smiles. The octopus and diver interact.",
+   "sound": "diver's voice, bubbles",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-002/S04.jpg",
+    "prompt": "A photorealistic image of the diver seeing the octopus and smiling, with the octopus and diver interacting. The camera is at the diver's height, looking at the octopus's reaction. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.3,
+     0.4,
+     0.5,
+     0.7
+    ]
+   ],
+   "text": [],
+   "sound_cues": []
+  }
+ ],
+ "platform_copy": {
+  "youtube": {
+   "title": "The Octopus's Dilemma",
+   "description": "An octopus must decide whether to change color to blend in with a school of fish or to communicate with a diver."
+  },
+  "facebook": {
+   "title": "The Octopus's Dilemma",
+   "description": "Watch as an octopus makes a surprising decision to communicate with a diver."
+  }
+ },
+ "usage_rights": [
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic image of a school of small fish swimming by a mottled brown octopus on the ocean floor, with the octopus's eyes moving to follow them. The camera is at the octopus's eye height, 30 cm, looking forward. The scene is lit with soft, diffused light from above. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+   "seed": null,
+   "asset": "S01.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic image of a diver in the distance, with bubbles rising, and the octopus noticing in the foreground. The camera is at observer's height, looking wide. The scene is lit with soft, diffused light from above. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+   "seed": null,
+   "asset": "S02.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic close-up image of the octopus changing color to a bright blue and yellow pattern as it looks at the diver. The camera is at the octopus's eye height, 30 cm, zoomed in. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+   "seed": null,
+   "asset": "S03.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "A photorealistic image of the diver seeing the octopus and smiling, with the octopus and diver interacting. The camera is at the diver's height, looking at the octopus's reaction. | protagonist: type: animal; name: octopus; shape: soft, boneless body with eight arms covered in suckers; colors: mottled brown, bright blue and yellow; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy bottom; colors: browns, tans, blues; size_cm: wide, expansive; materials: rock, sand, water; diver: shape: humanoid figure in diving gear; colors: black, silver, blue; size_cm: taller than octopus; materials: metal, rubber, plastic; light_direction: soft, diffused light from above; time_of_day: daytime",
+   "seed": null,
+   "asset": "S04.jpg"
+  },
+  {
+   "asset": "octopus",
+   "model": "generated",
+   "licence": "MIT",
+   "source_url": "",
+   "created": "2023-12-01"
+  }
+ ],
+ "captions": []
+}

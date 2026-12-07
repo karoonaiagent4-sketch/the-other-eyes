@@ -98,7 +98,7 @@ class Warper:
 
 class Pollen:
     """Out-of-focus specks drifting in the sunlight, pushed by the same wind."""
-    def __init__(self, W, H, n=40, seed=7):
+    def __init__(self, W, H, n=24, seed=7):
         r = np.random.default_rng(seed)
         self.p = np.c_[r.uniform(0, W, n), r.uniform(0, H, n)]
         self.z = r.uniform(0.2, 1.0, n)                 # 1 = near: bigger, softer, faster
@@ -120,11 +120,11 @@ class Pollen:
         for (x0, y0), z, ph in zip(self.p, self.z, self.ph):
             x = (x0 + t * (25 + 90 * wind) * z + 12 * math.sin(t * 0.9 + ph)) % self.W
             y = (y0 - t * 8 * z + 10 * math.sin(t * 0.6 + ph * 2)) % self.H
-            rad = int(2 + 9 * z); s = self._sprite(rad); k = s.shape[0] // 2
+            rad = int(3 + 10 * z); s = self._sprite(rad); k = s.shape[0] // 2
             xi, yi = int(x), int(y)
             x1, x2, y1, y2 = max(xi - k, 0), min(xi + k + 1, self.W), max(yi - k, 0), min(yi + k + 1, self.H)
             if x1 >= x2 or y1 >= y2:
                 continue
-            sp = s[y1 - yi + k:y2 - yi + k, x1 - xi + k:x2 - xi + k] * (0.55 - 0.25 * z) * alpha * 255
+            sp = s[y1 - yi + k:y2 - yi + k, x1 - xi + k:x2 - xi + k] * (0.32 - 0.14 * z) * alpha * 255
             out[y1:y2, x1:x2] += sp[..., None] * np.array([1.0, 0.97, 0.85], np.float32)
         return np.clip(out, 0, 255).astype(np.uint8)

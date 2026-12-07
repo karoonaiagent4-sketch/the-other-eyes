@@ -304,15 +304,15 @@ function scene(m){
   const T = 30, defs = `<defs><radialGradient id="hubG"><stop offset="0" stop-color="#f5a030" stop-opacity=".6"/><stop offset="1" stop-color="#f8ebd6" stop-opacity=".15"/></radialGradient>
   <linearGradient id="cone" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffc970" stop-opacity=".5"/><stop offset="1" stop-color="#ffc970" stop-opacity="0"/></linearGradient>
   <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#8d8a99" stop-opacity=".28"/></linearGradient>
-  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf4e8"/><stop offset="1" stop-color="#efe2cc"/></linearGradient></defs>`;
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9b24c"/><stop offset="1" stop-color="#f09a2c"/></linearGradient></defs>`;
   const sky = [[-430,-110,150,42],[410,-140,170,48],[-470,360,190,50],[470,330,160,46],[0,-175,220,34],[-250,520,210,44],[300,540,180,40]].map(([x,y,rx,ry]) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#fff" opacity=".7"/><ellipse cx="${x + rx*.35}" cy="${y - ry*.5}" rx="${rx*.5}" ry="${ry*.8}" fill="#fff" opacity=".7"/>`).join('');
   const slab = poly([P(N,0),P(N,N),P(N,N,-T),P(N,0,-T)], '#062b35', OL) + poly([P(0,N),P(N,N),P(N,N,-T),P(0,N,-T)], '#0b3642', OL) + poly([P(0,0),P(N,0),P(N,N),P(0,N)], 'url(#floor)', OL)
     + poly([P(N,0,-T),P(N,N,-T),P(N,N,-T-5),P(N,0,-T-5)], '#f5a030') + poly([P(0,N,-T),P(N,N,-T),P(N,N,-T-5),P(0,N,-T-5)], '#f5a030');
-  let grid = ''; for(let k = 1; k < N; k++) grid += `<path d="M${pts([P(k,0)])} L${pts([P(k,N)])} M${pts([P(0,k)])} L${pts([P(N,k)])}" stroke="#e2d2b6" stroke-width="1"/>`;
+  let grid = ''; for(let k = 1; k < N; k++) grid += `<path d="M${pts([P(k,0)])} L${pts([P(k,N)])} M${pts([P(0,k)])} L${pts([P(N,k)])}" stroke="#e08a1e" stroke-opacity=".7" stroke-width="1"/>`;
   const WH = 170, walls = poly([P(0,0),P(N,0),P(N,0,WH),P(0,0,WH)], 'url(#glass)') + poly([P(0,0),P(0,N),P(0,N,WH),P(0,0,WH)], 'url(#glass)')
     + Array.from({length:N/2+1}, (_, k) => `<path d="M${pts([P(k*2,0)])} L${pts([P(k*2,0,WH)])} M${pts([P(0,k*2)])} L${pts([P(0,k*2,WH)])}" stroke="#1d5563" stroke-width="5"/>`).join('')
     + `<path d="M${pts([P(0,N,WH)])} L${pts([P(0,0,WH)])} L${pts([P(N,0,WH)])}" stroke="#174a57" stroke-width="8" fill="none"/><path d="M${pts([P(0,N,2)])} L${pts([P(0,0,2)])} L${pts([P(N,0,2)])}" stroke="#cbbfe6" stroke-width="3" fill="none"/>`;
-  const rugs = m.agents.map((a, n) => { const [ci, cj] = a.at; return `<ellipse cx="${P(ci+.4,cj+.1)[0]}" cy="${P(ci+.4,cj+.1)[1]}" rx="${1.75*W*1.414}" ry="${1.75*H*1.414}" fill="${RUG[n]}" opacity=".85"/>`; }).join('')
+  const rugs = m.agents.map((a, n) => { const [ci, cj] = a.at; return `<ellipse cx="${P(ci+.4,cj+.1)[0]}" cy="${P(ci+.4,cj+.1)[1]}" rx="${1.75*W*1.414}" ry="${1.75*H*1.414}" fill="${RUG[n]}" opacity=".45"/>`; }).join('')
     + `<ellipse cx="${P(C,C)[0]}" cy="${P(C,C)[1]}" rx="${2.6*W*1.414}" ry="${2.6*H*1.414}" fill="none" stroke="#c3a6f5" stroke-opacity=".6" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>`;
   const items = [];
   m.agents.forEach((a, n) => { const [ci, cj] = a.at; items.push([ci + cj + .3, robot(a, n)]); });

@@ -1,10 +1,21 @@
 {
-  "at": "2026-12-07 10:13 (Asia/Bangkok)",
+  "at": "2026-12-07 10:14 (Asia/Bangkok)",
   "provider": "cloudflare",
   "llm": {
     "logline": "As I scurry through the cracks of a creaky old home, I uncover the secrets of my human family and learn that even the smallest creatures can make a big impact."
   },
-  "ok": false,
-  "error": "HTTPError: HTTP Error 400: Bad Request",
-  "neurons_today": 232.9
+  "image": {
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "licence": "Apache-2.0 (FLUX.1 [schnell])",
+    "prompt": "Photoreal macro, night, a small house gecko on the outside of a lit kitchen window, raindrops on glass",
+    "seed": null,
+    "bytes": 436099
+  },
+  "vision": {
+    "animal": "gecko",
+    "where": "on a window"
+  },
+  "ok": true,
+  "neurons_today": 353.1,
+  "evidence": "Copied from the job log of GitHub Actions run 47740839464; the run's own state commit failed on a network timeout during git pull."
 }

@@ -286,9 +286,9 @@ function cables(m){
     const d = 'M' + pts([P(...p)]) + ' L' + pts([P(...q)]);
     const hot = state === 'working', c = COL[state] || COL.working;
     const lc = hot ? c : '#f5a030';
-    out.push(`<path d="${d}" stroke="#062b35" stroke-width="14" stroke-linecap="round" fill="none"/><path d="${d}" stroke="${lc}" stroke-width="${hot ? 12 : 9}" stroke-linecap="round" fill="none" opacity="${hot ? .35 : .18}"/><path id="${id}" d="${d}" stroke="${lc}" stroke-width="${hot ? 4.5 : 3}" stroke-linecap="round" fill="none" class="flow${hot ? '' : ' slow'}"/>`);
+    out.push(`<path d="${d}" stroke="#062b35" stroke-width="6" stroke-opacity=".55" stroke-linecap="round" fill="none"/><path d="${d}" stroke="${lc}" stroke-width="${hot ? 7 : 5}" stroke-linecap="round" fill="none" opacity="${hot ? .35 : .18}"/><path id="${id}" d="${d}" stroke="${lc}" stroke-width="${hot ? 2.2 : 1.5}" stroke-linecap="round" fill="none" class="flow${hot ? '' : ' slow'}"/>`);
     const n = hot ? 3 : 2, dur = hot ? 1.6 : 4.5;
-    for(let k = 0; k < n; k++) pulse.push(`<g class="pulse"><circle r="${hot ? 11 : 8}" fill="${lc}" opacity=".35"/><circle r="${hot ? 5.5 : 4}" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(k*dur/n + id.length*0.37).toFixed(2)}s" repeatCount="indefinite"><mpath href="#${id}" xlink:href="#${id}"/></animateMotion></g>`);
+    for(let k = 0; k < n; k++) pulse.push(`<g class="pulse"><circle r="${hot ? 6 : 4.5}" fill="${lc}" opacity=".35"/><circle r="${hot ? 3 : 2.2}" fill="#fff"/><animateMotion dur="${dur}s" begin="-${(k*dur/n + id.length*0.37).toFixed(2)}s" repeatCount="indefinite"><mpath href="#${id}" xlink:href="#${id}"/></animateMotion></g>`);
   };
   const ang = a => { const [i, j] = a.at; return Math.atan2(j - C, i - C); };
   const ring = A.map((a, n) => n).sort((x, y) => ang(A[x]) - ang(A[y]));

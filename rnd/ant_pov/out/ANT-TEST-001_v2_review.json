@@ -1,0 +1,51 @@
+{
+  "story_id": "ANT-TEST-001",
+  "version": "v2",
+  "files": {
+    "9x16": {
+      "file": "ANT-TEST-001_9x16_v2.mp4",
+      "sha256": "1687e6d330c77a53d6ccd510e92e10198e0d53a59e1c886f07c550fadf90adf1",
+      "verdict": "REVISE",
+      "checks": {
+        "format": {
+          "dur": 21.0,
+          "w": 1080,
+          "h": 1920,
+          "fps": 30.0,
+          "vcodec": "h264",
+          "acodec": "aac",
+          "bytes": 6850982
+        },
+        "loudness": {
+          "integrated_lufs": -13.6,
+          "true_peak_dbfs": -2.3,
+          "lra_lu": 9.2
+        },
+        "loudness_jumps_off_cut": 0,
+        "flicker_events": 0,
+        "must_see_min_visible": 1.0,
+        "key_sound_cues_checked": 2,
+        "key_sound_cues_failed": 0
+      },
+      "issues": [
+        {
+          "timecode": "00:00:07.500",
+          "problem": "Ant's antennae are not fully visible",
+          "viewer_impact": "The ant's action is not clear",
+          "fix": "Increase ant's antennae visibility",
+          "owner": "Visual Design",
+          "severity": "REVISE"
+        },
+        {
+          "timecode": "00:00:15.000",
+          "problem": "Text overlaps with grass blades",
+          "viewer_impact": "The text is hard to read",
+          "fix": "Adjust text position",
+          "owner": "Visual Design",
+          "severity": "REVISE"
+        }
+      ],
+      "hold_reasons": []
+    }
+  }
+}

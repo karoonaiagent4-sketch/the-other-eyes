@@ -1,7 +1,12 @@
 CF_ACCOUNT_ID set: yes; CF_API_TOKEN set: yes
+[0;93m2026-12-07 03:31:22.321759407 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+   depth S01_s1.png model ok mean=0.58
+   depth S02_s2.png model ok mean=0.46
+   depth S03_s2.png model ok mean=0.45
+   depth S04_s1.png model ok mean=0.19
+   depth S05_s2.png model ok mean=0.25
 9x16 REVISE {"integrated_lufs": -13.6, "true_peak_dbfs": -2.3, "lra_lu": 9.2} key cues 2 failed 0
-   REVISE 00:00:02.500 Caption text overlaps with key action
-   NOTE 00:00:07.500 Ant's antennae are slightly blurry
-   REVISE 00:00:15.000 Sky and sun might be overexposed
-done {'stills_s': 0.0, 'render_s': 177.3, 'sound_mux_qa_s': 40.3, 'frames': 630, 'runner': 'GitHub Actions 1000000007', 'nproc': 2}
+   REVISE 00:00:07.500 Ant's antennae are not fully visible
+   REVISE 00:00:15.000 Text overlaps with grass blades
+done {'stills_s': 0.0, 'render_s': 122.3, 'sound_mux_qa_s': 18.5, 'depth_s': 9.9, 'frames': 630, 'runner': 'GitHub Actions 1000000008', 'nproc': 2}
 exit 0

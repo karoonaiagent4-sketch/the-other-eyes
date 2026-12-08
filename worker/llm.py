@@ -25,7 +25,7 @@ CF_TEXT_MODEL = os.environ.get("CF_TEXT_MODEL", "@cf/meta/llama-4-scout-17b-16e-
 NEURON_RATES = {"@cf/meta/llama-4-scout-17b-16e-instruct": (24545, 77273),
                 "@cf/meta/llama-3.1-8b-instruct-fp8-fast": (4119, 34868),
                 "@cf/meta/llama-3.2-11b-vision-instruct": (4410, 61493)}
-NEURONS_PER_IMAGE = 57.6          # FLUX.1 schnell 1024x1024, 4 steps
+NEURONS_PER_IMAGE = 172.8         # FLUX.1 schnell, 4 steps: measured by Cloudflare analytics 2026-12-07 (9 images = 1,555.2); the price page's 57.6 under-counted 3x
 DAILY_NEURONS = int(os.environ.get("CF_DAILY_NEURONS", "10000"))
 RESERVE = 0.10                    # stop before the free cap so a run never hits it mid-story
 
@@ -61,9 +61,46 @@ def _first_ok(kind, calls):
             _count(f"fallback_{p}")
 
 
-def neurons_today():
+def _counted_today():
     q = json.load(open(QUOTA_FILE)) if os.path.exists(QUOTA_FILE) else {}
     return q.get(time.strftime("%Y-%m-%d", time.gmtime()), {}).get("cf_neurons", 0)
+
+
+ACTUAL_TTL_S = 600   # re-read Cloudflare's own figure at most every 10 min
+_actual = {"at": 0, "day": None, "neurons": None, "counted": 0}
+
+
+def cf_actual_today():
+    """Neurons the whole Cloudflare account used today (UTC) per its analytics, or None if it can't be read
+    (token without Account Analytics Read, network error). Sees usage this run's counter can't: R&D workflows,
+    other scripts on the same account. Analytics can lag a few minutes."""
+    import urllib.request
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    q = {"query": """query($a:String!,$s:Time!,$e:Time!){viewer{accounts(filter:{accountTag:$a}){
+          aiInferenceAdaptiveGroups(limit:500,filter:{datetime_geq:$s,datetime_leq:$e}){sum{totalNeurons} dimensions{datetimeHour}}}}}""",
+         "variables": {"a": os.environ["CF_ACCOUNT_ID"], "s": day + "T00:00:00Z", "e": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}}
+    try:
+        req = urllib.request.Request("https://api.cloudflare.com/client/v4/graphql", data=json.dumps(q).encode(),
+                                     headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"], "Content-Type": "application/json"})
+        r = json.load(urllib.request.urlopen(req, timeout=30))
+        rows = r["data"]["viewer"]["accounts"][0]["aiInferenceAdaptiveGroups"]
+        return round(sum(x["sum"]["totalNeurons"] for x in rows), 1)
+    except Exception as e:
+        print(f"llm: Cloudflare analytics not readable ({type(e).__name__}: {str(e)[:120]}), using the local counter only")
+        return None
+
+
+def neurons_today():
+    """The higher of this repo's own counter and Cloudflare's figure for the account (plus what we counted since reading it)."""
+    counted = _counted_today()
+    if not (os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN")):
+        return counted
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    if _actual["day"] != day or time.time() - _actual["at"] > ACTUAL_TTL_S:
+        _actual.update(at=time.time(), day=day, neurons=cf_actual_today(), counted=counted)
+    if _actual["neurons"] is None:
+        return counted
+    return max(counted, _actual["neurons"] + counted - _actual["counted"])
 
 
 def _budget(need):

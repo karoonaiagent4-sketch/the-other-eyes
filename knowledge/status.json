@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-08 09:10 (Asia/Bangkok)",
-  "last_daily": null,
+  "last_daily": "2026-12-08",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
       "topic": "creative direction for a series identity",
       "last": null,
-      "mode": "not_started",
-      "why": null,
+      "mode": "discover_only",
+      "why": "QuotaExhausted: b'{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare\\'s Workers Paid plan if you would like to continue usage. (0f6d7d",
       "entries": 0,
       "by_reliability": {
         "low": 0,
@@ -23,8 +23,8 @@
       "name": "Research Agent",
       "topic": "source verification and lateral reading",
       "last": null,
-      "mode": "not_started",
-      "why": null,
+      "mode": "discover_only",
+      "why": "QuotaExhausted: b'{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare\\'s Workers Paid plan if you would like to continue usage. (355e0c",
       "entries": 0,
       "by_reliability": {
         "low": 0,
@@ -40,8 +40,8 @@
       "name": "Story Director",
       "topic": "hook design in the first 3 seconds",
       "last": null,
-      "mode": "not_started",
-      "why": null,
+      "mode": "discover_only",
+      "why": "QuotaExhausted: b'{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare\\'s Workers Paid plan if you would like to continue usage. (6d5e51",
       "entries": 0,
       "by_reliability": {
         "low": 0,
@@ -292,7 +292,7 @@
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
   "sources": {
-    "ok": 0,
+    "ok": 16,
     "error": 0,
     "errors": {}
   },

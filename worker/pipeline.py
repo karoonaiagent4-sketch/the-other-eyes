@@ -234,12 +234,16 @@ class Pipeline:
         if not yt.get("synthetic_media_disclosure"): out["youtube"]["issues"].append("synthetic media disclosure missing")
         if not fb.get("is_ai_generated"): out["facebook"]["issues"].append("AI self-declaration missing")
         if review["files"]["9x16"]["checks"]["format"]["dur"] > 90: out["facebook"]["issues"].append("Reels > 90 s")
-        if not self.offline:
-            out = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+        rule_failed = any(out[p]["issues"] for p in ("youtube", "facebook"))
+        if not self.offline and not rule_failed:   # a rule failure already sends the story back: no model call needed
+            model = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+            for p in ("youtube", "facebook"):   # the model adds to the rule checks, never replaces them
+                m = model.get(p) if isinstance(model.get(p), dict) else {"verdict": "FAIL", "issues": [f"final QC model gave no {p} verdict"]}
+                out[p] = {**m, "verdict": m.get("verdict", "FAIL"), "issues": out[p]["issues"] + list(m.get("issues") or [])}
         for p, iss in credit_issues(story["platform_copy"], story).items():   # rule check after the model's opinion, never overridden by it
             out[p]["issues"] = list(out[p].get("issues", [])) + iss
         for p in ("youtube", "facebook"):
-            if out[p]["issues"]: out[p]["verdict"] = "FAIL"
+            if out[p]["issues"] or out[p]["verdict"] != "PASS": out[p]["verdict"] = "FAIL"
         return out
 
     # ------------------------------------------------------------------ run one story

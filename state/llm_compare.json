@@ -1,0 +1,439 @@
+{
+  "at": "2026-12-08 14:01 (Asia/Bangkok)",
+  "story": "STORY-005",
+  "baseline_cloudflare_story": {
+    "story_id": "STORY-005",
+    "slug": "octopus-communication",
+    "title": "The Octopus's Signal",
+    "protagonist": {
+      "type": "animal",
+      "name": "octopus",
+      "pov_height_cm": 30
+    },
+    "logline": "An octopus must decide whether to hide from a diver or communicate. What will it do?",
+    "central_question": "Should I hide or communicate?",
+    "answer": "The octopus changes color to communicate with the diver.",
+    "synopsis_th": "ปลาหมึกตัดสินใจว่าจะซ่อนตัวจากนักดำน้ำหรือสื่อสารกับเขา",
+    "fiction_vs_fact": {
+      "fact": [
+        {
+          "claim": "Octopuses can change color to blend in with their surroundings.",
+          "source": "https://www.nationalgeographic.org/animals/invertebrates/facts/octopus"
+        },
+        {
+          "claim": "Octopuses use color change to communicate with other octopuses and with predators.",
+          "source": "https://www.sciencedaily.com/releases/2020/02/200206114337.htm"
+        }
+      ],
+      "fiction": [
+        "The octopus choosing to communicate with the diver",
+        "The diver understanding the octopus's signal"
+      ]
+    },
+    "runtime_target_s": 75,
+    "audio_design": "No dialogue or narration. Water sounds = environment. Octopus color changes = visual cues. Diver's equipment = distant sounds.",
+    "shots": [
+      {
+        "id": "S01",
+        "dur": 5.0,
+        "scene": "still",
+        "pov": "Octopus, 30 cm, forward",
+        "camera": "steady push forward",
+        "action": "A school of fish swims by. The octopus watches, its eyes moving.",
+        "sound_cues": [
+          {
+            "t": 0.0,
+            "synth": "wind",
+            "src": "water flow",
+            "role": "ambient",
+            "pan": 0,
+            "dist": "far",
+            "key": false
+          }
+        ],
+        "must_see": [
+          [
+            0.3,
+            0.4,
+            0.6,
+            0.7
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S01.jpg",
+          "move": "push_in"
+        }
+      },
+      {
+        "id": "S02",
+        "dur": 8.0,
+        "scene": "still",
+        "pov": "Observer, wide",
+        "camera": "slow pan right with the diver",
+        "action": "A diver approaches, wearing a red and yellow suit. The octopus's color changes slightly.",
+        "sound_cues": [
+          {
+            "t": 0.0,
+            "synth": "tick",
+            "src": "diver's gear",
+            "role": "ambient",
+            "pan": 0.5,
+            "dist": "mid",
+            "key": false
+          }
+        ],
+        "must_see": [
+          [
+            0.2,
+            0.5,
+            0.4,
+            0.8
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S02.jpg",
+          "move": "push_in"
+        }
+      },
+      {
+        "id": "S03",
+        "dur": 9.0,
+        "scene": "still",
+        "pov": "Octopus, close-up",
+        "camera": "slow zoom in",
+        "action": "The octopus changes color to match the diver's suit, then flashes a pattern.",
+        "sound_cues": [
+          {
+            "t": 4.0,
+            "synth": "tick",
+            "src": "octopus's color change",
+            "role": "protagonist",
+            "pan": 0,
+            "dist": "close",
+            "key": true
+          }
+        ],
+        "must_see": [
+          [
+            0.4,
+            0.3,
+            0.6,
+            0.7
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S03.jpg",
+          "move": "push_in"
+        }
+      },
+      {
+        "id": "S04",
+        "dur": 6.0,
+        "scene": "still",
+        "pov": "Diver, reaction",
+        "camera": "slow zoom in",
+        "action": "The diver sees the octopus's color change and nods, smiling.",
+        "sound_cues": [
+          {
+            "t": 0.0,
+            "synth": "tick",
+            "src": "diver's reaction",
+            "role": "contact",
+            "pan": 0,
+            "dist": "close",
+            "key": true
+          }
+        ],
+        "must_see": [
+          [
+            0.5,
+            0.4,
+            0.7,
+            0.6
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S04.jpg",
+          "move": "push_in"
+        }
+      }
+    ],
+    "framing": {
+      "16x9": {
+        "main_subject": "octopus"
+      },
+      "9x16": {
+        "main_subject": "octopus",
+        "safe_area": {
+          "top": 0.14,
+          "bottom": 0.35,
+          "right": 0.1
+        }
+      }
+    },
+    "platform_copy": {
+      "youtube": {
+        "title": "The Octopus's Signal",
+        "description": "An octopus decides whether to hide or communicate with a diver."
+      },
+      "facebook": {
+        "title": "The Octopus's Signal",
+        "description": "Watch as an octopus makes a surprising decision."
+      }
+    },
+    "usage_rights": [
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic image of an octopus watching a school of fish swim by on the ocean floor. The octopus is centered in the frame, 30 cm from the camera, with a school of fish swimming in the background. The camera is at the same height as the octopus's eyes. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S01.jpg"
+      },
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic image of a diver approaching the octopus, wearing a red and yellow suit. The diver is in the center of the frame, with the octopus in the background. The camera is at a wide angle, capturing the diver's approach. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S02.jpg"
+      },
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic close-up image of the octopus changing color to match the diver's suit, then flashing a pattern. The octopus fills the frame, with its color-changing skin in sharp focus. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S03.jpg"
+      },
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic image of the diver seeing the octopus's color change and nodding, smiling. The diver's face is in sharp focus, with a reaction of surprise and delight. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S04.jpg"
+      },
+      {
+        "asset": "octopus",
+        "model": "generated",
+        "licence": "MIT",
+        "source_url": "",
+        "created": "2023-02-20"
+      },
+      {
+        "asset": "diver_suit",
+        "model": "generated",
+        "licence": "MIT",
+        "source_url": "",
+        "created": "2023-02-20"
+      },
+      {
+        "asset": "ocean_floor",
+        "model": "generated",
+        "licence": "MIT",
+        "source_url": "",
+        "created": "2023-02-20"
+      }
+    ],
+    "captions": []
+  },
+  "text": {},
+  "vision": {
+    "file": "STORY-005_9x16_v1.mp4",
+    "baseline_cloudflare_review": {
+      "story_id": "STORY-005",
+      "version": "v1",
+      "files": {
+        "16x9": {
+          "file": "STORY-005_16x9_v1.mp4",
+          "sha256": "d8789704226c72f2114446c110a8b33076583d2ee566b89bbc814d631758fda7",
+          "verdict": "REVISE",
+          "checks": {
+            "format": {
+              "dur": 28.0,
+              "w": 1920,
+              "h": 1080,
+              "fps": 24.0,
+              "vcodec": "h264",
+              "acodec": "aac",
+              "bytes": 10475387
+            },
+            "loudness": {
+              "integrated_lufs": -14.1,
+              "true_peak_dbfs": -0.5,
+              "lra_lu": 1.7
+            },
+            "loudness_jumps_off_cut": 0,
+            "flicker_events": 0,
+            "must_see_min_visible": 1.0,
+            "key_sound_cues_checked": 2,
+            "key_sound_cues_failed": 2
+          },
+          "issues": [
+            {
+              "timecode": "all",
+              "problem": "True peak -0.5 dBFS",
+              "viewer_impact": "Clipping on phones",
+              "fix": "Limit to -1.5 dBTP",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "00:17.00",
+              "problem": "Key sound 'octopus's color change' not audible above the bed (+2.4 dB)",
+              "viewer_impact": "Viewer misses a story clue",
+              "fix": "Raise the cue or duck the bed around it",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "00:22.00",
+              "problem": "Key sound 'diver's reaction' not audible above the bed (+1.4 dB)",
+              "viewer_impact": "Viewer misses a story clue",
+              "fix": "Raise the cue or duck the bed around it",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "plan",
+              "problem": "No sound marked as clue or reveal",
+              "viewer_impact": "Sound does not help the story",
+              "fix": "Mark the sound that sets up or pays off the question",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "fix": "Make sure the diver's face is visible and large enough on a phone.",
+              "owner": "Visual Design",
+              "problem": "The diver's face is not visible.",
+              "severity": "REVISE",
+              "timecode": "00:00:22.500",
+              "viewer_impact": "The viewer cannot see the diver's reaction clearly."
+            }
+          ],
+          "hold_reasons": []
+        },
+        "9x16": {
+          "file": "STORY-005_9x16_v1.mp4",
+          "sha256": "66479dd24a4035d529f519c30dcb9e0d671fbb99b9b4d312bab4991c6adf5d42",
+          "verdict": "REVISE",
+          "checks": {
+            "format": {
+              "dur": 28.0,
+              "w": 1080,
+              "h": 1920,
+              "fps": 24.0,
+              "vcodec": "h264",
+              "acodec": "aac",
+              "bytes": 8939562
+            },
+            "loudness": {
+              "integrated_lufs": -14.1,
+              "true_peak_dbfs": -0.5,
+              "lra_lu": 1.7
+            },
+            "loudness_jumps_off_cut": 0,
+            "flicker_events": 0,
+            "must_see_min_visible": 1.0,
+            "key_sound_cues_checked": 2,
+            "key_sound_cues_failed": 2
+          },
+          "issues": [
+            {
+              "timecode": "all",
+              "problem": "True peak -0.5 dBFS",
+              "viewer_impact": "Clipping on phones",
+              "fix": "Limit to -1.5 dBTP",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "00:17.00",
+              "problem": "Key sound 'octopus's color change' not audible above the bed (+2.4 dB)",
+              "viewer_impact": "Viewer misses a story clue",
+              "fix": "Raise the cue or duck the bed around it",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "00:22.00",
+              "problem": "Key sound 'diver's reaction' not audible above the bed (+1.4 dB)",
+              "viewer_impact": "Viewer misses a story clue",
+              "fix": "Raise the cue or duck the bed around it",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "plan",
+              "problem": "No sound marked as clue or reveal",
+              "viewer_impact": "Sound does not help the story",
+              "fix": "Mark the sound that sets up or pays off the question",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "timecode": "00:00",
+              "problem": "The octopus's anatomy appears slightly wrong, with suckers not clearly defined.",
+              "viewer_impact": "May cause brief confusion about the protagonist.",
+              "fix": "Refine octopus anatomy, especially suckers.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "00:00",
+              "problem": "The school of fish is barely visible and not clearly defined.",
+              "viewer_impact": "May cause brief confusion about the environment.",
+              "fix": "Enhance visibility and definition of fish school.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "timecode": "00:12.500",
+              "problem": "The diver's face is not clearly visible when the octopus changes color.",
+              "viewer_impact": "May cause brief confusion about the diver's reaction.",
+              "fix": "Adjust camera angle or lighting to show diver's face.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            }
+          ],
+          "hold_reasons": []
+        }
+      }
+    },
+    "groq:qwen/qwen3.8-27b": [
+      {
+        "timecode": "00:03-00:05",
+        "problem": "The diver appears at the very edge of the frame with a visible cut in their body (head/tank separated from torso) and appears to fade in from nowhere, which reads as a visual glitch.",
+        "viewer_impact": "Confuses the viewer and breaks immersion; the diver looks like an AI error rather than a character.",
+        "fix": "Re-render the entry so the diver is fully within the frame and moves smoothly into the shot.",
+        "owner": "Visual Design",
+        "severity": "REVISE"
+      },
+      {
+        "timecode": "00:05-00:10",
+        "problem": "The diver's body is severely distorted, appearing to melt or morph into a long, unrecognizable shape that does not look human.",
+        "viewer_impact": "The character becomes unrecognizable and the scene looks like a hallucination or error.",
+        "fix": "Stabilize the diver's anatomy or have them exit the frame before the color change begins.",
+        "owner": "Visual Design",
+        "severity": "REVISE"
+      },
+      {
+        "timecode": "00:15-00:20",
+        "problem": "The octopus's color change is a sudden, hard cut from orange to rainbow rather than a smooth transition, and the rainbow pattern is static.",
+        "viewer_impact": "The 'signal' feels like a video glitch rather than a biological action.",
+        "fix": "Animate the color change as a gradual shift or a ripple across the skin.",
+        "owner": "Visual Design",
+        "severity": "REVISE"
+      },
+      {
+        "timecode": "00:20-00:25",
+        "problem": "The diver's face is shown in close-up, which violates the channel policy of never showing human faces.",
+        "viewer_impact": "Policy violation; the focus shifts from the octopus's signal to the human's reaction.",
+        "fix": "Cut to the diver's gear (mask/goggles) or a silhouette to show the reaction without the face.",
+        "owner": "Visual Design",
+        "severity": "REVISE"
+      }
+    ]
+  }
+}

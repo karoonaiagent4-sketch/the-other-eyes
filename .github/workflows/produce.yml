@@ -18,9 +18,9 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional free key (aistudio.google.com/apikey)
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}       # optional free key (console.groq.com/keys)
       # Which provider writes text / reviews frames, tried in order (repo Settings > Variables > Actions).
-      # Unset = "cloudflare", today's behaviour. Example: LLM_TEXT_PROVIDERS=gemini,groq,cloudflare
-      LLM_TEXT_PROVIDERS: ${{ vars.LLM_TEXT_PROVIDERS }}
-      LLM_VISION_PROVIDERS: ${{ vars.LLM_VISION_PROVIDERS }}
+      # Default groq,cloudflare (switched 2026-12-08 after llmcompare); a repo variable overrides it, e.g. "cloudflare" to go back.
+      LLM_TEXT_PROVIDERS: ${{ vars.LLM_TEXT_PROVIDERS || 'groq,cloudflare' }}
+      LLM_VISION_PROVIDERS: ${{ vars.LLM_VISION_PROVIDERS || 'groq,cloudflare' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       GROQ_MODEL: ${{ vars.GROQ_MODEL }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}

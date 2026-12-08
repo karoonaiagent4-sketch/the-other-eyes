@@ -3,7 +3,8 @@ account, 10,000 neurons/day). Text agents and frame-grid vision review go throug
 chain set by LLM_TEXT_PROVIDERS / LLM_VISION_PROVIDERS (comma list, tried in order, a failed or
 rate-limited provider falls through to the next). Both default to "cloudflare" (Llama 4 Scout),
 so adding a key alone changes nothing. Providers: cloudflare, gemini (free tier, GEMINI_MODEL),
-groq (free plan, text only, GROQ_MODEL); vision also accepts gemini_video (uploads the whole mp4).
+groq (free plan, GROQ_MODEL for text, GROQ_VISION_MODEL for the frame grid); vision also accepts
+gemini_video (uploads the whole mp4).
 Keys come from environment variables set by GitHub Actions secrets; nothing is stored in code.
 Every call is counted in state/quota.json."""
 import base64, json, os, time, urllib.request, urllib.error
@@ -12,6 +13,7 @@ import base64, json, os, time, urllib.request, urllib.error
 # (about 500 requests/day, unofficial readings, Google publishes no number). Checked 2026-12-08.
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 GROQ_MODEL = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"   # Groq free plan: 30 RPM, 1K RPD, 8K TPM (checked 2026-12-08)
+GROQ_VISION_MODEL = os.environ.get("GROQ_VISION_MODEL") or "qwen/qwen3.8-27b"   # the only free Groq model with image input (max 3 images)
 KEYS = {"cloudflare": "CF_API_TOKEN", "gemini": "GEMINI_API_KEY", "gemini_video": "GEMINI_API_KEY", "groq": "GROQ_API_KEY"}
 GBASE = "https://generativelanguage.googleapis.com"
 QUOTA_FILE = os.environ.get("QUOTA_FILE", "state/quota.json")
@@ -34,7 +36,7 @@ class QuotaExhausted(Exception):
 def chain(kind="text"):
     """Configured providers that have a key, in order. kind: text | vision."""
     raw = os.environ.get("LLM_TEXT_PROVIDERS" if kind == "text" else "LLM_VISION_PROVIDERS") or "cloudflare"
-    ok = ("cloudflare", "gemini", "groq") if kind == "text" else ("cloudflare", "gemini", "gemini_video")
+    ok = ("cloudflare", "gemini", "groq") if kind == "text" else ("cloudflare", "gemini", "groq", "gemini_video")
     return [p for p in (x.strip() for x in raw.split(",")) if p in ok and os.environ.get(KEYS[p])]
 
 
@@ -87,7 +89,7 @@ def _req(url, body=None, headers=None, method=None, raw=False):
                 return (b, resp.headers) if raw else json.loads(b)
         except urllib.error.HTTPError as e:
             if e.code == 429:
-                raise QuotaExhausted(e.read()[:300])
+                raise QuotaExhausted(e.read()[:600].decode('utf-8', 'replace'))
             if e.code >= 500 and attempt < 2:
                 time.sleep(5 * (attempt + 1)); continue
             raise RuntimeError(f"HTTP {e.code} from {url.split('?')[0][-80:]}: {e.read()[:400].decode('utf-8', 'replace')}") from None
@@ -95,6 +97,8 @@ def _req(url, body=None, headers=None, method=None, raw=False):
 
 def _parse_json(txt):
     txt = txt.strip()
+    if "</think>" in txt:
+        txt = txt.rsplit("</think>", 1)[1].strip()
     if txt.startswith("```"):
         txt = txt.split("\n", 1)[1].rsplit("```", 1)[0]
     a, b = txt.find("{"), txt.rfind("}")
@@ -121,15 +125,36 @@ def cf_chat_json(system, user, schema_hint=None, images=None, model=None, max_to
     return resp if isinstance(resp, dict) else _parse_json(resp)
 
 
-def groq_json(system, user, schema_hint=None, max_tokens=4000):
-    """Groq OpenAI-compatible chat in JSON mode. A browser-like User-Agent is sent because
-    Groq's edge rejects the default Python-urllib one."""
+def groq_json(system, user, schema_hint=None, max_tokens=4000, images=None, model=None):
+    """Groq OpenAI-compatible chat in JSON mode. A named User-Agent is sent because Groq's edge
+    rejects the default Python-urllib one. The free plan allows only 8K tokens per minute, so a
+    per-minute 429 waits (Groq says how long) and retries twice; a per-day 429 raises at once."""
+    import re
+    model = model or (GROQ_VISION_MODEL if images else GROQ_MODEL)
     text = user + "\n\nReturn ONLY valid JSON" + ((" of this shape: " + schema_hint) if schema_hint else ".")
-    body = {"model": GROQ_MODEL, "messages": [{"role": "system", "content": system}, {"role": "user", "content": text}],
+    content = text if not images else [{"type": "text", "text": text}] + [
+        {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in images]
+    body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": content}],
             "max_completion_tokens": max_tokens, "temperature": 0.7, "response_format": {"type": "json_object"}}
-    out = _req("https://api.groq.com/openai/v1/chat/completions", body,
-               {"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}", "User-Agent": "the-other-eyes/1.0"})
+    # JSON mode needs reasoning kept out of the content: gpt-oss uses include_reasoning, other models reasoning_format.
+    body.update({"include_reasoning": False} if "gpt-oss" in model else {"reasoning_format": "hidden"})
+    for attempt in range(3):
+        try:
+            out = _req("https://api.groq.com/openai/v1/chat/completions", body,
+                       {"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}", "User-Agent": "the-other-eyes/1.0"})
+            break
+        except QuotaExhausted as e:
+            msg = str(e)
+            if attempt == 2 or "per day" in msg or "(RPD)" in msg or "(TPD)" in msg:
+                raise
+            m = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", msg)
+            wait = (int(m.group(1) or 0) * 60 + float(m.group(2)) + 1) if m else 30
+            if wait > 90:
+                raise
+            print(f"llm: groq per-minute limit, waiting {wait:.0f} s"); time.sleep(wait)
     _count("groq_requests")
+    u = out.get("usage") or {}
+    _count("groq_tokens", u.get("total_tokens", 0))
     return _parse_json(out["choices"][0]["message"]["content"])
 
 
@@ -143,7 +168,8 @@ def vision_json(system, user, schema_hint, image, max_tokens=2500):
     """One still image (JPEG bytes) + prompt -> JSON, through the vision chain."""
     part = [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(image).decode()}}]
     return _first_ok("vision", {"cloudflare": lambda: cf_chat_json(system, user, schema_hint, images=[image], max_tokens=max_tokens),
-                                "gemini": lambda: gemini_json(system, user, schema_hint, parts=part)})
+                                "gemini": lambda: gemini_json(system, user, schema_hint, parts=part),
+                                "groq": lambda: groq_json(system, user, schema_hint, max_tokens=max_tokens, images=[image])})
 
 
 def frame_grid(path, aspect, every_s=2.5, cols=None):

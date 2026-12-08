@@ -386,8 +386,8 @@ if __name__ == "__main__":
         save("smoke.json", rep); print(json.dumps(rep, indent=2, ensure_ascii=False))
         sys.exit(0 if rep["ok"] else 1)
     elif cmd == "llmcompare":
-        # Quality check before switching providers: runs a real script call (story_director) and a real
-        # frame-grid review on each free provider that has a key, next to the last Cloudflare output
+        # Quality check before switching providers: runs a real script call (story_director) on Gemini and on
+        # both free Groq models, and a real frame-grid review on each free provider that has a key, next to the last Cloudflare output
         # already in state/reviews (baseline costs 0 neurons). Writes state/llm_compare.json; changes nothing else.
         import glob, time as _t, llm
         rd = os.path.join(ROOT, "state", "reviews")
@@ -397,30 +397,41 @@ if __name__ == "__main__":
         ask = f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}"
         system = PROMPTS["_shared"] + "\n\n" + PROMPTS["story_director"]["system"]
         rep = {"at": bkk_now(), "story": sid, "baseline_cloudflare_story": base, "text": {}, "vision": {}}
-        calls = {"gemini": lambda: llm.gemini_json(system, ask, "story JSON"), "groq": lambda: llm.groq_json(system, ask, "story JSON")}
-        for p, fn in calls.items():
+        def groq_pause():   # free plan: 8K tokens/minute, so leave a minute between full-size calls
+            if rep.get("_groq_used"):
+                _t.sleep(61)
+            rep["_groq_used"] = True
+        text = [("gemini", llm.GEMINI_MODEL, lambda m: llm.gemini_json(system, ask, "story JSON"))] + \
+               [("groq", m, lambda m: (groq_pause(), llm.groq_json(system, ask, "story JSON", model=m))[1]) for m in (llm.GROQ_MODEL, llm.GROQ_VISION_MODEL)]
+        for p, model, fn in text:
+            key = f"{p}:{model}"
             if not os.environ.get(llm.KEYS[p]):
-                rep["text"][p] = {"skipped": "no key"}; continue
+                rep["text"][key] = {"skipped": "no key"}; continue
             t = _t.time()
             try:
-                s = normalize_story(fn())
-                rep["text"][p] = {"model": llm.GEMINI_MODEL if p == "gemini" else llm.GROQ_MODEL, "secs": round(_t.time() - t, 1),
-                                  "runtime_s": round(sum(sh["dur"] for sh in s["shots"]), 1), "shots": len(s["shots"]), "story": s}
+                s = normalize_story(fn(model))
+                rep["text"][key] = {"secs": round(_t.time() - t, 1), "runtime_s": round(sum(sh["dur"] for sh in s["shots"]), 1),
+                                    "shots": len(s["shots"]), "story": s}
             except Exception as e:
-                rep["text"][p] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
+                rep["text"][key] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
         vids = sorted(glob.glob(os.path.join(ROOT, "work", "*", "*_9x16_v*.mp4")), key=os.path.getmtime)
-        if vids and os.environ.get("GEMINI_API_KEY"):
+        vis = [p for p in ("gemini", "groq") if os.environ.get(llm.KEYS[p])]
+        if vids and vis:
             v = vids[-1]; vsid = os.path.basename(v).split("_")[0]; ver = os.path.basename(v).rsplit("_", 1)[1][:-4]
             bf = os.path.join(rd, f"{vsid}_{ver}_review.json")
             vstory = json.load(open(os.path.join(rd, f"{vsid}_{ver}_story.json"))) if os.path.exists(os.path.join(rd, f"{vsid}_{ver}_story.json")) else base
             rep["vision"] = {"file": os.path.basename(v), "baseline_cloudflare_review": json.load(open(bf)) if os.path.exists(bf) else None}
-            os.environ["LLM_VISION_PROVIDERS"] = "gemini"
-            try:
-                rep["vision"]["gemini"] = llm.review_frames(v, "9x16", vstory)
-            except Exception as e:
-                rep["vision"]["gemini"] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
+            for p in vis:
+                os.environ["LLM_VISION_PROVIDERS"] = p
+                if p == "groq":
+                    groq_pause()
+                try:
+                    rep["vision"][f"{p}:{llm.GEMINI_MODEL if p == 'gemini' else llm.GROQ_VISION_MODEL}"] = llm.review_frames(v, "9x16", vstory)
+                except Exception as e:
+                    rep["vision"][p] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
         else:
-            rep["vision"] = {"skipped": "no rendered 9x16 file in work/ or no GEMINI_API_KEY"}
+            rep["vision"] = {"skipped": "no rendered 9x16 file in work/ or no GEMINI_API_KEY / GROQ_API_KEY"}
+        rep.pop("_groq_used", None)
         save("llm_compare.json", rep)
         print(json.dumps({k: ({p: {x: y for x, y in r.items() if x != "story"} for p, r in v.items()} if k == "text" else v)
                           for k, v in rep.items() if k in ("story", "text")}, indent=2, ensure_ascii=False))

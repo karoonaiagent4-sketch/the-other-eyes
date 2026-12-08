@@ -15,7 +15,7 @@ def who(url):
 def fake_req(url, body=None, headers=None, method=None, raw=False):
     p = who(url); calls.append((p, url, body, headers))
     if p in fail:
-        raise llm.QuotaExhausted(f"{p} 429")
+        raise llm.QuotaExhausted(f"{p} 429 on requests per day (RPD)")
     if p == "gemini":
         return {"candidates": [{"content": {"parts": [{"text": "thinking...", "thought": True}, {"text": '```json\n{"by":"gemini"}\n```'}]}}]}
     if p == "groq":
@@ -38,6 +38,7 @@ p, url, body, h = calls[0]; assert "gemini-3.5-flash-lite:generateContent" in ur
 # 3. Gemini rate-limited -> Groq, in JSON mode with its own key and a User-Agent; fallback counted.
 fail = {"gemini"}; run("gemini,groq,cloudflare"); assert llm.chat_json("s", "u", "{}") == {"by": "groq"}
 p, url, body, h = calls[1]; assert p == "groq" and body["model"] == "openai/gpt-oss-120b" and body["response_format"] == {"type": "json_object"}
+assert body["include_reasoning"] is False and "reasoning_format" not in body
 assert h["Authorization"] == "Bearer qk" and h["User-Agent"] and "JSON" in body["messages"][1]["content"]
 assert list(json.load(open(os.environ["QUOTA_FILE"])).values())[0]["fallback_gemini"] == 1; ok += 1
 # 4. Both free providers down -> Cloudflare.
@@ -52,12 +53,15 @@ except llm.QuotaExhausted as e:
 # 6. A provider without a key, or an unknown name, is skipped.
 fail = set(); os.environ.pop("GROQ_API_KEY"); run("openai,groq,gemini")
 assert llm.chain("text") == ["gemini"] and llm.chat_json("s", "u") == {"by": "gemini"}; os.environ["GROQ_API_KEY"] = "qk"; ok += 1
-# 7. Groq is never used for vision (no free vision model); Gemini gets the frame grid inline, Cloudflare as data URL on fallback.
-run(vision="groq,gemini,cloudflare"); assert llm.chain("vision") == ["gemini", "cloudflare"]
+# 7. Vision: Gemini gets the frame grid inline; Groq uses its vision model with a data URL; Cloudflare on fallback.
+run(vision="gemini,groq,cloudflare"); assert llm.chain("vision") == ["gemini", "groq", "cloudflare"]
 img = b"\xff\xd8fakejpeg"; assert llm.vision_json("s", "u", "{}", img) == {"by": "gemini"}
 assert calls[0][2]["contents"][0]["parts"][0]["inlineData"]["mimeType"] == "image/jpeg"
-fail = {"gemini"}; run(vision="gemini,cloudflare"); assert llm.vision_json("s", "u", "{}", img) == {"by": "cloudflare"}
-assert calls[1][2]["messages"][1]["content"][1]["image_url"]["url"].startswith("data:image/jpeg;base64,"); ok += 1
+fail = {"gemini"}; run(vision="gemini,groq,cloudflare"); assert llm.vision_json("s", "u", "{}", img) == {"by": "groq"}
+b = calls[1][2]; assert b["model"] == "qwen/qwen3.8-27b" and b["reasoning_format"] == "hidden" and "include_reasoning" not in b
+assert b["messages"][1]["content"][1]["image_url"]["url"].startswith("data:image/jpeg;base64,")
+fail = {"gemini", "groq"}; run(vision="gemini,groq,cloudflare"); assert llm.vision_json("s", "u", "{}", img) == {"by": "cloudflare"}
+assert calls[-1][2]["messages"][1]["content"][1]["image_url"]["url"].startswith("data:image/jpeg;base64,"); ok += 1
 # 8. Cloudflare neuron guard still applies on the Cloudflare leg of a chain.
 fail = {"gemini"}; run("gemini,cloudflare")
 q = json.load(open(os.environ["QUOTA_FILE"])); d = list(q)[0]; q[d]["cf_neurons"] = 8999; json.dump(q, open(os.environ["QUOTA_FILE"], "w"))
@@ -65,4 +69,19 @@ try:
     llm.chat_json("s", "x" * 4000, "{}"); raise SystemExit("budget guard did not stop")
 except llm.QuotaExhausted as e:
     assert "neurons" in str(e); ok += 1
-print(f"provider routing: {ok}/8 passed")
+# 9. Groq per-minute 429 waits the time Groq names and retries; a per-day 429 falls through at once.
+fail = set(); slept = []; llm.time.sleep = slept.append; seq = []; os.remove(os.environ["QUOTA_FILE"])
+TPM = 'Rate limit reached for model `openai/gpt-oss-120b` on tokens per minute (TPM): Limit 8000, Used 7900, Requested 2100. Please try again in 15.2s.'
+RPD = 'Rate limit reached for model `openai/gpt-oss-120b` on requests per day (RPD): Limit 1000, Used 1000. Please try again in 2m5s.'
+def groq_seq(url, body=None, headers=None, method=None, raw=False):
+    calls.append((who(url), url, body, headers))
+    if who(url) == "groq" and seq:
+        raise llm.QuotaExhausted(seq.pop(0))
+    return fake_req(url, body, headers)
+llm._req = groq_seq
+seq = [TPM]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "groq"} and slept == [16.2]
+slept.clear(); seq = [RPD]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "cloudflare"} and slept == []
+seq = [TPM, TPM, TPM]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "cloudflare"} and len(slept) == 2; ok += 1
+# 10. Reasoning text before the JSON is stripped.
+assert llm._parse_json('<think>maybe {"a":1}</think>\n{"b":2}') == {"b": 2}; ok += 1
+print(f"provider routing: {ok}/10 passed")

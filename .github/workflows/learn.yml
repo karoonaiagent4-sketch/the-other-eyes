@@ -4,8 +4,8 @@
 name: learn
 on:
   schedule:
-    - cron: "0 19 * * *"    # 02:00 Asia/Bangkok, daily learning (late in the UTC quota day, after the 08:00 production run)
-    - cron: "0 20 * * 0"    # 03:00 Asia/Bangkok Monday, weekly improvement review (no model calls)
+    - cron: "47 18 * * *"   # 01:47 Asia/Bangkok, daily learning (late in the UTC quota day, after the 07:47 production run; off the hour so GitHub does not delay it)
+    - cron: "53 19 * * 0"   # 02:53 Asia/Bangkok Monday, weekly improvement review (no model calls)
   push:                     # TEMPORARY: first cloud run from the feature branch; removed before merge
     branches: [claude/project-thread-52mhcx]
     paths: [worker/learn.py, .github/workflows/learn.yml]
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Learn
         run: |
-          if [ "${{ github.event.schedule }}" = "0 20 * * 0" ]; then CMD=weekly; else CMD="${{ inputs.command || 'daily' }}"; fi
+          if [ "${{ github.event.schedule }}" = "53 19 * * 0" ]; then CMD=weekly; else CMD="${{ inputs.command || 'daily' }}"; fi
           python3 worker/learn.py $CMD
       - name: Commit knowledge base (every change is a commit = version history)
         if: always()

@@ -154,7 +154,7 @@ const rows=(id,arr,f,n)=>{document.querySelector("#"+id+" tbody").innerHTML=arr&
 function renderLearning(L){
  if(!L){return}
  document.getElementById("l-upd").textContent=`อัปเดต ${L.updated} · ความรู้สะสม ${L.kb_total} รายการ · playbook v${L.playbook_version}`;
- document.getElementById("l-week").textContent=L.weekly&&L.weekly.summary_th?"สรุปสัปดาห์: "+L.weekly.summary_th:"สรุปสัปดาห์: ยังไม่ถึงรอบ (ทุกวันจันทร์ 03:00)";
+ document.getElementById("l-week").textContent=L.weekly&&L.weekly.summary_th?"สรุปสัปดาห์: "+L.weekly.summary_th:"สรุปสัปดาห์: ยังไม่ถึงรอบ (ทุกวันจันทร์ 02:53)";
  rows("l-agents",Object.keys(NAMES).map(k=>[k,L.agents[k]||{}]),([k,a])=>{const m=MODE[a.mode]||[a.mode||"-","IDLE"],r=a.by_reliability||{};
   return `<tr><td>${esc(NAMES[k])}</td><td>${esc(a.topic)}</td><td>${esc(a.last||"-")}</td><td>${tag(m[0],m[1])}${a.why?`<div class="note">${esc(a.why)}</div>`:""}</td>
   <td>${esc(a.entries||0)} (${esc(r.high||0)}/${esc(r.medium||0)}/${esc(r.low||0)})</td><td>${esc(a.topics_covered||0)}/${esc(a.topics_total||0)}</td><td>${esc(a.applied||0)}</td></tr>`},7);

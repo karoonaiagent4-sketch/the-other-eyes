@@ -200,7 +200,7 @@ function pollReplies() {
         var match = ApprovalCore.matchRequest(s, { inReplyTo: m.getHeader('In-Reply-To'), references: m.getHeader('References'), threadId: th.getId(), subject: m.getSubject() });
         var sentByAccount = /SENT/.test(Gmail_labelsOf(m));
         var v = ApprovalCore.verifySender({ from: m.getFrom(), approvers: ApprovalCore.approverList(r), authResults: m.getHeader('Authentication-Results'), sentByAccount: sentByAccount, accountEmail: me });
-        if (!v.ok || !match.ok) { notice(r, 'ไม่ได้เปลี่ยนสถานะ: ' + (v.ok ? match.reason : v.reason) + ' กรุณายืนยันใหม่จากอีเมลผู้อนุมัติ หรือกดปุ่มในอีเมล'); s.log.push({ at: new Date().toISOString(), event: 'REPLY_REJECTED', requestId: rid, reason: v.ok ? match.reason : v.reason }); return; }
+        if (!v.ok || !match.ok) { notice(r, 'ไม่ได้เปลี่ยนสถานะ: ' + (v.ok ? match.reason : v.reason) + ' กรุณาตอบกลับใหม่จากอีเมลผู้อนุมัติ'); s.log.push({ at: new Date().toISOString(), event: 'REPLY_REJECTED', requestId: rid, reason: v.ok ? match.reason : v.reason }); return; }
         var p = ApprovalCore.parseReply(m.getPlainBody());
         if (p.kind === 'AMBIGUOUS' || p.kind === 'NONE') { notice(r, 'คำตอบไม่ชัดเจน (' + p.reason + ') สถานะยังเหมือนเดิม ตอบ "อนุมัติ", "อนุมัติ STORY-001" หรือ "แก้ STORY-001 หมายเหตุ"'); return; }
         var res = ApprovalCore.applyDecision(s, { requestId: match.requestId, kind: p.kind, approve: p.approve, revise: p.revise, method: 'reply', actor: ApprovalCore.addrOf(m.getFrom()), now: now(), currentHashes: currentHashes() });

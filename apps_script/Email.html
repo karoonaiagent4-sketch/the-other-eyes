@@ -2,7 +2,13 @@
   <div style="font-size:13px;color:#666">The Other Eyes · <?= dateTh ?> · รหัสชุดอนุมัติ <b><?= req.requestId ?></b></div>
   <h2 style="margin:6px 0 4px">ขออนุมัติคลิป <?= stories.length ?> เรื่อง</h2>
   <div style="font-size:14px">เวลาโพสต์ที่เสนอ: <b><?= proposed ?></b><br>คำขอนี้หมดอายุ: <b><?= expires ?></b></div>
-  <p><a href="<?= link('APPROVE', req.requestId, 'ALL') ?>" style="display:inline-block;background:#1a7f37;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600">อนุมัติทั้งหมด</a></p>
+  <div style="font-size:15px;background:#eef7f0;border:1px solid #cfe8d5;border-radius:10px;padding:12px 14px;margin:12px 0">
+    <b>วิธีอนุมัติ: กดตอบกลับ (Reply) อีเมลนี้ แล้วพิมพ์</b><br>
+    <code style="font-size:15px">อนุมัติ</code> = อนุมัติทั้งชุด<br>
+    <code style="font-size:15px">อนุมัติ <?= stories[0].story_id ?></code> = อนุมัติเฉพาะเรื่อง<br>
+    <code style="font-size:15px">แก้ <?= stories[0].story_id ?> หมายเหตุ</code> = ส่งกลับไปแก้<br>
+    <span style="font-size:13px;color:#555">ระบบอ่านคำตอบภายในราว 10 นาที แล้วตอบยืนยันในเธรดนี้</span>
+  </div>
   <? stories.forEach(function (st) { ?>
   <div style="border:1px solid #ddd;border-radius:12px;padding:14px;margin:14px 0">
     <div style="font-size:12px;color:#666"><?= st.story_id ?> · เวอร์ชัน <?= st.version ?></div>
@@ -16,15 +22,13 @@
     </div>
     <p style="font-size:13px">ผลตรวจตัดต่อ: 16:9 <b><?= st.review_by_file['16x9'] ?></b> · 9:16 <b><?= st.review_by_file['9x16'] ?></b><br>
        Final QC: YouTube <b><?= st.qc.youtube ?></b> · Facebook <b><?= st.qc.facebook ?></b></p>
-    <a href="<?= link('APPROVE', req.requestId, st.story_id) ?>" style="display:inline-block;background:#1a7f37;color:#fff;padding:10px 14px;border-radius:9px;text-decoration:none">อนุมัติ <?= st.story_id ?></a>
-    <a href="<?= link('REVISE', req.requestId, st.story_id) ?>" style="display:inline-block;background:#b35900;color:#fff;padding:10px 14px;border-radius:9px;text-decoration:none;margin-left:6px">ส่งกลับไปแก้</a>
+    <div style="font-size:13px;color:#444">ตอบ <code>อนุมัติ <?= st.story_id ?></code> หรือ <code>แก้ <?= st.story_id ?> หมายเหตุ</code></div>
   </div>
   <? }) ?>
   <? if (held.length) { ?>
   <div style="font-size:14px"><b>เรื่องที่ยังไม่พร้อม</b><ul><? held.forEach(function (h) { ?><li><?= h.story_id ?> <?= h.title ?> — <?= h.status ?> <?= h.status_reason || '' ?></li><? }) ?></ul>จะส่งคำขอแยกเมื่อแก้เสร็จ</div>
   <? } ?>
   <div style="font-size:13px;color:#444;border-top:1px solid #eee;padding-top:10px">
-    ตอบกลับอีเมลนี้ได้: <code>อนุมัติ</code> (ทั้งชุด) · <code>อนุมัติ STORY-001</code> · <code>แก้ STORY-001 หมายเหตุ</code><br>
-    ปุ่มจะเปิดหน้าทบทวนก่อนเสมอ ระบบเปลี่ยนสถานะเมื่อคุณกดยืนยันบนหน้านั้นเท่านั้น
+    ตอบจากอีเมลผู้อนุมัติเท่านั้น หนึ่งคำสั่งต่อบรรทัด ถ้าคำตอบไม่ชัดเจน ระบบจะไม่เปลี่ยนสถานะและแจ้งกลับในเธรดนี้
   </div>
 </div>

@@ -172,6 +172,7 @@ def fetch_source(sid, src, day_index):
     elif kind == "wikipedia":
         items = []
         for t in src["titles"]:
+            time.sleep(1)   # Wikipedia's REST API rate-limits bursts from one IP
             try:
                 d = json.loads(http_get("https://en.wikipedia.org/api/rest_v1/page/summary/" + t)[1])
             except Exception:   # one missing article must not drop the others
@@ -589,7 +590,7 @@ def daily(only_roles=None):
         except Exception as e:
             # DISCOVER-only: record what was found as a reading list, never as knowledge
             row["mode"] = "discover_only"; row["why"] = f"{type(e).__name__}: {str(e)[:200]}"
-            row["sources"] = [{"title": c["title"], "url": c["url"]} for c in cands[:3]]
+            row["sources"] = [{"title": c["title"], "url": c["url"], "reliability": reliability(c)[0]} for c in cands[:3]]
             report.append(row)   # 'last' is not moved, so this agent keeps its place in the rotation for tomorrow
             status[role] = {**status.get(role, {}), "topic": topic, "attempted": day, "mode": row["mode"], "why": row["why"]}
             continue

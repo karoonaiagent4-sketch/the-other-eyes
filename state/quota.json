@@ -6,7 +6,8 @@
     "cf_images": 16
   },
   "2026-12-08": {
-    "groq_requests": 2,
-    "groq_tokens": 12058
+    "groq_requests": 3,
+    "groq_tokens": 14520,
+    "frame_reviews": 1
   }
 }

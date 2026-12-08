@@ -403,7 +403,7 @@ if __name__ == "__main__":
             rep["_groq_used"] = True
         text = [("gemini", llm.GEMINI_MODEL, lambda m: llm.gemini_json(system, ask, "story JSON"))] + \
                [("groq", m, lambda m: (groq_pause(), llm.groq_json(system, ask, "story JSON", model=m))[1]) for m in (llm.GROQ_MODEL, llm.GROQ_VISION_MODEL)]
-        for p, model, fn in text:
+        for p, model, fn in (text if sys.argv[2:3] != ["vision"] else []):   # "llmcompare vision" skips the script calls
             key = f"{p}:{model}"
             if not os.environ.get(llm.KEYS[p]):
                 rep["text"][key] = {"skipped": "no key"}; continue
@@ -414,7 +414,8 @@ if __name__ == "__main__":
                                     "shots": len(s["shots"]), "story": s}
             except Exception as e:
                 rep["text"][key] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
-        vids = sorted(glob.glob(os.path.join(ROOT, "work", "*", "*_9x16_v*.mp4")), key=os.path.getmtime)
+        vids = sorted(v for v in glob.glob(os.path.join(ROOT, "work", "STORY-*", "STORY-*_9x16_v*.mp4"))   # newest story that has a Cloudflare review
+                      if os.path.exists(os.path.join(rd, os.path.basename(v).replace("_9x16", "").replace(".mp4", "_review.json"))))
         vis = [p for p in ("gemini", "groq") if os.environ.get(llm.KEYS[p])]
         if vids and vis:
             v = vids[-1]; vsid = os.path.basename(v).split("_")[0]; ver = os.path.basename(v).rsplit("_", 1)[1][:-4]

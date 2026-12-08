@@ -58,7 +58,7 @@ run(vision="gemini,groq,cloudflare"); assert llm.chain("vision") == ["gemini", "
 img = b"\xff\xd8fakejpeg"; assert llm.vision_json("s", "u", "{}", img) == {"by": "gemini"}
 assert calls[0][2]["contents"][0]["parts"][0]["inlineData"]["mimeType"] == "image/jpeg"
 fail = {"gemini"}; run(vision="gemini,groq,cloudflare"); assert llm.vision_json("s", "u", "{}", img) == {"by": "groq"}
-b = calls[1][2]; assert b["model"] == "qwen/qwen3.8-27b" and b["reasoning_format"] == "hidden" and "include_reasoning" not in b
+b = calls[1][2]; assert b["model"] == "qwen/qwen3.8-27b" and b["reasoning_format"] == "hidden" and "include_reasoning" not in b and b["max_completion_tokens"] <= 1000
 assert b["messages"][1]["content"][1]["image_url"]["url"].startswith("data:image/jpeg;base64,")
 fail = {"gemini", "groq"}; run(vision="gemini,groq,cloudflare"); assert llm.vision_json("s", "u", "{}", img) == {"by": "cloudflare"}
 assert calls[-1][2]["messages"][1]["content"][1]["image_url"]["url"].startswith("data:image/jpeg;base64,"); ok += 1
@@ -81,7 +81,9 @@ def groq_seq(url, body=None, headers=None, method=None, raw=False):
 llm._req = groq_seq
 seq = [TPM]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "groq"} and slept == [16.2]
 slept.clear(); seq = [RPD]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "cloudflare"} and slept == []
-seq = [TPM, TPM, TPM]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "cloudflare"} and len(slept) == 2; ok += 1
+slept.clear(); seq = ["Request too large for model `qwen/qwen3.8-27b` on output tokens per minute (OTPM): Limit 1000, Requested 2500."]
+run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "cloudflare"} and slept == []
+slept.clear(); seq = [TPM, TPM, TPM]; run("groq,cloudflare"); assert llm.chat_json("s", "u") == {"by": "cloudflare"} and len(slept) == 2; ok += 1
 # 10. Reasoning text before the JSON is stripped.
 assert llm._parse_json('<think>maybe {"a":1}</think>\n{"b":2}') == {"b": 2}; ok += 1
 print(f"provider routing: {ok}/10 passed")

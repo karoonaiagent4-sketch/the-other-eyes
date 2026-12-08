@@ -14,6 +14,7 @@ import base64, json, os, time, urllib.request, urllib.error
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 GROQ_MODEL = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"   # Groq free plan: 30 RPM, 1K RPD, 8K TPM (checked 2026-12-08)
 GROQ_VISION_MODEL = os.environ.get("GROQ_VISION_MODEL") or "qwen/qwen3.8-27b"   # the only free Groq model with image input (max 3 images)
+GROQ_VISION_MAX_OUT = 950   # free plan caps qwen3.8-27b at 1,000 output tokens/minute; a larger max_tokens is refused (seen 2026-12-08)
 KEYS = {"cloudflare": "CF_API_TOKEN", "gemini": "GEMINI_API_KEY", "gemini_video": "GEMINI_API_KEY", "groq": "GROQ_API_KEY"}
 GBASE = "https://generativelanguage.googleapis.com"
 QUOTA_FILE = os.environ.get("QUOTA_FILE", "state/quota.json")
@@ -145,7 +146,7 @@ def groq_json(system, user, schema_hint=None, max_tokens=4000, images=None, mode
             break
         except QuotaExhausted as e:
             msg = str(e)
-            if attempt == 2 or "per day" in msg or "(RPD)" in msg or "(TPD)" in msg:
+            if attempt == 2 or "per day" in msg or "(RPD)" in msg or "(TPD)" in msg or "too large" in msg:
                 raise
             m = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", msg)
             wait = (int(m.group(1) or 0) * 60 + float(m.group(2)) + 1) if m else 30
@@ -169,7 +170,7 @@ def vision_json(system, user, schema_hint, image, max_tokens=2500):
     part = [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(image).decode()}}]
     return _first_ok("vision", {"cloudflare": lambda: cf_chat_json(system, user, schema_hint, images=[image], max_tokens=max_tokens),
                                 "gemini": lambda: gemini_json(system, user, schema_hint, parts=part),
-                                "groq": lambda: groq_json(system, user, schema_hint, max_tokens=max_tokens, images=[image])})
+                                "groq": lambda: groq_json(system, user, schema_hint, max_tokens=min(max_tokens, GROQ_VISION_MAX_OUT), images=[image])})
 
 
 def frame_grid(path, aspect, every_s=2.5, cols=None):

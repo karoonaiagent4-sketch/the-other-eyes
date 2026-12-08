@@ -58,7 +58,24 @@
       "method": "reply"
     }
   },
-  "publish": {},
+  "publish": {
+    "ANT-TEST-001:youtube": {
+      "status": "QUEUED",
+      "slot": "2026-12-08T08:40:00.000Z",
+      "attempts": 0,
+      "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
+      "requestId": "APR-20261208-2",
+      "movedFromProposed": false
+    },
+    "ANT-TEST-001:facebook": {
+      "status": "QUEUED",
+      "slot": "2026-12-08T08:40:00.000Z",
+      "attempts": 0,
+      "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
+      "requestId": "APR-20261208-2",
+      "movedFromProposed": false
+    }
+  },
   "log": [
     {
       "at": "2026-12-08T01:45:18.556Z",
@@ -103,6 +120,18 @@
       "storyId": "ANT-TEST-001",
       "method": "reply",
       "assetVersion": "v2"
+    },
+    {
+      "at": "2026-12-08T01:57:22.828Z",
+      "event": "QUEUED",
+      "key": "ANT-TEST-001:youtube",
+      "slot": "2026-12-08T08:40:00.000Z"
+    },
+    {
+      "at": "2026-12-08T01:57:22.828Z",
+      "event": "QUEUED",
+      "key": "ANT-TEST-001:facebook",
+      "slot": "2026-12-08T08:40:00.000Z"
     }
   ],
   "paused": false,

@@ -12,7 +12,7 @@
   "production_start_bkk": "08:00",
   "email_time": "14:30",
   "approval_ttl_hours": 36,
-  "post_slots": "15:40,16:10,16:40,17:10,17:40,18:10,19:00",
+  "post_slots": "12:00,19:00",
   "post_slots_by_platform": {
     "youtube": [
       "12:00",

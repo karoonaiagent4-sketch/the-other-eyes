@@ -10,13 +10,13 @@
         "karoontar@gmail.com",
         "karoontarvariety@gmail.com"
       ],
-      "status": "ACTIVE",
+      "status": "SUPERSEDED",
       "items": {
         "ANT-TEST-001": {
           "assetVersion": "v2",
           "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
           "copyHash": "d23f50cc4487038e9575974f1b69a5a6af4cebfd0b6e9f938bd38dbd04168985",
-          "status": "PENDING"
+          "status": "SUPERSEDED"
         }
       },
       "messageId": "<CAOhhn9BS7MTwNRBHc9p0LMbQax5UeVDgSmJcKngU=xcNNiKfSw@mail.gmail.com>",
@@ -40,6 +40,12 @@
       "requestId": "APR-20261208-1",
       "gmailMessageId": "1a25353a0dbf6a05",
       "threadId": "1a253539f0abdc04"
+    },
+    {
+      "at": "2026-12-08T01:50:00.631Z",
+      "event": "REQUEST_SUPERSEDED",
+      "requestId": "APR-20261208-1",
+      "why": "resent in reply-only format"
     }
   ],
   "paused": false,

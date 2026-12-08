@@ -118,10 +118,64 @@ function render(d){
   <div class="bar"><i style="width:${q[2]?Math.min(100,q[1]/q[2]*100):0}%"></i></div><small>${esc(q[4])} · <a href="${safeUrl(q[5])}">เอกสาร</a></small></div>`).join("");
 }
 const live=typeof google!=="undefined"&&google.script&&google.script.run;
-if(live){google.script.run.withSuccessHandler(d=>render(fromLive(d))).getDashboardData();}else{render(DEMO);}
+if(live){google.script.run.withSuccessHandler(d=>{render(fromLive(d));window.renderLearning&&window.renderLearning(d.learning)}).getDashboardData();}else{render(DEMO);}
 document.getElementById("pause").addEventListener("click",e=>{const p=!e.currentTarget.dataset.paused;
  if(live){e.currentTarget.disabled=true;google.script.run.withSuccessHandler(x=>{e.currentTarget.disabled=false;google.script.run.withSuccessHandler(d=>render(fromLive(d))).getDashboardData()}).setPaused(p);}
  else{DEMO.paused=p;render(DEMO);document.getElementById("src").textContent="ตัวอย่าง: ปุ่มนี้ในระบบจริงจะบันทึกสถานะหยุดคิวลง GitHub";}});
+}
+</script>
+<section class="band" id="learn"><h2>พัฒนาทีมต่อเนื่อง (Continuous Improvement)</h2>
+  <div class="meta" id="l-upd">ยังไม่มีข้อมูลจากรอบเรียนรู้</div>
+  <div class="meta" id="l-week" style="margin-top:6px"></div>
+  <h3 style="margin-top:22px">สถานะการเรียนรู้ของ Agent</h3>
+  <table class="stack" id="l-agents"><thead><tr><th>Agent</th><th>หัวข้อล่าสุด</th><th>วันที่เรียนล่าสุด</th><th>สถานะ</th><th>ความรู้สะสม (สูง/กลาง/ต่ำ)</th><th>หัวข้อที่ครอบคลุม</th><th>ใช้จริงแล้ว</th></tr></thead><tbody></tbody></table>
+  <div class="grid2" style="margin-top:22px">
+   <div><h3>การปรับปรุงที่รออนุมัติ</h3><table class="stack" id="l-pending"><thead><tr><th>ข้อเสนอ</th><th>Agent / ความเสี่ยง</th><th>หลักฐาน</th><th>ตัดสินใจ</th></tr></thead><tbody></tbody></table>
+    <h3 style="margin-top:22px">นำไปใช้แล้ว (playbook)</h3><table class="stack" id="l-applied"><thead><tr><th>บทเรียน</th><th>Agent</th><th>เวอร์ชัน</th></tr></thead><tbody></tbody></table></div>
+   <div><h3>การทดลอง</h3><table class="stack" id="l-exp"><thead><tr><th>การทดลอง</th><th>ตัวชี้วัด</th><th>n / ขั้นต่ำ</th><th>สถานะ</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <h3 style="margin-top:22px">Quality Score Trend (จากผลรีวิวจริง)</h3>
+  <table class="stack" id="l-quality"><thead><tr><th>คลิป</th><th>วันที่</th><th>ผลรีวิว</th><th>ปัญหาระดับ REVISE</th><th>Checklist show bible</th><th>เสียงสำคัญไม่ได้ยิน</th><th>ความยาว (วิ)</th></tr></thead><tbody></tbody></table>
+  <div class="note" id="l-qnote"></div>
+  <h3 style="margin-top:22px">Performance Trend</h3><div class="meta" id="l-perf"></div>
+  <h3 style="margin-top:22px">Knowledge Base ล่าสุด</h3>
+  <table class="stack" id="l-kb"><thead><tr><th>วันที่</th><th>Agent</th><th>สาระสำคัญ</th><th>แหล่ง (ความน่าเชื่อถือ)</th></tr></thead><tbody></tbody></table>
+  <div class="note" id="l-src"></div>
+</section>
+<script>
+{
+const NAMES={head_producer:"Head Producer",research:"Research",story_director:"Story Director",visual_design:"Visual Design",editing_sound:"Editing & Sound",post_production_review:"Post-Production Review",final_qc:"Final QC",publishing:"Publishing",analytics:"Analytics",learning:"Learning & Experimentation"};
+const MODE={learned:["เรียนแล้ว","OK"],discover_only:["ค้นได้ แต่ยังไม่วิเคราะห์","HOLD"],no_new_sources:["ไม่มีแหล่งใหม่","IDLE"],not_started:["ยังไม่ถึงคิว","IDLE"]};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https:\/\//.test(u||"")?esc(u):"";
+const tag=(t,c)=>`<span class="v ${c}">${esc(t)}</span>`;
+const live=typeof google!=="undefined"&&google.script&&google.script.run;
+const rows=(id,arr,f,n)=>{document.querySelector("#"+id+" tbody").innerHTML=arr&&arr.length?arr.map(f).join(""):`<tr><td colspan="${n||4}" style="color:var(--mute)">ยังไม่มีรายการ</td></tr>`};
+function renderLearning(L){
+ if(!L){return}
+ document.getElementById("l-upd").textContent=`อัปเดต ${L.updated} · ความรู้สะสม ${L.kb_total} รายการ · playbook v${L.playbook_version}`;
+ document.getElementById("l-week").textContent=L.weekly&&L.weekly.summary_th?"สรุปสัปดาห์: "+L.weekly.summary_th:"สรุปสัปดาห์: ยังไม่ถึงรอบ (ทุกวันจันทร์ 03:00)";
+ rows("l-agents",Object.keys(NAMES).map(k=>[k,L.agents[k]||{}]),([k,a])=>{const m=MODE[a.mode]||[a.mode||"-","IDLE"],r=a.by_reliability||{};
+  return `<tr><td>${esc(NAMES[k])}</td><td>${esc(a.topic)}</td><td>${esc(a.last||"-")}</td><td>${tag(m[0],m[1])}${a.why?`<div class="note">${esc(a.why)}</div>`:""}</td>
+  <td>${esc(a.entries||0)} (${esc(r.high||0)}/${esc(r.medium||0)}/${esc(r.low||0)})</td><td>${esc(a.topics_covered||0)}/${esc(a.topics_total||0)}</td><td>${esc(a.applied||0)}</td></tr>`},7);
+ rows("l-pending",L.pending,p=>`<tr><td>${esc(p.id)}: ${esc(p.lesson_en)}<div class="note">${esc(p.why_th)}</div>${p.experiment?`<div class="note">ผลทดลอง ${esc(p.experiment.status)}: ต่างเฉลี่ย ${esc(p.experiment.mean_diff_points)} คะแนน (n=${esc(p.experiment.n)})</div>`:""}</td>
+  <td>${esc(NAMES[p.role]||p.role)} ${tag(p.risk==="high"?"เสี่ยงสูง":"เสี่ยงต่ำ",p.risk==="high"?"REVISE":"OK")}</td>
+  <td>${(p.evidence||[]).map((u,i)=>safe(u)?`<a href="${safe(u)}">แหล่ง ${i+1}</a>`:"").join(" ")}</td>
+  <td>${p.status==="approved"?tag("อนุมัติแล้ว รอใช้คืนนี้","AWAITING"):`<button type="button" data-id="${esc(p.id)}" data-d="approved">อนุมัติ</button> <button type="button" data-id="${esc(p.id)}" data-d="rejected">ไม่ใช้</button>`}</td></tr>`);
+ rows("l-applied",L.applied,p=>`<tr><td>${esc(p.lesson_en)}</td><td>${esc(NAMES[p.role]||p.role)}</td><td>v${esc(p.playbook_version)}</td></tr>`,3);
+ rows("l-exp",L.experiments,x=>`<tr><td>${esc(x.id)} ${esc(x.hypothesis)}</td><td>${esc(x.metric)}</td><td>${esc(x.n)} / ${esc(x.min_n)}</td><td>${tag(x.status,x.status==="supported"?"OK":x.status==="not_supported"?"REVISE":"QUEUED")}</td></tr>`);
+ rows("l-quality",(L.quality||[]).slice(-12),q=>`<tr><td>${esc(q.story)} ${esc(q.version)}</td><td>${esc(q.date)}</td><td>${tag(q.verdict,q.verdict)}</td><td>${esc(q.revise_issues)}</td>
+  <td>${q.lint==null?"-":esc(q.lint)+"/100"}<div class="bar"><i style="width:${q.lint||0}%"></i></div></td><td>${q.key_sound_fail_rate==null?"-":Math.round(q.key_sound_fail_rate*100)+"%"}</td><td>${esc(q.duration_s)}</td></tr>`,7);
+ document.getElementById("l-qnote").textContent=L.quality_note||"";
+ const pf=(L.performance||[]).filter(r=>r.videos_with_data>0);
+ document.getElementById("l-perf").textContent=pf.length?pf.map(r=>`${r.collected_at.slice(0,10)}: ${r.videos_with_data} คลิปมีข้อมูล`).join(" · "):"ยังไม่มีข้อมูลจริงจากแพลตฟอร์ม (ยังไม่มีคลิปเผยแพร่ที่มี analytics) ระบบจะไม่แสดงตัวเลขจนกว่าจะมีข้อมูลจริง";
+ rows("l-kb",L.kb_recent,e=>`<tr><td>${esc(e.date)}</td><td>${esc(NAMES[e.agent]||e.agent)}</td><td>${esc(e.key_point_th)}<div class="note">${esc(e.evidence_type)}</div></td><td>${safe(e.url)?`<a href="${safe(e.url)}">${esc(e.title)}</a>`:esc(e.title)} ${tag(e.reliability,e.reliability==="high"?"OK":e.reliability==="medium"?"QUEUED":"IDLE")}</td></tr>`);
+ const s=L.sources||{};document.getElementById("l-src").textContent=`แหล่งข้อมูลที่อ่านได้รอบล่าสุด ${s.ok||0} แหล่ง · อ่านไม่ได้ ${s.error||0} แหล่ง`+(s.error?` (${Object.keys(s.errors||{}).join(", ")})`:"");
+}
+document.getElementById("learn").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b||!live)return;
+ b.disabled=true;google.script.run.withSuccessHandler(()=>google.script.run.withSuccessHandler(d=>renderLearning(d.learning)).getDashboardData())
+  .withFailureHandler(err=>{b.disabled=false;document.getElementById("l-upd").textContent="บันทึกไม่สำเร็จ: "+(err&&err.message||err)}).decideLearningProposal(b.dataset.id,b.dataset.d)});
+window.renderLearning=renderLearning;
 }
 </script>
 </body></html>

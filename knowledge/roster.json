@@ -1,0 +1,78 @@
+{
+  "_note": "Learning missions for the 10 agents that really exist in agents/prompts.json. No new roles. 'review_owner' = the owner label the Post-Production Review uses in state/reviews, so recurring mistakes route to the right agent. 'topics' are worked in order of least-studied first; the daily run never repeats a topic studied in the last 3 days.",
+  "version": "1.0 (2026-12-08)",
+  "roles": {
+    "head_producer": {
+      "name": "Head Producer / Orchestrator", "mission_role": "Head Agent / Creative Director", "review_owner": [],
+      "topics": ["creative direction for a series identity", "content strategy for short fiction channels", "AI agent orchestration and evaluation", "workflow bottlenecks and cycle time", "data-informed decision making", "competitor analysis of POV and short-fiction channels", "cost and quota management on free tiers", "team quality standards and review loops"],
+      "keywords": ["strategy", "creative", "workflow", "orchestration", "agent", "management", "cost", "standard", "competitor", "creator", "channel"],
+      "sources": ["yt_blog", "yt_creators_rss", "creator_insider_rss", "meta_newsroom", "hn_agents", "openalex_strategy", "wiki_evergreen_head"]
+    },
+    "research": {
+      "name": "Research Agent", "mission_role": "Research Agent", "review_owner": ["Research"],
+      "topics": ["source verification and lateral reading", "finding primary sources for animal behaviour", "fact vs opinion vs unverified claims", "cross-checking facts across references", "finding under-told animal and object stories", "emerging audience interests", "audience insight methods"],
+      "keywords": ["verification", "fact", "source", "misinformation", "behavior", "behaviour", "animal", "evidence", "reading", "primary"],
+      "sources": ["openalex_factcheck", "openalex_animal_behaviour", "wiki_evergreen_research", "hn_research"]
+    },
+    "story_director": {
+      "name": "Story Director", "mission_role": "Content Strategist / Scriptwriter", "review_owner": ["Story Director"],
+      "topics": ["hook design in the first 3 seconds", "curiosity gap and open loops", "story structure for 60-90 s fiction", "emotional peaks and payoff", "pattern interrupt without gimmicks", "visual storytelling with sound off", "avoiding generic AI-sounding writing", "non-human point of view as a story engine"],
+      "keywords": ["story", "narrative", "hook", "curiosity", "suspense", "emotion", "structure", "screenwriting", "attention", "engagement", "retention", "transportation"],
+      "sources": ["openalex_narrative", "openalex_suspense", "wiki_evergreen_story", "nofilmschool", "hn_story"]
+    },
+    "visual_design": {
+      "name": "Visual Design Agent", "mission_role": "Graphic Designer / Visual Agent", "review_owner": ["Visual Design"],
+      "topics": ["character consistency across AI-generated shots", "subject size and readability on phone screens", "composition and visual hierarchy", "cinematic lighting in low light scenes", "colour theory for a recognisable series look", "thumbnail psychology without clickbait", "prompting text-to-image models for continuity", "low-angle and small-creature POV framing"],
+      "keywords": ["image", "visual", "composition", "colour", "color", "lighting", "consistency", "diffusion", "generation", "thumbnail", "character", "identity"],
+      "sources": ["arxiv_image_consistency", "openalex_visual_attention", "cf_changelog", "wiki_evergreen_visual", "hn_imagegen"]
+    },
+    "editing_sound": {
+      "name": "Editing & Sound Agent", "mission_role": "Video Editor / Production Agent", "review_owner": ["Editing & Sound"],
+      "topics": ["why professional cuts hold attention (cut timing and rhythm)", "making key sounds audible over ambience (mixing and ducking)", "motion on still images that feels physical", "foley and contact sound for small creatures and objects", "continuity editing and screen direction", "loudness standards for streaming platforms", "subtitle and caption design for phones", "AI video and audio generation tools"],
+      "keywords": ["editing", "cut", "sound", "audio", "foley", "mix", "loudness", "rhythm", "pacing", "motion", "continuity", "subtitle", "video generation"],
+      "sources": ["openalex_editing", "openalex_audiovisual", "arxiv_audio_gen", "arxiv_video_gen", "wiki_evergreen_editing", "nofilmschool", "hn_video"]
+    },
+    "post_production_review": {
+      "name": "Post-Production Review Agent", "mission_role": "Quality Assurance Agent (rendered files)", "review_owner": [],
+      "topics": ["detecting visual artefacts in AI images", "audio defect detection (masking, clipping, sync)", "video quality metrics usable without a human", "root cause analysis of repeated review failures", "writing review notes that lead to a fix"],
+      "keywords": ["quality", "artifact", "artefact", "detection", "assessment", "defect", "metric", "evaluation", "perceptual"],
+      "sources": ["arxiv_quality", "openalex_quality", "wiki_evergreen_qa"]
+    },
+    "final_qc": {
+      "name": "Final Quality Control Agent", "mission_role": "Compliance Agent", "review_owner": [],
+      "topics": ["YouTube altered or synthetic content disclosure", "Meta AI-generated content labels", "copyright and licences of AI models and sound", "platform community guidelines changes", "fact checking titles and descriptions", "QC checklist design"],
+      "keywords": ["policy", "copyright", "licence", "license", "disclosure", "synthetic", "label", "guidelines", "compliance", "monetization", "fair use"],
+      "sources": ["watch_yt_altered", "watch_yt_inauthentic", "watch_meta_ai_label", "yt_blog", "meta_newsroom", "wiki_evergreen_compliance"]
+    },
+    "publishing": {
+      "name": "Publishing Agent", "mission_role": "Publishing / Growth Agent", "review_owner": [],
+      "topics": ["how YouTube says recommendations work (official sources only)", "Facebook Reels distribution (official sources only)", "titles that match the video", "thumbnail click-through without misleading", "posting schedule evidence", "A/B testing titles and thumbnails", "monetization and reused content policies", "community building for a new channel"],
+      "keywords": ["youtube", "facebook", "reels", "shorts", "algorithm", "recommendation", "title", "thumbnail", "ctr", "audience", "creator", "monetization"],
+      "sources": ["yt_blog", "yt_creators_rss", "creator_insider_rss", "meta_newsroom", "search_central", "watch_yt_inauthentic"]
+    },
+    "analytics": {
+      "name": "Analytics Agent", "mission_role": "Data Analyst Agent", "review_owner": [],
+      "topics": ["retention curve analysis", "small-sample statistics and when not to conclude", "experiment design with one variable", "benchmarking new channels honestly", "root cause analysis", "turning metrics into actions"],
+      "keywords": ["statistics", "experiment", "retention", "analytics", "sample", "a/b", "causal", "benchmark", "metric", "audience"],
+      "sources": ["openalex_experiments", "wiki_evergreen_stats", "hn_analytics", "creator_insider_rss"]
+    },
+    "learning": {
+      "name": "Learning & Experimentation Agent", "mission_role": "runs this learning loop", "review_owner": [],
+      "topics": ["evaluating LLM output against a rubric", "prompt changes that measurably help", "learning from failed experiments", "knowledge management for teams"],
+      "keywords": ["prompt", "evaluation", "llm", "rubric", "benchmark", "knowledge", "experiment", "agent"],
+      "sources": ["arxiv_llm_eval", "hn_agents", "wiki_evergreen_stats"]
+    }
+  },
+  "default_share": {
+    "research": ["story_director"],
+    "story_director": ["editing_sound", "visual_design"],
+    "editing_sound": ["visual_design", "post_production_review"],
+    "visual_design": ["post_production_review"],
+    "analytics": ["head_producer", "story_director", "editing_sound"],
+    "post_production_review": ["editing_sound", "visual_design", "story_director"],
+    "final_qc": ["publishing", "head_producer"],
+    "publishing": ["head_producer", "analytics"],
+    "learning": ["head_producer"],
+    "head_producer": []
+  }
+}

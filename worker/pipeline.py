@@ -152,6 +152,17 @@ def credit_issues(copy, story):
                   ["caption contains a sources/credits line" for ln in d.split("\n") if CREDIT_LINE.match(ln)][:1]
     return out
 
+def playbook_notes(role):
+    """Lessons the owner approved through the learning loop (knowledge/playbook.json, versioned with rollback).
+    Empty until something is approved; any read problem returns "" so production never breaks on it."""
+    try:
+        pb = json.load(open(os.path.join(ROOT, "knowledge", "playbook.json"), encoding="utf-8"))
+        ls = [l["text"] for l in pb.get("lessons", {}).get(role, []) if l.get("text")]
+        return ("\n\nApproved playbook notes (v%s):\n- " % pb.get("version") + "\n- ".join(ls)) if ls else ""
+    except Exception:
+        return ""
+
+
 class Pipeline:
     def __init__(self, offline=False):
         self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
@@ -175,7 +186,7 @@ class Pipeline:
     # ------------------------------------------------------------------ agents
     def agent(self, role, user, schema):
         import llm
-        return llm.chat_json(PROMPTS["_shared"] + "\n\n" + PROMPTS[role]["system"], user, schema)
+        return llm.chat_json(PROMPTS["_shared"] + "\n\n" + PROMPTS[role]["system"] + playbook_notes(role), user, schema)
 
     def research(self, sid, wd):
         if self.offline:

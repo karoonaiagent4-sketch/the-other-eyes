@@ -372,7 +372,24 @@ function summaryIfQueueDone() {
 function getDashboardData() {
   var st = readJson('state/approvals.json', {}).data;
   return { approvals: st, ready: readJson('state/ready.json', { stories: [] }).data, pipeline: readJson('state/pipeline.json', {}).data,
-    quota: readJson('state/quota.json', {}).data, experiments: readJson('state/experiments.json', {}).data, mode: prop('MODE', 'test') };
+    quota: readJson('state/quota.json', {}).data, experiments: readJson('state/experiments.json', {}).data, mode: prop('MODE', 'test'),
+    learning: readJson('knowledge/status.json', null).data };   // learning loop (worker/learn.py); scores there come only from review files
+}
+/** Owner decision on a learning proposal. Only records approved/rejected; the next nightly learning run applies an
+ *  approved one to knowledge/playbook.json as a new version (rollback: run the learn workflow with "rollback N"). */
+function decideLearningProposal(id, decision) {
+  if (['approved', 'rejected'].indexOf(decision) < 0) throw new Error('decision must be approved or rejected');
+  var lock = LockService.getScriptLock(); lock.waitLock(30000);
+  try {
+    var f = readJson('knowledge/proposals.json', { items: [] });
+    var p = (f.data.items || []).filter(function (x) { return x.id === id; })[0];
+    if (!p) throw new Error('proposal not found: ' + id);
+    if (p.status !== 'pending') return p;
+    p.status = decision; p.decided_at = Utilities.formatDate(new Date(), 'Asia/Bangkok', 'yyyy-MM-dd');
+    p.decided_by = Session.getActiveUser().getEmail() ? 'owner (dashboard)' : 'dashboard';
+    writeJson('knowledge/proposals.json', f.data, f.sha, 'learning proposal ' + id + ' ' + decision + ' (dashboard)');
+    return p;
+  } finally { lock.releaseLock(); }
 }
 function setPaused(paused) {
   return withState(paused ? 'PAUSE publishing queue' : 'resume publishing queue', function (s) { s.paused = !!paused; return s.paused; });

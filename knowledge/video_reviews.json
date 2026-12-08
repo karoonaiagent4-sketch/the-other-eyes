@@ -1,0 +1,443 @@
+{
+  "items": {
+    "STORY-001_v2": {
+      "story": "STORY-001",
+      "version": "v2",
+      "reviewed_on": "2026-12-08",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "The vacuum and sock are small and hard to see on a phone screen."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 76.0,
+        "target": "60-90",
+        "shots": 11
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 0,
+        "key_cues_failed": 0
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.5,
+            "true_peak_dbfs": -1.6,
+            "lra_lu": 7.4
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 0
+      },
+      "ai_look_risks": [],
+      "title_thumbnail": {
+        "title": "The Sock Collector | A robot vacuum's secret night shift",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [],
+      "next_video_fix": {
+        "visual_design": [
+          "Add a subtle glow to the kitten's eyes to make them visible in the dark.",
+          "Add glow to the kitten's eyes",
+          "Increase the size of the vacuum and sock in the opening shot.",
+          "Make the time and temperature display larger and clearer."
+        ]
+      },
+      "performance": "no data yet",
+      "lint": {
+        "score": 85,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": true,
+          "shots_8_to_14": true,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": false,
+          "facts_have_sources": false,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-002_v1": {
+      "story": "STORY-002",
+      "version": "v1",
+      "reviewed_on": "2026-12-08",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "The diver is not visible in the shot where the octopus first notices it (S02).",
+          "The diver's reaction to the octopus's color change in S04 is not clearly visible.",
+          "The octopus is small and far from the camera. It is hard to see.",
+          "The octopus's color change in S03 is not clearly visible as a communication attempt."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 28.0,
+        "target": "60-90",
+        "shots": 4
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 0,
+        "key_cues_failed": 0
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -2.6,
+            "lra_lu": 0.3
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 0
+      },
+      "ai_look_risks": [],
+      "title_thumbnail": {
+        "title": "The Octopus's Dilemma",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [],
+      "next_video_fix": {
+        "visual_design": [
+          "Add more detail to show the interaction, such as the diver reaching out or the octopus moving towards the diver.",
+          "Enhance the visual difference between the octopus's normal and changed colors.",
+          "Make the color change more distinct or add a zoom to highlight it.",
+          "Make the diver visible in S02."
+        ]
+      },
+      "performance": "no data yet",
+      "lint": {
+        "score": 69,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": false,
+          "shots_8_to_14": false,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": false,
+          "key_sound_marked": false,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-002_v2": {
+      "story": "STORY-002",
+      "version": "v2",
+      "reviewed_on": "2026-12-08",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "AI reviewer (for approver): The octopus is small and far from the camera, making it hard to see details.",
+          "AI reviewer (for approver): The octopus's eyes are not clearly visible in the first frame.",
+          "AI reviewer (for approver): The octopus's eyes are not clearly visible.",
+          "AI reviewer (for approver): The school of fish is not clearly visible."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [
+        "AI reviewer (for approver): The octopus's interaction with the diver is not clear."
+      ],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 28.0,
+        "target": "60-90",
+        "shots": 4
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 0,
+        "key_cues_failed": 0
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -3.0,
+            "lra_lu": 0.2
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 0
+      },
+      "ai_look_risks": [],
+      "title_thumbnail": {
+        "title": "The Octopus's Dilemma",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "AI reviewer (for approver): The octopus is small and far from the camera, making it hard to see details."
+      ],
+      "next_video_fix": {},
+      "performance": "no data yet",
+      "lint": {
+        "score": 69,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": false,
+          "shots_8_to_14": false,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": false,
+          "key_sound_marked": false,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-004_v1": {
+      "story": "STORY-004",
+      "version": "v1",
+      "reviewed_on": "2026-12-08",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "The diver's face is not visible in the distance in S02.",
+          "The octopus is not fully visible, cut off at the top."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 32.0,
+        "target": "60-90",
+        "shots": 5
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 4,
+        "key_cues_failed": 4
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.7,
+            "lra_lu": 0.7
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 4
+      },
+      "ai_look_risks": [],
+      "title_thumbnail": {
+        "title": "Octopus Communicate",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "The octopus's color change is not clear in S04.",
+        "The octopus's color change is not clearly visible."
+      ],
+      "next_video_fix": {
+        "editing_sound": [
+          "Raise the cue or duck the bed around it"
+        ],
+        "visual_design": [
+          "Adjust the framing to show the octopus fully.",
+          "Enhance the diver's face visibility.",
+          "Make the color change more distinct.",
+          "Make the color change more visible."
+        ]
+      },
+      "performance": "no data yet",
+      "lint": {
+        "score": 85,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": false,
+          "shots_8_to_14": false,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-005_v1": {
+      "story": "STORY-005",
+      "version": "v1",
+      "reviewed_on": "2026-12-08",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "The octopus's anatomy appears slightly wrong, with suckers not clearly defined.",
+          "The school of fish is barely visible and not clearly defined."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [
+        "No sound marked as clue or reveal"
+      ],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 28.0,
+        "target": "60-90",
+        "shots": 4
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 4,
+        "key_cues_failed": 4
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -0.5,
+            "lra_lu": 1.7
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 6
+      },
+      "ai_look_risks": [
+        "The octopus's anatomy appears slightly wrong, with suckers not clearly defined."
+      ],
+      "title_thumbnail": {
+        "title": "The Octopus's Signal",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "Key sound 'diver's reaction' not audible above the bed (+1.4 dB)",
+        "Key sound 'octopus's color change' not audible above the bed (+2.4 dB)",
+        "The diver's face is not clearly visible when the octopus changes color.",
+        "The diver's face is not visible.",
+        "The school of fish is barely visible and not clearly defined."
+      ],
+      "next_video_fix": {
+        "editing_sound": [
+          "Limit to -1.5 dBTP",
+          "Raise the cue or duck the bed around it"
+        ],
+        "visual_design": [
+          "Adjust camera angle or lighting to show diver's face.",
+          "Enhance visibility and definition of fish school.",
+          "Make sure the diver's face is visible and large enough on a phone.",
+          "Refine octopus anatomy, especially suckers."
+        ]
+      },
+      "performance": "no data yet",
+      "lint": {
+        "score": 85,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": false,
+          "shots_8_to_14": false,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-004_v2": {
+      "story": "STORY-004",
+      "version": "v2",
+      "reviewed_on": "2026-12-08",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "Picture frozen > 2.5 s in S01"
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [],
+      "dragging_parts": [
+        "00:03.12: Picture frozen > 2.5 s in S01",
+        "00:15.50: Picture frozen > 2.5 s in S03",
+        "00:24.50: Picture frozen > 2.5 s in S04",
+        "00:30.50: Picture frozen > 2.5 s in S05"
+      ],
+      "runtime": {
+        "seconds": 32.0,
+        "target": "60-90",
+        "shots": 5
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 4,
+        "key_cues_failed": 4
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.0,
+            "lra_lu": 0.8
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 12
+      },
+      "ai_look_risks": [],
+      "title_thumbnail": {
+        "title": "Octopus Communicate",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "Key sound 'diver bubbles' not audible above the bed (+1.3 dB)",
+        "Key sound 'octopus squirt' not audible above the bed (+2.3 dB)"
+      ],
+      "next_video_fix": {
+        "editing_sound": [
+          "Add camera drift or cut earlier",
+          "Raise the cue or duck the bed around it"
+        ]
+      },
+      "performance": "no data yet",
+      "lint": {
+        "score": 85,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": false,
+          "shots_8_to_14": false,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    }
+  }
+}

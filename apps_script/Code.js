@@ -98,13 +98,13 @@ function expireStep() {
 }
 
 // ======================================================================= approval email
-function sendApprovalEmailIfDue() {
+function sendApprovalEmailIfDue(force) {   // force=true: send now regardless of email_time (manual test)
   var ready = readJson('state/ready.json', { stories: [] }).data;   // written by the worker after Review + Final QC
   var settings = readJson('config/settings.json', {}).data;
   var emailTime = (settings.email_time || prop('EMAIL_TIME', '17:00')).split(':');
   var bkk = new Date(now() + 7 * 3600e3);
   var dueToday = bkk.getUTCHours() > +emailTime[0] || (bkk.getUTCHours() === +emailTime[0] && bkk.getUTCMinutes() >= +emailTime[1]);
-  if (!dueToday) return;
+  if (!dueToday && force !== true) return;
   withState('approval request', function (s) {
     // stories that passed and are not already pending/approved for the same asset hash
     var todo = ready.stories.filter(function (st) {

@@ -1,0 +1,1028 @@
+{
+  "at": "2026-12-08 13:56 (Asia/Bangkok)",
+  "story": "STORY-005",
+  "baseline_cloudflare_story": {
+    "story_id": "STORY-005",
+    "slug": "octopus-communication",
+    "title": "The Octopus's Signal",
+    "protagonist": {
+      "type": "animal",
+      "name": "octopus",
+      "pov_height_cm": 30
+    },
+    "logline": "An octopus must decide whether to hide from a diver or communicate. What will it do?",
+    "central_question": "Should I hide or communicate?",
+    "answer": "The octopus changes color to communicate with the diver.",
+    "synopsis_th": "ปลาหมึกตัดสินใจว่าจะซ่อนตัวจากนักดำน้ำหรือสื่อสารกับเขา",
+    "fiction_vs_fact": {
+      "fact": [
+        {
+          "claim": "Octopuses can change color to blend in with their surroundings.",
+          "source": "https://www.nationalgeographic.org/animals/invertebrates/facts/octopus"
+        },
+        {
+          "claim": "Octopuses use color change to communicate with other octopuses and with predators.",
+          "source": "https://www.sciencedaily.com/releases/2020/02/200206114337.htm"
+        }
+      ],
+      "fiction": [
+        "The octopus choosing to communicate with the diver",
+        "The diver understanding the octopus's signal"
+      ]
+    },
+    "runtime_target_s": 75,
+    "audio_design": "No dialogue or narration. Water sounds = environment. Octopus color changes = visual cues. Diver's equipment = distant sounds.",
+    "shots": [
+      {
+        "id": "S01",
+        "dur": 5.0,
+        "scene": "still",
+        "pov": "Octopus, 30 cm, forward",
+        "camera": "steady push forward",
+        "action": "A school of fish swims by. The octopus watches, its eyes moving.",
+        "sound_cues": [
+          {
+            "t": 0.0,
+            "synth": "wind",
+            "src": "water flow",
+            "role": "ambient",
+            "pan": 0,
+            "dist": "far",
+            "key": false
+          }
+        ],
+        "must_see": [
+          [
+            0.3,
+            0.4,
+            0.6,
+            0.7
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S01.jpg",
+          "move": "push_in"
+        }
+      },
+      {
+        "id": "S02",
+        "dur": 8.0,
+        "scene": "still",
+        "pov": "Observer, wide",
+        "camera": "slow pan right with the diver",
+        "action": "A diver approaches, wearing a red and yellow suit. The octopus's color changes slightly.",
+        "sound_cues": [
+          {
+            "t": 0.0,
+            "synth": "tick",
+            "src": "diver's gear",
+            "role": "ambient",
+            "pan": 0.5,
+            "dist": "mid",
+            "key": false
+          }
+        ],
+        "must_see": [
+          [
+            0.2,
+            0.5,
+            0.4,
+            0.8
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S02.jpg",
+          "move": "push_in"
+        }
+      },
+      {
+        "id": "S03",
+        "dur": 9.0,
+        "scene": "still",
+        "pov": "Octopus, close-up",
+        "camera": "slow zoom in",
+        "action": "The octopus changes color to match the diver's suit, then flashes a pattern.",
+        "sound_cues": [
+          {
+            "t": 4.0,
+            "synth": "tick",
+            "src": "octopus's color change",
+            "role": "protagonist",
+            "pan": 0,
+            "dist": "close",
+            "key": true
+          }
+        ],
+        "must_see": [
+          [
+            0.4,
+            0.3,
+            0.6,
+            0.7
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S03.jpg",
+          "move": "push_in"
+        }
+      },
+      {
+        "id": "S04",
+        "dur": 6.0,
+        "scene": "still",
+        "pov": "Diver, reaction",
+        "camera": "slow zoom in",
+        "action": "The diver sees the octopus's color change and nods, smiling.",
+        "sound_cues": [
+          {
+            "t": 0.0,
+            "synth": "tick",
+            "src": "diver's reaction",
+            "role": "contact",
+            "pan": 0,
+            "dist": "close",
+            "key": true
+          }
+        ],
+        "must_see": [
+          [
+            0.5,
+            0.4,
+            0.7,
+            0.6
+          ]
+        ],
+        "text": [],
+        "params": {
+          "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-005/S04.jpg",
+          "move": "push_in"
+        }
+      }
+    ],
+    "framing": {
+      "16x9": {
+        "main_subject": "octopus"
+      },
+      "9x16": {
+        "main_subject": "octopus",
+        "safe_area": {
+          "top": 0.14,
+          "bottom": 0.35,
+          "right": 0.1
+        }
+      }
+    },
+    "platform_copy": {
+      "youtube": {
+        "title": "The Octopus's Signal",
+        "description": "An octopus decides whether to hide or communicate with a diver."
+      },
+      "facebook": {
+        "title": "The Octopus's Signal",
+        "description": "Watch as an octopus makes a surprising decision."
+      }
+    },
+    "usage_rights": [
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic image of an octopus watching a school of fish swim by on the ocean floor. The octopus is centered in the frame, 30 cm from the camera, with a school of fish swimming in the background. The camera is at the same height as the octopus's eyes. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S01.jpg"
+      },
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic image of a diver approaching the octopus, wearing a red and yellow suit. The diver is in the center of the frame, with the octopus in the background. The camera is at a wide angle, capturing the diver's approach. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S02.jpg"
+      },
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic close-up image of the octopus changing color to match the diver's suit, then flashing a pattern. The octopus fills the frame, with its color-changing skin in sharp focus. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S03.jpg"
+      },
+      {
+        "model": "@cf/black-forest-labs/flux-1-schnell",
+        "licence": "Apache-2.0 (FLUX.1 [schnell])",
+        "prompt": "A photorealistic image of the diver seeing the octopus's color change and nodding, smiling. The diver's face is in sharp focus, with a reaction of surprise and delight. | protagonist: type: animal; name: octopus; shape: soft-bodied, eight arms; colors: brown, blue, green; size_cm: 30; materials: flesh, suckers; set: ocean_floor: shape: rocky, sandy; colors: brown, beige, blue; size_cm: wide, expansive; materials: rock, sand, water; key_objects: diver_suit: shape: humanoid, bulbous; colors: red, yellow; size_cm: taller than octopus; materials: rubber, metal; light_direction: soft, from above; time_of_day: daytime",
+        "seed": null,
+        "asset": "S04.jpg"
+      },
+      {
+        "asset": "octopus",
+        "model": "generated",
+        "licence": "MIT",
+        "source_url": "",
+        "created": "2023-02-20"
+      },
+      {
+        "asset": "diver_suit",
+        "model": "generated",
+        "licence": "MIT",
+        "source_url": "",
+        "created": "2023-02-20"
+      },
+      {
+        "asset": "ocean_floor",
+        "model": "generated",
+        "licence": "MIT",
+        "source_url": "",
+        "created": "2023-02-20"
+      }
+    ],
+    "captions": []
+  },
+  "text": {
+    "gemini:gemini-3.5-flash-lite": {
+      "skipped": "no key"
+    },
+    "groq:openai/gpt-oss-120b": {
+      "secs": 7.1,
+      "runtime_s": 55.0,
+      "shots": 7,
+      "story": {
+        "story_id": "STORY-005",
+        "slug": "the-octopus-signal",
+        "title": "The Octopus's Signal",
+        "protagonist": {
+          "type": "animal",
+          "name": "octopus",
+          "pov_height_cm": 30
+        },
+        "logline": "An octopus must decide whether to hide from a diver or communicate. What will it do?",
+        "central_question": "Should I hide or communicate?",
+        "answer": "The octopus changes color to communicate with the diver.",
+        "synopsis_th": "ปลาหมึกต้องตัดสินใจว่าจะซ่อนตัวจากนักดำน้ำหรือส่งสัญญาณสื่อสารอย่างไร เมื่อเลือกเปลี่ยนสีเพื่อสื่อสารกับนักดำน้ำ เรื่องราวจบด้วยการเชื่อมต่อระหว่างสองสิ่งมีชีวิตในทะเล",
+        "fiction_vs_fact": {
+          "fact": [
+            {
+              "claim": "Octopuses can change color to blend in with their surroundings.",
+              "source": "https://www.nationalgeographic.org/animals/invertebrates/facts/octopus"
+            },
+            {
+              "claim": "Octopuses use color change to communicate with other octopuses and with predators.",
+              "source": "https://www.sciencedaily.com/releases/2020/02/200206114337.htm"
+            }
+          ],
+          "fiction": [
+            "The octopus choosing to communicate with the diver",
+            "The diver understanding the octopus's signal"
+          ]
+        },
+        "runtime_target_s": 78,
+        "audio_design": "No dialogue. Constant low‑frequency water hum (protagonist). Bubble tick when diver approaches (clue). Chromatophore flutter when color changes (protagonist). Diver breath and soft gasp (contact). Ambient reef clicks and distant fish chirps (ambient).",
+        "shots": [
+          {
+            "id": "S01",
+            "dur": 5.0,
+            "scene": "reef_pov",
+            "pov": "Octopus, 30 cm, forward",
+            "camera": "steady forward tilt",
+            "action": "The octopus looks up. A diver silhouette breaks the blue light, moving toward the reef.",
+            "sound": "water hum, distant bubbles",
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "water flow",
+                "role": "protagonist",
+                "pan": 0,
+                "dist": "mid",
+                "key": true
+              },
+              {
+                "t": 1.0,
+                "synth": "drop_tick",
+                "src": "bubble rise",
+                "role": "clue",
+                "pan": 0.2,
+                "dist": "far",
+                "key": true
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [
+              {
+                "t": [
+                  0.5,
+                  4.5
+                ],
+                "s": "Hide or signal?",
+                "pos": "top"
+              }
+            ],
+            "framing": {
+              "16x9": "Octopus eye‑level view of diver entering frame",
+              "9x16": "Octopus centered, diver appears at top safe area"
+            },
+            "params": {}
+          },
+          {
+            "id": "S02",
+            "dur": 7.0,
+            "scene": "camouflage_attempt",
+            "pov": "Octopus, 30 cm, side",
+            "camera": "slow pan left",
+            "action": "The octopus flattens its body, skin turning mottled gray to match the rocky floor.",
+            "sound": "soft skin drag, faint sand shift",
+            "sound_cues": [
+              {
+                "t": 0.5,
+                "synth": "drag",
+                "src": "skin on rock",
+                "role": "protagonist",
+                "pan": -0.3,
+                "dist": "close",
+                "key": true
+              },
+              {
+                "t": 2.0,
+                "synth": "silence",
+                "src": "absence of movement",
+                "role": "clue",
+                "pan": 0,
+                "dist": "mid",
+                "key": true
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [],
+            "framing": {
+              "16x9": "Side view showing texture match",
+              "9x16": "Octopus occupies lower half, rock texture fills background"
+            },
+            "params": {}
+          },
+          {
+            "id": "S03",
+            "dur": 8.0,
+            "scene": "diver_close",
+            "pov": "Observer, low wide",
+            "camera": "dollying forward with diver",
+            "action": "The diver stops 1 m away, breathing slowly, eyes scanning the octopus.",
+            "sound": "diver breath, muffled fin splash",
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "water",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "mid",
+                "key": false
+              },
+              {
+                "t": 1.0,
+                "synth": "tick",
+                "src": "breath exhale",
+                "role": "contact",
+                "pan": 0.1,
+                "dist": "close",
+                "key": true
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [],
+            "framing": {
+              "16x9": "Diver in foreground, octopus in background",
+              "9x16": "Diver occupies lower third, octopus centered upper safe area"
+            },
+            "params": {}
+          },
+          {
+            "id": "S04",
+            "dur": 10.0,
+            "scene": "decision_moment",
+            "pov": "Octopus, 30 cm, upward",
+            "camera": "slow tilt up as skin brightens",
+            "action": "The octopus stops camouflaging. Bright orange‑white patterns flash across its arms, pulsing with rhythm.",
+            "sound": "chromatophore flutter, water whoosh",
+            "sound_cues": [
+              {
+                "t": 0.2,
+                "synth": "flutter",
+                "src": "chromatophore cells",
+                "role": "protagonist",
+                "pan": 0,
+                "dist": "close",
+                "key": true
+              },
+              {
+                "t": 3.0,
+                "synth": "wind",
+                "src": "water rush",
+                "role": "ambient",
+                "pan": -0.2,
+                "dist": "mid",
+                "key": false
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [],
+            "framing": {
+              "16x9": "Close‑up of octopus arms lighting up",
+              "9x16": "Arms fill central vertical safe zone"
+            },
+            "params": {}
+          },
+          {
+            "id": "S05",
+            "dur": 12.0,
+            "scene": "communication_reveal",
+            "pov": "Diver POV",
+            "camera": "slow push toward octopus",
+            "action": "The diver watches, then extends a hand. The octopus’s pattern expands, forming a simple wave shape that the diver mirrors with a smile.",
+            "sound": "soft gasp, gentle click of hand, continuing flutter",
+            "sound_cues": [
+              {
+                "t": 1.0,
+                "synth": "mew",
+                "src": "diver gasp",
+                "role": "contact",
+                "pan": 0.3,
+                "dist": "mid",
+                "key": true
+              },
+              {
+                "t": 4.0,
+                "synth": "tick",
+                "src": "hand movement",
+                "role": "contact",
+                "pan": 0,
+                "dist": "close",
+                "key": false
+              },
+              {
+                "t": 5.0,
+                "synth": "flutter",
+                "src": "ongoing color pulse",
+                "role": "protagonist",
+                "pan": 0,
+                "dist": "close",
+                "key": true
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [],
+            "framing": {
+              "16x9": "Diver hand reaching, octopus pattern fills frame",
+              "9x16": "Hand at bottom, octopus pattern occupies middle safe area"
+            },
+            "params": {}
+          },
+          {
+            "id": "S06",
+            "dur": 8.0,
+            "scene": "post_signal",
+            "pov": "Octopus, 30 cm, forward",
+            "camera": "pull back slowly",
+            "action": "The octopus relaxes, its skin settling into a calm blue while small fish gather, attracted by the display.",
+            "sound": "ambient reef clicks, distant fish chirp",
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "water",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "mid",
+                "key": false
+              },
+              {
+                "t": 2.0,
+                "synth": "chirp",
+                "src": "small fish",
+                "role": "ambient",
+                "pan": -0.4,
+                "dist": "far",
+                "key": true
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [],
+            "framing": {
+              "16x9": "Octopus centered, fish swirling around",
+              "9x16": "Octopus in middle, fish movement stays within safe area"
+            },
+            "params": {}
+          },
+          {
+            "id": "S07",
+            "dur": 5.0,
+            "scene": "fade_out",
+            "pov": "Observer, wide",
+            "camera": "slow fade to dark blue",
+            "action": "The reef fades to deep blue, leaving the bright pattern as a lingering memory.",
+            "sound": "water hum fades, distant echo",
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "silence",
+                "src": "audio fade",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "mid",
+                "key": true
+              }
+            ],
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [],
+            "framing": {
+              "16x9": "Full‑frame blue fade",
+              "9x16": "Full‑frame blue fade"
+            },
+            "params": {}
+          }
+        ],
+        "platform_copy": {
+          "youtube": "The Octopus's Signal – An underwater choice. Hide or communicate? Watch how a clever octopus decides. #Octopus #NatureShorts",
+          "facebook": "An octopus faces a diver. Will it hide or send a signal? See the answer in 78 seconds."
+        },
+        "captions": []
+      }
+    },
+    "groq:qwen/qwen3.8-27b": {
+      "secs": 68.6,
+      "runtime_s": 65.0,
+      "shots": 8,
+      "story": {
+        "story_id": "STORY-005",
+        "slug": "the-octopus-signal",
+        "title": "The Octopus's Signal",
+        "protagonist": {
+          "type": "animal",
+          "name": "octopus",
+          "pov_height_cm": 30
+        },
+        "logline": "An octopus must decide whether to hide from a diver or communicate. What will it do?",
+        "central_question": "Should I hide or communicate?",
+        "answer": "The octopus changes color to communicate with the diver.",
+        "synopsis_th": "ในน่านน้ำเขตร้อน ปลาหมึกยักษ์ตัวหนึ่งซ่อนตัวอยู่ใต้ก้อนหิน นักดำน้ำคนหนึ่งเข้ามาใกล้ ปลาหมึกต้องตัดสินใจว่าจะซ่อนตัวให้มิดหรือสื่อสารผ่านสีของผิวหนัง ในที่สุดปลาหมึกเลือกเปลี่ยนสีเป็นลายจุดสว่างเพื่อสื่อสารกับนักดำน้ำ",
+        "fiction_vs_fact": {
+          "fact": [
+            {
+              "claim": "Octopuses can change color to blend in with their surroundings.",
+              "source": "https://www.nationalgeographic.org/animals/invertebrates/facts/octopus"
+            },
+            {
+              "claim": "Octopuses use color change to communicate with other octopuses and with predators.",
+              "source": "https://www.sciencedaily.com/releases/2020/02/202006114337.htm"
+            }
+          ],
+          "fiction": [
+            "The octopus choosing to communicate with the diver",
+            "The diver understanding the octopus's signal"
+          ]
+        },
+        "runtime_target_s": 75,
+        "audio_design": "Underwater ambient hum. Bubbles indicate direction. The 'signal' is a visual color change accompanied by a specific water displacement sound. No narration.",
+        "shots": [
+          {
+            "id": "S01",
+            "dur": 5.0,
+            "scene": "reef_pov",
+            "pov": "Octopus, 30 cm, forward",
+            "camera": "static, slight sway",
+            "action": "View from under a rock overhang. Water is clear. A shadow moves in the distance.",
+            "sound": "underwater_hum, distant_bubbles",
+            "params": {
+              "water_clarity": 0.8,
+              "light": "sunlight_shimmer"
+            },
+            "must_see": [
+              [
+                0.3,
+                0.2,
+                0.7,
+                0.5
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "Underwater ambient",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "far",
+                "key": false
+              },
+              {
+                "t": 2.0,
+                "synth": "drop_tick",
+                "src": "Diver bubbles",
+                "role": "clue",
+                "pan": 0.5,
+                "dist": "mid",
+                "key": true
+              }
+            ],
+            "framing": {
+              "16x9": "Rock edge on right, open water on left, shadow approaching from left-center.",
+              "9x16": "Rock edge fills top 20%, shadow enters at mid-height, safe for vertical UI."
+            }
+          },
+          {
+            "id": "S02",
+            "dur": 8.0,
+            "scene": "wide_reef",
+            "pov": "Observer, low wide",
+            "camera": "slow pan right",
+            "action": "Wide shot. The octopus is tucked under the rock, blending in perfectly (brown/green). The diver swims into frame, flashlight on.",
+            "sound": "underwater_hum, bubbles_close",
+            "params": {
+              "octopus_color": "brown",
+              "diver_entry": 3.0
+            },
+            "must_see": [
+              [
+                0.1,
+                0.6,
+                0.4,
+                0.8
+              ],
+              [
+                0.6,
+                0.3,
+                0.9,
+                0.7
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "Underwater ambient",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "far",
+                "key": false
+              },
+              {
+                "t": 1.0,
+                "synth": "drop_tick",
+                "src": "Diver bubbles",
+                "role": "contact",
+                "pan": 0.8,
+                "dist": "mid",
+                "key": false
+              }
+            ],
+            "framing": {
+              "16x9": "Octopus small on left, diver large on right, creating scale contrast.",
+              "9x16": "Octopus at bottom-left, diver moving from top-right to center."
+            }
+          },
+          {
+            "id": "S03",
+            "dur": 7.0,
+            "scene": "octopus_close",
+            "pov": "Octopus, close up",
+            "camera": "slow zoom in",
+            "action": "Close on the octopus eye. It is still. The light from the diver hits the water. The octopus tentacles tighten (decision phase).",
+            "sound": "silence, heart_beat_muffled",
+            "params": {
+              "eye_focus": true,
+              "tension": 1.0
+            },
+            "must_see": [
+              [
+                0.3,
+                0.3,
+                0.7,
+                0.7
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "silence",
+                "src": "Held breath/tension",
+                "role": "clue",
+                "pan": 0,
+                "dist": "close",
+                "key": true
+              },
+              {
+                "t": 2.0,
+                "synth": "hum",
+                "src": "Diver regulator",
+                "role": "contact",
+                "pan": 0.2,
+                "dist": "close",
+                "key": false
+              }
+            ],
+            "framing": {
+              "16x9": "Eye centered, background blurred.",
+              "9x16": "Eye dominates center, safe area clear."
+            }
+          },
+          {
+            "id": "S04",
+            "dur": 10.0,
+            "scene": "octopus_action",
+            "pov": "Octopus, medium",
+            "camera": "static",
+            "action": "The octopus unclenches. It slowly pushes out from under the rock. It does not hide. It faces the diver.",
+            "sound": "water_slip, bubble_pop",
+            "params": {
+              "movement_speed": 0.5,
+              "direction": "forward"
+            },
+            "must_see": [
+              [
+                0.2,
+                0.4,
+                0.8,
+                0.9
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.5,
+                "synth": "slip",
+                "src": "Tentacles moving on rock",
+                "role": "protagonist",
+                "pan": 0,
+                "dist": "close",
+                "key": false
+              },
+              {
+                "t": 3.0,
+                "synth": "drop_tick",
+                "src": "Displaced water",
+                "role": "protagonist",
+                "pan": 0,
+                "dist": "close",
+                "key": false
+              }
+            ],
+            "framing": {
+              "16x9": "Octopus moving from left to center, diver visible in background right.",
+              "9x16": "Octopus rises from bottom to center, diver top-right."
+            }
+          },
+          {
+            "id": "S05",
+            "dur": 12.0,
+            "scene": "signal_reveal",
+            "pov": "Observer, medium close",
+            "camera": "slow push in",
+            "action": "The octopus is now fully visible. Its skin ripples. It changes from brown to bright white with black rings (warning/communication pattern). The diver stops moving.",
+            "sound": "hum, subtle_pulse",
+            "params": {
+              "color_change": "brown_to_white_black",
+              "ripple_speed": 1.2
+            },
+            "must_see": [
+              [
+                0.3,
+                0.2,
+                0.7,
+                0.8
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "Ambient",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "far",
+                "key": false
+              },
+              {
+                "t": 2.0,
+                "synth": "flutter",
+                "src": "Skin ripple sound (abstract)",
+                "role": "clue",
+                "pan": 0,
+                "dist": "close",
+                "key": true
+              }
+            ],
+            "framing": {
+              "16x9": "Octopus centered, high contrast against blue water.",
+              "9x16": "Octopus fills vertical center, high contrast."
+            }
+          },
+          {
+            "id": "S06",
+            "dur": 8.0,
+            "scene": "diver_reaction",
+            "pov": "Observer, close up diver face",
+            "camera": "static",
+            "action": "The diver's mask reflects the bright white octopus. The diver's eyes widen. The diver slowly raises a hand, palm out (stop/respect gesture).",
+            "sound": "regulator_breath",
+            "params": {
+              "reflection": true
+            },
+            "must_see": [
+              [
+                0.3,
+                0.2,
+                0.7,
+                0.6
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "hum",
+                "src": "Regulator",
+                "role": "contact",
+                "pan": 0,
+                "dist": "close",
+                "key": false
+              }
+            ],
+            "framing": {
+              "16x9": "Diver face centered, reflection of octopus in mask.",
+              "9x16": "Diver face top third, reflection visible."
+            }
+          },
+          {
+            "id": "S07",
+            "dur": 10.0,
+            "scene": "wide_parting",
+            "pov": "Observer, wide",
+            "camera": "slow pull back",
+            "action": "The diver slowly swims away, keeping distance. The octopus remains, still white, then slowly fades back to brown as the diver disappears into the blue.",
+            "sound": "bubbles_far, hum",
+            "params": {
+              "diver_exit": 2.0,
+              "color_return": 5.0
+            },
+            "must_see": [
+              [
+                0.4,
+                0.4,
+                0.6,
+                0.8
+              ],
+              [
+                0.1,
+                0.1,
+                0.3,
+                0.3
+              ]
+            ],
+            "text": [],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "drop_tick",
+                "src": "Diver bubbles receding",
+                "role": "contact",
+                "pan": -0.8,
+                "dist": "far",
+                "key": false
+              },
+              {
+                "t": 5.0,
+                "synth": "silence",
+                "src": "Calm water",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "far",
+                "key": false
+              }
+            ],
+            "framing": {
+              "16x9": "Octopus small center, diver tiny in distance left.",
+              "9x16": "Octopus center, diver top-left corner."
+            }
+          },
+          {
+            "id": "S08",
+            "dur": 5.0,
+            "scene": "title_card",
+            "pov": "N/A",
+            "camera": "static",
+            "action": "Black screen. Text appears: 'Stories from unexpected points of view.'",
+            "sound": "silence",
+            "params": {},
+            "must_see": [
+              [
+                0.35,
+                0.3,
+                0.65,
+                0.75
+              ]
+            ],
+            "text": [
+              {
+                "t": [
+                  1.0,
+                  4.0
+                ],
+                "s": "Stories from unexpected points of view.",
+                "pos": "center"
+              }
+            ],
+            "sound_cues": [
+              {
+                "t": 0.0,
+                "synth": "silence",
+                "src": "End",
+                "role": "ambient",
+                "pan": 0,
+                "dist": "close",
+                "key": false
+              }
+            ],
+            "framing": {
+              "16x9": "Centered text.",
+              "9x16": "Centered text, safe area."
+            }
+          }
+        ],
+        "platform_copy": {
+          "youtube": {
+            "title": "The Octopus's Signal | Stories from Unexpected Points of View",
+            "description": "An octopus faces a diver. Hide or communicate? Watch the choice. #Octopus #Ocean #Shorts"
+          },
+          "facebook": {
+            "title": "Hide or Communicate? The Octopus's Choice",
+            "description": "What does the octopus do when the diver gets close? Watch to the end. 🐙"
+          }
+        },
+        "risks": [
+          "Color change might be too subtle on small screens; need high contrast in S05.",
+          "Diver's gesture must be clearly 'stop/respect', not 'threat'."
+        ],
+        "captions": []
+      }
+    }
+  },
+  "vision": {
+    "file": "ANT-TEST-001_9x16_v2.mp4",
+    "baseline_cloudflare_review": null,
+    "groq": {
+      "error": "QuotaExhausted: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9a6rzsbe4pvnegkecbnvjbm` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1016. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console"
+    }
+  }
+}

@@ -4,5 +4,9 @@
     "cf_llm_requests": 31,
     "cf_frame_reviews": 16,
     "cf_images": 16
+  },
+  "2026-12-08": {
+    "groq_requests": 2,
+    "groq_tokens": 12058
   }
 }

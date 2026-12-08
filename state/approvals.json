@@ -1,8 +1,63 @@
 {
-  "requests": {},
+  "requests": {
+    "APR-20261208-1": {
+      "requestId": "APR-20261208-1",
+      "batchId": "B-20261208",
+      "createdAt": "2026-12-08T01:45:18.556Z",
+      "expiresAt": "2026-12-09T13:45:18.556Z",
+      "approver": "karoonaiagent4@gmail.com",
+      "approverAliases": [
+        "karoontar@gmail.com",
+        "karoontarvariety@gmail.com"
+      ],
+      "status": "ACTIVE",
+      "items": {
+        "ANT-TEST-001": {
+          "assetVersion": "v2",
+          "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
+          "copyHash": "d23f50cc4487038e9575974f1b69a5a6af4cebfd0b6e9f938bd38dbd04168985",
+          "status": "PENDING"
+        }
+      },
+      "messageId": "<CAOhhn9BS7MTwNRBHc9p0LMbQax5UeVDgSmJcKngU=xcNNiKfSw@mail.gmail.com>",
+      "threadId": "1a253539f0abdc04"
+    }
+  },
   "approvals": {},
   "publish": {},
-  "log": [],
+  "log": [
+    {
+      "at": "2026-12-08T01:45:18.556Z",
+      "event": "REQUEST_CREATED",
+      "requestId": "APR-20261208-1",
+      "stories": [
+        "ANT-TEST-001"
+      ]
+    },
+    {
+      "at": "2026-12-08T01:45:19.551Z",
+      "event": "EMAIL_SENT",
+      "requestId": "APR-20261208-1",
+      "gmailMessageId": "1a25353a0dbf6a05",
+      "threadId": "1a253539f0abdc04"
+    }
+  ],
   "paused": false,
-  "seen": {}
+  "seen": {},
+  "previews": {
+    "ANT-TEST-001": {
+      "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
+      "version": "v2",
+      "links": {
+        "16x9": {
+          "url": "https://drive.google.com/file/d/1YYSNO-2rdvFbVnV6HqnMLqrTtzFfcxF8/view",
+          "driveId": "1YYSNO-2rdvFbVnV6HqnMLqrTtzFfcxF8"
+        },
+        "9x16": {
+          "url": "https://drive.google.com/file/d/1CD4WaI3UcpIhInG6m307v68TCbfXfuyq/view",
+          "driveId": "1CD4WaI3UcpIhInG6m307v68TCbfXfuyq"
+        }
+      }
+    }
+  }
 }

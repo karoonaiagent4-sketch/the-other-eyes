@@ -13,7 +13,7 @@
  */
 var ApprovalCore = (function () {
   var BKK_OFFSET_MIN = 7 * 60; // Asia/Bangkok has no DST
-  var STORY_RE = /STORY-\d{3,}/gi;
+  var STORY_RE = /\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d{3,}\b/gi;   // STORY-001, ANT-TEST-001, ...
 
   function nowIso(now) { return new Date(now).toISOString(); }
   function log(state, now, event, data) {
@@ -171,7 +171,7 @@ var ApprovalCore = (function () {
         var ids = (m[2].match(STORY_RE) || []).map(function (s) { return s.toUpperCase(); });
         if (ids.length && m[2].replace(STORY_RE, '').replace(/[\s,และand&]+/gi, '') === '') { approve = approve.concat(ids); current = null; return; }
       }
-      if ((m = norm.match(/^(แก้|แก้ไข|revise|reject|fix)\s+(STORY-\d{3,})\s*[:：\-–]?\s*(.*)$/i))) {
+      if ((m = norm.match(/^(แก้|แก้ไข|revise|reject|fix)\s+([A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d{3,})\s*[:：\-–]?\s*(.*)$/i))) {
         current = m[2].toUpperCase(); revise[current] = (m[3] || '').trim(); return;
       }
       if (current) { revise[current] = (revise[current] ? revise[current] + '\n' : '') + ln; return; }

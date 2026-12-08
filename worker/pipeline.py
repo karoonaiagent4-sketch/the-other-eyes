@@ -154,7 +154,7 @@ def credit_issues(copy, story):
 
 class Pipeline:
     def __init__(self, offline=False):
-        self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
+        self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GROQ_API_KEY") or os.environ.get("CF_API_TOKEN"))
         self.p = load("pipeline.json", {"stories": {}, "agents": {}})
 
     def mark(self, sid, stage, status, **kw):
@@ -371,20 +371,59 @@ if __name__ == "__main__":
     elif cmd == "smoke":
         # Proves the Cloudflare account works end to end with ~250 neurons: one agent call, one image, one vision check.
         import llm
-        rep = {"at": bkk_now(), "provider": llm.provider()}
+        rep = {"at": bkk_now(), "provider": llm.provider(), "text_chain": llm.chain("text"), "vision_chain": llm.chain("vision")}
         try:
             rep["llm"] = llm.chat_json("Return JSON only.", "Give a one-line English logline for a short film told by a house gecko.", '{"logline":""}')
             os.makedirs(os.path.join(ROOT, "work", "smoke"), exist_ok=True)
             img = os.path.join(ROOT, "work", "smoke", "gecko.jpg")
             rep["image"] = llm.cf_image("Photoreal macro, night, a small house gecko on the outside of a lit kitchen window, raindrops on glass", img, 7)
             rep["image"]["bytes"] = os.path.getsize(img)
-            rep["vision"] = llm.cf_chat_json("Return JSON only.", "What animal is in this image and where is it?", '{"animal":"","where":""}', images=[open(img, "rb").read()], max_tokens=200)
+            rep["vision"] = llm.vision_json("Return JSON only.", "What animal is in this image and where is it?", '{"animal":"","where":""}', open(img, "rb").read(), max_tokens=200)
             rep["ok"] = True
         except Exception as e:
             rep["ok"] = False; rep["error"] = f"{type(e).__name__}: {str(e)[:400]}"
         rep["neurons_today"] = llm.neurons_today()
         save("smoke.json", rep); print(json.dumps(rep, indent=2, ensure_ascii=False))
         sys.exit(0 if rep["ok"] else 1)
+    elif cmd == "llmcompare":
+        # Quality check before switching providers: runs a real script call (story_director) and a real
+        # frame-grid review on each free provider that has a key, next to the last Cloudflare output
+        # already in state/reviews (baseline costs 0 neurons). Writes state/llm_compare.json; changes nothing else.
+        import glob, time as _t, llm
+        rd = os.path.join(ROOT, "state", "reviews")
+        sf = sorted(glob.glob(os.path.join(rd, "*_story.json")))[-1]   # newest story id/version (checkout mtimes are all equal)
+        base = json.load(open(sf)); sid = base.get("story_id") or os.path.basename(sf).split("_")[0]
+        brief = {k: base.get(k) for k in ("title", "logline", "protagonist", "central_question", "answer", "fiction_vs_fact") if base.get(k)}
+        ask = f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}"
+        system = PROMPTS["_shared"] + "\n\n" + PROMPTS["story_director"]["system"]
+        rep = {"at": bkk_now(), "story": sid, "baseline_cloudflare_story": base, "text": {}, "vision": {}}
+        calls = {"gemini": lambda: llm.gemini_json(system, ask, "story JSON"), "groq": lambda: llm.groq_json(system, ask, "story JSON")}
+        for p, fn in calls.items():
+            if not os.environ.get(llm.KEYS[p]):
+                rep["text"][p] = {"skipped": "no key"}; continue
+            t = _t.time()
+            try:
+                s = normalize_story(fn())
+                rep["text"][p] = {"model": llm.GEMINI_MODEL if p == "gemini" else llm.GROQ_MODEL, "secs": round(_t.time() - t, 1),
+                                  "runtime_s": round(sum(sh["dur"] for sh in s["shots"]), 1), "shots": len(s["shots"]), "story": s}
+            except Exception as e:
+                rep["text"][p] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
+        vids = sorted(glob.glob(os.path.join(ROOT, "work", "*", "*_9x16_v*.mp4")), key=os.path.getmtime)
+        if vids and os.environ.get("GEMINI_API_KEY"):
+            v = vids[-1]; vsid = os.path.basename(v).split("_")[0]; ver = os.path.basename(v).rsplit("_", 1)[1][:-4]
+            bf = os.path.join(rd, f"{vsid}_{ver}_review.json")
+            vstory = json.load(open(os.path.join(rd, f"{vsid}_{ver}_story.json"))) if os.path.exists(os.path.join(rd, f"{vsid}_{ver}_story.json")) else base
+            rep["vision"] = {"file": os.path.basename(v), "baseline_cloudflare_review": json.load(open(bf)) if os.path.exists(bf) else None}
+            os.environ["LLM_VISION_PROVIDERS"] = "gemini"
+            try:
+                rep["vision"]["gemini"] = llm.review_frames(v, "9x16", vstory)
+            except Exception as e:
+                rep["vision"]["gemini"] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
+        else:
+            rep["vision"] = {"skipped": "no rendered 9x16 file in work/ or no GEMINI_API_KEY"}
+        save("llm_compare.json", rep)
+        print(json.dumps({k: ({p: {x: y for x, y in r.items() if x != "story"} for p, r in v.items()} if k == "text" else v)
+                          for k, v in rep.items() if k in ("story", "text")}, indent=2, ensure_ascii=False))
     elif cmd == "daily":
         if not load("smoke.json", {}).get("ok"):
             print("daily skipped: run 'smoke' first and get ok=true (state/smoke.json)"); sys.exit(0)

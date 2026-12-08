@@ -1,11 +1,18 @@
-"""Free-tier model clients. Default provider is Cloudflare Workers AI only (one free
-account, 10,000 neurons/day): Llama 4 Scout for every agent and for frame-grid vision
-review, FLUX.1 schnell for images. If GEMINI_API_KEY is ever added, text and full-video
-review switch to Gemini automatically. Keys come from environment variables set by GitHub
-Actions secrets; nothing is stored in code. Every call is counted in state/quota.json."""
+"""Free-tier model clients. Images always use Cloudflare Workers AI (FLUX.1 schnell, one free
+account, 10,000 neurons/day). Text agents and frame-grid vision review go through a provider
+chain set by LLM_TEXT_PROVIDERS / LLM_VISION_PROVIDERS (comma list, tried in order, a failed or
+rate-limited provider falls through to the next). Both default to "cloudflare" (Llama 4 Scout),
+so adding a key alone changes nothing. Providers: cloudflare, gemini (free tier, GEMINI_MODEL),
+groq (free plan, text only, GROQ_MODEL); vision also accepts gemini_video (uploads the whole mp4).
+Keys come from environment variables set by GitHub Actions secrets; nothing is stored in code.
+Every call is counted in state/quota.json."""
 import base64, json, os, time, urllib.request, urllib.error
 
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+# gemini-2.5-flash is closed to new free projects; Flash-Lite has the larger free daily quota
+# (about 500 requests/day, unofficial readings, Google publishes no number). Checked 2026-12-08.
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+GROQ_MODEL = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"   # Groq free plan: 30 RPM, 1K RPD, 8K TPM (checked 2026-12-08)
+KEYS = {"cloudflare": "CF_API_TOKEN", "gemini": "GEMINI_API_KEY", "gemini_video": "GEMINI_API_KEY", "groq": "GROQ_API_KEY"}
 GBASE = "https://generativelanguage.googleapis.com"
 QUOTA_FILE = os.environ.get("QUOTA_FILE", "state/quota.json")
 
@@ -24,8 +31,31 @@ class QuotaExhausted(Exception):
     pass
 
 
+def chain(kind="text"):
+    """Configured providers that have a key, in order. kind: text | vision."""
+    raw = os.environ.get("LLM_TEXT_PROVIDERS" if kind == "text" else "LLM_VISION_PROVIDERS") or "cloudflare"
+    ok = ("cloudflare", "gemini", "groq") if kind == "text" else ("cloudflare", "gemini", "gemini_video")
+    return [p for p in (x.strip() for x in raw.split(",")) if p in ok and os.environ.get(KEYS[p])]
+
+
 def provider():
-    return "gemini" if os.environ.get("GEMINI_API_KEY") else ("cloudflare" if os.environ.get("CF_API_TOKEN") else None)
+    c = chain("text")
+    return c[0] if c else None
+
+
+def _first_ok(kind, calls):
+    """Try each provider in the chain; on any error fall through to the next, re-raise the last."""
+    c = [p for p in chain(kind) if p in calls]
+    if not c:
+        raise RuntimeError(f"no {kind} provider has a key (LLM_{kind.upper()}_PROVIDERS)")
+    for i, p in enumerate(c):
+        try:
+            return calls[p]()
+        except Exception as e:
+            if i == len(c) - 1:
+                raise
+            print(f"llm: {kind} via {p} failed ({type(e).__name__}: {str(e)[:160]}), trying {c[i + 1]}")
+            _count(f"fallback_{p}")
 
 
 def neurons_today():
@@ -91,10 +121,29 @@ def cf_chat_json(system, user, schema_hint=None, images=None, model=None, max_to
     return resp if isinstance(resp, dict) else _parse_json(resp)
 
 
+def groq_json(system, user, schema_hint=None, max_tokens=4000):
+    """Groq OpenAI-compatible chat in JSON mode. A browser-like User-Agent is sent because
+    Groq's edge rejects the default Python-urllib one."""
+    text = user + "\n\nReturn ONLY valid JSON" + ((" of this shape: " + schema_hint) if schema_hint else ".")
+    body = {"model": GROQ_MODEL, "messages": [{"role": "system", "content": system}, {"role": "user", "content": text}],
+            "max_completion_tokens": max_tokens, "temperature": 0.7, "response_format": {"type": "json_object"}}
+    out = _req("https://api.groq.com/openai/v1/chat/completions", body,
+               {"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}", "User-Agent": "the-other-eyes/1.0"})
+    _count("groq_requests")
+    return _parse_json(out["choices"][0]["message"]["content"])
+
+
 def chat_json(system, user, schema_hint=None):
-    if provider() == "gemini":
-        return gemini_json(system, user, schema_hint)
-    return cf_chat_json(system, user, schema_hint)
+    return _first_ok("text", {"cloudflare": lambda: cf_chat_json(system, user, schema_hint),
+                              "gemini": lambda: gemini_json(system, user, schema_hint),
+                              "groq": lambda: groq_json(system, user, schema_hint)})
+
+
+def vision_json(system, user, schema_hint, image, max_tokens=2500):
+    """One still image (JPEG bytes) + prompt -> JSON, through the vision chain."""
+    part = [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(image).decode()}}]
+    return _first_ok("vision", {"cloudflare": lambda: cf_chat_json(system, user, schema_hint, images=[image], max_tokens=max_tokens),
+                                "gemini": lambda: gemini_json(system, user, schema_hint, parts=part)})
 
 
 def frame_grid(path, aspect, every_s=2.5, cols=None):
@@ -120,8 +169,8 @@ def gemini_json(system, user, schema_hint=None, parts=None):
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}
     out = _req(f"{GBASE}/v1beta/models/{GEMINI_MODEL}:generateContent", body, {"x-goog-api-key": key})
     _count("gemini_requests")
-    txt = out["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(txt)
+    txt = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"] if not p.get("thought"))
+    return _parse_json(txt)
 
 
 def gemini_upload(path, mime="video/mp4"):
@@ -138,12 +187,18 @@ def gemini_upload(path, mime="video/mp4"):
 
 
 def review_video(path, aspect, story):
-    if provider() == "gemini":
-        return review_video_gemini(path, aspect, story)
-    return review_frames_cf(path, aspect, story)
+    if chain("vision")[:1] == ["gemini_video"]:
+        try:
+            return review_video_gemini(path, aspect, story)
+        except Exception as e:
+            if len(chain("vision")) == 1:
+                raise
+            print(f"llm: vision via gemini_video failed ({type(e).__name__}: {str(e)[:160]}), using frame grid")
+            _count("fallback_gemini_video")
+    return review_frames(path, aspect, story)
 
 
-def review_frames_cf(path, aspect, story):
+def review_frames(path, aspect, story):
     prompts = json.load(open(os.path.join(os.path.dirname(__file__), "..", "agents", "prompts.json")))
     grid, step = frame_grid(path, aspect)
     user = (f"File: {os.path.basename(path)} ({aspect}). The image is a contact sheet: one frame every {step} s, left to right, "
@@ -152,10 +207,10 @@ def review_frames_cf(path, aspect, story):
             "Sound and motion smoothness are checked by other tools; you check what a still frame shows: is each beat readable "
             "with sound off, are the protagonist and key objects visible and large enough on a phone, continuity of shape, colour, "
             "size and light between shots, AI artefacts (wrong anatomy, warped objects, melted text), and text overlapping key action.")
-    out = cf_chat_json(prompts["_shared"] + "\n\n" + prompts["post_production_review"]["system"], user,
-                       '{"issues":[{"timecode":"mm:ss","problem":"","viewer_impact":"","fix":"","owner":"Visual Design|Editing & Sound|Story Director","severity":"REVISE|NOTE"}],"muted_comprehension":"yes|partial|no"}',
-                       images=[grid])
-    _count("cf_frame_reviews")
+    out = vision_json(prompts["_shared"] + "\n\n" + prompts["post_production_review"]["system"], user,
+                      '{"issues":[{"timecode":"mm:ss","problem":"","viewer_impact":"","fix":"","owner":"Visual Design|Editing & Sound|Story Director","severity":"REVISE|NOTE"}],"muted_comprehension":"yes|partial|no"}',
+                      grid)
+    _count("frame_reviews")
     issues = out.get("issues", [])
     if out.get("muted_comprehension") == "no":
         issues.append({"timecode": "all", "problem": "Story not followable muted", "viewer_impact": "Loses feed viewers who scroll muted", "fix": "Show every beat visually", "owner": "Story Director", "severity": "REVISE"})

@@ -451,7 +451,7 @@ function load(){
   const done = d => { raw = d; lastAt = Date.now(); if(d && d.setupMissing) $('note').textContent = 'ยังไม่ได้ตั้งค่า Script Properties: ' + d.setupMissing.join(', ') + ' · หน้านี้จะแสดงข้อมูลจริงเมื่อใส่ค่าเหล่านี้ครบ'; render(d, src === 'drive' || !d.serverNow ? new Date() : new Date(d.serverNow)); b.classList.remove('spin'); b.disabled = false; stamp(); };
   if(live) google.script.run.withSuccessHandler(done).withFailureHandler(err => { b.classList.remove('spin'); b.disabled = false; $('upd').textContent = 'โหลดไม่สำเร็จ: ' + (err && err.message || err); }).getOfficeData();
   else fromDrive().then(d => {
-    if(d && !d.note){ src = 'drive'; $('note').textContent = 'ข้อมูลจริงจาก Apps Script · ระบบเช็กทุก 1 นาทีและอัปเดตทันทีเมื่อมีงานเปลี่ยน'; done(d); }
+    if(d && !d.note){ src = 'drive'; $('note').textContent = 'ข้อมูลจริงจาก Apps Script · ระบบเช็กทุก 5 นาทีและอัปเดตทันทีเมื่อมีงานเปลี่ยน'; done(d); }
     else { src = 'demo'; showDemoNote(d && d.note ? 'Apps Script ยังไม่ได้เขียนข้อมูลรอบแรก' : srcErr); done(DEMO_RAW || {}); }
   });
 }

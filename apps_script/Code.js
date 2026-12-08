@@ -21,7 +21,7 @@ function now() { return Date.now(); }
 function setup() {
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('tick').timeBased().everyMinutes(10).create();
-  ScriptApp.newTrigger('officeSnapshotIfChanged').timeBased().everyMinutes(1).create();
+  ScriptApp.newTrigger('officeSnapshotIfChanged').timeBased().everyMinutes(5).create();
   ScriptApp.newTrigger('dailyAnalytics').timeBased().atHour(6).everyDays(1).inTimezone('Asia/Bangkok').create();
   if (!prop('HMAC_SECRET', null)) P.setProperty('HMAC_SECRET', Utilities.getUuid() + Utilities.getUuid());
   var miss = missingSetup();
@@ -397,11 +397,12 @@ function officeSnapshotIfChanged() {
   writeOfficeSnapshot();
   c.put('officeSnapSha', r.json.sha, 21600);
 }
-/** Run once from the editor to add only the 1-minute office trigger, without touching the other triggers. */
+/** Run once from the editor to set the office trigger to every 5 minutes, without touching the other triggers. */
 function installOfficeTrigger() {
-  var has = ScriptApp.getProjectTriggers().some(function (t) { return t.getHandlerFunction() === 'officeSnapshotIfChanged'; });
-  if (!has) ScriptApp.newTrigger('officeSnapshotIfChanged').timeBased().everyMinutes(1).create();
-  return has ? 'already installed' : 'installed';
+  // One officeSnapshotIfChanged trigger, every 5 minutes; replaces any older one (it was every minute).
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'officeSnapshotIfChanged') ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('officeSnapshotIfChanged').timeBased().everyMinutes(5).create();
+  return 'officeSnapshotIfChanged: every 5 minutes';
 }
 function setPaused(paused) {
   return withState(paused ? 'PAUSE publishing queue' : 'resume publishing queue', function (s) { s.paused = !!paused; return s.paused; });

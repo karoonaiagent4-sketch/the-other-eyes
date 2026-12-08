@@ -2,7 +2,7 @@
 name: produce
 on:
   schedule:
-    - cron: "5 0 * * *"          # 07:05 Asia/Bangkok, right after the Cloudflare daily reset (00:00 UTC), so production gets the quota first
+    - cron: "47 0 * * *"         # 07:47 Asia/Bangkok: 47 min after the Cloudflare daily reset (07:00), off the top of the hour so GitHub does not delay it. See docs/SCHEDULE.md
   repository_dispatch:
     types: [revise]               # sent by Apps Script when the owner asks for changes
   workflow_dispatch:

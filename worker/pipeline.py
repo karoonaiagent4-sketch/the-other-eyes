@@ -428,6 +428,25 @@ if __name__ == "__main__":
             "review": "PASS", "review_note": pk["review_note"], "review_by_file": {"16x9": "PASS", "9x16": "PASS"},
             "qc": {"youtube": "PASS", "facebook": "PASS"}, "files": files, "sha256": shas, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
         save("ready.json", r); print(json.dumps(r["stories"][-1], ensure_ascii=False)[:600])
+    elif cmd == "cfusage":
+        # Who used the Cloudflare Workers AI allocation: neurons per hour and model, last 48 h (needs Analytics read on the token).
+        import urllib.request
+        q = {"query": """query($a:String!,$s:Time!,$e:Time!){viewer{accounts(filter:{accountTag:$a}){
+              aiInferenceAdaptiveGroups(limit:500,filter:{datetime_geq:$s,datetime_leq:$e},orderBy:[datetimeHour_ASC]){
+                sum{totalNeurons} count dimensions{datetimeHour modelId}}}}}""",
+             "variables": {"a": os.environ["CF_ACCOUNT_ID"], "s": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - 48 * 3600)),
+                           "e": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}}
+        req = urllib.request.Request("https://api.cloudflare.com/client/v4/graphql", data=json.dumps(q).encode(),
+                                     headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"], "Content-Type": "application/json"})
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=60))
+        except Exception as e:
+            print("graphql error", e, getattr(e, "read", lambda: b"")()[:500]); sys.exit(0)
+        print(json.dumps(r)[:200] if r.get("errors") else "")
+        rows = ((r.get("data") or {}).get("viewer") or {}).get("accounts", [{}])[0].get("aiInferenceAdaptiveGroups", [])
+        for x in rows:
+            print(x["dimensions"]["datetimeHour"], x["dimensions"]["modelId"], "requests", x["count"], "neurons", round(x["sum"]["totalNeurons"], 1))
+        d = os.path.join(ROOT, "state"); json.dump(rows, open(os.path.join(d, "cf_usage.json"), "w"), indent=1)
     elif cmd == "withdraw":
         # Pull a story from the approval queue (e.g. it passed on a check that was missing at the time) and hold it.
         pl = Pipeline(); sid = sys.argv[2]; why = " ".join(sys.argv[3:]) or "withdrawn"

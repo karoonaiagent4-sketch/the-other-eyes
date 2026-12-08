@@ -483,6 +483,16 @@ if __name__ == "__main__":
             "review": "PASS", "review_note": pk["review_note"], "review_by_file": {"16x9": "PASS", "9x16": "PASS"},
             "qc": {"youtube": "PASS", "facebook": "PASS"}, "files": files, "sha256": shas, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
         save("ready.json", r); print(json.dumps(r["stories"][-1], ensure_ascii=False)[:600])
+    elif cmd == "cfwho":
+        # Which Cloudflare account the token belongs to (account name usually carries the login email).
+        import urllib.request
+        for path in (f"accounts/{os.environ['CF_ACCOUNT_ID']}", "user/tokens/verify", "user"):
+            req = urllib.request.Request("https://api.cloudflare.com/client/v4/" + path, headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"]})
+            try:
+                r = json.load(urllib.request.urlopen(req, timeout=30)).get("result") or {}
+                print(path, {k: r.get(k) for k in ("name", "email", "status", "id") if k in r})
+            except Exception as e:
+                print(path, "error", getattr(e, "code", e))
     elif cmd == "cfusage":
         # Who used the Cloudflare Workers AI allocation: neurons per hour and model, last 48 h (needs Analytics read on the token).
         import urllib.request

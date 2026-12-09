@@ -4,8 +4,9 @@
  "files": {
   "16x9": {
    "file": "STORY-007_16x9_v1.mp4",
-   "sha256": "a02bd149c65f65ab240ea9f3cfea12e029046d36c1a0b19e5680963681bbfede",
-   "verdict": "REVISE",
+   "sha256": "6f34da56baf08cefc418d0a238575972dd9931b2b851dd6106b60f86c84c56e4",
+   "verdict": "PASS",
+   "notes": 8,
    "checks": {
     "format": {
      "dur": 60.0,
@@ -14,137 +15,106 @@
      "fps": 24.0,
      "vcodec": "h264",
      "acodec": "aac",
-     "bytes": 13472155
+     "bytes": 13471568
     },
     "loudness": {
-     "integrated_lufs": -15.3,
-     "true_peak_dbfs": -0.6,
-     "lra_lu": 7.0
+     "integrated_lufs": -14.6,
+     "true_peak_dbfs": -1.1,
+     "lra_lu": 2.2
     },
     "loudness_jumps_off_cut": 0,
     "flicker_events": 0,
     "must_see_min_visible": 0.938,
     "key_sound_cues_checked": 15,
-    "key_sound_cues_failed": 5
+    "key_sound_cues_failed": 4
    },
    "issues": [
-    {
-     "timecode": "all",
-     "problem": "True peak -0.6 dBFS",
-     "viewer_impact": "Clipping on phones",
-     "fix": "Limit to -1.5 dBTP",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
     {
      "timecode": "S05",
      "problem": "Key detail #1 only 94% inside the 16x9 frame",
      "viewer_impact": "Viewer misses a story beat",
      "fix": "Re-frame crop / widen shot",
      "owner": "Story Director",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "serious": false
     },
     {
      "timecode": "00:01.00",
-     "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-4.3 dB)",
+     "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
      "viewer_impact": "Viewer misses a story clue",
      "fix": "Raise the cue or duck the bed around it",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
-     "timecode": "00:05.50",
-     "problem": "Key sound 'rain hitting grass' starts -0.44 s off its action",
-     "viewer_impact": "Sound feels out of sync",
-     "fix": "Re-sync the cue to the frame",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
-     "timecode": "00:11.60",
-     "problem": "Key sound 'rain on petals' does not stand apart from the sound just before it",
-     "viewer_impact": "Two events blur into one",
-     "fix": "Leave a gap or lower the earlier sound",
-     "owner": "Editing & Sound",
-     "severity": "NOTE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
      "timecode": "00:19.00",
-     "problem": "Key sound 'pollen brushing legs' not audible above the bed (+-1.3 dB)",
+     "problem": "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
      "viewer_impact": "Viewer misses a story clue",
      "fix": "Raise the cue or duck the bed around it",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:41.40",
-     "problem": "Key sound 'rain hitting bee' starts -0.32 s off its action",
+     "timecode": "00:26.20",
+     "problem": "Key sound 'raindrop hitting wing' starts -0.16 s off its action",
      "viewer_impact": "Sound feels out of sync",
      "fix": "Re-sync the cue to the frame",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:08",
-     "problem": "The bee's wings are missing in S02 (frame 00:07.5). It appears as a wingless insect crawling or falling.",
-     "viewer_impact": "Violates basic bee anatomy; makes the character look broken or like a different bug.",
-     "fix": "Regenerate the shot ensuring wings are visible even if blurred by motion.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "timecode": "00:41.40",
+     "problem": "Key sound 'rain hitting bee' starts -0.36 s off its action",
+     "viewer_impact": "Sound feels out of sync",
+     "fix": "Re-sync the cue to the frame",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:14",
-     "problem": "Severe visual discontinuity between S02 (frame 00:12.5) and S03 (frame 00:15). The bee changes from a large, fluffy, wingless insect on a flower to a tiny, striped, winged insect on a different flower.",
-     "viewer_impact": "The viewer loses track of the protagonist; the scale and lighting jump are too harsh to read as a single continuous scene.",
-     "fix": "Adjust the edit to bridge the scale change or regenerate S03 with a larger bee to match S02.",
+     "timecode": "00:00",
+     "problem": "The story opens immediately on a close-up of the bee's face against a warm orange background, rather than at the hive entrance looking out at dark clouds and rain as defined in shot S01.",
+     "viewer_impact": "The central conflict (the approaching rain) is not established in the first 3-5 seconds. The viewer does not immediately understand the stakes of the story.",
+     "fix": "Re-render the opening sequence to show the bee at the hive entrance with the dark weather visible in the background.",
      "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
-    },
-    {
-     "timecode": "00:22",
-     "problem": "In S04 (frame 00:22.5), the bee's body is warped and melted into the flower petals. The legs are unclear.",
-     "viewer_impact": "Makes the 'brushing pollen' action impossible to read; looks like an AI error rather than a bee.",
-     "fix": "Regenerate S04 to show the bee's body clearly separated from the flower, with distinct legs.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     },
     {
      "timecode": "00:25",
-     "problem": "S05 (frame 00:25) shows the bee in a dark, blurry environment that doesn't match the bright meadow of S04. It looks like a different location.",
-     "viewer_impact": "Disrupts the narrative flow; the transition from flower to flight is confusing.",
-     "fix": "Ensure the background in S05 matches the meadow environment of S04.",
+     "problem": "The bee is shown in mid-air, but there is no visual evidence of rain on its wings or in the air, which is required for shot S05.",
+     "viewer_impact": "The physical force of the rain is missing, making the bee's subsequent decision to turn back (S06) feel illogical to a viewer watching without sound.",
+     "fix": "Add visible raindrops hitting the wings or falling through the frame to establish the weather event.",
      "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:37",
-     "problem": "In S06 (frame 00:37.5), the bee is tiny in the distance with no clear indication of 'deciding to turn back'. The rain is not visible in this specific frame.",
-     "viewer_impact": "The 'decision' beat is lost; the viewer just sees a small bee far away.",
-     "fix": "Bring the camera closer or use a visual cue (like a wing flap) to show the turn.",
-     "owner": "Story Director",
-     "severity": "REVISE",
-     "source": "vision"
-    },
-    {
-     "timecode": "00:57",
-     "problem": "The 'Success' text in S09 (frame 00:57.5) is extremely small and low-contrast against the orange honeycomb background.",
-     "viewer_impact": "The text is nearly illegible, failing to deliver the final answer clearly.",
-     "fix": "Increase font size and add a dark outline or background plate to the text.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "timecode": "00:50",
+     "problem": "The bee is shown resting on the honeycomb, but the 'Success' text is extremely small and located in the bottom-right corner.",
+     "viewer_impact": "The text is effectively invisible to a viewer on a phone screen, failing to provide the narrative resolution or a clear ending beat.",
+     "fix": "Move the text to a central position and increase the font size to ensure it is clearly readable.",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     }
    ],
    "hold_reasons": []
   },
   "9x16": {
    "file": "STORY-007_9x16_v1.mp4",
-   "sha256": "7c68e3ec7e0d6777c4d6e22bddc2065761ded96045b77e393bfd2a636a61ed60",
-   "verdict": "REVISE",
+   "sha256": "1229bb88773dbcaa27ea570f9b45289c33169d7d40ea09a707e36b93e5091c59",
+   "verdict": "PASS",
+   "notes": 9,
    "checks": {
     "format": {
      "dur": 60.0,
@@ -153,93 +123,105 @@
      "fps": 24.0,
      "vcodec": "h264",
      "acodec": "aac",
-     "bytes": 14535158
+     "bytes": 14534571
     },
     "loudness": {
-     "integrated_lufs": -15.3,
-     "true_peak_dbfs": -0.6,
-     "lra_lu": 7.0
+     "integrated_lufs": -14.6,
+     "true_peak_dbfs": -1.1,
+     "lra_lu": 2.2
     },
     "loudness_jumps_off_cut": 0,
     "flicker_events": 0,
     "must_see_min_visible": 0.527,
     "key_sound_cues_checked": 15,
-    "key_sound_cues_failed": 5
+    "key_sound_cues_failed": 4
    },
    "issues": [
-    {
-     "timecode": "all",
-     "problem": "True peak -0.6 dBFS",
-     "viewer_impact": "Clipping on phones",
-     "fix": "Limit to -1.5 dBTP",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
     {
      "timecode": "S05",
      "problem": "Key detail #1 only 53% inside the 9x16 frame",
      "viewer_impact": "Viewer misses a story beat",
      "fix": "Re-frame crop / widen shot",
      "owner": "Story Director",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "serious": true
     },
     {
      "timecode": "00:01.00",
-     "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-4.3 dB)",
+     "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
      "viewer_impact": "Viewer misses a story clue",
      "fix": "Raise the cue or duck the bed around it",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
-     "timecode": "00:05.50",
-     "problem": "Key sound 'rain hitting grass' starts -0.44 s off its action",
-     "viewer_impact": "Sound feels out of sync",
-     "fix": "Re-sync the cue to the frame",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
-     "timecode": "00:11.60",
-     "problem": "Key sound 'rain on petals' does not stand apart from the sound just before it",
-     "viewer_impact": "Two events blur into one",
-     "fix": "Leave a gap or lower the earlier sound",
-     "owner": "Editing & Sound",
-     "severity": "NOTE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
      "timecode": "00:19.00",
-     "problem": "Key sound 'pollen brushing legs' not audible above the bed (+-1.3 dB)",
+     "problem": "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
      "viewer_impact": "Viewer misses a story clue",
      "fix": "Raise the cue or duck the bed around it",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:41.40",
-     "problem": "Key sound 'rain hitting bee' starts -0.32 s off its action",
+     "timecode": "00:26.20",
+     "problem": "Key sound 'raindrop hitting wing' starts -0.16 s off its action",
      "viewer_impact": "Sound feels out of sync",
      "fix": "Re-sync the cue to the frame",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:41.40",
+     "problem": "Key sound 'rain hitting bee' starts -0.36 s off its action",
+     "viewer_impact": "Sound feels out of sync",
+     "fix": "Re-sync the cue to the frame",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
      "timecode": "00:00",
-     "problem": "The opening shot (S01) shows a bee in a bright, sunny meadow. The shot list requires the bee to look out at 'dark clouds' to establish the central question (Will it make it before the rain?).",
-     "viewer_impact": "Viewer sees a pleasant day and does not understand why the bee is in a rush. The 'Will I make it?' caption feels out of place without a visible threat.",
-     "fix": "Re-render S01 with a dark, overcast sky or a grey color grade to establish the incoming storm.",
+     "problem": "Protagonist (bee) is not visible in the first frame; only the interior of a wax cell is shown. The character appears only in the next frame at 00:02.5.",
+     "viewer_impact": "The opening image does not establish the protagonist or the question within the required 3-5 second window, reducing immediate engagement on a mobile screen.",
+     "fix": "Re-render the opening shot to include the bee looking out from the cell, or shift the cut point to the frame at 00:02.5 to ensure the character is visible immediately.",
      "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:45",
-     "problem": "The final shot (S09) displays the bee on a honeycomb with a yellow/golden background. The color palette is identical to the flower in S03/S04. A honeycomb is typically a darker, waxy structure, not a bright yellow field.",
-     "viewer_impact": "It is visually ambiguous whether the bee is back at the hive or still in the flower field, weakening the 'return' beat.",
-     "fix": "Re-render S09 with a darker, textured background (honeycomb cells) to clearly distinguish the hive from the meadow.",
+     "timecode": "00:02",
+     "problem": "The on-screen text caption 'Will I make it?' is positioned at the very top edge of the frame, partially overlapping the bee's head and antennae.",
+     "viewer_impact": "Text overlaps the protagonist, drawing attention away from the bee's expression and potentially being obscured by UI elements on some devices.",
+     "fix": "Move the caption lower into the negative space (background) or add a background plate behind the text to separate it from the bee.",
      "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:47",
+     "problem": "The bee's anatomy is distorted in the 'return to hive' shot. The bee appears to be upside down or hovering with an unnatural, melted shape, lacking clear limb structure.",
+     "viewer_impact": "The AI artifact (warped anatomy) breaks immersion and makes the bee look like a glitch rather than a living insect.",
+     "fix": "Re-render this shot with a prompt emphasizing correct bee anatomy and flight posture, or replace with a cleaner pass.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:05",
+     "problem": "The bee's wings appear as stiff, solid structures rather than blurred in motion, and the body scale looks inconsistent with the background depth.",
+     "viewer_impact": "The flight looks robotic and static, failing to convey the urgency of the scene.",
+     "fix": "Adjust the render to include motion blur on the wings and correct the depth of field to match the background.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
     }
    ],
    "hold_reasons": []

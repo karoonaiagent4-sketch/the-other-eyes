@@ -929,7 +929,7 @@
       "status": "HOLD"
     },
     "STORY-006": {
-      "stage": "REVISION_REQUESTED",
+      "stage": "QC",
       "history": [
         {
           "at": "2026-12-07 12:28 (Asia/Bangkok)",
@@ -1144,6 +1144,119 @@
             "Visual Design"
           ],
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:03 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:08 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:08 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:08 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:00.00",
+              "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:30.0",
+              "problem": "A large, perfectly spherical water droplet is attached to the bee's wing. The droplet is oversized and lacks surface tension consistency (it does not distort the background correctly).",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:00.0",
+              "problem": "The bee's wings in the opening shot appear to have excessive, blurry motion blur that makes the wing structure almost invisible (appears as a grey smear).",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:57.5",
+              "problem": "In the final frames, the bee is standing on the flower, but the wings appear to be lying flat against the body rather than being held up or wet and drooping naturally.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S02",
+              "problem": "Key detail #1 only 53% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S03",
+              "problem": "Key detail #1 only 70% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:03.500",
+              "problem": "The first raindrops (S02) are depicted as a single, massive, static sphere hovering by the bee's head rather than falling. It looks like a visual artefact rather than a raindrop.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:05.000",
+              "problem": "Visual discontinuity (Cut match). The bee's size and colour palette shift abruptly. The bee at 00:04 is small and naturalistic; at 00:05 it is a giant, highly stylised close-up.",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:20.000",
+              "problem": "The 'rain eases' beat (S08) is missing. The background is still dark and heavy, and the bee is just flying past a dark object. The visual clue that the rain is stopping is absent.",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:25.000",
+              "problem": "The bee appears to be melting into the ground/wax (S09). The anatomy is warped, with no clear legs or body structure, just a fuzzy mass.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:08 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:08 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "ERROR",
+          "error": "AttributeError: 'str' object has no attribute 'get'",
+          "gen": 0
         }
       ],
       "loops": {
@@ -1151,10 +1264,10 @@
         "Visual Design": 1,
         "Editing & Sound": 1
       },
-      "status": "OPEN"
+      "status": "ERROR"
     },
     "STORY-007": {
-      "stage": "REVISION_REQUESTED",
+      "stage": "HOLD",
       "history": [
         {
           "at": "2026-12-08 09:12 (Asia/Bangkok)",
@@ -1342,6 +1455,153 @@
             "Visual Design"
           ],
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:08 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:12 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:12 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:13 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "S05",
+              "problem": "Key detail #1 only 94% inside the 16x9 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:01.00",
+              "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:19.00",
+              "problem": "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:26.20",
+              "problem": "Key sound 'raindrop hitting wing' starts -0.16 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:41.40",
+              "problem": "Key sound 'rain hitting bee' starts -0.36 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00",
+              "problem": "The story opens immediately on a close-up of the bee's face against a warm orange background, rather than at the hive entrance looking out at dark clouds and rain as defined in shot S01.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:25",
+              "problem": "The bee is shown in mid-air, but there is no visual evidence of rain on its wings or in the air, which is required for shot S05.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:50",
+              "problem": "The bee is shown resting on the honeycomb, but the 'Success' text is extremely small and located in the bottom-right corner.",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S05",
+              "problem": "Key detail #1 only 53% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00",
+              "problem": "Protagonist (bee) is not visible in the first frame; only the interior of a wax cell is shown. The character appears only in the next frame at 00:02.5.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:02",
+              "problem": "The on-screen text caption 'Will I make it?' is positioned at the very top edge of the frame, partially overlapping the bee's head and antennae.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:47",
+              "problem": "The bee's anatomy is distorted in the 'return to hive' shot. The bee appears to be upside down or hovering with an unnatural, melted shape, lacking clear limb structure.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:13 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:13 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "FAIL",
+          "qc": {
+            "youtube": {
+              "verdict": "FAIL",
+              "issues": [
+                "synthetic media disclosure missing"
+              ]
+            },
+            "facebook": {
+              "verdict": "FAIL",
+              "issues": [
+                "AI self-declaration missing"
+              ]
+            }
+          },
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:13 (Asia/Bangkok)",
+          "stage": "HOLD",
+          "status": "HOLD",
+          "reason": "review could not verify quality (HOLD)",
+          "gen": 0
         }
       ],
       "loops": {
@@ -1349,7 +1609,7 @@
         "Visual Design": 1,
         "Editing & Sound": 1
       },
-      "status": "OPEN"
+      "status": "HOLD"
     }
   },
   "agents": {
@@ -1375,25 +1635,25 @@
       "story": "STORY-007",
       "stage": "RENDER",
       "status": "OK",
-      "at": "2026-12-09 15:59 (Asia/Bangkok)"
+      "at": "2026-12-09 17:12 (Asia/Bangkok)"
     },
     "post_production_review": {
       "story": "STORY-007",
       "stage": "REVIEW",
-      "status": "REVISE",
-      "at": "2026-12-09 16:00 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-09 17:13 (Asia/Bangkok)"
     },
     "head_producer": {
       "story": "STORY-007",
-      "stage": "REVISION_REQUESTED",
-      "status": "OPEN",
-      "at": "2026-12-09 16:00 (Asia/Bangkok)"
+      "stage": "HOLD",
+      "status": "HOLD",
+      "at": "2026-12-09 17:13 (Asia/Bangkok)"
     },
     "final_qc": {
-      "story": "STORY-002",
+      "story": "STORY-007",
       "stage": "QC",
-      "status": "OK",
-      "at": "2026-12-07 12:13 (Asia/Bangkok)"
+      "status": "FAIL",
+      "at": "2026-12-09 17:13 (Asia/Bangkok)"
     }
   }
 }

@@ -4,8 +4,9 @@
  "files": {
   "16x9": {
    "file": "STORY-006_16x9_v1.mp4",
-   "sha256": "501c2d3fab911afc48142cab84f4d24028959b79f91005d8dd09a169954e1f55",
-   "verdict": "REVISE",
+   "sha256": "755fb985071325e9198d7780d7d4c9425a6ba12e1e48e43b216a36638509ae1d",
+   "verdict": "PASS",
+   "notes": 4,
    "checks": {
     "format": {
      "dur": 61.0,
@@ -14,78 +15,65 @@
      "fps": 24.0,
      "vcodec": "h264",
      "acodec": "aac",
-     "bytes": 13119073
+     "bytes": 13116460
     },
     "loudness": {
-     "integrated_lufs": -18.5,
-     "true_peak_dbfs": -1.2,
-     "lra_lu": 10.1
+     "integrated_lufs": -14.9,
+     "true_peak_dbfs": -2.7,
+     "lra_lu": 16.1
     },
     "loudness_jumps_off_cut": 0,
     "flicker_events": 0,
     "must_see_min_visible": 1.0,
     "key_sound_cues_checked": 10,
-    "key_sound_cues_failed": 2
+    "key_sound_cues_failed": 1
    },
    "issues": [
     {
-     "timecode": "all",
-     "problem": "Integrated loudness -18.5 LUFS outside -14±2.5",
-     "viewer_impact": "Too quiet/loud vs other videos",
-     "fix": "loudnorm to -14",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
      "timecode": "00:00.00",
-     "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.7 dB)",
+     "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
      "viewer_impact": "Viewer misses a story clue",
      "fix": "Raise the cue or duck the bed around it",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:05.00",
-     "problem": "Key sound 'distant thunder' starts +0.60 s off its action",
-     "viewer_impact": "Sound feels out of sync",
-     "fix": "Re-sync the cue to the frame",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
-     "timecode": "00:00:00.000 - 00:00:07.500",
-     "problem": "In S01, the bee's anatomy is incorrect. It is depicted with six legs (like an insect), whereas a bee should have three pairs (six legs total in real life, but the specific pose and structure here looks like a humanoid or dog-like limb structure, specifically the front 'arms' hanging down). The 'face' also looks distorted.",
-     "viewer_impact": "Confusion about what animal is being shown; looks like a monster or AI error rather than a bee, breaking immersion immediately.",
-     "fix": "Regenerate the bee model with correct insect anatomy (3 pairs of legs, 2 antennae, correct wing attachment).",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
-    },
-    {
-     "timecode": "00:00:25.000 - 00:00:30.000",
-     "problem": "In S06, the 'large drop' hitting the bee is visually a clear glass sphere that is disproportionately huge (larger than the bee's body width) and looks like a lens artifact rather than a raindrop.",
-     "viewer_impact": "The scale feels wrong (physics violation), making the 'heavy rain' threat feel cartoonish or fake rather than dangerous.",
-     "fix": "Reduce the size of the raindrop to be more realistic (smaller than the bee) and add more impact/splash distortion to show force.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
-    },
-    {
-     "timecode": "00:00:35.000 - 00:00:42.500",
-     "problem": "In S07/S08, the 'hive' looks like a piece of rotting wood or a tree stump rather than a recognizable beehive. The bee is flying close to the wood, but the 'entrance' is just a dark hole in the bark.",
-     "viewer_impact": "It is not clear that this is a safe destination or a 'hive'. The visual cue for 'home' is weak.",
-     "fix": "Add visual cues of a beehive (e.g., hexagonal wax pattern visible at the entrance, or a man-made hive box shape) to clarify the goal.",
+     "timecode": "00:00:30.0",
+     "problem": "A large, perfectly spherical water droplet is attached to the bee's wing. The droplet is oversized and lacks surface tension consistency (it does not distort the background correctly).",
+     "viewer_impact": "Looks like a digital artifact or 'sticker' rather than a physical object, breaking the photorealistic immersion.",
      "owner": "Visual Design",
      "severity": "NOTE",
-     "source": "vision"
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:00.0",
+     "problem": "The bee's wings in the opening shot appear to have excessive, blurry motion blur that makes the wing structure almost invisible (appears as a grey smear).",
+     "viewer_impact": "The protagonist's anatomy is obscured, making the opening hook less clear.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:57.5",
+     "problem": "In the final frames, the bee is standing on the flower, but the wings appear to be lying flat against the body rather than being held up or wet and drooping naturally.",
+     "viewer_impact": "Slightly unnatural pose for a bee at rest, though minor.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
     }
    ],
    "hold_reasons": []
   },
   "9x16": {
    "file": "STORY-006_9x16_v1.mp4",
-   "sha256": "3f3e4d2db2efa9b82d760ea1b084a3d0489eab9c2e47b5d99417b56ee2d439a5",
-   "verdict": "REVISE",
+   "sha256": "fe04b5e1bc7f3d5df880e7b5ff18f29922f844b38648313a3358eb08937814b2",
+   "verdict": "PASS",
+   "notes": 7,
    "checks": {
     "format": {
      "dur": 61.0,
@@ -94,35 +82,28 @@
      "fps": 24.0,
      "vcodec": "h264",
      "acodec": "aac",
-     "bytes": 13085355
+     "bytes": 13082742
     },
     "loudness": {
-     "integrated_lufs": -18.5,
-     "true_peak_dbfs": -1.2,
-     "lra_lu": 10.1
+     "integrated_lufs": -14.9,
+     "true_peak_dbfs": -2.7,
+     "lra_lu": 16.1
     },
     "loudness_jumps_off_cut": 0,
     "flicker_events": 0,
     "must_see_min_visible": 0.527,
     "key_sound_cues_checked": 10,
-    "key_sound_cues_failed": 2
+    "key_sound_cues_failed": 1
    },
    "issues": [
-    {
-     "timecode": "all",
-     "problem": "Integrated loudness -18.5 LUFS outside -14±2.5",
-     "viewer_impact": "Too quiet/loud vs other videos",
-     "fix": "loudnorm to -14",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
     {
      "timecode": "S02",
      "problem": "Key detail #1 only 53% inside the 9x16 frame",
      "viewer_impact": "Viewer misses a story beat",
      "fix": "Re-frame crop / widen shot",
      "owner": "Story Director",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "serious": true
     },
     {
      "timecode": "S03",
@@ -130,77 +111,61 @@
      "viewer_impact": "Viewer misses a story beat",
      "fix": "Re-frame crop / widen shot",
      "owner": "Story Director",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "serious": false
     },
     {
      "timecode": "00:00.00",
-     "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.7 dB)",
+     "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
      "viewer_impact": "Viewer misses a story clue",
      "fix": "Raise the cue or duck the bed around it",
      "owner": "Editing & Sound",
-     "severity": "REVISE"
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:05.00",
-     "problem": "Key sound 'distant thunder' starts +0.60 s off its action",
-     "viewer_impact": "Sound feels out of sync",
-     "fix": "Re-sync the cue to the frame",
-     "owner": "Editing & Sound",
-     "severity": "REVISE"
-    },
-    {
-     "timecode": "00:00:00.000",
-     "problem": "S01: The bee's head is cropped at the top of the frame, cutting off the antennae and upper thorax. The 'UV pattern' on the flower is not visible (looks like a standard yellow flower).",
-     "viewer_impact": "Uncomfortable framing for the opening shot; fails to establish the specific non-human visual experience (UV vision) required by the brief.",
-     "fix": "Re-frame to show the full bee (antennae to legs) and enhance the flower with a pseudo-UV visual effect to establish the POV.",
+     "timecode": "00:00:03.500",
+     "problem": "The first raindrops (S02) are depicted as a single, massive, static sphere hovering by the bee's head rather than falling. It looks like a visual artefact rather than a raindrop.",
+     "viewer_impact": "Confusion about the environment; the threat of the rain is not clearly established.",
+     "fix": "Rerender with multiple smaller, streaked raindrops falling with motion blur to convey speed and impact.",
      "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
-    },
-    {
-     "timecode": "00:00:02.500",
-     "problem": "S02: The bee's anatomy is warped. The head and thorax look fused, and the facial features are asymmetrical and indistinct.",
-     "viewer_impact": "Anatomy error breaks the photorealistic style and makes the protagonist look like a glitch rather than a bee.",
-     "fix": "Regenerate shot to ensure clear segmentation between head, thorax, and abdomen with correct facial structure.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     },
     {
      "timecode": "00:00:05.000",
-     "problem": "S02: The raindrop is floating in the air in front of the bee's eye, not hitting the wing as per the shot list action.",
-     "viewer_impact": "Confusing visual; the drop looks like a lens artifact or a separate object rather than an environmental interaction.",
-     "fix": "Animate or generate the drop impacting the wing membrane to show the physical effect on the bee.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "problem": "Visual discontinuity (Cut match). The bee's size and colour palette shift abruptly. The bee at 00:04 is small and naturalistic; at 00:05 it is a giant, highly stylised close-up.",
+     "viewer_impact": "Breaks immersion; looks like a different species or a glitch.",
+     "fix": "Adjust camera framing of the previous shot or the scale of the current shot to ensure consistent size and colour grading across the cut.",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:07.500",
-     "problem": "S04: The shot is a static side profile of the bee. The 'two paths' (straight to flower vs. hive gap) are not shown in the frame.",
-     "viewer_impact": "The critical decision point of the story is invisible. The viewer cannot see the choice the bee is making.",
-     "fix": "Change camera angle to a POV shot or a wide shot that shows the spatial relationship between the bee, the flower, and the hive opening.",
+     "timecode": "00:00:20.000",
+     "problem": "The 'rain eases' beat (S08) is missing. The background is still dark and heavy, and the bee is just flying past a dark object. The visual clue that the rain is stopping is absent.",
+     "viewer_impact": "The turn in the story (deciding to go home) lacks visual motivation.",
+     "fix": "Rerender to show the rain becoming lighter (less density) or the sky brightening slightly to signal the change in weather.",
      "owner": "Story Director",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:10.000",
-     "problem": "S05: The bee's anatomy is distorted; the 'face' is missing or merged into the thorax, and the wings look like a single flat texture rather than two distinct wings.",
-     "viewer_impact": "AI artifact makes the bee look unnatural and 'melty', reducing immersion.",
-     "fix": "Regenerate ensuring distinct wing pairs and clear head features.",
+     "timecode": "00:00:25.000",
+     "problem": "The bee appears to be melting into the ground/wax (S09). The anatomy is warped, with no clear legs or body structure, just a fuzzy mass.",
+     "viewer_impact": "Uncanny valley effect; the bee looks dead or broken.",
+     "fix": "Rerender the landing shot with clear anatomy (legs visible, abdomen distinct) to show the bee shaking off water.",
      "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
-    },
-    {
-     "timecode": "00:00:30.000",
-     "problem": "S08: The bee is looking away from the camera (back of head visible) and is very small in the frame. The 'wet droplets' are not clearly visible at this scale.",
-     "viewer_impact": "The climax of the return to the hive lacks visual impact; the key emotional beat (wet wings) is lost in the small scale.",
-     "fix": "Tighten the shot on the wing or side profile to make the water droplets clearly visible as it approaches the hive.",
-     "owner": "Visual Design",
-     "severity": "REVISE",
-     "source": "vision"
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
     }
    ],
    "hold_reasons": []

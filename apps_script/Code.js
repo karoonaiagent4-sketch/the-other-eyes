@@ -521,3 +521,17 @@ function ytUpload(resource, blob) {
   if (up.getResponseCode() >= 300 || !v.id) throw new Error('YouTube upload ' + up.getResponseCode() + ': ' + up.getContentText().slice(0, 200));
   return v;
 }
+
+// One-off, run 2026-12-09: re-upload STORY-006/007 after their copies on the personal channel were deleted.
+function requeueWrongChannelYouTube() {
+  return withState('requeue STORY-006/007 YouTube for The Other Eyes channel', function (s) {
+    ['STORY-006', 'STORY-007'].forEach(function (sid) {
+      var k = sid + ':youtube', q = s.publish[k]; if (!q) return;
+      q.wrong_channel_copy = { platformId: q.platformId || null, url: q.url || null, note: 'uploaded to personal channel by mistake; deleted by owner' };
+      delete q.platformId; delete q.url; delete q.evidence; delete q.error; delete q.why;
+      q.status = 'QUEUED'; q.attempts = 0;
+      s.log.push({ at: new Date().toISOString(), event: 'REQUEUE_BRAND_CHANNEL', key: k, status: 'QUEUED', id: null });
+    });
+    return Object.keys(s.publish).filter(function (k) { return /STORY-00[67]:youtube/.test(k); }).map(function (k) { return k + ' ' + s.publish[k].status; });
+  });
+}

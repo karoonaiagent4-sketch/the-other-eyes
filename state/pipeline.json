@@ -929,7 +929,7 @@
       "status": "HOLD"
     },
     "STORY-006": {
-      "stage": "RESEARCH",
+      "stage": "RENDER",
       "history": [
         {
           "at": "2026-12-07 12:28 (Asia/Bangkok)",
@@ -970,13 +970,62 @@
           "status": "ERROR",
           "error": "QuotaExhausted: b'{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare\\'s Workers Paid plan if you would like to continue usage. (83082662-f632-4028-8bfc-69c18d18358b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages",
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:08 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:08 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:08 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:09 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:09 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:10 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:10 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:16 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "ERROR",
+          "error": "ValueError: operands could not be broadcast together with shapes (24000,) (38400,) (24000,) ",
+          "gen": 0
         }
       ],
       "loops": {},
       "status": "ERROR"
     },
     "STORY-007": {
-      "stage": "RESEARCH",
+      "stage": "RENDER",
       "history": [
         {
           "at": "2026-12-08 09:12 (Asia/Bangkok)",
@@ -990,6 +1039,55 @@
           "status": "ERROR",
           "error": "QuotaExhausted: b'{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare\\'s Workers Paid plan if you would like to continue usage. (d32b6e21-09a6-4df3-b898-0334c374c6c6)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages",
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:16 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:16 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:16 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:17 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:17 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:18 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:18 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 09:23 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "ERROR",
+          "error": "KeyError: 'hive_rest'",
+          "gen": 0
         }
       ],
       "loops": {},
@@ -1000,26 +1098,26 @@
     "research": {
       "story": "STORY-007",
       "stage": "RESEARCH",
-      "status": "ERROR",
-      "at": "2026-12-08 09:12 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-09 09:16 (Asia/Bangkok)"
     },
     "story_director": {
-      "story": "STORY-006",
+      "story": "STORY-007",
       "stage": "SCRIPT",
       "status": "OK",
-      "at": "2026-12-07 12:28 (Asia/Bangkok)"
+      "at": "2026-12-09 09:17 (Asia/Bangkok)"
     },
     "visual_design": {
-      "story": "STORY-006",
+      "story": "STORY-007",
       "stage": "VISUALS",
-      "status": "ERROR",
-      "at": "2026-12-07 12:28 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-09 09:18 (Asia/Bangkok)"
     },
     "editing_sound": {
-      "story": "STORY-002",
+      "story": "STORY-007",
       "stage": "RENDER",
-      "status": "OK",
-      "at": "2026-12-07 12:11 (Asia/Bangkok)"
+      "status": "ERROR",
+      "at": "2026-12-09 09:23 (Asia/Bangkok)"
     },
     "post_production_review": {
       "story": "STORY-002",

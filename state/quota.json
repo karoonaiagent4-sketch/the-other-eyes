@@ -9,5 +9,11 @@
     "groq_requests": 3,
     "groq_tokens": 14520,
     "frame_reviews": 1
+  },
+  "2026-12-09": {
+    "groq_requests": 8,
+    "groq_tokens": 44709,
+    "cf_images": 17,
+    "cf_neurons": 2937.600000000001
   }
 }

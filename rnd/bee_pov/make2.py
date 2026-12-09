@@ -15,10 +15,12 @@ import llm
 SRC = sys.argv[1]
 OUT = os.path.join(HERE, "out2"); os.makedirs(OUT, exist_ok=True)
 M.OUT = OUT
-STYLE = ("First-person view through the eyes of a honeybee in flight, camera at insect scale 20 cm above the ground, "
-         "NO bee and NO insect visible anywhere in the image, macro photography, 24mm wide lens, shallow depth of field, "
-         "strong deep perspective with a clear open flight path in the centre of the frame, blurred grass blades very close "
-         "at the left and right edges, overcast rainy afternoon light, soft green and yellow palette, photorealistic, no text")
+STYLE = ("Macro landscape photograph taken from 20 cm above the ground looking straight ahead along an open path, "
+         "empty scene with no animals and no people, 24mm wide lens, shallow depth of field, strong deep perspective with a "
+         "clear open path in the centre of the frame, blurred grass blades very close at the left and right edges, overcast "
+         "rainy afternoon light, soft green and yellow palette, photorealistic, no text")
+# Try 1 lesson (2026-12-09): FLUX schnell drew a bee in 4 of 5 images when the prompt said "honeybee ... NO bee visible".
+# It does not understand negation: never name the protagonist in a POV prompt, describe only what is in front of the lens.
 SHOTS = [  # id, prompt, audio start in published video, dur, flight plan
     ("P1", "A single bright yellow wildflower in the distance at the centre, a wide meadow of grass stems between, calm air, first light drizzle",
      0.0, 4.0, dict(z=(1.10, 1.45), par=45, roll=3.0, bob=5, drift=(0.0, 0.0), rain=0.15, blur=0.3)),
@@ -26,9 +28,9 @@ SHOTS = [  # id, prompt, audio start in published video, dur, flight plan
      10.0, 6.0, dict(z=(1.10, 1.50), par=45, roll=4.0, bob=6, drift=(0.0, 0.02), rain=0.7, blur=0.5)),
     ("P3", "A fork in the path: on the left the yellow flower in open rain, on the right a dark round hole in an old mossy hollow log glowing faintly warm, grass between",
      16.0, 6.0, dict(z=(1.10, 1.30), par=35, roll=5.0, bob=5, drift=(-0.06, 0.07), rain=0.6, blur=0.4)),
-    ("P4", "Fast low flight through a narrow tunnel of tall wet grass stems, huge raindrops falling just ahead, motion, water beads on every blade",
+    ("P4", "A narrow tunnel of tall wet grass stems leading far ahead, huge raindrops falling just in front of the lens, water beads on every blade",
      22.0, 8.0, dict(z=(1.10, 1.75), par=55, roll=6.0, bob=8, drift=(-0.03, 0.04), rain=1.0, blur=1.0, dart=True)),
-    ("P5", "Close approach to the dark round entrance of a hollow log beehive, warm golden glow and honeycomb inside, rain drips from the mossy rim",
+    ("P5", "The dark round entrance of an old hollow log filling the centre of the frame, warm amber light glowing deep inside, rain drips from the mossy rim",
      38.0, 8.0, dict(z=(1.10, 1.95), par=40, roll=3.0, bob=4, drift=(0.0, 0.0), rain=0.35, blur=0.6, fade_end=1.0)),
 ]
 

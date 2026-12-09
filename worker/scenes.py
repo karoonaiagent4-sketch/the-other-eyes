@@ -350,7 +350,161 @@ def _load_still(path):
     return im
 
 
+# ---------------------------------------------------------------- POV camera (animal flies / walks through the still)
+# Ported from rnd/bee_pov/make.py (branch claude/project-thread-8juq2t, proven on STORY-006 stills):
+# depth parallax during forward travel + banking roll + bob + micro-shake + rain streaks + speed blur.
+# Depth = Depth Anything V2 Small (ONNX, CPU, free). If it cannot load we fall back to the old move
+# and print DEPTH_FALLBACK, never silently.
+import os, sys, urllib.request
+
+DEPTH_URL = "https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx"
+DEPTH_MODEL = os.path.expanduser("~/.cache/toe/depth_anything_v2_small.onnx")
+POV_PRESETS = {
+    "fly":  dict(z=(1.08, 1.55), par=34, roll=4.0, bob=0.0042, drift=(0.0, 0.02), blur=0.6, shake="wing"),
+    "dart": dict(z=(1.08, 1.65), par=40, roll=6.0, bob=0.0060, drift=(-0.03, 0.04), blur=1.0, shake="wing", dart=True),
+    "walk": dict(z=(1.06, 1.30), par=28, roll=1.5, bob=0.0060, drift=(0.0, 0.0), blur=0.2, shake="step"),
+}
+_FLY = ("fly", "flies", "flying", "flight", "glide", "gliding", "dart", "darts", "darting", "hover", "hovers", "hovering", "soar", "swoop", "buzz")
+_WALK = ("walk", "walks", "walking", "step", "steps", "stepping", "crawl", "crawls", "crawling", "handheld", "creep", "scurry", "trot", "pad", "pads")
+_RAIN = ("rain", "raining", "drizzle", "downpour", "storm", "raindrop")
+
+
+def pov_preset(p):
+    """Pick a POV camera from the shot's free-text camera/pov notes. None = keep the old move."""
+    if p.get("pov_mode") in POV_PRESETS:
+        return p["pov_mode"]
+    txt = " ".join(str(p.get(k, "")) for k in ("camera", "pov")).lower()
+    words = set("".join(c if c.isalpha() else " " for c in txt).split())
+    if words & {"dart", "darts", "darting", "swoop"}:
+        return "dart"
+    if words & set(_FLY):
+        return "fly"
+    if words & set(_WALK):
+        return "walk"
+    return None
+
+
+_DEPTH_FAILED = set()
+
+
+@functools.lru_cache(maxsize=4)
+def _depth(path):
+    """Normalised depth (0 far .. 1 near) for the cover-fitted still, or None (DEPTH_FALLBACK logged)."""
+    try:
+        import cv2, onnxruntime as ort
+        if not os.path.exists(DEPTH_MODEL):
+            os.makedirs(os.path.dirname(DEPTH_MODEL), exist_ok=True)
+            urllib.request.urlretrieve(DEPTH_URL, DEPTH_MODEL + ".part"); os.replace(DEPTH_MODEL + ".part", DEPTH_MODEL)
+        img = _load_still(path)
+        s = ort.InferenceSession(DEPTH_MODEL, providers=["CPUExecutionProvider"])
+        x = np.asarray(img.resize((518, 518), Image.BICUBIC), np.float32) / 255.0
+        x = ((x - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]).transpose(2, 0, 1)[None].astype(np.float32)
+        d = s.run(None, {s.get_inputs()[0].name: x})[0].squeeze().astype(np.float32)
+        lo, hi = np.percentile(d, 2), np.percentile(d, 98)
+        d = np.clip((d - lo) / max(hi - lo, 1e-6), 0, 1)
+        d = cv2.resize(d, (img.width, img.height), interpolation=cv2.INTER_CUBIC)
+        return cv2.GaussianBlur(d, (0, 0), 4.0)
+    except Exception as e:  # noqa: BLE001 - any failure means: old move, loudly
+        if path not in _DEPTH_FAILED:
+            _DEPTH_FAILED.add(path)
+            print(f"DEPTH_FALLBACK {os.path.basename(str(path))}: {type(e).__name__}: {e}", file=sys.stderr, flush=True)
+        return None
+
+
+@functools.lru_cache(maxsize=1)
+def _grid():
+    yy, xx = np.mgrid[0:MH, 0:MW].astype(np.float32)
+    return (xx - MW / 2) / MW, (yy - MH / 2) / MW
+
+
+class _Rain:
+    """Drops very close to the lens streak outward from the flight direction (centre)."""
+    def __init__(self, seed, n=90):
+        r = np.random.default_rng(seed)
+        self.a = r.uniform(0, 2 * math.pi, n); self.r0 = r.uniform(0.02, 1.0, n)
+        self.sp = r.uniform(0.6, 1.6, n); self.w = r.integers(2, 6, n)
+
+    def draw(self, a, t, amt, speed):
+        import cv2
+        if amt <= 0: return a
+        ov = np.zeros_like(a, np.float32)
+        cx, cy, R = MW / 2, MH * 0.48, math.hypot(MW, MH) / 2
+        for ang, r0, sp, w in zip(self.a, self.r0, self.sp, self.w):
+            r = ((r0 + t * sp * (0.25 + 0.9 * speed)) % 1.0) ** 1.6 * R
+            ln = 15 + 170 * speed * r / R
+            x1, y1 = cx + math.cos(ang) * r, cy + math.sin(ang) * r + 0.25 * r
+            x2, y2 = cx + math.cos(ang) * (r + ln), cy + math.sin(ang) * (r + ln) + 0.25 * (r + ln)
+            cv2.line(ov, (int(x1), int(y1)), (int(x2), int(y2)), (210, 220, 235), int(w), cv2.LINE_AA)
+        ov = cv2.GaussianBlur(ov, (0, 0), 2.0)
+        return np.clip(a.astype(np.float32) + ov * 0.55 * amt, 0, 255).astype(np.uint8)
+
+
+@functools.lru_cache(maxsize=8)
+def _rain(seed): return _Rain(seed)
+
+
+def _radial_blur(a, k):
+    import cv2
+    if k < 0.02: return a
+    acc = a.astype(np.float32); n = 4
+    for i in range(1, n):
+        M = cv2.getRotationMatrix2D((MW / 2, MH * 0.48), 0, 1 + k * 0.012 * i)
+        acc += cv2.warpAffine(a, M, (MW, MH), borderMode=cv2.BORDER_REFLECT)
+    return (acc / n).astype(np.uint8)
+
+
+def _ease_in(k): k = max(0.0, min(1.0, k)); return k ** 2.2
+
+
+def pov_frame(t, dur, p, preset, D):
+    """One 2400x1800 frame of the POV camera travelling into the still (logic of make.py render_shot)."""
+    import cv2
+    im = _load_still(p["image"]); base = np.asarray(im)
+    bh, bw = base.shape[:2]
+    q = POV_PRESETS[preset]
+    k = t / dur
+    ez = (lambda x: _ease_in(x)) if q.get("dart") else ease
+    z0, z1 = q["z"]
+    z = lerp(z0, z1, ez(k)); zp = lerp(z0, z1, ez(max(0.0, k - 1.0 / (24 * dur))))
+    speed = min(1.0, abs(z - zp) * 24 * 2.2)
+    roll = math.radians(q["roll"] * (math.sin(2 * math.pi * 0.35 * t) + 0.4 * math.sin(2 * math.pi * 0.9 * t + 1)))
+    if q["shake"] == "wing":   # hover bob + wing-beat micro-shake
+        bob = q["bob"] * MH * (math.sin(2 * math.pi * 1.6 * t) + 0.35 * math.sin(2 * math.pi * 3.1 * t + 0.5))
+        shx = 3.0 * math.sin(2 * math.pi * 9.0 * t) + 1.9 * math.sin(2 * math.pi * 6.3 * t + 2)
+        shy = 2.6 * math.sin(2 * math.pi * 8.1 * t + 1)
+    else:                      # walk: step rhythm (sharp dip per footfall), small sway, no wing buzz
+        ph = (t * 2.2) % 1.0
+        bob = q["bob"] * MH * (abs(math.sin(math.pi * ph)) - 0.5) * 2
+        shx = 4.0 * math.sin(2 * math.pi * 1.1 * t); shy = 2.0 * math.sin(2 * math.pi * 4.4 * t)
+    dx = (lerp(q["drift"][0], q["drift"][1], ez(k)) + 0.02 * math.sin(2 * math.pi * 0.35 * t)) * bw
+    if q.get("dart"):
+        dx += 0.03 * bw * math.sin(2 * math.pi * 0.6 * t) * k
+    cx, cy = bw / 2 + dx, bh / 2 + bob
+    scale = bw / (MW * 1.1 * z)            # still is cover-fitted with 10% overscan
+    cr, sr = math.cos(roll), math.sin(roll)
+    u, v = _grid()
+    Xs = cx + scale * MW * (cr * u - sr * v) + shx
+    Ys = cy + scale * MW * (sr * u + cr * v) + shy
+    Dm = cv2.remap(D, Xs, Ys, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    rel = Dm - float(np.median(D))
+    fz = q["par"] / 100.0 * (z - z0)
+    Xs = Xs - fz * rel * (Xs - cx); Ys = Ys - fz * rel * (Ys - cy)
+    Xs = Xs - 0.4 * q["par"] * (MW / 1280) * rel * math.sin(roll)   # near things slide more while banking
+    f = cv2.remap(base, Xs, Ys, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    f = _radial_blur(f, q["blur"] * speed * 6)
+    txt = " ".join(str(p.get(x, "")) for x in ("camera", "pov", "prompt")).lower()
+    rain = p.get("rain", 0.5 if any(w in txt for w in _RAIN) else 0.0)
+    if rain:
+        f = _rain(sum(map(ord, str(p["image"]))) % 1000).draw(f, t, rain, speed)
+    return Image.fromarray(f)
+
+
 def still(t, dur, p):
+    preset = pov_preset(p)
+    if preset:
+        D = _depth(p["image"])
+        if D is not None:
+            return pov_frame(t, dur, p, preset, D)
     im = _load_still(p["image"]); k = ease(t / dur)
     ox, oy = (im.width - MW) / 2, (im.height - MH) / 2
     mv = p.get("move", "push_in")

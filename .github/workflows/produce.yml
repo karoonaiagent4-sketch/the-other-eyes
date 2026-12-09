@@ -28,7 +28,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
-      - run: pip install numpy pillow
+      - run: pip install numpy pillow opencv-python-headless onnxruntime
+      - name: Cache the free depth model for the POV camera (worker/scenes.py)
+        uses: actions/cache@v4
+        with: {path: ~/.cache/toe, key: depth-anything-v2-small-onnx}
       - name: Restore work dir so a crashed or quota-stopped run resumes at its last OK stage
         uses: actions/cache@v4
         with: {path: work, key: "work-${{ github.run_id }}", restore-keys: "work-"}

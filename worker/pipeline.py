@@ -268,7 +268,8 @@ class Pipeline:
             prompt = (text(sp.get("prompt")) + " | " + ref)[:2000]   # shot first so truncation keeps it; FLUX caps prompt length
             if not os.path.exists(img):
                 rights.append({**llm.cf_image(prompt, img, sp.get("seed")), "asset": os.path.basename(img)})
-            shot["scene"] = "still"; shot["params"] = {"image": img, "prompt": prompt, "move": shot.get("params", {}).get("move", "push_in")}
+            shot["scene"] = "still"; shot["params"] = {"image": img, "prompt": prompt, "move": shot.get("params", {}).get("move", "push_in"),
+                              "camera": text(shot.get("camera", "")), "pov": text(shot.get("pov", ""))}   # scenes.still picks a POV camera from these
         story["usage_rights"] = rights + plan.get("usage_rights", [])
         return story
 

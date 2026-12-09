@@ -1,0 +1,545 @@
+{
+ "story_id": "STORY-006",
+ "slug": "bee-rain-dilemma",
+ "title": "Bee in the Rain",
+ "protagonist": {
+  "type": "animal",
+  "species_or_object": "Apis mellifera (Western honeybee)",
+  "pov_height_cm": 0.1,
+  "senses": [
+   "UV vision",
+   "olfaction",
+   "vibration detection"
+  ]
+ },
+ "logline": "A honeybee spots a bright flower, but a sudden storm forces a split‑second choice.",
+ "central_question": "Can I reach the flower before the rain makes it impossible?",
+ "answer": "The bee drops the flower chase, returns to the hive with wet wings as the rain eases.",
+ "synopsis_th": "ผึ้งทำงานค้นหาดอกไม้ใหม่ แต่พายุฝนฉับพลันทำให้ต้องตัดสินใจว่าจะไปต่อหรือกลับรัง ดอกไม้ถูกละเลยและผึ้๻กลับมาพร้อมหยดฝนบนปีกเมื่อฝนหยุดลง",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "Honeybees can see ultraviolet light patterns on flowers",
+    "source": "https://www.nature.com/articles/s41598-019-43632-2"
+   },
+   {
+    "claim": "Honeybee wingbeat frequency is about 200 beats per second",
+    "source": "https://www.britannica.com/animal/honeybee/Physiology"
+   },
+   {
+    "claim": "Rain can wash away scent trails and force bees to return to the hive",
+    "source": "https://www.nationalgeographic.com/animals/invertebrates/facts/honey-bee"
+   }
+  ],
+  "fiction": [
+   "The specific flower is imagined for visual impact",
+   "The exact timing of the rainstorm is dramatized"
+  ]
+ },
+ "risks": [
+  "Simplifying bee decision‑making may mislead viewers"
+ ],
+ "runtime_target_s": 70,
+ "audio_design": "No narration. Constant high‑pitched wing buzz (protagonist). Rain on wings and leaves (contact). Distant thunder (clue). Light drizzle at end (ambient).",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 4.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "steady forward glide",
+   "action": "Bee hovers over a vivid flower; UV pattern glows in its vision.",
+   "sound": "wing buzz, faint wind",
+   "must_see": [
+    [
+     0.35,
+     0.55,
+     0.65,
+     0.85
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "purr",
+     "src": "wing beat ~200Hz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Flower fills lower third, bee eye‑level centred",
+    "9x16": "Flower centre inside safe zone"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S01.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, looking forward at a vivid yellow flower with bright UV spots, soft left‑front daylight, green leaves and wet grass, photorealistic macro | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S02",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,upward tilt",
+   "camera": "slow tilt up",
+   "action": "Dark clouds roll in; first raindrops begin to fall, hitting the bee’s wing.",
+   "sound": "soft rain, distant thunder",
+   "must_see": [
+    [
+     0.1,
+     0.1,
+     0.9,
+     0.3
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 1.0,
+     "synth": "thunder",
+     "src": "distant thunder",
+     "role": "clue",
+     "pan": -0.5,
+     "dist": "far",
+     "key": true
+    },
+    {
+     "t": 2.5,
+     "synth": "drop_tick",
+     "src": "raindrop on wing",
+     "role": "contact",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Clouds dominate upper half, bee centred",
+    "9x16": "Clouds top, bee lower safe zone"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S02.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, upward tilt showing dark gray clouds gathering, first raindrops hitting the bee's wing, wet wing surface glistening, diffused light, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S03",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "steady forward",
+   "action": "Rain becomes steady; droplets streak past the bee, blurring the view of the flower.",
+   "sound": "rain patter, wing buzz",
+   "must_see": [
+    [
+     0.2,
+     0.6,
+     0.8,
+     0.9
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.5,
+     "synth": "rain",
+     "src": "steady rain",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    },
+    {
+     "t": 3.0,
+     "synth": "purr",
+     "src": "wing buzz louder",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Rain fills frame, flower faint behind droplets",
+    "9x16": "Rain streaks visible in safe zone"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S03.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, forward through steady rain, droplets streaking past, flower blurred behind rain, wet wing visible, overcast lighting, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S04",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "quick dolly left then right",
+   "action": "Bee sees two paths: straight to the flower or a gap leading to the hive entrance.",
+   "sound": "wing buzz quickens, rain louder",
+   "must_see": [
+    [
+     0.2,
+     0.6,
+     0.4,
+     0.8
+    ],
+    [
+     0.6,
+     0.6,
+     0.8,
+     0.8
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "purr",
+     "src": "wing acceleration",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "rain",
+     "src": "intensified rain",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Flower left, hive gap right, bee centre",
+    "9x16": "Both options inside vertical safe area"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S04.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, forward showing two paths: bright flower on left, dark gap leading to hive entrance on right, rain falling, bee centered, soft diffused light, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S05",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "handheld shake as bee darts",
+   "action": "Bee darts toward the flower, wing beats fast.",
+   "sound": "rapid wing buzz, wind rush",
+   "must_see": [
+    [
+     0.45,
+     0.55,
+     0.55,
+     0.75
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "purr",
+     "src": "fast wing beat",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 4.0,
+     "synth": "wind",
+     "src": "air rush past body",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Flower centre, motion blur of rain",
+    "9x16": "Flower centred, motion visible in safe zone"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S05.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, rapid forward motion toward flower, wing motion blur, rain droplets flying past, flower in sharp focus, high‑speed wing beats, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S06",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "tight on wing, then pull back",
+   "action": "A large drop splashes onto the bee’s wing, slowing it down.",
+   "sound": "splash, wing buzz falters",
+   "must_see": [
+    [
+     0.48,
+     0.52,
+     0.58,
+     0.68
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 1.5,
+     "synth": "drop_tick",
+     "src": "large raindrop impact",
+     "role": "contact",
+     "pan": 0.2,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 3.0,
+     "synth": "purr",
+     "src": "wing buzz slows",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Wing centre, splash visible",
+    "9x16": "Wing and splash inside safe zone"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S06.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, extreme close‑up on wing as a large raindrop splashes onto it, water droplets scattering, wing slightly deformed, rain background, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S07",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "slow turn to the right",
+   "action": "Bee hesitates, then turns away from the flower toward the hive gap.",
+   "sound": "wing buzz steadies, rain continues",
+   "must_see": [
+    [
+     0.6,
+     0.5,
+     0.8,
+     0.7
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "purr",
+     "src": "steady wing beat",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "rain",
+     "src": "steady rain",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Bee heading right, hive gap visible",
+    "9x16": "Turn path inside safe zone"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S07.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, forward turn to the right away from flower toward hive gap, rain continues, wing steady, soft lighting, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S08",
+   "dur": 10.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,forward",
+   "camera": "smooth pull back toward hive entrance",
+   "action": "Bee flies into the hive opening; wet droplets cling to its wings as rain eases.",
+   "sound": "wing buzz steady, light drizzle, distant thunder fades",
+   "must_see": [
+    [
+     0.4,
+     0.7,
+     0.6,
+     0.9
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "purr",
+     "src": "steady wing beat",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 1.0,
+     "synth": "rain",
+     "src": "light drizzle",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 5.0,
+     "synth": "thunder",
+     "src": "fading thunder",
+     "role": "ambient",
+     "pan": -0.3,
+     "dist": "far",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Hive entrance lower third, bee entering centre",
+    "9x16": "Hive mouth centred, droplets visible"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S08.jpg",
+    "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, approaching dark hive entrance, wet droplets on wings, light drizzle, hive mouth in lower third, ambient amber glow from interior, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S09",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Bee,0.1cm,inside",
+   "camera": "steady inside view",
+   "action": "Bee lands on a wax cell, shakes off water, rain stops outside.",
+   "sound": "soft wing flutter, silence outside",
+   "must_see": [
+    [
+     0.3,
+     0.4,
+     0.7,
+     0.8
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "flutter",
+     "src": "wing shake off water",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "silence",
+     "src": "rain stopped",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "far",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Wax cells fill frame, bee centre",
+    "9x16": "Bee centred, safe zone clear"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-006/S09.jpg",
+    "prompt": "Bee inside hive, 4:3, lens at 0.1 cm height, looking at a wax cell, water droplets on body, warm amber interior light, other bees blurred in background, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+    "move": "push_in"
+   }
+  }
+ ],
+ "platform_copy": {
+  "youtube": "Bee in the Rain – Can the honeybee reach the flower before the storm? Watch the split‑second choice from the bee’s eye view. #Bee #Rain #Nature",
+  "facebook": "A honeybee spots a bright flower, then a storm hits. See the choice it makes, all from its own perspective."
+ },
+ "captions": [],
+ "usage_rights": [
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, looking forward at a vivid yellow flower with bright UV spots, soft left‑front daylight, green leaves and wet grass, photorealistic macro | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S01.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, upward tilt showing dark gray clouds gathering, first raindrops hitting the bee's wing, wet wing surface glistening, diffused light, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S02.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, forward through steady rain, droplets streaking past, flower blurred behind rain, wet wing visible, overcast lighting, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S03.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, forward showing two paths: bright flower on left, dark gap leading to hive entrance on right, rain falling, bee centered, soft diffused light, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S04.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, rapid forward motion toward flower, wing motion blur, rain droplets flying past, flower in sharp focus, high‑speed wing beats, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S05.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, extreme close‑up on wing as a large raindrop splashes onto it, water droplets scattering, wing slightly deformed, rain background, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S06.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, forward turn to the right away from flower toward hive gap, rain continues, wing steady, soft lighting, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S07.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee eye view, 4:3, lens at 0.1 cm height, approaching dark hive entrance, wet droplets on wings, light drizzle, hive mouth in lower third, ambient amber glow from interior, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S08.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Bee inside hive, 4:3, lens at 0.1 cm height, looking at a wax cell, water droplets on body, warm amber interior light, other bees blurred in background, photorealistic | Protagonist: Western honeybee (Apis mellifera). Body length ~13 mm, eye height 0.1 cm from ground. Colours: black and yellow striped abdomen, translucent veined wings. Materials: chitin exoskeleton, thin wing membrane. Set: meadow with a single vivid yellow flower (~5 cm diameter) surrounded by green leaves and wet grass. Hive entrance: dark honey‑comb opening on the right side of frame. Rain: medium droplets 1‑2 mm, light gray clouds. Light: soft late‑afternoon daylight, diffused, coming from left‑front direction. Time of day: late afternoon, overcast.",
+   "seed": null,
+   "asset": "S09.jpg"
+  }
+ ]
+}

@@ -929,7 +929,7 @@
       "status": "HOLD"
     },
     "STORY-006": {
-      "stage": "RENDER",
+      "stage": "REVISION_REQUESTED",
       "history": [
         {
           "at": "2026-12-07 12:28 (Asia/Bangkok)",
@@ -1019,13 +1019,142 @@
           "status": "ERROR",
           "error": "ValueError: operands could not be broadcast together with shapes (24000,) (38400,) (24000,) ",
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:49 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:54 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:54 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:54 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "REVISE",
+          "verdicts": {
+            "16x9": "REVISE",
+            "9x16": "REVISE"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "all",
+              "problem": "Integrated loudness -18.5 LUFS outside -14±2.5",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00.00",
+              "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.7 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:05.00",
+              "problem": "Key sound 'distant thunder' starts +0.60 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:00.000 - 00:00:07.500",
+              "problem": "In S01, the bee's anatomy is incorrect. It is depicted with six legs (like an insect), whereas a bee should have three pairs (six legs total in real life, but the specific pose and structure here looks like a humanoid or dog-like limb structure, specifically the front 'arms' hanging down). The 'face' also looks distorted.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:25.000 - 00:00:30.000",
+              "problem": "In S06, the 'large drop' hitting the bee is visually a clear glass sphere that is disproportionately huge (larger than the bee's body width) and looks like a lens artifact rather than a raindrop.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:35.000 - 00:00:42.500",
+              "problem": "In S07/S08, the 'hive' looks like a piece of rotting wood or a tree stump rather than a recognizable beehive. The bee is flying close to the wood, but the 'entrance' is just a dark hole in the bark.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S02",
+              "problem": "Key detail #1 only 53% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S03",
+              "problem": "Key detail #1 only 70% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:00.000",
+              "problem": "S01: The bee's head is cropped at the top of the frame, cutting off the antennae and upper thorax. The 'UV pattern' on the flower is not visible (looks like a standard yellow flower).",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:02.500",
+              "problem": "S02: The bee's anatomy is warped. The head and thorax look fused, and the facial features are asymmetrical and indistinct.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:05.000",
+              "problem": "S02: The raindrop is floating in the air in front of the bee's eye, not hitting the wing as per the shot list action.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:07.500",
+              "problem": "S04: The shot is a static side profile of the bee. The 'two paths' (straight to flower vs. hive gap) are not shown in the frame.",
+              "owner": "Story Director",
+              "severity": "REVISE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:54 (Asia/Bangkok)",
+          "stage": "REVISION_REQUESTED",
+          "status": "OPEN",
+          "owners": [
+            "Editing & Sound",
+            "Story Director",
+            "Visual Design"
+          ],
+          "gen": 0
         }
       ],
-      "loops": {},
-      "status": "ERROR"
+      "loops": {
+        "Story Director": 1,
+        "Visual Design": 1,
+        "Editing & Sound": 1
+      },
+      "status": "OPEN"
     },
     "STORY-007": {
-      "stage": "RENDER",
+      "stage": "REVISION_REQUESTED",
       "history": [
         {
           "at": "2026-12-08 09:12 (Asia/Bangkok)",
@@ -1088,10 +1217,139 @@
           "status": "ERROR",
           "error": "KeyError: 'hive_rest'",
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:54 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:59 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 15:59 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 16:00 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "REVISE",
+          "verdicts": {
+            "16x9": "REVISE",
+            "9x16": "REVISE"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "all",
+              "problem": "True peak -0.6 dBFS",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "S05",
+              "problem": "Key detail #1 only 94% inside the 16x9 frame",
+              "owner": "Story Director",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:01.00",
+              "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-4.3 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:05.50",
+              "problem": "Key sound 'rain hitting grass' starts -0.44 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:11.60",
+              "problem": "Key sound 'rain on petals' does not stand apart from the sound just before it",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:19.00",
+              "problem": "Key sound 'pollen brushing legs' not audible above the bed (+-1.3 dB)",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:41.40",
+              "problem": "Key sound 'rain hitting bee' starts -0.32 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:08",
+              "problem": "The bee's wings are missing in S02 (frame 00:07.5). It appears as a wingless insect crawling or falling.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:14",
+              "problem": "Severe visual discontinuity between S02 (frame 00:12.5) and S03 (frame 00:15). The bee changes from a large, fluffy, wingless insect on a flower to a tiny, striped, winged insect on a different flower.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:22",
+              "problem": "In S04 (frame 00:22.5), the bee's body is warped and melted into the flower petals. The legs are unclear.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:25",
+              "problem": "S05 (frame 00:25) shows the bee in a dark, blurry environment that doesn't match the bright meadow of S04. It looks like a different location.",
+              "owner": "Visual Design",
+              "severity": "REVISE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:37",
+              "problem": "In S06 (frame 00:37.5), the bee is tiny in the distance with no clear indication of 'deciding to turn back'. The rain is not visible in this specific frame.",
+              "owner": "Story Director",
+              "severity": "REVISE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 16:00 (Asia/Bangkok)",
+          "stage": "REVISION_REQUESTED",
+          "status": "OPEN",
+          "owners": [
+            "Editing & Sound",
+            "Story Director",
+            "Visual Design"
+          ],
+          "gen": 0
         }
       ],
-      "loops": {},
-      "status": "ERROR"
+      "loops": {
+        "Story Director": 1,
+        "Visual Design": 1,
+        "Editing & Sound": 1
+      },
+      "status": "OPEN"
     }
   },
   "agents": {
@@ -1116,20 +1374,20 @@
     "editing_sound": {
       "story": "STORY-007",
       "stage": "RENDER",
-      "status": "ERROR",
-      "at": "2026-12-09 09:23 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-09 15:59 (Asia/Bangkok)"
     },
     "post_production_review": {
-      "story": "STORY-002",
+      "story": "STORY-007",
       "stage": "REVIEW",
-      "status": "OK",
-      "at": "2026-12-07 12:12 (Asia/Bangkok)"
+      "status": "REVISE",
+      "at": "2026-12-09 16:00 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "STORY-005",
-      "stage": "HOLD",
-      "status": "HOLD",
-      "at": "2026-12-07 12:28 (Asia/Bangkok)"
+      "story": "STORY-007",
+      "stage": "REVISION_REQUESTED",
+      "status": "OPEN",
+      "at": "2026-12-09 16:00 (Asia/Bangkok)"
     },
     "final_qc": {
       "story": "STORY-002",

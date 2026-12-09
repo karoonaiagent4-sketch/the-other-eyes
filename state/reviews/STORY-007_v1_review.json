@@ -1,0 +1,248 @@
+{
+ "story_id": "STORY-007",
+ "version": "v1",
+ "files": {
+  "16x9": {
+   "file": "STORY-007_16x9_v1.mp4",
+   "sha256": "a02bd149c65f65ab240ea9f3cfea12e029046d36c1a0b19e5680963681bbfede",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 60.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 13472155
+    },
+    "loudness": {
+     "integrated_lufs": -15.3,
+     "true_peak_dbfs": -0.6,
+     "lra_lu": 7.0
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 0.938,
+    "key_sound_cues_checked": 15,
+    "key_sound_cues_failed": 5
+   },
+   "issues": [
+    {
+     "timecode": "all",
+     "problem": "True peak -0.6 dBFS",
+     "viewer_impact": "Clipping on phones",
+     "fix": "Limit to -1.5 dBTP",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "S05",
+     "problem": "Key detail #1 only 94% inside the 16x9 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:01.00",
+     "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-4.3 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:05.50",
+     "problem": "Key sound 'rain hitting grass' starts -0.44 s off its action",
+     "viewer_impact": "Sound feels out of sync",
+     "fix": "Re-sync the cue to the frame",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:11.60",
+     "problem": "Key sound 'rain on petals' does not stand apart from the sound just before it",
+     "viewer_impact": "Two events blur into one",
+     "fix": "Leave a gap or lower the earlier sound",
+     "owner": "Editing & Sound",
+     "severity": "NOTE"
+    },
+    {
+     "timecode": "00:19.00",
+     "problem": "Key sound 'pollen brushing legs' not audible above the bed (+-1.3 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:41.40",
+     "problem": "Key sound 'rain hitting bee' starts -0.32 s off its action",
+     "viewer_impact": "Sound feels out of sync",
+     "fix": "Re-sync the cue to the frame",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:08",
+     "problem": "The bee's wings are missing in S02 (frame 00:07.5). It appears as a wingless insect crawling or falling.",
+     "viewer_impact": "Violates basic bee anatomy; makes the character look broken or like a different bug.",
+     "fix": "Regenerate the shot ensuring wings are visible even if blurred by motion.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:14",
+     "problem": "Severe visual discontinuity between S02 (frame 00:12.5) and S03 (frame 00:15). The bee changes from a large, fluffy, wingless insect on a flower to a tiny, striped, winged insect on a different flower.",
+     "viewer_impact": "The viewer loses track of the protagonist; the scale and lighting jump are too harsh to read as a single continuous scene.",
+     "fix": "Adjust the edit to bridge the scale change or regenerate S03 with a larger bee to match S02.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:22",
+     "problem": "In S04 (frame 00:22.5), the bee's body is warped and melted into the flower petals. The legs are unclear.",
+     "viewer_impact": "Makes the 'brushing pollen' action impossible to read; looks like an AI error rather than a bee.",
+     "fix": "Regenerate S04 to show the bee's body clearly separated from the flower, with distinct legs.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:25",
+     "problem": "S05 (frame 00:25) shows the bee in a dark, blurry environment that doesn't match the bright meadow of S04. It looks like a different location.",
+     "viewer_impact": "Disrupts the narrative flow; the transition from flower to flight is confusing.",
+     "fix": "Ensure the background in S05 matches the meadow environment of S04.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:37",
+     "problem": "In S06 (frame 00:37.5), the bee is tiny in the distance with no clear indication of 'deciding to turn back'. The rain is not visible in this specific frame.",
+     "viewer_impact": "The 'decision' beat is lost; the viewer just sees a small bee far away.",
+     "fix": "Bring the camera closer or use a visual cue (like a wing flap) to show the turn.",
+     "owner": "Story Director",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:57",
+     "problem": "The 'Success' text in S09 (frame 00:57.5) is extremely small and low-contrast against the orange honeycomb background.",
+     "viewer_impact": "The text is nearly illegible, failing to deliver the final answer clearly.",
+     "fix": "Increase font size and add a dark outline or background plate to the text.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-007_9x16_v1.mp4",
+   "sha256": "7c68e3ec7e0d6777c4d6e22bddc2065761ded96045b77e393bfd2a636a61ed60",
+   "verdict": "REVISE",
+   "checks": {
+    "format": {
+     "dur": 60.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 14535158
+    },
+    "loudness": {
+     "integrated_lufs": -15.3,
+     "true_peak_dbfs": -0.6,
+     "lra_lu": 7.0
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 0.527,
+    "key_sound_cues_checked": 15,
+    "key_sound_cues_failed": 5
+   },
+   "issues": [
+    {
+     "timecode": "all",
+     "problem": "True peak -0.6 dBFS",
+     "viewer_impact": "Clipping on phones",
+     "fix": "Limit to -1.5 dBTP",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "S05",
+     "problem": "Key detail #1 only 53% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:01.00",
+     "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-4.3 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:05.50",
+     "problem": "Key sound 'rain hitting grass' starts -0.44 s off its action",
+     "viewer_impact": "Sound feels out of sync",
+     "fix": "Re-sync the cue to the frame",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:11.60",
+     "problem": "Key sound 'rain on petals' does not stand apart from the sound just before it",
+     "viewer_impact": "Two events blur into one",
+     "fix": "Leave a gap or lower the earlier sound",
+     "owner": "Editing & Sound",
+     "severity": "NOTE"
+    },
+    {
+     "timecode": "00:19.00",
+     "problem": "Key sound 'pollen brushing legs' not audible above the bed (+-1.3 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:41.40",
+     "problem": "Key sound 'rain hitting bee' starts -0.32 s off its action",
+     "viewer_impact": "Sound feels out of sync",
+     "fix": "Re-sync the cue to the frame",
+     "owner": "Editing & Sound",
+     "severity": "REVISE"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The opening shot (S01) shows a bee in a bright, sunny meadow. The shot list requires the bee to look out at 'dark clouds' to establish the central question (Will it make it before the rain?).",
+     "viewer_impact": "Viewer sees a pleasant day and does not understand why the bee is in a rush. The 'Will I make it?' caption feels out of place without a visible threat.",
+     "fix": "Re-render S01 with a dark, overcast sky or a grey color grade to establish the incoming storm.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    },
+    {
+     "timecode": "00:45",
+     "problem": "The final shot (S09) displays the bee on a honeycomb with a yellow/golden background. The color palette is identical to the flower in S03/S04. A honeycomb is typically a darker, waxy structure, not a bright yellow field.",
+     "viewer_impact": "It is visually ambiguous whether the bee is back at the hive or still in the flower field, weakening the 'return' beat.",
+     "fix": "Re-render S09 with a darker, textured background (honeycomb cells) to clearly distinguish the hive from the meadow.",
+     "owner": "Visual Design",
+     "severity": "REVISE",
+     "source": "vision"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

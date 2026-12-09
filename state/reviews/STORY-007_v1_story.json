@@ -1,0 +1,665 @@
+{
+ "story_id": "STORY-007",
+ "slug": "bee-rain",
+ "title": "Bee in the Rain",
+ "protagonist": {
+  "type": "animal",
+  "species_or_object": "Apis mellifera (Western honeybee)",
+  "pov_height_cm": 1.2,
+  "senses": [
+   "vision (UV)",
+   "olfaction",
+   "vibration"
+  ]
+ },
+ "central_question": "Can the bee gather enough pollen before the rain makes the flowers inaccessible?",
+ "answer": "The bee returns to the hive with pollen droplets on its legs, showing it succeeded before the rain became too strong.",
+ "synopsis_th": "ผึ้งทำงานต้องตัดสินใจว่าจะออกไปเก็บเกสรดอกไม้ก่อนฝนตกหนักหรือไม่ ถ้าออกสำเร็จจะกลับมาพร้อมเกสรบนขา ถ้าไม่สำเร็จจะอยู่ในรังแห้ง ๆ",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "A worker honeybee is about 12 mm long.",
+    "source": "https://www.britannica.com/animal/honey-bee"
+   },
+   {
+    "claim": "Honeybees can see ultraviolet light, which helps them locate flowers.",
+    "source": "https://www.nature.com/articles/nnano.2012.160"
+   },
+   {
+    "claim": "Rain can wash pollen off flower stigmas and make foraging risky for bees.",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0006320716301519"
+   },
+   {
+    "claim": "Bees detect vibrations on the comb to sense disturbances.",
+    "source": "https://www.nature.com/articles/s41598-019-45220-5"
+   }
+  ],
+  "fiction": [
+   "The exact timing of the rainstorm is dramatized for narrative tension."
+  ]
+ },
+ "runtime_target_s": 70,
+ "audio_design": "No narration. Constant wing hum represents the bee. Light rain patter (drop_tick) signals danger (clue). Soft rustle (flutter) shows pollen on legs. Wind whoosh adds tension. Silence at the final hive interior gives relief.",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "steady forward tilt",
+   "action": "Bee looks out of a wax cell at dark clouds and the first raindrops at the hive entrance.",
+   "sound": "wing hum, distant rain patter",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S01.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, looking forward from inside a wax cell at the hive entrance. Soft overcast daylight from above, dark clouds visible, first raindrops hitting the entrance. Bee centre, black‑yellow body, translucent wings, UV‑bright flower hints in background. Consistent colour and material as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.1,
+     0.6,
+     0.3,
+     0.9
+    ],
+    [
+     0.4,
+     0.2,
+     0.6,
+     0.5
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      0.5,
+      4.5
+     ],
+     "s": "Will I make it?",
+     "pos": "top"
+    }
+   ],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 1.0,
+     "synth": "drop_tick",
+     "src": "rain hitting hive entrance",
+     "role": "clue",
+     "pan": 0,
+     "dist": "far",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Bee centred looking at opening, rain visible at top third",
+    "9x16": "Bee centred, opening at top safe area, text at top"
+   }
+  },
+  {
+   "id": "S02",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "push forward as bee exits",
+   "action": "Bee flies out, sees rain beginning to fall on the meadow.",
+   "sound": "wing hum, rain increasing",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S02.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee exits the hive. Overcast sky, rain beginning to fall on meadow grass. Bee centred, wings beating, droplets visible in air. Lighting diffuse from front, colours and textures matching reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.2,
+     0.3,
+     0.5,
+     0.7
+    ],
+    [
+     0.55,
+     0.2,
+     0.75,
+     0.4
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 0.5,
+     "synth": "drop_tick",
+     "src": "rain hitting grass",
+     "role": "clue",
+     "pan": -0.2,
+     "dist": "mid",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Bee exiting hive, rain streaks from top",
+    "9x16": "Bee centred, rain at top safe area"
+   }
+  },
+  {
+   "id": "S03",
+   "dur": 7.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "slow dolly forward to flower",
+   "action": "Bee spots a UV‑bright flower loaded with pollen as clouds close in.",
+   "sound": "wing hum, light rain",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S03.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward approaching a UV‑bright flower loaded with pollen. Cloudy sky, light rain speckling petals. Bee centre, black‑yellow stripes, translucent wings, pollen grains visible on flower centre. Lighting soft, consistent with reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.25,
+     0.4,
+     0.55,
+     0.7
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 0.6,
+     "synth": "drop_tick",
+     "src": "rain on petals",
+     "role": "clue",
+     "pan": 0.1,
+     "dist": "mid",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Flower fills lower half, rain from top",
+    "9x16": "Flower centre, rain in top safe area"
+   }
+  },
+  {
+   "id": "S04",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "steady close as bee lands",
+   "action": "Bee lands, brushes pollen onto its legs; tiny grains rustle.",
+   "sound": "wing hum, soft flutter",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S04.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee lands on the flower. Close‑up of bee legs brushing pollen, tiny pollen grains rustling. Rain droplets on petals, diffuse daylight from above‑front. Colours, texture and scale follow reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.3,
+     0.45,
+     0.6,
+     0.75
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 1.0,
+     "synth": "flutter",
+     "src": "pollen brushing legs",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 2.5,
+     "synth": "drop_tick",
+     "src": "rain on flower",
+     "role": "ambient",
+     "pan": -0.3,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Flower fills frame, bee centred",
+    "9x16": "Bee centred, flower lower half"
+   }
+  },
+  {
+   "id": "S05",
+   "dur": 7.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "handheld wobble following bee",
+   "action": "Bee takes off, heavy drops hit wings, creating vibrations.",
+   "sound": "wing hum, rapid drop_tick, faint tick",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S05.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee takes off in heavy rain. Raindrops striking wings, creating tiny vibrations. Bee centred, wings blurred, rain streaks across frame. Soft overcast lighting, colour palette from reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.1,
+     0.1,
+     0.9,
+     0.9
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 0.2,
+     "synth": "drop_tick",
+     "src": "raindrop hitting wing",
+     "role": "clue",
+     "pan": 0.3,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 0.6,
+     "synth": "tick",
+     "src": "body vibration",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "close",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Bee centred, rain streaks across frame",
+    "9x16": "Bee centred, rain at sides"
+   }
+  },
+  {
+   "id": "S06",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "tight on bee turning",
+   "action": "Bee pauses, then decides to turn back toward the hive as wind picks up.",
+   "sound": "wing hum, wind whoosh, rain",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S06.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee pauses mid‑air, wind gusts bending grass. Bee turning back toward hive, wings angled, rain continuing. Lighting diffuse, clouds dark, consistent colours and materials as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.2,
+     0.3,
+     0.5,
+     0.6
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 0.5,
+     "synth": "wind",
+     "src": "gust pushing bee",
+     "role": "clue",
+     "pan": -0.4,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 1.0,
+     "synth": "drop_tick",
+     "src": "rain hitting bee",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Bee mid‑air, wind indicated by blurred side motion",
+    "9x16": "Bee centred, wind direction shown at left"
+   }
+  },
+  {
+   "id": "S07",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "steady pull back to hive entrance",
+   "action": "Bee flies back, legs glisten with pollen droplets; rain pours outside the entrance.",
+   "sound": "wing hum, heavy drop_tick, flutter",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S07.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee returns to the hive entrance. Legs glisten with pollen droplets, rain pouring outside. Hive interior warm amber glow, entrance darkened by rain. Bee centred, consistent lighting and textures per reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.2,
+     0.5,
+     0.4,
+     0.8
+    ],
+    [
+     0.5,
+     0.1,
+     0.7,
+     0.4
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 0.4,
+     "synth": "drop_tick",
+     "src": "rain hitting bee",
+     "role": "clue",
+     "pan": 0,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "flutter",
+     "src": "pollen droplets on legs",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "close",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Bee entering dark hive, rain visible outside",
+    "9x16": "Bee at bottom safe area, hive entrance top"
+   }
+  },
+  {
+   "id": "S08",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "static close on bee legs",
+   "action": "Bee lands; other bees gather. Pollen droplets sparkle, confirming success.",
+   "sound": "soft hum, then silence",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S08.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward inside hive on a wax cell. Bee legs covered with sparkling pollen droplets, other bees nearby. Soft warm hive light, no rain visible, colours and materials as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "push_in"
+   },
+   "must_see": [
+    [
+     0.35,
+     0.6,
+     0.55,
+     0.8
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "wing buzz fading",
+     "role": "protagonist",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 3.0,
+     "synth": "silence",
+     "src": "quiet inside hive",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Bee legs centre, other bees blurred background",
+    "9x16": "Bee centred, text‑free"
+   }
+  },
+  {
+   "id": "S09",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Bee, 1.2 cm, forward",
+   "camera": "slow zoom out to show hive interior",
+   "action": "Bee rests on honeycomb; a short text \"Success\" appears briefly.",
+   "sound": "silence",
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-007/S08.jpg",
+    "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward inside hive on a wax cell. Bee legs covered with sparkling pollen droplets, other bees nearby. Soft warm hive light, no rain visible, colours and materials as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+    "move": "pull_out",
+    "borrowed_from": "S08",
+    "missing_scene": "hive_rest"
+   },
+   "must_see": [
+    [
+     0.3,
+     0.4,
+     0.6,
+     0.7
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      1.0,
+      4.0
+     ],
+     "s": "Success",
+     "pos": "bottom"
+    }
+   ],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "silence",
+     "src": "quiet hive",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Honeycomb pattern fills frame, bee small centre",
+    "9x16": "Bee centred, text at bottom safe area"
+   }
+  }
+ ],
+ "platform_copy": {
+  "youtube": {
+   "title": "Bee in the Rain – A Tiny Decision",
+   "description": "A honeybee must decide whether to brave a sudden rainstorm to collect pollen. Watch the bee’s point‑of‑view journey from the hive, through the storm, and back home. No narration – just the sounds of wings, rain, and the hive. #Bee #Nature #ShortFilm",
+   "tags": [
+    "bee",
+    "rain",
+    "nature",
+    "short film",
+    "POV"
+   ]
+  },
+  "facebook": {
+   "title": "Bee in the Rain",
+   "description": "Can a tiny bee gather pollen before the rain stops it? See the whole story from the bee’s eye in 60 seconds. No words, just the sounds of the storm and the hive."
+  }
+ },
+ "captions": [],
+ "usage_rights": [
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, looking forward from inside a wax cell at the hive entrance. Soft overcast daylight from above, dark clouds visible, first raindrops hitting the entrance. Bee centre, black‑yellow body, translucent wings, UV‑bright flower hints in background. Consistent colour and material as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S01.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee exits the hive. Overcast sky, rain beginning to fall on meadow grass. Bee centred, wings beating, droplets visible in air. Lighting diffuse from front, colours and textures matching reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S02.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward approaching a UV‑bright flower loaded with pollen. Cloudy sky, light rain speckling petals. Bee centre, black‑yellow stripes, translucent wings, pollen grains visible on flower centre. Lighting soft, consistent with reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S03.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee lands on the flower. Close‑up of bee legs brushing pollen, tiny pollen grains rustling. Rain droplets on petals, diffuse daylight from above‑front. Colours, texture and scale follow reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S04.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee takes off in heavy rain. Raindrops striking wings, creating tiny vibrations. Bee centred, wings blurred, rain streaks across frame. Soft overcast lighting, colour palette from reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S05.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee pauses mid‑air, wind gusts bending grass. Bee turning back toward hive, wings angled, rain continuing. Lighting diffuse, clouds dark, consistent colours and materials as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S06.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward as the bee returns to the hive entrance. Legs glisten with pollen droplets, rain pouring outside. Hive interior warm amber glow, entrance darkened by rain. Bee centred, consistent lighting and textures per reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S07.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "4:3 photorealistic view from bee eye height 1.2 cm, forward inside hive on a wax cell. Bee legs covered with sparkling pollen droplets, other bees nearby. Soft warm hive light, no rain visible, colours and materials as reference sheet. | Protagonist: Western honeybee (Apis mellifera). Size 12 mm long, body oval, black and yellow striped abdomen, translucent veined wings, fuzzy legs. Material: chitin exoskeleton, wax for hive cells. Light: soft diffuse daylight filtered by cloud cover, light direction from above‑front. Time: early afternoon, overcast with light rain. Set: Natural meadow with UV‑bright flowers (white‑yellow petals, pollen yellow), wet grass, raindrops falling at 45°. Hive interior: hexagonal wax cells, warm amber glow, entrance opening to sky. All shots use the same colour palette, scale and lighting for continuity.",
+   "seed": null,
+   "asset": "S08.jpg"
+  },
+  {
+   "asset": "S01.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S02.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S03.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S04.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S05.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S06.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S07.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  },
+  {
+   "asset": "S08.png",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stablediffusionapi.com",
+   "created": "2026-12-09"
+  }
+ ]
+}

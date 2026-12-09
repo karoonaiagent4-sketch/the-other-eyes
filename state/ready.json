@@ -41,6 +41,228 @@
         "9x16": 16242710569
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "review_notes": [
+        {
+          "aspect": "16x9",
+          "timecode": "00:05-00:10",
+          "problem": "The bee's body proportions and wing attachment points are inconsistent (wrong anatomy). In S02 and S03, the wings look like separate, misaligned objects floating away from the thorax rather than attached to the body. The",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:25-00:30",
+          "problem": "The 'raindrop' on the wing is disproportionately large relative to the bee, appearing as a massive sphere of water that distorts the background completely. It looks more like a bubble than a raindrop on a wing.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:35-00:40",
+          "problem": "The flower petal in the foreground (S06, S07) appears to stretch and warp physically impossible between frames. It looks like liquid rather than a solid plant part.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S02",
+          "problem": "Key detail #1 only 53% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:00.000",
+          "problem": "The bee's anatomy is incorrect in the opening shot; it has a large, black, spherical head that is too heavy and glossy for a bee, and its wings appear to be growing out of the thorax rather than the correct joint. The sh",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:07.500",
+          "problem": "The raindrop appearing on the bee's wing (S06) is too large and perfectly spherical, sitting unnaturally on the delicate wing structure. It looks like a macro lens artifact rather than a physical raindrop.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:00.00",
+          "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:55",
+          "problem": "The bee's final resting position on the flower (S09) has a leg that appears to merge into the petal (melted joint).",
+          "owner": "Visual Design",
+          "serious": false
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S03",
+          "problem": "Key detail #1 only 70% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": false
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:17.500",
+          "problem": "In the decision shot (S04), the bee is positioned very close to a dark, blurry object (likely the hive) on the left, but the path to the flower is not clearly framed. The bee's gaze does not clearly indicate a choice bet",
+          "owner": "Story Director",
+          "serious": false
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:32.500",
+          "problem": "The transition from the rain (S03) to the hive entrance (S04) involves a sudden change in lighting and background. The background in S04 is significantly darker and less saturated than the previous shots, which feels lik",
+          "owner": "Visual Design",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 11,
+      "story_id": "STORY-006",
+      "title": "Bee in the Rain",
+      "synopsis_th": "ผึ้งทำงานค้นหาดอกไม้ใหม่ แต่พายุฝนฉับพลันทำให้ต้องตัดสินใจว่าจะไปต่อหรือกลับรัง ดอกไม้ถูกละเลยและผึ้๻กลับมาพร้อมหยดฝนบนปีกเมื่อฝนหยุดลง",
+      "version": "v1",
+      "asset_hash": "b2463d45c49e00a2870dd7a61597ba1b5f6c54764b41513baa52654bfe3b37ce",
+      "copy_hash": "b2dc126a795dae3bdc7018dd4335dafa643b8a6c870e1209d57b96befe21a815",
+      "copy": {
+        "youtube": {
+          "title": "Bee in the Rain",
+          "description": "Bee in the Rain – Can the honeybee reach the flower before the storm? Watch the split‑second choice from the bee’s eye view. #Bee #Rain #Nature",
+          "synthetic_media_disclosure": true
+        },
+        "facebook": {
+          "title": "Bee in the Rain",
+          "description": "A honeybee spots a bright flower, then a storm hits. See the choice it makes, all from its own perspective.",
+          "is_ai_generated": true
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS · ข้อสังเกต 5 ข้อ (ดูด้านล่าง)",
+        "9x16": "PASS · ข้อสังเกต 7 ข้อ (ดูด้านล่าง)"
+      },
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "STORY-006_16x9_v1.mp4",
+        "9x16": "STORY-006_9x16_v1.mp4"
+      },
+      "artifacts": {
+        "16x9": 16271926631,
+        "9x16": 16272056462
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "review_notes": [
+        {
+          "aspect": "16x9",
+          "timecode": "00:00",
+          "problem": "The opening shot (S01) shows the bee inside a dark wood/rock cavity, not a wax cell. The shot list specifies 'wax cell' and 'hive entrance'.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:25",
+          "problem": "The bee is shown flying inside the orange honeycomb structure (S06). Bees do not fly between hexagonal cells; they crawl.",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S05",
+          "problem": "Key detail #1 only 53% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "S05",
+          "problem": "Key detail #1 only 94% inside the 16x9 frame",
+          "owner": "Story Director",
+          "serious": false
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:01.00",
+          "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:19.00",
+          "problem": "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:26.20",
+          "problem": "Key sound 'raindrop hitting wing' starts -0.16 s off its action",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:41.40",
+          "problem": "Key sound 'rain hitting bee' starts -0.36 s off its action",
+          "owner": "Editing & Sound",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 8,
+      "story_id": "STORY-007",
+      "title": "Bee in the Rain",
+      "synopsis_th": "ผึ้งทำงานต้องตัดสินใจว่าจะออกไปเก็บเกสรดอกไม้ก่อนฝนตกหนักหรือไม่ ถ้าออกสำเร็จจะกลับมาพร้อมเกสรบนขา ถ้าไม่สำเร็จจะอยู่ในรังแห้ง ๆ",
+      "version": "v1",
+      "asset_hash": "ba896de0c1780ac6054e9673c3882fb985edc5c51ac8beed9c8ec21d6fbe23f3",
+      "copy_hash": "e4a222404c81cbd4d54f7b623cd3818ffd6f73e447f5eef9d248806a2c48ad6f",
+      "copy": {
+        "youtube": {
+          "title": "Bee in the Rain – A Tiny Decision",
+          "description": "A honeybee must decide whether to brave a sudden rainstorm to collect pollen. Watch the bee’s point‑of‑view journey from the hive, through the storm, and back home. No narration – just the sounds of wings, rain, and the hive. #Bee #Nature #ShortFilm",
+          "tags": [
+            "bee",
+            "rain",
+            "nature",
+            "short film",
+            "POV"
+          ],
+          "synthetic_media_disclosure": true
+        },
+        "facebook": {
+          "title": "Bee in the Rain",
+          "description": "Can a tiny bee gather pollen before the rain stops it? See the whole story from the bee’s eye in 60 seconds. No words, just the sounds of the storm and the hive.",
+          "is_ai_generated": true
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS · ข้อสังเกต 7 ข้อ (ดูด้านล่าง)",
+        "9x16": "PASS · ข้อสังเกต 5 ข้อ (ดูด้านล่าง)"
+      },
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "STORY-007_16x9_v1.mp4",
+        "9x16": "STORY-007_9x16_v1.mp4"
+      },
+      "artifacts": {
+        "16x9": 16272347254,
+        "9x16": 16272486004
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

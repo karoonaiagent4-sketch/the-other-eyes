@@ -6,7 +6,7 @@
    "file": "STORY-006_16x9_v1.mp4",
    "sha256": "755fb985071325e9198d7780d7d4c9425a6ba12e1e48e43b216a36638509ae1d",
    "verdict": "PASS",
-   "notes": 4,
+   "notes": 5,
    "checks": {
     "format": {
      "dur": 61.0,
@@ -39,9 +39,10 @@
      "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:00:30.0",
-     "problem": "A large, perfectly spherical water droplet is attached to the bee's wing. The droplet is oversized and lacks surface tension consistency (it does not distort the background correctly).",
-     "viewer_impact": "Looks like a digital artifact or 'sticker' rather than a physical object, breaking the photorealistic immersion.",
+     "timecode": "00:05-00:10",
+     "problem": "The bee's body proportions and wing attachment points are inconsistent (wrong anatomy). In S02 and S03, the wings look like separate, misaligned objects floating away from the thorax rather than attached to the body. The abdomen also appears unnaturally segmented or melted in these frames.",
+     "viewer_impact": "Breaks the photorealistic immersion and causes visual confusion about the character's structure.",
+     "fix": "Regenerate S02 and S03 with stricter consistency constraints on the bee's anatomy and wing articulation.",
      "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
@@ -49,18 +50,32 @@
      "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:00.0",
-     "problem": "The bee's wings in the opening shot appear to have excessive, blurry motion blur that makes the wing structure almost invisible (appears as a grey smear).",
-     "viewer_impact": "The protagonist's anatomy is obscured, making the opening hook less clear.",
+     "timecode": "00:25-00:30",
+     "problem": "The 'raindrop' on the wing is disproportionately large relative to the bee, appearing as a massive sphere of water that distorts the background completely. It looks more like a bubble than a raindrop on a wing.",
+     "viewer_impact": "Scale and weight feel wrong; the physics of the scene are questionable, distracting from the story beat of the bee being slowed down.",
+     "fix": "Reduce the size of the water droplet on the wing to a realistic scale for a bee's wing surface area.",
      "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
+     "serious": true,
      "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:57.5",
-     "problem": "In the final frames, the bee is standing on the flower, but the wings appear to be lying flat against the body rather than being held up or wet and drooping naturally.",
-     "viewer_impact": "Slightly unnatural pose for a bee at rest, though minor.",
+     "timecode": "00:35-00:40",
+     "problem": "The flower petal in the foreground (S06, S07) appears to stretch and warp physically impossible between frames. It looks like liquid rather than a solid plant part.",
+     "viewer_impact": "Creates a 'melting' visual effect that hurts the believability of the environment.",
+     "fix": "Stabilize the geometry of the foreground flower petals to maintain rigid body behavior.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:55",
+     "problem": "The bee's final resting position on the flower (S09) has a leg that appears to merge into the petal (melted joint).",
+     "viewer_impact": "A clear AI artifact that undermines the 'landing' conclusion of the story.",
+     "fix": "Regenerate the final shot to ensure clean separation between the bee's legs and the flower surface.",
      "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
@@ -124,10 +139,10 @@
      "note_reason": "sound-cue balance is a judgement call for the approver"
     },
     {
-     "timecode": "00:00:03.500",
-     "problem": "The first raindrops (S02) are depicted as a single, massive, static sphere hovering by the bee's head rather than falling. It looks like a visual artefact rather than a raindrop.",
-     "viewer_impact": "Confusion about the environment; the threat of the rain is not clearly established.",
-     "fix": "Rerender with multiple smaller, streaked raindrops falling with motion blur to convey speed and impact.",
+     "timecode": "00:00:00.000",
+     "problem": "The bee's anatomy is incorrect in the opening shot; it has a large, black, spherical head that is too heavy and glossy for a bee, and its wings appear to be growing out of the thorax rather than the correct joint. The shape is more beetle-like than bee-like.",
+     "viewer_impact": "The protagonist is immediately unrecognizable as a bee, breaking the 'Bee in the Rain' premise and the channel identity.",
+     "fix": "Re-render S01 with a more accurate bee model, specifically focusing on the head width and wing attachment points.",
      "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
@@ -135,36 +150,34 @@
      "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:05.000",
-     "problem": "Visual discontinuity (Cut match). The bee's size and colour palette shift abruptly. The bee at 00:04 is small and naturalistic; at 00:05 it is a giant, highly stylised close-up.",
-     "viewer_impact": "Breaks immersion; looks like a different species or a glitch.",
-     "fix": "Adjust camera framing of the previous shot or the scale of the current shot to ensure consistent size and colour grading across the cut.",
-     "owner": "Editing & Sound",
+     "timecode": "00:00:07.500",
+     "problem": "The raindrop appearing on the bee's wing (S06) is too large and perfectly spherical, sitting unnaturally on the delicate wing structure. It looks like a macro lens artifact rather than a physical raindrop.",
+     "viewer_impact": "The visual logic of the 'heavy rain' event is weakened; the drop looks like a graphical element rather than a physical threat to the insect.",
+     "fix": "Reduce the size of the water droplet in S06 or lower the opacity to make it look more natural on the wing surface.",
+     "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
      "serious": true,
      "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:20.000",
-     "problem": "The 'rain eases' beat (S08) is missing. The background is still dark and heavy, and the bee is just flying past a dark object. The visual clue that the rain is stopping is absent.",
-     "viewer_impact": "The turn in the story (deciding to go home) lacks visual motivation.",
-     "fix": "Rerender to show the rain becoming lighter (less density) or the sky brightening slightly to signal the change in weather.",
+     "timecode": "00:00:17.500",
+     "problem": "In the decision shot (S04), the bee is positioned very close to a dark, blurry object (likely the hive) on the left, but the path to the flower is not clearly framed. The bee's gaze does not clearly indicate a choice between two distinct paths.",
+     "viewer_impact": "The audience cannot easily see the 'two paths' mentioned in the story, making the bee's subsequent hesitation (S07) less impactful.",
+     "fix": "Adjust the camera angle in S04 to show the dark hive entrance on one side and the bright flower on the other, creating a clear visual dilemma.",
      "owner": "Story Director",
      "severity": "NOTE",
      "source": "vision",
-     "serious": true,
      "note_reason": "AI visual opinion: the approver decides"
     },
     {
-     "timecode": "00:00:25.000",
-     "problem": "The bee appears to be melting into the ground/wax (S09). The anatomy is warped, with no clear legs or body structure, just a fuzzy mass.",
-     "viewer_impact": "Uncanny valley effect; the bee looks dead or broken.",
-     "fix": "Rerender the landing shot with clear anatomy (legs visible, abdomen distinct) to show the bee shaking off water.",
+     "timecode": "00:00:32.500",
+     "problem": "The transition from the rain (S03) to the hive entrance (S04) involves a sudden change in lighting and background. The background in S04 is significantly darker and less saturated than the previous shots, which feels like a jump cut rather than a continuous movement.",
+     "viewer_impact": "It disrupts the visual flow, making the world feel inconsistent as the bee moves from the field to the hive.",
+     "fix": "Match the color grading and light intensity between S03 and S04 to ensure a smooth transition into the darker hive area.",
      "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
-     "serious": true,
      "note_reason": "AI visual opinion: the approver decides"
     }
    ],

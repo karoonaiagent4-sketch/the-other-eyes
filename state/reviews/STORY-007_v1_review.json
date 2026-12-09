@@ -6,7 +6,7 @@
    "file": "STORY-007_16x9_v1.mp4",
    "sha256": "6f34da56baf08cefc418d0a238575972dd9931b2b851dd6106b60f86c84c56e4",
    "verdict": "PASS",
-   "notes": 8,
+   "notes": 7,
    "checks": {
     "format": {
      "dur": 60.0,
@@ -76,9 +76,9 @@
     },
     {
      "timecode": "00:00",
-     "problem": "The story opens immediately on a close-up of the bee's face against a warm orange background, rather than at the hive entrance looking out at dark clouds and rain as defined in shot S01.",
-     "viewer_impact": "The central conflict (the approaching rain) is not established in the first 3-5 seconds. The viewer does not immediately understand the stakes of the story.",
-     "fix": "Re-render the opening sequence to show the bee at the hive entrance with the dark weather visible in the background.",
+     "problem": "The opening shot (S01) shows the bee inside a dark wood/rock cavity, not a wax cell. The shot list specifies 'wax cell' and 'hive entrance'.",
+     "viewer_impact": "Visual mismatch with the intended narrative setup (hive interior).",
+     "fix": "Re-render S01 showing a hexagonal honeycomb cell and a clearer hive entrance context.",
      "owner": "Visual Design",
      "severity": "NOTE",
      "source": "vision",
@@ -87,21 +87,10 @@
     },
     {
      "timecode": "00:25",
-     "problem": "The bee is shown in mid-air, but there is no visual evidence of rain on its wings or in the air, which is required for shot S05.",
-     "viewer_impact": "The physical force of the rain is missing, making the bee's subsequent decision to turn back (S06) feel illogical to a viewer watching without sound.",
-     "fix": "Add visible raindrops hitting the wings or falling through the frame to establish the weather event.",
-     "owner": "Visual Design",
-     "severity": "NOTE",
-     "source": "vision",
-     "serious": true,
-     "note_reason": "AI visual opinion: the approver decides"
-    },
-    {
-     "timecode": "00:50",
-     "problem": "The bee is shown resting on the honeycomb, but the 'Success' text is extremely small and located in the bottom-right corner.",
-     "viewer_impact": "The text is effectively invisible to a viewer on a phone screen, failing to provide the narrative resolution or a clear ending beat.",
-     "fix": "Move the text to a central position and increase the font size to ensure it is clearly readable.",
-     "owner": "Editing & Sound",
+     "problem": "The bee is shown flying inside the orange honeycomb structure (S06). Bees do not fly between hexagonal cells; they crawl.",
+     "viewer_impact": "Breaks immersion due to physically impossible behavior (flying in a confined, honey-filled space).",
+     "fix": "Change the action to the bee crawling over the honeycomb surface or reframe the shot to show the bee outside the hive looking back.",
+     "owner": "Story Director",
      "severity": "NOTE",
      "source": "vision",
      "serious": true,
@@ -114,7 +103,7 @@
    "file": "STORY-007_9x16_v1.mp4",
    "sha256": "1229bb88773dbcaa27ea570f9b45289c33169d7d40ea09a707e36b93e5091c59",
    "verdict": "PASS",
-   "notes": 9,
+   "notes": 5,
    "checks": {
     "format": {
      "dur": 60.0,
@@ -181,47 +170,6 @@
      "owner": "Editing & Sound",
      "severity": "NOTE",
      "note_reason": "sound-cue balance is a judgement call for the approver"
-    },
-    {
-     "timecode": "00:00",
-     "problem": "Protagonist (bee) is not visible in the first frame; only the interior of a wax cell is shown. The character appears only in the next frame at 00:02.5.",
-     "viewer_impact": "The opening image does not establish the protagonist or the question within the required 3-5 second window, reducing immediate engagement on a mobile screen.",
-     "fix": "Re-render the opening shot to include the bee looking out from the cell, or shift the cut point to the frame at 00:02.5 to ensure the character is visible immediately.",
-     "owner": "Visual Design",
-     "severity": "NOTE",
-     "source": "vision",
-     "serious": true,
-     "note_reason": "AI visual opinion: the approver decides"
-    },
-    {
-     "timecode": "00:02",
-     "problem": "The on-screen text caption 'Will I make it?' is positioned at the very top edge of the frame, partially overlapping the bee's head and antennae.",
-     "viewer_impact": "Text overlaps the protagonist, drawing attention away from the bee's expression and potentially being obscured by UI elements on some devices.",
-     "fix": "Move the caption lower into the negative space (background) or add a background plate behind the text to separate it from the bee.",
-     "owner": "Visual Design",
-     "severity": "NOTE",
-     "source": "vision",
-     "note_reason": "AI visual opinion: the approver decides"
-    },
-    {
-     "timecode": "00:47",
-     "problem": "The bee's anatomy is distorted in the 'return to hive' shot. The bee appears to be upside down or hovering with an unnatural, melted shape, lacking clear limb structure.",
-     "viewer_impact": "The AI artifact (warped anatomy) breaks immersion and makes the bee look like a glitch rather than a living insect.",
-     "fix": "Re-render this shot with a prompt emphasizing correct bee anatomy and flight posture, or replace with a cleaner pass.",
-     "owner": "Visual Design",
-     "severity": "NOTE",
-     "source": "vision",
-     "note_reason": "AI visual opinion: the approver decides"
-    },
-    {
-     "timecode": "00:05",
-     "problem": "The bee's wings appear as stiff, solid structures rather than blurred in motion, and the body scale looks inconsistent with the background depth.",
-     "viewer_impact": "The flight looks robotic and static, failing to convey the urgency of the scene.",
-     "fix": "Adjust the render to include motion blur on the wings and correct the depth of field to match the background.",
-     "owner": "Visual Design",
-     "severity": "NOTE",
-     "source": "vision",
-     "note_reason": "AI visual opinion: the approver decides"
     }
    ],
    "hold_reasons": []

@@ -540,11 +540,13 @@
     "nature",
     "short film",
     "POV"
-   ]
+   ],
+   "synthetic_media_disclosure": true
   },
   "facebook": {
    "title": "Bee in the Rain",
-   "description": "Can a tiny bee gather pollen before the rain stops it? See the whole story from the bee’s eye in 60 seconds. No words, just the sounds of the storm and the hive."
+   "description": "Can a tiny bee gather pollen before the rain stops it? See the whole story from the bee’s eye in 60 seconds. No words, just the sounds of the storm and the hive.",
+   "is_ai_generated": true
   }
  },
  "captions": [],

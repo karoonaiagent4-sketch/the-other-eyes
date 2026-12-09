@@ -929,7 +929,7 @@
       "status": "HOLD"
     },
     "STORY-006": {
-      "stage": "QC",
+      "stage": "READY_FOR_APPROVAL",
       "history": [
         {
           "at": "2026-12-07 12:28 (Asia/Bangkok)",
@@ -1257,6 +1257,120 @@
           "status": "ERROR",
           "error": "AttributeError: 'str' object has no attribute 'get'",
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:26 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:27 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:00.00",
+              "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:05-00:10",
+              "problem": "The bee's body proportions and wing attachment points are inconsistent (wrong anatomy). In S02 and S03, the wings look like separate, misaligned objects floating away from the thorax rather than attached to the body. The abdomen also appears unnaturally segmented or melted in these frames.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:25-00:30",
+              "problem": "The 'raindrop' on the wing is disproportionately large relative to the bee, appearing as a massive sphere of water that distorts the background completely. It looks more like a bubble than a raindrop on a wing.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:35-00:40",
+              "problem": "The flower petal in the foreground (S06, S07) appears to stretch and warp physically impossible between frames. It looks like liquid rather than a solid plant part.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:55",
+              "problem": "The bee's final resting position on the flower (S09) has a leg that appears to merge into the petal (melted joint).",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S02",
+              "problem": "Key detail #1 only 53% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S03",
+              "problem": "Key detail #1 only 70% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:00.000",
+              "problem": "The bee's anatomy is incorrect in the opening shot; it has a large, black, spherical head that is too heavy and glossy for a bee, and its wings appear to be growing out of the thorax rather than the correct joint. The shape is more beetle-like than bee-like.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:07.500",
+              "problem": "The raindrop appearing on the bee's wing (S06) is too large and perfectly spherical, sitting unnaturally on the delicate wing structure. It looks like a macro lens artifact rather than a physical raindrop.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:17.500",
+              "problem": "In the decision shot (S04), the bee is positioned very close to a dark, blurry object (likely the hive) on the left, but the path to the flower is not clearly framed. The bee's gaze does not clearly indicate a choice between two distinct paths.",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "00:00:32.500",
+              "problem": "The transition from the rain (S03) to the hive entrance (S04) involves a sudden change in lighting and background. The background in S04 is significantly darker and less saturated than the previous shots, which feels like a jump cut rather than a continuous movement.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:27 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:27 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:27 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
         }
       ],
       "loops": {
@@ -1264,10 +1378,10 @@
         "Visual Design": 1,
         "Editing & Sound": 1
       },
-      "status": "ERROR"
+      "status": "OK"
     },
     "STORY-007": {
-      "stage": "HOLD",
+      "stage": "READY_FOR_APPROVAL",
       "history": [
         {
           "at": "2026-12-08 09:12 (Asia/Bangkok)",
@@ -1602,6 +1716,99 @@
           "status": "HOLD",
           "reason": "review could not verify quality (HOLD)",
           "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:27 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:28 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "S05",
+              "problem": "Key detail #1 only 94% inside the 16x9 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:01.00",
+              "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:19.00",
+              "problem": "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:26.20",
+              "problem": "Key sound 'raindrop hitting wing' starts -0.16 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:41.40",
+              "problem": "Key sound 'rain hitting bee' starts -0.36 s off its action",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00",
+              "problem": "The opening shot (S01) shows the bee inside a dark wood/rock cavity, not a wax cell. The shot list specifies 'wax cell' and 'hive entrance'.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:25",
+              "problem": "The bee is shown flying inside the orange honeycomb structure (S06). Bees do not fly between hexagonal cells; they crawl.",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S05",
+              "problem": "Key detail #1 only 53% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:28 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:28 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-09 17:28 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
         }
       ],
       "loops": {
@@ -1609,7 +1816,7 @@
         "Visual Design": 1,
         "Editing & Sound": 1
       },
-      "status": "HOLD"
+      "status": "OK"
     }
   },
   "agents": {
@@ -1641,19 +1848,19 @@
       "story": "STORY-007",
       "stage": "REVIEW",
       "status": "OK",
-      "at": "2026-12-09 17:13 (Asia/Bangkok)"
+      "at": "2026-12-09 17:28 (Asia/Bangkok)"
     },
     "head_producer": {
       "story": "STORY-007",
-      "stage": "HOLD",
-      "status": "HOLD",
-      "at": "2026-12-09 17:13 (Asia/Bangkok)"
+      "stage": "READY_FOR_APPROVAL",
+      "status": "OK",
+      "at": "2026-12-09 17:28 (Asia/Bangkok)"
     },
     "final_qc": {
       "story": "STORY-007",
       "stage": "QC",
-      "status": "FAIL",
-      "at": "2026-12-09 17:13 (Asia/Bangkok)"
+      "status": "OK",
+      "at": "2026-12-09 17:28 (Asia/Bangkok)"
     }
   }
 }

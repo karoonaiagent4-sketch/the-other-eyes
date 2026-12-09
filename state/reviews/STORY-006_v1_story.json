@@ -473,8 +473,16 @@
   }
  ],
  "platform_copy": {
-  "youtube": "Bee in the Rain – Can the honeybee reach the flower before the storm? Watch the split‑second choice from the bee’s eye view. #Bee #Rain #Nature",
-  "facebook": "A honeybee spots a bright flower, then a storm hits. See the choice it makes, all from its own perspective."
+  "youtube": {
+   "title": "Bee in the Rain",
+   "description": "Bee in the Rain – Can the honeybee reach the flower before the storm? Watch the split‑second choice from the bee’s eye view. #Bee #Rain #Nature",
+   "synthetic_media_disclosure": true
+  },
+  "facebook": {
+   "title": "Bee in the Rain",
+   "description": "A honeybee spots a bright flower, then a storm hits. See the choice it makes, all from its own perspective.",
+   "is_ai_generated": true
+  }
  },
  "captions": [],
  "usage_rights": [

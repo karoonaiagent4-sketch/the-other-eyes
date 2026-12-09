@@ -371,7 +371,7 @@ function render(raw, now){
 
   const segs = Array.from({length: M.target}, (_, k) => `<span class="${k < M.posted ? 'on' : ''}"></span>`).join('');
   $('cards').innerHTML = `
-   <div class="card cy"><h3>โพสต์วันนี้${M.testMode ? ' (โหมดทดสอบ)' : ''}</h3><div class="big">${M.posted} <small>/ ${M.target} คลิป</small></div><div class="bar">${segs}</div>
+   <div class="card cy"><h3>โพสต์วันนี้</h3><div class="big">${M.posted} <small>/ ${M.target} คลิป</small></div><div class="bar">${segs}</div>
      <div class="sub">YouTube ${M.plat.youtube}/${M.target} · Facebook ${M.plat.facebook}/${M.target}${M.nextSlot ? ' · รอบถัดไป ' + esc(M.nextSlot) : ' · หมดรอบวันนี้'}</div></div>
    <div class="card vi"><h3>รออนุมัติ / เข้าคิวโพสต์</h3><div class="big">${M.waiting} <small>/ ${M.queued} คิว</small></div><div class="sub">${M.paused ? 'คิวโพสต์ถูกหยุดไว้' : 'อีเมลขออนุมัติส่งทุกวัน 17:00'}</div></div>
    <div class="card amber"><h3>งานติด HOLD</h3><div class="big">${M.holds} <small>เรื่อง</small></div><div class="sub">${M.holds ? 'รอคุณตัดสินใน "งานเข้า"' : 'ไม่มีงานค้าง'}</div></div>

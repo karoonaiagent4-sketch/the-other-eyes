@@ -24,6 +24,8 @@ def bp(x, lo_n, hi_n):    # crude band-pass = difference of two low-passes
 def env(n, a=0.01, r=0.1):
     e = np.ones(n)
     na, nr = int(a * SR), int(r * SR)
+    if na + nr > n:   # short cue (e.g. a 0.5 s thunder): squeeze attack and release to fit instead of crashing
+        k = n / (na + nr); na, nr = int(na * k), int(nr * k)
     if na: e[:na] = np.linspace(0, 1, na)
     if nr: e[-nr:] *= np.linspace(1, 0, nr)
     return e

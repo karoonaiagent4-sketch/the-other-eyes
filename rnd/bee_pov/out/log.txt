@@ -1,7 +1,7 @@
-S01 depth 2.1s mean=0.38
-S01 render 4.0s clip in 8.2s
-S05 depth 1.6s mean=0.48
-S05 render 8.0s clip in 17.3s
-S08 depth 1.6s mean=0.38
-S08 render 10.0s clip in 21.6s
-total 90.2s on 2 CPU
+S01 depth 1.5s mean=0.39
+S01 render 4.0s clip in 6.5s
+S05 depth 1.4s mean=0.48
+S05 render 8.0s clip in 12.6s
+S08 depth 1.3s mean=0.38
+S08 render 10.0s clip in 15.1s
+total 67.6s on 2 CPU

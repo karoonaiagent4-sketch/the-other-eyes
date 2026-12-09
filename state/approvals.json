@@ -157,17 +157,28 @@
       }
     },
     "STORY-006:youtube": {
-      "status": "QUEUED",
+      "status": "PUBLISHED",
       "slot": "2026-12-09T12:00:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "b2463d45c49e00a2870dd7a61597ba1b5f6c54764b41513baa52654bfe3b37ce",
       "requestId": "APR-20261209-1",
       "movedFromProposed": false,
-      "doneAt": "2026-12-09T12:00:15.766Z",
+      "doneAt": "2026-12-09T13:50:36.133Z",
       "wrong_channel_copy": {
         "platformId": "5Q2LEWPdMCE",
         "url": "https://www.youtube.com/watch?v=5Q2LEWPdMCE",
         "note": "uploaded to personal channel by mistake; deleted by owner"
+      },
+      "platformId": "hTDEO9kKJ34",
+      "url": "https://www.youtube.com/watch?v=hTDEO9kKJ34",
+      "evidence": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
       }
     },
     "STORY-006:facebook": {
@@ -199,17 +210,28 @@
       }
     },
     "STORY-007:youtube": {
-      "status": "QUEUED",
+      "status": "PUBLISHED",
       "slot": "2026-12-09T12:00:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "ba896de0c1780ac6054e9673c3882fb985edc5c51ac8beed9c8ec21d6fbe23f3",
       "requestId": "APR-20261209-1",
       "movedFromProposed": false,
-      "doneAt": "2026-12-09T12:01:00.822Z",
+      "doneAt": "2026-12-09T13:51:01.944Z",
       "wrong_channel_copy": {
         "platformId": "GNzKd2wc6WU",
         "url": "https://www.youtube.com/watch?v=GNzKd2wc6WU",
         "note": "uploaded to personal channel by mistake; deleted by owner"
+      },
+      "platformId": "_A6bHo2a5Yw",
+      "url": "https://www.youtube.com/watch?v=_A6bHo2a5Yw",
+      "evidence": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
       }
     },
     "STORY-007:facebook": {
@@ -419,6 +441,20 @@
       "key": "STORY-007:youtube",
       "status": "QUEUED",
       "id": null
+    },
+    {
+      "at": "2026-12-09T13:50:36.134Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "STORY-006:youtube",
+      "status": "PUBLISHED",
+      "id": "hTDEO9kKJ34"
+    },
+    {
+      "at": "2026-12-09T13:51:01.944Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "STORY-007:youtube",
+      "status": "PUBLISHED",
+      "id": "_A6bHo2a5Yw"
     }
   ],
   "paused": false,

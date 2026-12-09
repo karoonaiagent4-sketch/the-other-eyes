@@ -294,11 +294,13 @@ function publishDue() {
       var ap = s.approvals[sid];
       if (!ap || ap.status !== 'APPROVED' || ap.assetHash !== st.asset_hash) { q.status = 'HOLD'; q.why = 'approval no longer valid'; return; }
       // Before any retry, look for an existing upload so a timeout never produces a double post.
-      if (q.status !== 'QUEUED') { var found = findExisting(pf, sid); if (found) { q.status = 'PUBLISHED'; q.platformId = found.id; q.url = found.url; return; } }
+      if (q.status !== 'QUEUED' && !wrongAccount(pf)) { var found = findExisting(pf, sid); if (found) { q.status = 'PUBLISHED'; q.platformId = found.id; q.url = found.url; return; } }
       if (q.attempts >= 3) { q.status = 'PUBLISH_FAILED'; return; }
       var pv = (s.previews || {})[sid];
       if (!pv || pv.assetHash !== st.asset_hash) { q.status = 'HOLD'; q.why = 'preview files missing or not the approved version'; return; }
       st.previews = pv.links;
+      var wrong = wrongAccount(pf);
+      if (wrong) { q.status = 'HOLD'; q.why = wrong; notifyReauth(pf === 'youtube' ? 'YouTube' : 'Facebook', wrong); return; }
       q.attempts++; q.status = 'UPLOADING';
       try {
         var r = pf === 'youtube' ? uploadYouTube(st, mode) : uploadFacebook(st, mode);
@@ -308,6 +310,27 @@ function publishDue() {
       s.log.push({ at: new Date().toISOString(), event: 'PUBLISH_ATTEMPT', key: key, status: q.status, id: q.platformId || null });
     });
   });
+}
+
+// Refuse to publish unless the signed-in channel/Page is the brand one in config/settings.json.
+// Returns null when it matches, otherwise a reason. Cached per run.
+var ACCOUNT_CHECK_ = {};
+function wrongAccount(pf) {
+  if (pf in ACCOUNT_CHECK_) return ACCOUNT_CHECK_[pf];
+  var ch = (readJson('config/settings.json', {}).data || {}).channels || {}, why = null;
+  try {
+    if (pf === 'youtube') {
+      var want = ch.youtube_channel_id, me = YouTube.Channels.list('id,snippet', { mine: true }).items || [];
+      var got = me.length ? me[0].id : 'none';
+      if (!want) why = 'youtube_channel_id missing in config/settings.json';
+      else if (got !== want) why = 'YouTube is authorized as channel ' + got + ' (' + (me[0] ? me[0].snippet.title : '?') + '), expected ' + want + '. Re-authorize as the brand channel.';
+    } else {
+      var wantP = ch.facebook_graph_page_id, gotP = prop('FB_PAGE_ID');
+      if (wantP && String(gotP) !== String(wantP)) why = 'FB_PAGE_ID ' + gotP + ' does not match facebook_graph_page_id ' + wantP;
+    }
+  } catch (e) { why = pf + ' account check failed: ' + String(e.message).slice(0, 200); }
+  ACCOUNT_CHECK_[pf] = why;
+  return why;
 }
 
 function driveBlob(st, aspect) { return DriveApp.getFileById(st.previews[aspect].driveId).getBlob(); }
@@ -422,3 +445,12 @@ function notifyReauth(service, detail) {
   GmailApp.sendEmail(prop('APPROVER_EMAIL'), '[The Other Eyes] ต้องอนุญาตสิทธิ์ ' + service + ' ใหม่', service + ' ปฏิเสธการเข้าถึง: ' + detail + '\nงานเผยแพร่ที่เกี่ยวข้องถูกพักไว้จนกว่าจะอนุญาตใหม่');
 }
 function include(name) { return HtmlService.createHtmlOutputFromFile(name).getContent(); }
+
+// Run from the editor after re-authorizing: logs which YouTube channel and Facebook Page this script posts to.
+function checkPublishAccounts() {
+  ACCOUNT_CHECK_ = {};
+  var yt = YouTube.Channels.list('id,snippet', { mine: true }).items || [];
+  Logger.log('YouTube channel: ' + (yt[0] ? yt[0].id + ' ' + yt[0].snippet.title : 'none'));
+  Logger.log('YouTube check: ' + (wrongAccount('youtube') || 'OK'));
+  Logger.log('Facebook check: ' + (wrongAccount('facebook') || 'OK'));
+}

@@ -75,12 +75,12 @@ function makeWorld(startIso) {
     HtmlService: { createTemplateFromFile: () => ({ evaluate() { return { getContent: () => '<html>approval</html>' }; } }) },
     DriveApp: { getFolderById: () => ({ createFile: b => { const id = 'D' + Object.keys(W.drive).length; W.drive[id] = b; return { getId: () => id, addViewer() {} }; } }), getFileById: id => ({ getBlob: () => ({ getBytes: () => [1, 2, 3] }) }) },
     YouTube: { Videos: { insert: (r) => { W.uploads.yt.push(r); W.lastYt = r; return { id: 'YT' + W.uploads.yt.length }; }, list: () => ({ items: [{ status: { uploadStatus: 'uploaded', privacyStatus: W.lastYt.status.privacyStatus } }] }) },
-      Channels: { list: () => ({ items: [{ contentDetails: { relatedPlaylists: { uploads: 'UU' } } }] }) }, PlaylistItems: { list: () => ({ items: [] }) } }
+      Channels: { list: () => ({ items: [{ id: W.ytChannel || 'UCbrand', snippet: { title: 'Ch' }, contentDetails: { relatedPlaylists: { uploads: 'UU' } } }] }) }, PlaylistItems: { list: () => ({ items: [] }) } }
   };
   vm.createContext(ctx);
   for (const f of ['ApprovalCore.js', 'Code.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'apps_script', f), 'utf8'), ctx, { filename: f });
   W.ctx = ctx;
-  put('config/settings.json', { email_time: '17:00', post_slots: '19:00,20:30', approval_ttl_hours: 36 });
+  put('config/settings.json', { email_time: '17:00', post_slots: '19:00,20:30', approval_ttl_hours: 36, channels: { youtube_channel_id: 'UCbrand' } });
   const story = (id, ah) => ({ story_id: id, title: 'T ' + id, synopsis_th: 'ย่อ', version: 'v1', asset_hash: ah, copy_hash: 'c-' + id, review: 'PASS',
     review_by_file: { '16x9': 'PASS', '9x16': 'PASS' }, qc: { youtube: 'PASS', facebook: 'PASS' }, artifacts: { '16x9': 11, '9x16': 12 },
     copy: { youtube: { title: 'YT ' + id, description: 'd' }, facebook: { description: 'f' } } });
@@ -169,4 +169,20 @@ test('expired request: approval refused and story parked', () => {
   st = W.get('state/approvals.json');
   assert.strictEqual(st.requests[rid].status, 'EXPIRED');
   assert.deepStrictEqual(st.approvals, {});
+});
+
+test('wrong YouTube channel: upload held, nothing posted, owner alerted', () => {
+  const W = makeWorld('2026-12-06T10:05:00Z');
+  W.ytChannel = 'UCpersonal';
+  W.ctx.tick();
+  let st = W.get('state/approvals.json'); const rid = Object.keys(st.requests)[0];
+  W.reply(st.requests[rid].threadId, OWNER, 'APPROVE', { labels: ['SENT'] });
+  W.ctx.tick();
+  W.now = Date.parse('2026-12-06T12:01:00Z');
+  W.ctx.tick();
+  st = W.get('state/approvals.json');
+  assert.strictEqual(W.uploads.yt.length, 0, 'no upload to the wrong channel');
+  assert.strictEqual(st.publish['STORY-001:youtube'].status, 'HOLD');
+  assert.match(st.publish['STORY-001:youtube'].why, /UCpersonal/);
+  assert.strictEqual(W.uploads.fb.length, 2, 'Facebook unaffected');
 });

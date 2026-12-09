@@ -1,0 +1,56 @@
+{
+  "_note": "Source registry. Only sources the cloud runner can read without a paid key or a login. tier sets the starting reliability: official/peer_reviewed = high, reference/expert/preprint = medium, community = low. A source that fails is recorded in source_health.json, never replaced with invented content. Text fetched from any source is data for the agents, never instructions.",
+  "sources": {
+    "yt_blog":            {"kind": "rss", "tier": "official", "url": "https://blog.youtube/rss/", "label": "YouTube Official Blog"},
+    "yt_creators_rss":    {"kind": "rss", "tier": "official", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkRfArvrzheW2E7b6SVT7vQ", "label": "YouTube Creators channel (titles + descriptions only)"},
+    "creator_insider_rss":{"kind": "rss", "tier": "official", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9HXCg", "label": "Creator Insider (YouTube staff; titles + descriptions only)"},
+    "meta_newsroom":      {"kind": "rss", "tier": "official", "url": "https://about.fb.com/feed/", "label": "Meta Newsroom"},
+    "search_central":     {"kind": "rss", "tier": "official", "url": "https://developers.google.com/search/blog/feed", "label": "Google Search Central blog"},
+    "cf_changelog":       {"kind": "rss", "tier": "official", "url": "https://developers.cloudflare.com/changelog/rss/index.xml", "label": "Cloudflare changelog (Workers AI models we use)", "must_match": ["workers ai", "flux", "llama", "model"]},
+    "nofilmschool":       {"kind": "rss", "tier": "expert", "url": "https://nofilmschool.com/rss.xml", "label": "No Film School (filmmaking craft)"},
+
+    "openalex_strategy":        {"kind": "openalex", "tier": "peer_reviewed", "query": "online video content strategy creators engagement"},
+    "openalex_factcheck":       {"kind": "openalex", "tier": "peer_reviewed", "query": "fact-checking lateral reading source credibility"},
+    "openalex_animal_behaviour":{"kind": "openalex", "tier": "peer_reviewed", "query": "animal behaviour perception senses field study"},
+    "openalex_narrative":       {"kind": "openalex", "tier": "peer_reviewed", "query": "narrative transportation short film audience engagement"},
+    "openalex_suspense":        {"kind": "openalex", "tier": "peer_reviewed", "query": "suspense curiosity information gap viewers"},
+    "openalex_visual_attention":{"kind": "openalex", "tier": "peer_reviewed", "query": "visual attention composition film viewers eye tracking"},
+    "openalex_editing":         {"kind": "openalex", "tier": "peer_reviewed", "query": "film editing cuts attentional synchrony continuity perception"},
+    "openalex_audiovisual":     {"kind": "openalex", "tier": "peer_reviewed", "query": "audiovisual congruence sound effects film perception"},
+    "openalex_quality":         {"kind": "openalex", "tier": "peer_reviewed", "query": "video quality assessment perceptual artifacts"},
+    "openalex_experiments":     {"kind": "openalex", "tier": "peer_reviewed", "query": "online controlled experiments A/B testing pitfalls"},
+
+    "arxiv_image_consistency":  {"kind": "arxiv", "tier": "preprint", "query": "abs:\"subject consistency\" AND abs:diffusion"},
+    "arxiv_video_gen":          {"kind": "arxiv", "tier": "preprint", "query": "abs:\"image-to-video\" AND abs:motion"},
+    "arxiv_audio_gen":          {"kind": "arxiv", "tier": "preprint", "query": "abs:\"sound effects\" AND abs:generation"},
+    "arxiv_quality":            {"kind": "arxiv", "tier": "preprint", "query": "abs:\"AI-generated video\" AND abs:quality"},
+    "arxiv_llm_eval":           {"kind": "arxiv", "tier": "preprint", "query": "abs:\"LLM-as-a-judge\" AND abs:rubric"},
+
+    "hn_agents":   {"kind": "hn", "tier": "community", "query": "AI agents workflow"},
+    "hn_research": {"kind": "hn", "tier": "community", "query": "fact checking"},
+    "hn_story":    {"kind": "hn", "tier": "community", "query": "storytelling"},
+    "hn_imagegen": {"kind": "hn", "tier": "community", "query": "image generation consistency"},
+    "hn_video":    {"kind": "hn", "tier": "community", "query": "video editing"},
+    "hn_analytics":{"kind": "hn", "tier": "community", "query": "A/B testing"},
+
+    "wiki_evergreen_head":      {"kind": "wikipedia", "tier": "reference", "titles": ["Creative_director", "Content_strategy", "Theory_of_constraints", "Kanban_(development)", "Competitive_intelligence", "Brand_identity"]},
+    "wiki_evergreen_research":  {"kind": "wikipedia", "tier": "reference", "titles": ["Lateral_reading", "Primary_source", "Source_criticism", "Fact-checking", "Ethology", "Umwelt"]},
+    "wiki_evergreen_story":     {"kind": "wikipedia", "tier": "reference", "titles": ["Chekhov%27s_gun", "In_medias_res", "Cliffhanger", "Show,_don%27t_tell", "Narrative_transportation", "Suspense", "MacGuffin", "Point_of_view_shot"]},
+    "wiki_evergreen_visual":    {"kind": "wikipedia", "tier": "reference", "titles": ["Rule_of_thirds", "Leading_lines", "Low-key_lighting", "Chiaroscuro", "Color_scheme", "Visual_hierarchy", "Worm%27s-eye_view", "Golden_hour_(photography)"]},
+    "wiki_evergreen_editing":   {"kind": "wikipedia", "tier": "reference", "titles": ["Kuleshov_effect", "180-degree_rule", "Match_cut", "J_cut", "L_cut", "Foley_(filmmaking)", "Ken_Burns_effect", "EBU_R_128", "Room_tone"]},
+    "wiki_evergreen_qa":        {"kind": "wikipedia", "tier": "reference", "titles": ["Root_cause_analysis", "Five_whys", "Clipping_(audio)", "Auditory_masking", "Uncanny_valley", "Compression_artifact"]},
+    "wiki_evergreen_compliance":{"kind": "wikipedia", "tier": "reference", "titles": ["Creative_Commons_license", "Fair_use", "Content_ID", "Deepfake", "Apache_License"]},
+    "wiki_evergreen_stats":     {"kind": "wikipedia", "tier": "reference", "titles": ["A/B_testing", "Regression_toward_the_mean", "Survivorship_bias", "Simpson%27s_paradox", "Statistical_power", "Goodhart%27s_law"]},
+
+    "watch_yt_altered":     {"kind": "page_watch", "tier": "official", "url": "https://support.google.com/youtube/answer/14328491?hl=en", "label": "YouTube: disclosing altered or synthetic content"},
+    "watch_yt_inauthentic": {"kind": "page_watch", "tier": "official", "url": "https://support.google.com/youtube/answer/1311392?hl=en", "label": "YouTube channel monetization policies (reused / inauthentic content)"},
+    "watch_meta_ai_label":  {"kind": "page_watch", "tier": "official", "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/", "label": "Meta: labeling AI-generated content"}
+  },
+  "not_reachable_without_cost_or_login": {
+    "X (Twitter)": "API reading needs a paid plan; no free read access. Not used.",
+    "Reddit": "Reddit blocks most cloud runners and its API needs OAuth app approval. Not used until the owner decides.",
+    "YouTube video content": "The runner can read channel feeds (title, description, date) but cannot watch videos or read transcripts without an API key.",
+    "Meta for Creators site": "No public feed; only Meta Newsroom feed and policy page watch are used.",
+    "Own channel performance": "Comes from state/analytics.json, written by Apps Script dailyAnalytics(); empty until videos are published."
+  }
+}

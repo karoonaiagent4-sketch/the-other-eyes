@@ -1,0 +1,101 @@
+{
+  "fixed_on": "2026-12-08",
+  "basis": "state/reviews (Post-Production Review) at the date above; performance: none published yet",
+  "versions_reviewed": 6,
+  "stories": 4,
+  "first_pass_rate": 0.0,
+  "avg_revise_issues_per_version": 7.0,
+  "issues_by_role_all_severities": {
+    "story_director": 3,
+    "visual_design": 29,
+    "editing_sound": 22
+  },
+  "key_sound_fail_rate": 1.0,
+  "avg_story_lint": 79.7,
+  "lint_failures": {
+    "runtime_60_90s": 5,
+    "shots_8_to_14": 5,
+    "key_sound_marked": 3,
+    "protagonist_sound_present": 2,
+    "facts_have_sources": 1,
+    "hook_in_first_5s": 0,
+    "one_central_question": 0,
+    "ending_answer_given": 0,
+    "pov_height_set": 0,
+    "sound_planned_every_shot": 0,
+    "title_max_100": 0,
+    "simple_english_short_sentences": 0,
+    "no_links_in_captions": 0
+  },
+  "runtime_s": [
+    76.0,
+    28.0,
+    28.0,
+    32.0,
+    28.0,
+    32.0
+  ],
+  "protagonists": [
+    "robot vacuum",
+    "octopus",
+    "octopus",
+    "octopus"
+  ],
+  "recurring_problems": [
+    {
+      "role": "editing_sound",
+      "example": "Key sound 'diver bubbles' not audible above the bed (+1.5 dB)",
+      "stories": [
+        "STORY-004",
+        "STORY-005"
+      ],
+      "hits": 12
+    },
+    {
+      "role": "visual_design",
+      "example": "The octopus's color change in S03 is not clearly visible as a communication attempt.",
+      "stories": [
+        "STORY-002",
+        "STORY-004"
+      ],
+      "hits": 3
+    },
+    {
+      "role": "visual_design",
+      "example": "The diver's face is not clearly visible.",
+      "stories": [
+        "STORY-004",
+        "STORY-005"
+      ],
+      "hits": 3
+    },
+    {
+      "role": "visual_design",
+      "example": "AI reviewer (for approver): The octopus's color change is not dramatic enough.",
+      "stories": [
+        "STORY-002",
+        "STORY-004"
+      ],
+      "hits": 3
+    },
+    {
+      "role": "visual_design",
+      "example": "AI reviewer (for approver): The school of fish is not clearly visible.",
+      "stories": [
+        "STORY-002",
+        "STORY-005"
+      ],
+      "hits": 2
+    },
+    {
+      "role": "visual_design",
+      "example": "AI reviewer (for approver): The diver's face is partially visible and not essential to the story.",
+      "stories": [
+        "STORY-002",
+        "STORY-005"
+      ],
+      "hits": 2
+    }
+  ],
+  "performance": "no published videos with analytics yet"
+}

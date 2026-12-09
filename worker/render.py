@@ -110,15 +110,35 @@ def text_alpha(t, t0, t1, fade=0.35):
     return min(1.0, (t - t0) / fade, (t1 - t) / fade)
 
 
-def loudnorm_two_pass(wav, I=-14, TP=-1.5, LRA=11):
-    import re
-    out = subprocess.run(["ffmpeg", "-hide_banner", "-i", wav, "-af", f"loudnorm=I={I}:TP={TP}:LRA={LRA}:print_format=json", "-f", "null", "-"],
-                         capture_output=True, text=True).stderr
-    m = json.loads(out[out.rindex("{"):out.rindex("}") + 1])
-    dst = wav.replace(".wav", "_norm.wav")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af",
-                    f"loudnorm=I={I}:TP={TP}:LRA={LRA}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.79:level=false",
-                    "-ar", "48000", dst], check=True)
+def measure_encoded(wav):
+    """Integrated loudness and true peak of the mix AFTER the AAC encode used for the final files
+    (the encode moves the true peak, so measuring the wav alone let -0.6 dBTP through)."""
+    import re, tempfile
+    with tempfile.TemporaryDirectory() as d:
+        m4a = os.path.join(d, "probe.m4a")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "48000", "-c:a", "aac", "-b:a", "192k", m4a], check=True)
+        out = subprocess.run(["ffmpeg", "-nostats", "-i", m4a, "-filter_complex", "ebur128=peak=true", "-f", "null", "-"],
+                             capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", out)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", out)[-1])
+
+
+def master_audio(wav, I=-14.0, TP=-1.5, tries=3, tol=1.0):
+    """Master the mix to I LUFS / TP dBTP as measured on the encoded file: gain + oversampled peak limiter,
+    corrected from the measurement at most `tries` times (bounded, no open-ended retry). Returns the new wav path."""
+    dst = wav.replace(".wav", "_master.wav")
+    i0, _ = measure_encoded(wav)
+    gain, lim = I - i0, TP - 1.0   # limiter ceiling starts 1 dB under target: AAC adds overshoot
+    for k in range(tries):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af",
+                        f"volume={gain:.2f}dB,aresample=192000,alimiter=limit={10 ** (lim / 20):.4f}:attack=2:release=60:level=false,aresample=48000",
+                        "-ar", "48000", dst], check=True)
+        mi, mtp = measure_encoded(dst)
+        print(f"  master pass {k + 1}: {mi:.1f} LUFS, {mtp:.1f} dBTP (gain {gain:+.1f} dB, ceiling {lim:.1f} dB)", flush=True)
+        if abs(mi - I) <= tol and mtp <= TP:
+            break
+        gain += I - mi
+        if mtp > TP:
+            lim -= (mtp - TP) + 0.2
     return dst
 
 
@@ -196,7 +216,7 @@ def render(story_path, out_dir, version="v1"):
     # sound design (same mix for both, stereo; panning follows the 16:9 geography)
     wav = os.path.join(out_dir, f"{sid}_{version}_mix.wav")
     sound.mix(story, wav)
-    wav = loudnorm_two_pass(wav)
+    wav = master_audio(wav)
     finals = {}
     for a, fn in files.items():
         out = os.path.join(out_dir, f"{sid}_{a}_{version}.mp4")

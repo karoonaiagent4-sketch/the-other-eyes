@@ -94,6 +94,23 @@ def issue_digest(rv, n=12):
     return out[:n]
 
 
+def review_notes(rv, n=12):
+    """Non-blocking review findings for the approval email: de-duplicated across aspects, serious first."""
+    seen, out = {}, []
+    for a, f in rv["files"].items():
+        for i in f["issues"]:
+            if i.get("severity") != "NOTE":
+                continue
+            k = (str(i.get("timecode")), i.get("problem"))
+            if k in seen:
+                seen[k]["aspect"] += "+" + a; continue
+            seen[k] = {"aspect": a, "timecode": i.get("timecode"), "problem": str(i.get("problem"))[:220],
+                       "owner": i.get("owner"), "serious": bool(i.get("serious"))}
+            out.append(seen[k])
+    out.sort(key=lambda x: not x["serious"])
+    return out[:n], len(out)
+
+
 def save_review(sid, ver, story, rv):
     """Keep the story and its review in the repo (state/reviews) so every verdict is auditable after the runner is gone."""
     d = os.path.join(ROOT, "state", "reviews"); os.makedirs(d, exist_ok=True)
@@ -247,7 +264,8 @@ class Pipeline:
         if review["files"]["9x16"]["checks"]["format"]["dur"] > 90: out["facebook"]["issues"].append("Reels > 90 s")
         rule_failed = any(out[p]["issues"] for p in ("youtube", "facebook"))
         if not self.offline and not rule_failed:   # a rule failure already sends the story back: no model call needed
-            model = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+            slim = {"files": {a: {k: f.get(k) for k in ("file", "sha256", "verdict", "checks")} for a, f in review["files"].items()}}   # review notes go to the approver, not to copy QC
+            model = self.agent("final_qc", json.dumps({"story": story, "review": slim})[:12000], "final_qc JSON")
             for p in ("youtube", "facebook"):   # the model adds to the rule checks, never replaces them
                 m = model.get(p) if isinstance(model.get(p), dict) else {"verdict": "FAIL", "issues": [f"final QC model gave no {p} verdict"]}
                 out[p] = {**m, "verdict": m.get("verdict", "FAIL"), "issues": out[p]["issues"] + list(m.get("issues") or [])}
@@ -352,9 +370,11 @@ class Pipeline:
         asset_hash = hashlib.sha256((man["files"]["16x9"]["sha256"] + man["files"]["9x16"]["sha256"]).encode()).hexdigest()
         ready = load("ready.json", {"stories": []})
         ready["stories"] = [s for s in ready["stories"] if s["story_id"] != sid]
-        ready["stories"].append({"story_id": sid, "title": story["title"], "synopsis_th": story.get("synopsis_th", ""), "version": man["version"],
+        notes, n_notes = review_notes(rv)
+        ready["stories"].append({"review_notes": notes, "review_notes_total": n_notes,"story_id": sid, "title": story["title"], "synopsis_th": story.get("synopsis_th", ""), "version": man["version"],
             "asset_hash": asset_hash, "copy_hash": copy_hash, "copy": copy, "review": "PASS",
-            "review_by_file": {a: f["verdict"] for a, f in rv["files"].items()}, "qc": {p: q[p]["verdict"] for p in ("youtube", "facebook")},
+            "review_by_file": {a: f["verdict"] + (f" · ข้อสังเกต {f.get('notes', 0)} ข้อ (ดูด้านล่าง)" if f.get("notes") else "") for a, f in rv["files"].items()},
+            "qc": {p: q[p]["verdict"] for p in ("youtube", "facebook")},
             "files": {a: m["path"] for a, m in man["files"].items()}, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
         save("ready.json", ready)
 
@@ -563,6 +583,25 @@ if __name__ == "__main__":
             rv = review.run(sp, wd, ver); save_review(sid, ver, json.load(open(sp)), rv)
             st["history"][-1]["issues"] = issue_digest(rv); save("pipeline.json", pl.p)
             print(sid, json.dumps(issue_digest(rv), ensure_ascii=False))
+    elif cmd == "rerender":
+        # Re-render + re-review the current version of each named story from its cached story and images
+        # (no new research, script or image generation: costs no Cloudflare image neurons), then QC -> approval queue.
+        pl = Pipeline()
+        for sid in sys.argv[2:]:
+            st = pl.p["stories"].get(sid); ver = f"v{pl.gen(sid) + 1}"; wd = os.path.join(ROOT, "work", sid)
+            sp = os.path.join(wd, f"story_{ver}.json")
+            if not st or not os.path.exists(sp):
+                print(sid, "rerender skipped: no cached", sp); continue
+            story = normalize_story(json.load(open(sp)))
+            missing = [sh["id"] for sh in story["shots"] if sh.get("params", {}).get("image") and not os.path.exists(sh["params"]["image"])]
+            if missing:
+                print(sid, "rerender skipped: cached images missing for", missing); continue
+            if os.path.exists(os.path.join(wd, f"{sid}_{ver}_manifest.json")):
+                os.remove(os.path.join(wd, f"{sid}_{ver}_manifest.json"))
+            try:
+                print(sid, "->", pl.run_story(sid), pl.p["stories"][sid]["stage"])
+            except Exception as e:
+                import traceback; traceback.print_exc(); print(sid, "rerender stopped:", e)
     elif cmd == "revise":
         pl = Pipeline(); sid = sys.argv[2]
         pl.p["stories"][sid]["gen"] = pl.gen(sid) + 1; pl.p["stories"][sid]["revision_note"] = sys.argv[3] if len(sys.argv) > 3 else ""

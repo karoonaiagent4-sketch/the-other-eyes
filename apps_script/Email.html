@@ -22,6 +22,14 @@
     </div>
     <p style="font-size:13px">ผลตรวจตัดต่อ: 16:9 <b><?= st.review_by_file['16x9'] ?></b> · 9:16 <b><?= st.review_by_file['9x16'] ?></b><br>
        Final QC: YouTube <b><?= st.qc.youtube ?></b> · Facebook <b><?= st.qc.facebook ?></b></p>
+    <? if (st.review_notes && st.review_notes.length) { ?>
+    <div style="font-size:13px;background:#fff8e6;border:1px solid #f0dca8;border-radius:8px;padding:10px;margin-bottom:8px">
+      <b>ข้อสังเกตจากฝ่ายตรวจ (ไม่บล็อก ให้ผู้อนุมัติตัดสิน)</b> <?= st.review_notes_total > st.review_notes.length ? '· แสดง ' + st.review_notes.length + ' จาก ' + st.review_notes_total : '' ?>
+      <ul style="margin:6px 0 0 18px;padding:0">
+      <? st.review_notes.forEach(function (n) { ?><li><?= n.serious ? '⚠️ ' : '' ?><?= n.timecode ?> (<?= n.aspect ?>): <?= n.problem ?></li><? }) ?>
+      </ul>
+    </div>
+    <? } ?>
     <div style="font-size:13px;color:#444">ตอบ <code>อนุมัติ <?= st.story_id ?></code> หรือ <code>แก้ <?= st.story_id ?> หมายเหตุ</code></div>
   </div>
   <? }) ?>

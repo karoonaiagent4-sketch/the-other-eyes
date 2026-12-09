@@ -1,4 +1,47 @@
 {
   "max_running": 2,
-  "items": []
+  "items": [
+    {
+      "id": "EXP-001",
+      "role": "head_producer",
+      "created": "2026-12-09",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a consistent visual anchor at the start of each episode will increase average watch time",
+      "factor": "Presence of visual anchor",
+      "baseline": "Episodes without anchor",
+      "variant": "Episodes with anchor",
+      "metric": "Average watch time (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-002",
+      "role": "research",
+      "created": "2026-12-09",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a brief source‑verification checklist before final edit will increase factual accuracy scores.",
+      "factor": "Checklist presence",
+      "baseline": "No checklist",
+      "variant": "Checklist with DOI verification steps",
+      "metric": "Number of factual errors per episode (post‑production review)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-003",
+      "role": "story_director",
+      "created": "2026-12-09",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "If the opening 3‑second shot shows a distinct object at eye level, more viewers will stay past 5 seconds.",
+      "factor": "Presence of a distinct object in the first 3 seconds",
+      "baseline": "Opening without distinct object",
+      "variant": "Opening with distinct object shown at eye level",
+      "metric": "Retention rate at 5 seconds",
+      "min_n": 100,
+      "note": "Needs production change to run; waits for owner approval."
+    }
+  ]
 }

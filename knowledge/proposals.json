@@ -1,3 +1,43 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "PROP-001",
+      "role": "head_producer",
+      "created": "2026-12-09",
+      "lesson_en": "Add a clear anchor element to each episode script",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ชมจดจำซีรีส์และรักษาการเชื่อมต่อระหว่างตอน",
+      "evidence": [
+        "https://www.youtube.com/watch?v=okO9m1eRYTY"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-002",
+      "role": "research",
+      "created": "2026-12-09",
+      "lesson_en": "Add a DOI verification step to the pre‑publish workflow.",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมตรวจสอบแหล่งข้อมูลได้อย่างเป็นระบบ ลดความเสี่ยงของข้อมูลผิดพลาด",
+      "evidence": [
+        "https://doi.org/10.53765/20512201.29.3.104"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-003",
+      "role": "story_director",
+      "created": "2026-12-09",
+      "lesson_en": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมสร้างจุดดึงดูดที่ชัดเจนและสอดคล้องกับโครงเรื่อง",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Chekhov's_gun"
+      ],
+      "status": "pending"
+    }
+  ]
 }

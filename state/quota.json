@@ -9,5 +9,11 @@
     "groq_requests": 3,
     "groq_tokens": 14520,
     "frame_reviews": 1
+  },
+  "2026-12-09": {
+    "groq_requests": 3,
+    "groq_tokens": 11188,
+    "learn_neurons": 0,
+    "learn_calls": 3
   }
 }

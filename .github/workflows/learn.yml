@@ -6,9 +6,6 @@ on:
   schedule:
     - cron: "47 18 * * *"   # 01:47 Asia/Bangkok, daily learning (late in the UTC quota day, after the 07:47 production run; off the hour so GitHub does not delay it)
     - cron: "53 19 * * 0"   # 02:53 Asia/Bangkok Monday, weekly improvement review (no model calls)
-  push:                     # TEMPORARY: first cloud run from the feature branch; removed before merge
-    branches: [claude/project-thread-52mhcx]
-    paths: [worker/learn.py, .github/workflows/learn.yml]
   workflow_dispatch:
     inputs:
       command: {description: "daily | weekly | baseline | sources | approve PROP-001 | reject PROP-001 | rollback N", default: "daily"}

@@ -341,6 +341,17 @@
       "min_n": 100,
       "result": null,
       "n": 0
+    },
+    {
+      "id": "EXP-004",
+      "role": "story_director",
+      "status": "running",
+      "type": "offline_script_ab",
+      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
+      "metric": "story_lint score (13 deterministic checks)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
     }
   ],
   "playbook_version": 0,
@@ -433,7 +444,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

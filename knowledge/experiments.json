@@ -42,6 +42,20 @@
       "metric": "Retention rate at 5 seconds",
       "min_n": 100,
       "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-004",
+      "role": "story_director",
+      "created": "2026-12-09",
+      "status": "running",
+      "type": "offline_script_ab",
+      "proposal": "PROP-003",
+      "lesson_en": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
+      "factor": "one prompt note",
+      "metric": "story_lint score (13 deterministic checks)",
+      "min_n": 5,
+      "pairs": []
     }
   ]
 }

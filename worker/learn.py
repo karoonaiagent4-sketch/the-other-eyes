@@ -17,7 +17,7 @@ Daily cycle per agent (DISCOVER > VALIDATE > ANALYZE > EXPERIMENT > MEASURE > IM
 
 Run:  python worker/learn.py daily | weekly | baseline | sources | apply PROP-ID [by] | reject PROP-ID [by] | rollback VERSION
 """
-import datetime as dt, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request
+import datetime as dt, hashlib, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -112,8 +112,14 @@ def date_only(s):
 # ---------------------------------------------------------------- DISCOVER
 def http_get(url, timeout=25):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.status, r.read(3_000_000).decode("utf-8", "replace")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.status, r.read(3_000_000).decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 2:
+                raise
+            time.sleep(10 * (attempt + 1))   # rate limited (OpenAlex answered 429 on 2026-12-09): back off, then give up honestly
 
 
 def parse_feed(text):
@@ -147,6 +153,7 @@ def fetch_source(sid, src, day_index):
         if src.get("must_match"):
             items = [i for i in items if any(m in (i["title"] + " " + i["summary"]).lower() for m in src["must_match"])]
     elif kind == "openalex":
+        time.sleep(2)   # pace the free API; several OpenAlex sources are read in one run
         page = day_index % 3 + 1   # rotate pages so the same top results are not offered every day
         q = urllib.parse.urlencode({"search": src["query"], "per_page": 15, "page": page, "filter": "has_abstract:true"})
         data = json.loads(http_get("https://api.openalex.org/works?" + q)[1])
@@ -217,7 +224,7 @@ class Discovery:
                 h.update({"last_status": "ok", "last_ok": today(), "items": len(self.cache[sid]), "error": None})
             except Exception as e:   # record and continue: a dead feed must not stop the other agents
                 self.cache[sid] = []
-                h.update({"last_status": "error", "error": f"{type(e).__name__}: {str(e)[:160]}"})
+                h.update({"last_status": "error", "items": 0, "error": f"{type(e).__name__}: {str(e)[:160]}"})
             h["checked"] = today()
             h["label"] = self.sources[sid].get("label") or self.sources[sid].get("query") or sid
             jsave("source_health.json", self.health)
@@ -649,7 +656,7 @@ def daily(only_roles=None):
                                        "risk": "high" if target in HIGH_RISK_TARGETS else "low", "why_th": str(pr.get("why_th", ""))[:500],
                                        "evidence": [cands[int(r[1:]) - 1]["url"] for r in refs], "status": "pending"})
                 row["proposal"] = pid
-                if role == "story_director" and target == "prompt_note" and sum(1 for i in exps["items"] if i["status"] == "running") < exps["max_running"]:
+                if role == "story_director" and target in ("prompt_note", "checklist") and sum(1 for i in exps["items"] if i["status"] == "running") < exps["max_running"]:
                     exps["items"].append({"id": next_id("EXP-", [i["id"] for i in exps["items"]]), "role": role, "created": day, "status": "running",
                                           "type": "offline_script_ab", "proposal": pid, "lesson_en": props["items"][-1]["lesson_en"],
                                           "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",

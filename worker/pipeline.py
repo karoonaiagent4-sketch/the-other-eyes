@@ -263,7 +263,7 @@ class Pipeline:
             story = step("SCRIPT", os.path.join(wd, f"script_{ver}.json"), lambda: self.script(sid, wd, brief))
             story = step("VISUALS", os.path.join(wd, f"story_{ver}.json"), lambda: self.visuals(sid, wd, story))
             sp = os.path.join(wd, f"story_{ver}.json")
-            story = normalize_story(story); json.dump(story, open(sp, "w"), indent=2, ensure_ascii=False)   # also fixes runs resumed from older saves
+            story = fill_missing_visuals(normalize_story(story)); json.dump(story, open(sp, "w"), indent=2, ensure_ascii=False)   # also fixes runs resumed from older saves
             man = step("RENDER", os.path.join(wd, f"{sid}_{ver}_manifest.json"), lambda: render.render(sp, wd, ver))
             self.mark(sid, "REVIEW", "RUNNING", gen=self.gen(sid)); rv = review.run(sp, wd, ver, human_review)
             if self.p["stories"][sid].get("loops", {}).get("Visual Design", 0) >= 1:
@@ -351,6 +351,28 @@ class Pipeline:
 AGENT_OF = {"SCHEDULED": "head_producer", "RESEARCH": "research", "SCRIPT": "story_director", "VISUALS": "visual_design",
             "RENDER": "editing_sound", "REVIEW": "post_production_review", "QC": "final_qc", "READY_FOR_APPROVAL": "head_producer",
             "REVISION_REQUESTED": "head_producer", "HOLD": "head_producer"}
+
+
+def fill_missing_visuals(story):
+    """A shot the visual plan skipped keeps the model's free-text scene name (e.g. "hive_rest"), which no painter knows.
+    Reuse the nearest shot's still (earlier first) with a different camera move: no new image, no quota. No still at all: title card."""
+    import scenes
+    shots = story["shots"]
+    has_img = lambda sh: sh["scene"] == "still" and os.path.exists(str(sh["params"].get("image", "")))
+    for i, sh in enumerate(shots):
+        if sh["scene"] in scenes.PAINTERS and (sh["scene"] != "still" or has_img(sh)):
+            continue
+        near = [shots[j] for j in list(range(i - 1, -1, -1)) + list(range(i + 1, len(shots))) if has_img(shots[j])]
+        old = sh["scene"]
+        if near:
+            src = near[0]; mv = "pull_out" if src["params"].get("move", "push_in") != "pull_out" else "push_in"
+            sh["scene"] = "still"
+            sh["params"] = {**sh["params"], "image": src["params"]["image"], "prompt": src["params"].get("prompt", ""), "move": mv,
+                            "borrowed_from": src["id"], "missing_scene": old}
+        else:
+            sh["scene"] = "title"; sh["params"] = {**sh["params"], "missing_scene": old}
+        print(f"  {sh['id']}: no image for scene {old!r}, using {sh['params'].get('borrowed_from', 'title card')}", flush=True)
+    return story
 
 
 def next_ids(n):

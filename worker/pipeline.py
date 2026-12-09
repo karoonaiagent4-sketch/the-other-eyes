@@ -54,6 +54,25 @@ def _span(v, dur):
     return [max(0.0, a), max(a + 0.3, b)]
 
 
+def normalize_copy(s):
+    """Platform copy in the shape QC and publishing expect. A model sometimes writes a platform as one string, or
+    leaves out the disclosure flags. Every clip of this channel uses AI-generated pictures, so both platforms' AI
+    disclosure is always on: the pipeline sets it, it does not depend on the model remembering it."""
+    pc = s.get("platform_copy") if isinstance(s.get("platform_copy"), dict) else {}
+    title = str(s.get("title") or s.get("story_id") or "")
+    for pf in ("youtube", "facebook"):
+        v = pc.get(pf)
+        if isinstance(v, str):
+            v = {"title": title, "description": v}
+        v = v if isinstance(v, dict) else {"title": title, "description": ""}
+        v["title"] = str(v.get("title") or title); v["description"] = str(v.get("description") or "")
+        pc[pf] = v
+    pc["youtube"]["synthetic_media_disclosure"] = True
+    pc["facebook"]["is_ai_generated"] = True
+    s["platform_copy"] = pc
+    return s
+
+
 def normalize_story(s):
     """Coerce a model-written story to the shapes render/sound/review expect; never invents content."""
     shots = [sh for sh in s.get("shots", []) if isinstance(sh, dict)]
@@ -79,7 +98,7 @@ def normalize_story(s):
     total = sum(sh["dur"] for sh in shots)
     caps = s.get("captions") or []
     s["captions"] = [{"t": _span(c.get("t"), total), "s": str(c.get("s", c.get("text", "")))} for c in caps if isinstance(c, dict)]
-    return s
+    return normalize_copy(s)
 
 
 def issue_digest(rv, n=12):
@@ -586,8 +605,8 @@ if __name__ == "__main__":
     elif cmd == "rerender":
         # Re-render + re-review the current version of each named story from its cached story and images
         # (no new research, script or image generation: costs no Cloudflare image neurons), then QC -> approval queue.
-        pl = Pipeline()
-        for sid in sys.argv[2:]:
+        pl = Pipeline(); keep = "--keep-render" in sys.argv   # --keep-render: reuse this version's cached render, redo review/QC only
+        for sid in [a for a in sys.argv[2:] if a != "--keep-render"]:
             st = pl.p["stories"].get(sid); ver = f"v{pl.gen(sid) + 1}"; wd = os.path.join(ROOT, "work", sid)
             sp = os.path.join(wd, f"story_{ver}.json")
             if not st or not os.path.exists(sp):
@@ -596,7 +615,7 @@ if __name__ == "__main__":
             missing = [sh["id"] for sh in story["shots"] if sh.get("params", {}).get("image") and not os.path.exists(sh["params"]["image"])]
             if missing:
                 print(sid, "rerender skipped: cached images missing for", missing); continue
-            if os.path.exists(os.path.join(wd, f"{sid}_{ver}_manifest.json")):
+            if not keep and os.path.exists(os.path.join(wd, f"{sid}_{ver}_manifest.json")):
                 os.remove(os.path.join(wd, f"{sid}_{ver}_manifest.json"))
             try:
                 print(sid, "->", pl.run_story(sid), pl.p["stories"][sid]["stage"])

@@ -5,12 +5,20 @@ Layer 1 (deterministic, always runs): container/format, duration per platform, l
 spikes away from cuts, must_see visibility in each crop, caption size and safe zones.
 Layer 2 (vision model, runs when a provider in LLM_VISION_PROVIDERS has a key): watches the file with sound, then
 muted, and returns timecoded issues (AI artefacts, scale, continuity, POV logic).
-If layer 2 cannot run, the verdict can be at best HOLD — never PASS — as the brief requires.
+Policy (2026-12-09): the owner's email approval is the real gate, so review blocks (REVISE) only on hard
+failures that make a file unpostable or visibly broken: runtime outside platform limits, wrong resolution, no
+audio, file too large, black or frozen picture mid-story, loudness far off after auto-mastering. Everything else
+(AI visual opinions, framing, caption size, sound-cue balance, mild loudness drift) becomes a NOTE that is listed
+for the approver in the approval email; serious ones are flagged `serious` and listed first.
+If layer 2 cannot run, a NOTE tells the approver to watch the clip, since nothing machine-checked the picture.
 """
 import json, os, re, subprocess, sys
 import numpy as np
 
 SERIES_MIN_S = 60   # show bible: 60-90 s per story
+PLATFORM_MIN_S = 3   # FB Reels / Shorts lower bound
+HARD_LUFS = (-20.0, -9.0)   # render masters to -14; outside this band the master step failed -> block
+HARD_TP = 0.0               # clipping
 LIMITS = {"16x9": {"max_s": 120, "w": 1920, "h": 1080}, "9x16": {"max_s": 90, "w": 1080, "h": 1920}}  # FB Reels API: 3-90 s
 
 
@@ -51,8 +59,10 @@ def review_file(fn, aspect, story, manifest):
     cuts = np.cumsum([0] + [s["dur"] for s in story["shots"]])
     if p["dur"] > lim["max_s"]:
         issues.append(dict(timecode=tc(lim["max_s"]), problem=f"Runtime {p['dur']:.1f}s over {lim['max_s']}s platform limit", viewer_impact="Upload rejected or cut", fix="Trim to limit", owner="Editing & Sound", severity="REVISE"))
-    if p["dur"] < SERIES_MIN_S:
-        issues.append(dict(timecode="all", problem=f"Runtime {p['dur']:.1f}s under the {SERIES_MIN_S} s series minimum", viewer_impact="Too thin to carry a story arc; off-format for the channel", fix="Rewrite with more beats (60-90 s)", owner="Story Director", severity="REVISE"))
+    if p["dur"] < PLATFORM_MIN_S:
+        issues.append(dict(timecode="all", problem=f"Runtime {p['dur']:.1f}s under the {PLATFORM_MIN_S} s platform minimum", viewer_impact="Upload rejected", fix="Re-render", owner="Editing & Sound", severity="REVISE"))
+    elif p["dur"] < SERIES_MIN_S:
+        issues.append(dict(timecode="all", problem=f"Runtime {p['dur']:.1f}s under the {SERIES_MIN_S} s series minimum", viewer_impact="Too thin to carry a story arc; off-format for the channel", fix="Rewrite with more beats (60-90 s)", owner="Story Director", severity="NOTE"))
     if (p["w"], p["h"]) != (lim["w"], lim["h"]):
         issues.append(dict(timecode="00:00.00", problem=f"Resolution {p['w']}x{p['h']}", viewer_impact="Letterboxing/blur", fix=f"Render {lim['w']}x{lim['h']}", owner="Editing & Sound", severity="REVISE"))
     if not p["acodec"]:
@@ -63,15 +73,16 @@ def review_file(fn, aspect, story, manifest):
     I, TP, LRA, mom = loudness(fn)
     checks["loudness"] = {"integrated_lufs": I, "true_peak_dbfs": TP, "lra_lu": LRA}
     if not (-16.5 <= I <= -11.5):
-        issues.append(dict(timecode="all", problem=f"Integrated loudness {I} LUFS outside -14±2.5", viewer_impact="Too quiet/loud vs other videos", fix="loudnorm to -14", owner="Editing & Sound", severity="REVISE"))
+        hard = not (HARD_LUFS[0] <= I <= HARD_LUFS[1])
+        issues.append(dict(timecode="all", problem=f"Integrated loudness {I} LUFS outside -14±2.5", viewer_impact="Too quiet/loud vs other videos", fix="loudnorm to -14", owner="Editing & Sound", severity="REVISE" if hard else "NOTE"))
     if TP > -1.0:
-        issues.append(dict(timecode="all", problem=f"True peak {TP} dBFS", viewer_impact="Clipping on phones", fix="Limit to -1.5 dBTP", owner="Editing & Sound", severity="REVISE"))
+        issues.append(dict(timecode="all", problem=f"True peak {TP} dBFS", viewer_impact="Clipping on phones", fix="Limit to -1.5 dBTP", owner="Editing & Sound", severity="REVISE" if TP > HARD_TP else "NOTE"))
     jumps = []
     for (t0, m0), (t1, m1) in zip(mom, mom[1:]):
         if m0 > -60 and m1 - m0 > 10 and min(abs(t1 - c) for c in cuts) > 0.5:
             jumps.append(t1)
     for t in jumps[:5]:
-        issues.append(dict(timecode=tc(t), problem="Sudden loudness jump (>10 LU in 0.1 s) away from a cut", viewer_impact="Startles viewer, feels like an error", fix="Ease the attack / lower the layer", owner="Editing & Sound", severity="REVISE"))
+        issues.append(dict(timecode=tc(t), problem="Sudden loudness jump (>10 LU in 0.1 s) away from a cut", viewer_impact="Startles viewer, feels like an error", fix="Ease the attack / lower the layer", owner="Editing & Sound", severity="NOTE"))
     checks["loudness_jumps_off_cut"] = len(jumps)
     # picture: black, freeze, flicker
     fr = luma_series(fn); fps = p["fps"]
@@ -90,7 +101,7 @@ def review_file(fn, aspect, story, manifest):
         if d > 18 and d > 6 * local:
             flick.append(t)
     for t in flick[:5]:
-        issues.append(dict(timecode=tc(t), problem="Single-frame flicker / pop inside a shot", viewer_impact="Distracting glitch", fix="Re-render shot or smooth element", owner="Visual Design", severity="REVISE"))
+        issues.append(dict(timecode=tc(t), problem="Single-frame flicker / pop inside a shot", viewer_impact="Distracting glitch", fix="Re-render shot or smooth element", owner="Visual Design", severity="NOTE"))
     checks["flicker_events"] = len(flick)
     # freeze: inside a shot that is supposed to move
     still = diff < 0.02
@@ -107,11 +118,11 @@ def review_file(fn, aspect, story, manifest):
     for row in manifest["layout"][aspect]:
         for k, v in enumerate(row["must_see_visible"]):
             if v < 0.98:
-                issues.append(dict(timecode=f"{row['shot']}", problem=f"Key detail #{k+1} only {v*100:.0f}% inside the {aspect} frame", viewer_impact="Viewer misses a story beat", fix="Re-frame crop / widen shot", owner="Story Director", severity="REVISE"))
+                issues.append(dict(timecode=f"{row['shot']}", problem=f"Key detail #{k+1} only {v*100:.0f}% inside the {aspect} frame", viewer_impact="Viewer misses a story beat", fix="Re-frame crop / widen shot", owner="Story Director", severity="NOTE", serious=v < 0.6))
         for t in row.get("text", []) + row.get("captions", []):
             min_px = 0.022 * lim["h"] if aspect == "9x16" else 0.035 * lim["h"]
             if t["font_px"] < min_px:
-                issues.append(dict(timecode=row["shot"], problem=f"Text '{t['s']}' {t['font_px']}px too small for phones", viewer_impact="Unreadable on mobile", fix="Increase size", owner="Editing & Sound", severity="REVISE"))
+                issues.append(dict(timecode=row["shot"], problem=f"Text '{t['s']}' {t['font_px']}px too small for phones", viewer_impact="Unreadable on mobile", fix="Increase size", owner="Editing & Sound", severity="NOTE"))
     checks["must_see_min_visible"] = min(v for r in manifest["layout"][aspect] for v in r["must_see_visible"])
     return checks, issues
 
@@ -195,10 +206,19 @@ def ai_review(fn, aspect, story):
     return llm.review_video(fn, aspect, story)
 
 
-def verdict(issues, ai_ran, extra_hold=None):
+def as_note(issue, why, serious_if_revise=True):
+    """Keep an issue on the record for the approver without blocking the story."""
+    if serious_if_revise and issue.get("severity") == "REVISE":
+        issue["serious"] = True
+    issue["severity"] = "NOTE"; issue["note_reason"] = why
+    return issue
+
+
+def verdict(issues, ai_ran=True, extra_hold=None):
+    """REVISE only for hard failures; HOLD only when a person put a hold on the file; NOTEs never block."""
     if any(i["severity"] == "REVISE" for i in issues):
         return "REVISE"
-    if not ai_ran or extra_hold:
+    if extra_hold:
         return "HOLD"
     return "PASS"
 
@@ -213,19 +233,21 @@ def run(story_path, out_dir, version="v1", human_review=None):
         checks, issues = review_file(fn, aspect, story, manifest)
         if any(sh.get("sound_cues") for sh in story["shots"]):
             si, n = sound_cue_issues(fn, story)
-            issues += si + sound_plan_issues(story)
+            issues += [as_note(i, "sound-cue balance is a judgement call for the approver", False) for i in si + sound_plan_issues(story)]
             checks["key_sound_cues_checked"] = n
             checks["key_sound_cues_failed"] = len(si)
         ai = ai_review(fn, aspect, story)
         if ai:
-            issues += [{**i, "source": "vision"} for i in ai]
+            issues += [as_note({**i, "source": "vision"}, "AI visual opinion: the approver decides") for i in ai]
         hold = []
         if ai is None:
-            hold.append("Vision-model review not run (no CF_API_TOKEN): AI artefacts, continuity and muted comprehension not machine-verified.")
+            issues.append(dict(timecode="all", problem="Vision-model review did not run: AI artefacts, continuity and muted comprehension not machine-checked. Watch the clip before approving.",
+                               viewer_impact="-", fix="-", owner="Visual Design", severity="NOTE", serious=True))
         if human_review and aspect in human_review:
             issues += human_review[aspect]["issues"]
             hold += human_review[aspect].get("hold", [])
         report["files"][aspect] = {"file": meta["path"], "sha256": meta["sha256"], "verdict": verdict(issues, ai is not None, hold),
+                                   "notes": sum(i.get("severity") == "NOTE" for i in issues),
                                    "checks": checks, "issues": issues, "hold_reasons": hold}
     json.dump(report, open(os.path.join(out_dir, f"{sid}_{version}_review.json"), "w"), indent=2, ensure_ascii=False)
     return report

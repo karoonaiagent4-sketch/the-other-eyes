@@ -15,7 +15,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out"); os.makedirs(OUT, exist_ok=True)
-SRC = sys.argv[1]                         # published STORY-006_16x9_v1 mp4
+SRC = sys.argv[1] if len(sys.argv) > 1 else None   # published STORY-006_16x9_v1 mp4
 W, H, FPS = 1280, 720, 24
 LOG = []
 def log(s): print(s); LOG.append(s)

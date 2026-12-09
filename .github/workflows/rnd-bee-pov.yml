@@ -1,11 +1,11 @@
 # R&D test (free, CPU only): STORY-006 bee shots with depth parallax + flight camera.
 # Runs only on this R&D branch, never on main. Uses no Cloudflare quota: frames come from the
-# already published STORY-006 16x9 artifact. Outputs are committed back to this branch.
+# already published STORY-006 16x9 artifact. Step 2 (make2.py) draws 5 new POV stills on Cloudflare (budget guard in llm.py). Outputs are committed back to this branch.
 name: rnd-bee-pov
 on:
   push:
     branches: [claude/project-thread-8juq2t]
-    paths: ["rnd/bee_pov/make.py", ".github/workflows/rnd-bee-pov.yml"]
+    paths: ["rnd/bee_pov/make2.py", ".github/workflows/rnd-bee-pov.yml"]
   workflow_dispatch:
 concurrency: {group: rnd-bee-pov, cancel-in-progress: true}
 permissions: {contents: write, actions: read}
@@ -13,7 +13,11 @@ jobs:
   make:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env: {GH_TOKEN: "${{ github.token }}"}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      QUOTA_FILE: rnd/bee_pov/out2/quota.json
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -26,10 +30,10 @@ jobs:
           gh api "repos/${{ github.repository }}/actions/artifacts/$id/zip" > /tmp/a.zip
           mkdir -p /tmp/src && unzip -o -q /tmp/a.zip -d /tmp/src && ls -la /tmp/src
           echo "SRC=$(ls /tmp/src/*.mp4 | head -1)" >> $GITHUB_ENV
-      - run: python3 rnd/bee_pov/make.py "$SRC"
+      - run: mkdir -p rnd/bee_pov/out2 && python3 rnd/bee_pov/make2.py "$SRC"
       - name: Commit outputs to this branch
         if: always()
         run: |
           git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"
-          git add -f rnd/bee_pov/out && git commit -m "rnd-bee-pov run ${{ github.run_id }} [skip ci]" || true
+          git add -f rnd/bee_pov/out2 && git commit -m "rnd-bee-pov run ${{ github.run_id }} [skip ci]" || true
           git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}

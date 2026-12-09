@@ -113,10 +113,10 @@
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "items": 30,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
@@ -126,5 +126,116 @@
     "error": null,
     "checked": "2026-12-09",
     "label": "storytelling"
+  },
+  "arxiv_image_consistency": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 10,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "abs:\"subject consistency\" AND abs:diffusion"
+  },
+  "openalex_visual_attention": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "visual attention composition film viewers eye tracking"
+  },
+  "cf_changelog": {
+    "last_status": "error",
+    "items": 0,
+    "error": "ParseError: no element found: line 9481, column 247",
+    "checked": "2026-12-10",
+    "label": "Cloudflare changelog (Workers AI models we use)"
+  },
+  "wiki_evergreen_visual": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 8,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "wiki_evergreen_visual"
+  },
+  "hn_imagegen": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 6,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "image generation consistency"
+  },
+  "openalex_editing": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "film editing cuts attentional synchrony continuity perception"
+  },
+  "openalex_audiovisual": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "audiovisual congruence sound effects film perception"
+  },
+  "arxiv_audio_gen": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 10,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "abs:\"sound effects\" AND abs:generation"
+  },
+  "arxiv_video_gen": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 10,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "abs:\"image-to-video\" AND abs:motion"
+  },
+  "wiki_evergreen_editing": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 9,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "wiki_evergreen_editing"
+  },
+  "hn_video": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "video editing"
+  },
+  "arxiv_quality": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 10,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "abs:\"AI-generated video\" AND abs:quality"
+  },
+  "openalex_quality": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "video quality assessment perceptual artifacts"
+  },
+  "wiki_evergreen_qa": {
+    "last_status": "ok",
+    "last_ok": "2026-12-10",
+    "items": 5,
+    "error": null,
+    "checked": "2026-12-10",
+    "label": "wiki_evergreen_qa"
   }
 }

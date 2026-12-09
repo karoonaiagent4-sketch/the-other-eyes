@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09 09:25 (Asia/Bangkok)",
-  "last_daily": "2026-12-09",
+  "updated": "2026-12-10 02:55 (Asia/Bangkok)",
+  "last_daily": "2026-12-10",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -56,52 +56,52 @@
     "visual_design": {
       "name": "Visual Design Agent",
       "topic": "character consistency across AI-generated shots",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-10",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 3,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
+        "medium": 3,
         "high": 0
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 8,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
       "topic": "why professional cuts hold attention (cut timing and rhythm)",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-10",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 3,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
-        "high": 0
+        "medium": 2,
+        "high": 1
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 8,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
       "topic": "detecting visual artefacts in AI images",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-10",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 2,
       "by_reliability": {
         "low": 0,
         "medium": 0,
-        "high": 0
+        "high": 2
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 5,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     },
     "final_qc": {
@@ -173,8 +173,88 @@
       "applied": 0
     }
   },
-  "kb_total": 9,
+  "kb_total": 17,
   "kb_recent": [
+    {
+      "date": "2026-12-10",
+      "agent": "post_production_review",
+      "topic": "detecting visual artefacts in AI images",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "อ้างอิงประเภทการบิดเบือนเช่น JPEG compression ในการประเมินคุณภาพภาพ 360°",
+      "url": "https://doi.org/10.1109/iscas.2018.8351786",
+      "title": "Perceptual Quality Assessment of Omnidirectional Images"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "post_production_review",
+      "topic": "detecting visual artefacts in AI images",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้เมตริกคุณภาพภาพเชิงรับรู้เพื่อจับข้อบกพร่องเชิงภาพ",
+      "url": "https://doi.org/10.69560/cujast.1843247",
+      "title": "A Siamese Neural Network-Based Perceptual Quality Metric for Image and Video Assessment"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "editing_sound",
+      "topic": "why professional cuts hold attention (cut timing and rhythm)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "J cut ทำให้ผู้ชมคาดหวังภาพต่อไป",
+      "url": "https://en.wikipedia.org/wiki/J_cut",
+      "title": "J cut"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "editing_sound",
+      "topic": "why professional cuts hold attention (cut timing and rhythm)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การใช้ L cut ช่วยให้เสียงต่อเนื่อง",
+      "url": "https://en.wikipedia.org/wiki/L_cut",
+      "title": "L cut"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "editing_sound",
+      "topic": "why professional cuts hold attention (cut timing and rhythm)",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การตัดกระโดดทำให้ผู้ชมไม่เบื่อ",
+      "url": "https://doi.org/10.5210/fm.v26i2.10547",
+      "title": "The great jump cut (r)evolution: A case for studying the evolution of vlogging production techniques"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "visual_design",
+      "topic": "character consistency across AI-generated shots",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "เส้นนำสายตาช่วยให้ผู้ชมโฟกัสที่ตัวละครหลักอย่างต่อเนื่อง",
+      "url": "https://en.wikipedia.org/wiki/Leading_lines",
+      "title": "Leading lines"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "visual_design",
+      "topic": "character consistency across AI-generated shots",
+      "reliability": "medium",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การหมุนค่า KV‑cache ตามวิดีโอช่วยลดข้อผิดพลาดควิซท์ชันในช่วงเวลาต่อเนื่อง",
+      "url": "https://arxiv.org/pdf/2611.26334v1",
+      "title": "Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers"
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "visual_design",
+      "topic": "character consistency across AI-generated shots",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "CopyCat โมเดลช่วยให้รายละเอียดสีของตัวละครคงที่ระหว่างภาพ",
+      "url": "https://arxiv.org/pdf/2608.00674v1",
+      "title": "CopyCat: Improving Fine-Grained Subject Consistency in Subject-to-Image Models within Seconds"
+    },
     {
       "date": "2026-12-09",
       "agent": "story_director",
@@ -214,56 +294,6 @@
       "key_point_th": "เสียงที่ไม่ได้เชื่อมโดยตรงกับอาหารสามารถเปลี่ยนการรับรู้รสชาติของผู้บริโภคได้",
       "url": "https://doi.org/10.1163/22134808-20191403",
       "title": "Extrinsic Auditory Contributions to Food Perception & Consumer Behaviour: an Interdisciplinary Review"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "research",
-      "topic": "source verification and lateral reading",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การศึกษาการพรางสีของสัตว์มักอาศัยการเปรียบเทียบรูปลักษณ์กับพื้นหลัง ซึ่งต้องอ้างอิงแหล่งข้อมูลภาพที่ตรวจสอบได้",
-      "url": "https://doi.org/10.1111/brv.12438",
-      "title": "The key role of behaviour in animal camouflage"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "research",
-      "topic": "source verification and lateral reading",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การตีความพฤติกรรมของสัตว์ต้องอาศัยสมมติฐานที่ชัดเจนเพื่อหลีกเลี่ยงการสรุปผลที่ผิดพลาด",
-      "url": "https://doi.org/10.53765/20512201.29.3.104",
-      "title": "Animal Consciousness: The Interplay of Neural and Behavioural Evidence"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "head_producer",
-      "topic": "creative direction for a series identity",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้คุณภาพ 4K และเสียงรอบข้างเพื่อเพิ่มประสบการณ์",
-      "url": "https://www.youtube.com/watch?v=VNdPqhhN3Wk",
-      "title": "Sam from Access Granted takes off on Creating for TV and new Shorts Series"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "head_producer",
-      "topic": "creative direction for a series identity",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "รูปแบบ Shorts Series เป็นโครงสร้างที่สอดคล้องกับซีรีส์สั้น",
-      "url": "https://www.youtube.com/shorts/Rpisw-1BcgI",
-      "title": "Introducing Shorts series at #MadeOnYouTube"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "head_producer",
-      "topic": "creative direction for a series identity",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ต้องมีจุดเชื่อมต่อ (anchor point) ที่ชัดเจนในทุกคลิป",
-      "url": "https://www.youtube.com/watch?v=okO9m1eRYTY",
-      "title": "Variety content on YouTube - Do this first"
     }
   ],
   "pending": [
@@ -303,6 +333,45 @@
       "why_th": "ช่วยให้ทีมสร้างจุดดึงดูดที่ชัดเจนและสอดคล้องกับโครงเรื่อง",
       "evidence": [
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-004",
+      "role": "visual_design",
+      "created": "2026-12-10",
+      "lesson_en": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้รายละเอียดตัวละครคงที่และลดความผิดพลาดในการเปลี่ยนสี",
+      "evidence": [
+        "https://arxiv.org/pdf/2608.00674v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-005",
+      "role": "editing_sound",
+      "created": "2026-12-10",
+      "lesson_en": "Add a checklist item to place a cut within first 3 seconds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยดึงความสนใจตั้งแต่ต้น",
+      "evidence": [
+        "https://doi.org/10.5210/fm.v26i2.10547"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-006",
+      "role": "post_production_review",
+      "created": "2026-12-10",
+      "lesson_en": "Add a perceptual‑quality check to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ลดจำนวน artefacts ที่พลาดในขั้นตอนตรวจสอบ",
+      "evidence": [
+        "https://doi.org/10.69560/cujast.1843247"
       ],
       "status": "pending"
     }
@@ -350,6 +419,39 @@
       "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
       "metric": "story_lint score (13 deterministic checks)",
       "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-005",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "CopyCat refinement increases perceived clarity of octopus color change.",
+      "metric": "Average viewer rating of color‑change visibility (1‑5)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-006",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มความถี่การตัดใน 3 วินาทีแรกจะเพิ่มการรักษาผู้ชม",
+      "metric": "viewer retention at 10 seconds",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-007",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Automated perceptual metric (C1) flags visual artefacts more accurately than manual review",
+      "metric": "Precision of artefact flagging",
+      "min_n": 10,
       "result": null,
       "n": 0
     }
@@ -442,9 +544,43 @@
       "protagonist": "octopus"
     },
     {
+      "story": "STORY-006",
+      "version": "v1",
+      "date": "2026-12-09",
+      "verdict": "PASS",
+      "revise_issues": 0,
+      "notes": 12,
+      "by_role": {
+        "story_director": 3,
+        "visual_design": 7,
+        "editing_sound": 2
+      },
+      "key_sound_fail_rate": 0.1,
+      "duration_s": 61.0,
+      "lint": 100,
+      "protagonist": null
+    },
+    {
+      "story": "STORY-007",
+      "version": "v1",
+      "date": "2026-12-09",
+      "verdict": "PASS",
+      "revise_issues": 0,
+      "notes": 12,
+      "by_role": {
+        "story_director": 3,
+        "visual_design": 1,
+        "editing_sound": 8
+      },
+      "key_sound_fail_rate": 0.27,
+      "duration_s": 60.0,
+      "lint": 92,
+      "protagonist": null
+    },
+    {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -472,12 +608,13 @@
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
   "sources": {
-    "ok": 13,
-    "error": 3,
+    "ok": 26,
+    "error": 4,
     "errors": {
       "openalex_strategy": "HTTPError: HTTP Error 429: Too Many Requests",
       "openalex_factcheck": "HTTPError: HTTP Error 429: Too Many Requests",
-      "openalex_suspense": "HTTPError: HTTP Error 429: Too Many Requests"
+      "openalex_suspense": "HTTPError: HTTP Error 429: Too Many Requests",
+      "cf_changelog": "ParseError: no element found: line 9481, column 247"
     }
   },
   "weekly": null

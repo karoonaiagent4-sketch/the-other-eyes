@@ -438,6 +438,152 @@
           "no_links_in_captions": true
         }
       }
+    },
+    "STORY-006_v1": {
+      "story": "STORY-006",
+      "version": "v1",
+      "reviewed_on": "2026-12-10",
+      "hook": {
+        "first_shot_s": 4.0,
+        "issues_in_first_5s": [
+          "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
+          "The bee's anatomy is incorrect in the opening shot; it has a large, black, spherical head that is too heavy and glossy for a bee, and its wings appear to be growing out of the thorax rather than the correct joint. The shape is more beetle-like than bee-like."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [
+        "In the decision shot (S04), the bee is positioned very close to a dark, blurry object (likely the hive) on the left, but the path to the flower is not clearly framed. The bee's gaze does not clearly indicate a choice between two distinct paths.",
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 70% inside the 9x16 frame"
+      ],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 61.0,
+        "target": "60-90",
+        "shots": 9
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 20,
+        "key_cues_failed": 2
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.9,
+            "true_peak_dbfs": -2.7,
+            "lra_lu": 16.1
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 2
+      },
+      "ai_look_risks": [
+        "The 'raindrop' on the wing is disproportionately large relative to the bee, appearing as a massive sphere of water that distorts the background completely. It looks more like a bubble than a raindrop on a wing.",
+        "The bee's anatomy is incorrect in the opening shot; it has a large, black, spherical head that is too heavy and glossy for a bee, and its wings appear to be growing out of the thorax rather than the correct joint. The shape is more beetle-like than bee-like.",
+        "The bee's body proportions and wing attachment points are inconsistent (wrong anatomy). In S02 and S03, the wings look like separate, misaligned objects floating away from the thorax rather than attached to the body. The abdomen also appears unnaturally segmented or melted in these frames.",
+        "The bee's final resting position on the flower (S09) has a leg that appears to merge into the petal (melted joint).",
+        "The flower petal in the foreground (S06, S07) appears to stretch and warp physically impossible between frames. It looks like liquid rather than a solid plant part.",
+        "The raindrop appearing on the bee's wing (S06) is too large and perfectly spherical, sitting unnaturally on the delicate wing structure. It looks like a macro lens artifact rather than a physical raindrop."
+      ],
+      "title_thumbnail": {
+        "title": "Bee in the Rain",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)"
+      ],
+      "next_video_fix": {},
+      "performance": "no data yet",
+      "lint": {
+        "score": 100,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": true,
+          "shots_8_to_14": true,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-007_v1": {
+      "story": "STORY-007",
+      "version": "v1",
+      "reviewed_on": "2026-12-10",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
+          "The opening shot (S01) shows the bee inside a dark wood/rock cavity, not a wax cell. The shot list specifies 'wax cell' and 'hive entrance'."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 94% inside the 16x9 frame",
+        "The bee is shown flying inside the orange honeycomb structure (S06). Bees do not fly between hexagonal cells; they crawl."
+      ],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 60.0,
+        "target": "60-90",
+        "shots": 9
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 30,
+        "key_cues_failed": 8
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.6,
+            "true_peak_dbfs": -1.1,
+            "lra_lu": 2.2
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 8
+      },
+      "ai_look_risks": [],
+      "title_thumbnail": {
+        "title": "Bee in the Rain – A Tiny Decision",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 94% inside the 16x9 frame",
+        "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
+        "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)"
+      ],
+      "next_video_fix": {},
+      "performance": "no data yet",
+      "lint": {
+        "score": 92,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": true,
+          "shots_8_to_14": true,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": false,
+          "no_links_in_captions": true
+        }
+      }
     }
   }
 }

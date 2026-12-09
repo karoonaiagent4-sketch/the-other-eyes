@@ -38,6 +38,45 @@
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-004",
+      "role": "visual_design",
+      "created": "2026-12-10",
+      "lesson_en": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้รายละเอียดตัวละครคงที่และลดความผิดพลาดในการเปลี่ยนสี",
+      "evidence": [
+        "https://arxiv.org/pdf/2608.00674v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-005",
+      "role": "editing_sound",
+      "created": "2026-12-10",
+      "lesson_en": "Add a checklist item to place a cut within first 3 seconds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยดึงความสนใจตั้งแต่ต้น",
+      "evidence": [
+        "https://doi.org/10.5210/fm.v26i2.10547"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-006",
+      "role": "post_production_review",
+      "created": "2026-12-10",
+      "lesson_en": "Add a perceptual‑quality check to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ลดจำนวน artefacts ที่พลาดในขั้นตอนตรวจสอบ",
+      "evidence": [
+        "https://doi.org/10.69560/cujast.1843247"
+      ],
+      "status": "pending"
     }
   ]
 }

@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 KB = os.environ.get("KB_DIR", os.path.join(ROOT, "knowledge"))
 STATE = os.environ.get("STATE_DIR", os.path.join(ROOT, "state"))
-LEARN_CAP = float(os.environ.get("LEARN_NEURON_CAP", "1000"))           # learning's own nightly ceiling (~10% of the free 10k)
+LEARN_CAP = float(os.environ.get("LEARN_NEURON_CAP", "1000"))           # learning's own nightly Cloudflare ceiling (~10% of the free 10k), when Cloudflare is the text provider
 PER_RUN = int(os.environ.get("LEARN_AGENTS_PER_RUN", "3"))              # agents per night, rotating; all 10 every 3-4 days
 PROD_RESERVE = float(os.environ.get("PRODUCTION_RESERVE_NEURONS", "2000"))  # always left for revisions
 UA = "TheOtherEyes-LearningLoop/1.0 (research bot; GitHub Actions)"
@@ -387,24 +387,40 @@ def performance_rows():
 
 
 # ---------------------------------------------------------------- LLM (budgeted)
-def neuron_budget_ok(est):
+LEARN_MAX_CALLS = int(os.environ.get("LEARN_MAX_CALLS", "8"))   # model calls per night, whatever the provider
+
+
+def _today_counts():
     import llm
+    return json.load(open(llm.QUOTA_FILE)).get(time.strftime("%Y-%m-%d", time.gmtime()), {}) if os.path.exists(llm.QUOTA_FILE) else {}
+
+
+def neuron_budget_ok(est):
+    """Cloudflare is checked only when it is the first text provider; Groq/Gemini free plans are request-capped,
+    so the learning loop keeps to LEARN_MAX_CALLS a night there."""
+    import llm
+    t = _today_counts()
+    info = {"learn_calls": t.get("learn_calls", 0), "max_calls": LEARN_MAX_CALLS, "provider": llm.provider()}
+    if t.get("learn_calls", 0) >= LEARN_MAX_CALLS:
+        return False, info
+    if llm.provider() != "cloudflare":
+        return True, info
     used = llm.neurons_today()
-    learn_used = json.load(open(llm.QUOTA_FILE)).get(time.strftime("%Y-%m-%d", time.gmtime()), {}).get("learn_neurons", 0) if os.path.exists(llm.QUOTA_FILE) else 0
     ceiling = llm.DAILY_NEURONS * (1 - llm.RESERVE) - PROD_RESERVE
-    return learn_used + est <= LEARN_CAP and used + est <= ceiling, {"learn_used": round(learn_used), "all_used": round(used), "cap": LEARN_CAP, "ceiling": round(ceiling)}
+    info.update(learn_neurons=round(t.get("learn_neurons", 0)), all_neurons=round(used), cap=LEARN_CAP, ceiling=round(ceiling))
+    return t.get("learn_neurons", 0) + est <= LEARN_CAP and used + est <= ceiling, info
 
 
 def llm_call(system, user, schema, est=250):
     import llm
     if not llm.provider():
-        raise RuntimeError("no model credentials (CF_API_TOKEN / GEMINI_API_KEY not set)")
+        raise RuntimeError("no model credentials (GROQ_API_KEY / CF_API_TOKEN / GEMINI_API_KEY not set)")
     ok, info = neuron_budget_ok(est)
     if not ok:
         raise llm.QuotaExhausted(f"learning budget: {info}")
-    before = llm.neurons_today()
+    before = llm._counted_today()
     out = llm.chat_json(system, user, schema)
-    llm._count("learn_neurons", round(llm.neurons_today() - before, 1))
+    llm._count("learn_neurons", round(llm._counted_today() - before, 1))
     llm._count("learn_calls")
     return out
 

@@ -1,5 +1,5 @@
 # Continuous learning loop (worker/learn.py). Runs in the cloud with the owner's computer off.
-# Light by design: 3 agents a night in rotation, its own Cloudflare cap (LEARN_NEURON_CAP), and it
+# Light by design: 3 agents a night in rotation, at most LEARN_MAX_CALLS model calls, its own Cloudflare cap (LEARN_NEURON_CAP), and it
 # always leaves PRODUCTION_RESERVE_NEURONS for revisions. Never touches stories, renders or posting.
 name: learn
 on:
@@ -22,6 +22,12 @@ jobs:
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      # same provider order as production (repo variable LLM_TEXT_PROVIDERS); LEARN_TEXT_PROVIDERS overrides it for learning only
+      LLM_TEXT_PROVIDERS: ${{ vars.LEARN_TEXT_PROVIDERS || vars.LLM_TEXT_PROVIDERS || 'groq,cloudflare' }}
+      GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      LEARN_MAX_CALLS: "8"
       LEARN_NEURON_CAP: "1000"
       PRODUCTION_RESERVE_NEURONS: "2000"
       LEARN_AGENTS_PER_RUN: "3"

@@ -3,7 +3,7 @@
 Layer 1 (deterministic, always runs): container/format, duration per platform, loudness
 (EBU R128 integrated, true peak, loudness jumps), unexpected black/freeze, frame-flicker
 spikes away from cuts, must_see visibility in each crop, caption size and safe zones.
-Layer 2 (vision model, runs when CF_API_TOKEN or GEMINI_API_KEY is set): watches the file with sound, then
+Layer 2 (vision model, runs when a provider in LLM_VISION_PROVIDERS has a key): watches the file with sound, then
 muted, and returns timecoded issues (AI artefacts, scale, continuity, POV logic).
 If layer 2 cannot run, the verdict can be at best HOLD — never PASS — as the brief requires.
 """
@@ -186,12 +186,12 @@ def sound_cue_issues(fn, story, sync_tol=0.15, min_rise_db=3.0):
 
 
 def ai_review(fn, aspect, story):
-    """Layer 2: vision model. Cloudflare Llama 4 Scout on a timecoded frame grid (default), or Gemini
-    full-video review if a Gemini key exists. Returns list of issues, or None if no model is available."""
-    if not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN")):
-        return None
+    """Layer 2: vision model on a timecoded frame grid, through the LLM_VISION_PROVIDERS chain
+    (default Cloudflare Llama 4 Scout). Returns list of issues, or None if no model is available."""
     sys.path.insert(0, os.path.dirname(__file__))
     import llm
+    if not llm.chain("vision"):
+        return None
     return llm.review_video(fn, aspect, story)
 
 

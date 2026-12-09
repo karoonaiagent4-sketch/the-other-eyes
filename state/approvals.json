@@ -60,20 +60,51 @@
   },
   "publish": {
     "ANT-TEST-001:youtube": {
-      "status": "QUEUED",
+      "status": "UPLOADED_PRIVATE",
       "slot": "2026-12-08T02:05:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
       "requestId": "APR-20261208-2",
-      "movedFromProposed": false
+      "movedFromProposed": false,
+      "platformId": "cCxFfyqGeA4",
+      "url": "https://www.youtube.com/watch?v=cCxFfyqGeA4",
+      "doneAt": "2026-12-08T02:10:13.738Z",
+      "evidence": {
+        "license": "youtube",
+        "privacyStatus": "private",
+        "uploadStatus": "uploaded",
+        "selfDeclaredMadeForKids": false,
+        "embeddable": true,
+        "publicStatsViewable": true
+      }
     },
     "ANT-TEST-001:facebook": {
-      "status": "QUEUED",
+      "status": "UPLOADED_PRIVATE",
       "slot": "2026-12-08T02:05:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
       "requestId": "APR-20261208-2",
-      "movedFromProposed": false
+      "movedFromProposed": false,
+      "platformId": "1695234365311552",
+      "url": "https://www.facebook.com/reel/1695234365311552/",
+      "doneAt": "2026-12-08T02:10:35.855Z",
+      "evidence": {
+        "video_status": "processing",
+        "processing_progress": 0,
+        "uploading_phase": {
+          "status": "complete",
+          "bytes_transferred": 6653840
+        },
+        "processing_phase": {
+          "status": "in_progress"
+        },
+        "publishing_phase": {
+          "status": "not_started"
+        },
+        "copyright_check_status": {
+          "status": "in_progress"
+        }
+      }
     }
   },
   "log": [
@@ -142,6 +173,20 @@
         "ANT-TEST-001:facebook"
       ],
       "slot": "2026-12-08T02:05:00.000Z"
+    },
+    {
+      "at": "2026-12-08T02:10:13.739Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "ANT-TEST-001:youtube",
+      "status": "UPLOADED_PRIVATE",
+      "id": "cCxFfyqGeA4"
+    },
+    {
+      "at": "2026-12-08T02:10:35.855Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "ANT-TEST-001:facebook",
+      "status": "UPLOADED_PRIVATE",
+      "id": "1695234365311552"
     }
   ],
   "paused": false,
@@ -163,5 +208,8 @@
         }
       }
     }
+  },
+  "summarySent": {
+    "2026-12-08": true
   }
 }

@@ -165,7 +165,7 @@ def playbook_notes(role):
 
 class Pipeline:
     def __init__(self, offline=False):
-        self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("CF_API_TOKEN"))
+        self.offline = offline or not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GROQ_API_KEY") or os.environ.get("CF_API_TOKEN"))
         self.p = load("pipeline.json", {"stories": {}, "agents": {}})
 
     def mark(self, sid, stage, status, **kw):
@@ -245,12 +245,16 @@ class Pipeline:
         if not yt.get("synthetic_media_disclosure"): out["youtube"]["issues"].append("synthetic media disclosure missing")
         if not fb.get("is_ai_generated"): out["facebook"]["issues"].append("AI self-declaration missing")
         if review["files"]["9x16"]["checks"]["format"]["dur"] > 90: out["facebook"]["issues"].append("Reels > 90 s")
-        if not self.offline:
-            out = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+        rule_failed = any(out[p]["issues"] for p in ("youtube", "facebook"))
+        if not self.offline and not rule_failed:   # a rule failure already sends the story back: no model call needed
+            model = self.agent("final_qc", json.dumps({"story": story, "review": review})[:12000], "final_qc JSON")
+            for p in ("youtube", "facebook"):   # the model adds to the rule checks, never replaces them
+                m = model.get(p) if isinstance(model.get(p), dict) else {"verdict": "FAIL", "issues": [f"final QC model gave no {p} verdict"]}
+                out[p] = {**m, "verdict": m.get("verdict", "FAIL"), "issues": out[p]["issues"] + list(m.get("issues") or [])}
         for p, iss in credit_issues(story["platform_copy"], story).items():   # rule check after the model's opinion, never overridden by it
             out[p]["issues"] = list(out[p].get("issues", [])) + iss
         for p in ("youtube", "facebook"):
-            if out[p]["issues"]: out[p]["verdict"] = "FAIL"
+            if out[p]["issues"] or out[p]["verdict"] != "PASS": out[p]["verdict"] = "FAIL"
         return out
 
     # ------------------------------------------------------------------ run one story
@@ -378,20 +382,71 @@ if __name__ == "__main__":
     elif cmd == "smoke":
         # Proves the Cloudflare account works end to end with ~250 neurons: one agent call, one image, one vision check.
         import llm
-        rep = {"at": bkk_now(), "provider": llm.provider()}
+        rep = {"at": bkk_now(), "provider": llm.provider(), "text_chain": llm.chain("text"), "vision_chain": llm.chain("vision")}
         try:
             rep["llm"] = llm.chat_json("Return JSON only.", "Give a one-line English logline for a short film told by a house gecko.", '{"logline":""}')
             os.makedirs(os.path.join(ROOT, "work", "smoke"), exist_ok=True)
             img = os.path.join(ROOT, "work", "smoke", "gecko.jpg")
             rep["image"] = llm.cf_image("Photoreal macro, night, a small house gecko on the outside of a lit kitchen window, raindrops on glass", img, 7)
             rep["image"]["bytes"] = os.path.getsize(img)
-            rep["vision"] = llm.cf_chat_json("Return JSON only.", "What animal is in this image and where is it?", '{"animal":"","where":""}', images=[open(img, "rb").read()], max_tokens=200)
+            rep["vision"] = llm.vision_json("Return JSON only.", "What animal is in this image and where is it?", '{"animal":"","where":""}', open(img, "rb").read(), max_tokens=200)
             rep["ok"] = True
         except Exception as e:
             rep["ok"] = False; rep["error"] = f"{type(e).__name__}: {str(e)[:400]}"
         rep["neurons_today"] = llm.neurons_today()
         save("smoke.json", rep); print(json.dumps(rep, indent=2, ensure_ascii=False))
         sys.exit(0 if rep["ok"] else 1)
+    elif cmd == "llmcompare":
+        # Quality check before switching providers: runs a real script call (story_director) on Gemini and on
+        # both free Groq models, and a real frame-grid review on each free provider that has a key, next to the last Cloudflare output
+        # already in state/reviews (baseline costs 0 neurons). Writes state/llm_compare.json; changes nothing else.
+        import glob, time as _t, llm
+        rd = os.path.join(ROOT, "state", "reviews")
+        sf = sorted(glob.glob(os.path.join(rd, "*_story.json")))[-1]   # newest story id/version (checkout mtimes are all equal)
+        base = json.load(open(sf)); sid = base.get("story_id") or os.path.basename(sf).split("_")[0]
+        brief = {k: base.get(k) for k in ("title", "logline", "protagonist", "central_question", "answer", "fiction_vs_fact") if base.get(k)}
+        ask = f"Brief: {json.dumps(brief)[:6000]}. Story ID {sid}. Follow schema of example: {open(os.path.join(ROOT, 'stories', 'STORY-001.json')).read()[:5000]}"
+        system = PROMPTS["_shared"] + "\n\n" + PROMPTS["story_director"]["system"]
+        rep = {"at": bkk_now(), "story": sid, "baseline_cloudflare_story": base, "text": {}, "vision": {}}
+        def groq_pause():   # free plan: 8K tokens/minute, so leave a minute between full-size calls
+            if rep.get("_groq_used"):
+                _t.sleep(61)
+            rep["_groq_used"] = True
+        text = [("gemini", llm.GEMINI_MODEL, lambda m: llm.gemini_json(system, ask, "story JSON"))] + \
+               [("groq", m, lambda m: (groq_pause(), llm.groq_json(system, ask, "story JSON", model=m))[1]) for m in (llm.GROQ_MODEL, llm.GROQ_VISION_MODEL)]
+        for p, model, fn in (text if sys.argv[2:3] != ["vision"] else []):   # "llmcompare vision" skips the script calls
+            key = f"{p}:{model}"
+            if not os.environ.get(llm.KEYS[p]):
+                rep["text"][key] = {"skipped": "no key"}; continue
+            t = _t.time()
+            try:
+                s = normalize_story(fn(model))
+                rep["text"][key] = {"secs": round(_t.time() - t, 1), "runtime_s": round(sum(sh["dur"] for sh in s["shots"]), 1),
+                                    "shots": len(s["shots"]), "story": s}
+            except Exception as e:
+                rep["text"][key] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
+        vids = sorted(v for v in glob.glob(os.path.join(ROOT, "work", "STORY-*", "STORY-*_9x16_v*.mp4"))   # newest story that has a Cloudflare review
+                      if os.path.exists(os.path.join(rd, os.path.basename(v).replace("_9x16", "").replace(".mp4", "_review.json"))))
+        vis = [p for p in ("gemini", "groq") if os.environ.get(llm.KEYS[p])]
+        if vids and vis:
+            v = vids[-1]; vsid = os.path.basename(v).split("_")[0]; ver = os.path.basename(v).rsplit("_", 1)[1][:-4]
+            bf = os.path.join(rd, f"{vsid}_{ver}_review.json")
+            vstory = json.load(open(os.path.join(rd, f"{vsid}_{ver}_story.json"))) if os.path.exists(os.path.join(rd, f"{vsid}_{ver}_story.json")) else base
+            rep["vision"] = {"file": os.path.basename(v), "baseline_cloudflare_review": json.load(open(bf)) if os.path.exists(bf) else None}
+            for p in vis:
+                os.environ["LLM_VISION_PROVIDERS"] = p
+                if p == "groq":
+                    groq_pause()
+                try:
+                    rep["vision"][f"{p}:{llm.GEMINI_MODEL if p == 'gemini' else llm.GROQ_VISION_MODEL}"] = llm.review_frames(v, "9x16", vstory)
+                except Exception as e:
+                    rep["vision"][p] = {"error": f"{type(e).__name__}: {str(e)[:400]}"}
+        else:
+            rep["vision"] = {"skipped": "no rendered 9x16 file in work/ or no GEMINI_API_KEY / GROQ_API_KEY"}
+        rep.pop("_groq_used", None)
+        save("llm_compare.json", rep)
+        print(json.dumps({k: ({p: {x: y for x, y in r.items() if x != "story"} for p, r in v.items()} if k == "text" else v)
+                          for k, v in rep.items() if k in ("story", "text")}, indent=2, ensure_ascii=False))
     elif cmd == "daily":
         if not load("smoke.json", {}).get("ok"):
             print("daily skipped: run 'smoke' first and get ok=true (state/smoke.json)"); sys.exit(0)
@@ -439,6 +494,35 @@ if __name__ == "__main__":
             "review": "PASS", "review_note": pk["review_note"], "review_by_file": {"16x9": "PASS", "9x16": "PASS"},
             "qc": {"youtube": "PASS", "facebook": "PASS"}, "files": files, "sha256": shas, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
         save("ready.json", r); print(json.dumps(r["stories"][-1], ensure_ascii=False)[:600])
+    elif cmd == "cfwho":
+        # Which Cloudflare account the token belongs to (account name usually carries the login email).
+        import urllib.request
+        for path in (f"accounts/{os.environ['CF_ACCOUNT_ID']}", "user/tokens/verify", "user"):
+            req = urllib.request.Request("https://api.cloudflare.com/client/v4/" + path, headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"]})
+            try:
+                r = json.load(urllib.request.urlopen(req, timeout=30)).get("result") or {}
+                print(path, {k: r.get(k) for k in ("name", "email", "status", "id") if k in r})
+            except Exception as e:
+                print(path, "error", getattr(e, "code", e))
+    elif cmd == "cfusage":
+        # Who used the Cloudflare Workers AI allocation: neurons per hour and model, last 48 h (needs Analytics read on the token).
+        import urllib.request
+        q = {"query": """query($a:String!,$s:Time!,$e:Time!){viewer{accounts(filter:{accountTag:$a}){
+              aiInferenceAdaptiveGroups(limit:500,filter:{datetime_geq:$s,datetime_leq:$e},orderBy:[datetimeHour_ASC]){
+                sum{totalNeurons} count dimensions{datetimeHour modelId}}}}}""",
+             "variables": {"a": os.environ["CF_ACCOUNT_ID"], "s": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - 48 * 3600)),
+                           "e": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}}
+        req = urllib.request.Request("https://api.cloudflare.com/client/v4/graphql", data=json.dumps(q).encode(),
+                                     headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"], "Content-Type": "application/json"})
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=60))
+        except Exception as e:
+            print("graphql error", e, getattr(e, "read", lambda: b"")()[:500]); sys.exit(0)
+        print(json.dumps(r)[:200] if r.get("errors") else "")
+        rows = ((r.get("data") or {}).get("viewer") or {}).get("accounts", [{}])[0].get("aiInferenceAdaptiveGroups", [])
+        for x in rows:
+            print(x["dimensions"]["datetimeHour"], x["dimensions"]["modelId"], "requests", x["count"], "neurons", round(x["sum"]["totalNeurons"], 1))
+        d = os.path.join(ROOT, "state"); json.dump(rows, open(os.path.join(d, "cf_usage.json"), "w"), indent=1)
     elif cmd == "withdraw":
         # Pull a story from the approval queue (e.g. it passed on a check that was missing at the time) and hold it.
         pl = Pipeline(); sid = sys.argv[2]; why = " ".join(sys.argv[3:]) or "withdrawn"

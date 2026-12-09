@@ -49,4 +49,13 @@ assert pl.qc(story(), review())["facebook"]["verdict"] == "FAIL"; ok += 1
 pl = make({}); pl.offline = True
 q = pl.qc(story(), review())
 assert q["youtube"]["verdict"] == "PASS" and pl.calls == 0; ok += 1
-print(f"final_qc: {ok}/6 OK")
+# 7. model-written copy in today's broken shapes (STORY-006: plain strings, STORY-007: no disclosure flags) passes the rule checks
+for pc in ({"youtube": "Bee in the Rain - watch #Bee", "facebook": "A honeybee spots a flower."},
+           {"youtube": {"title": "Bee in the Rain", "description": "d"}, "facebook": {"title": "Bee", "description": "d"}}):
+    s = pipeline.normalize_copy({"title": "Bee in the Rain", "platform_copy": pc})
+    pl = make({}); pl.offline = True
+    q = pl.qc(s, review())
+    assert q["youtube"]["verdict"] == "PASS" and q["facebook"]["verdict"] == "PASS", q
+    assert s["platform_copy"]["youtube"]["title"] == "Bee in the Rain"
+ok += 1
+print(f"final_qc: {ok}/7 OK")

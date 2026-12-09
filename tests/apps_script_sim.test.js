@@ -10,7 +10,7 @@ function makeWorld(startIso) {
   const put = (p, obj) => { W.files[p] = { content: Buffer.from(JSON.stringify(obj)).toString('base64'), sha: crypto.randomUUID() }; };
   const get = p => W.files[p] && JSON.parse(Buffer.from(W.files[p].content, 'base64').toString());
   W.put = put; W.get = get;
-  const props = { APPROVER_EMAIL: OWNER, GITHUB_REPO: 'me/the-other-eyes', GITHUB_TOKEN: 't', HMAC_SECRET: 'secret', WEBAPP_URL: 'https://script.google.com/x/exec', FB_PAGE_ID: 'PAGE', FB_PAGE_TOKEN: 'fbt', DRIVE_FOLDER_ID: 'F', MODE: 'test' };
+  const props = { APPROVER_EMAIL: OWNER, GITHUB_REPO: 'me/the-other-eyes', GITHUB_TOKEN: 't', HMAC_SECRET: 'secret', WEBAPP_URL: 'https://script.google.com/x/exec', FB_PAGE_ID: 'PAGE', FB_PAGE_TOKEN: 'fbt', DRIVE_FOLDER_ID: 'F', MODE: 'test', YT_CLIENT_ID: 'cid', YT_CLIENT_SECRET: 'cs', YT_REFRESH_TOKEN: 'rt' };
   let mid = 0;
   const mkMsg = (from, body, subject, extra = {}) => {
     const id = 'm' + (++mid);
@@ -61,6 +61,12 @@ function makeWorld(startIso) {
         if (o.headers && o.headers.Authorization) return resp(400, {});
         return resp(200, { name: url.split('/').pop() + '.mp4' });
       }
+      if (url.startsWith('https://oauth2.googleapis.com/token')) return resp(200, { access_token: 'AT', expires_in: 3600 });
+      if (url.startsWith('https://www.googleapis.com/upload/youtube/v3/videos')) { W.lastYt = JSON.parse(o.payload); return resp(200, {}, { Location: 'https://upload.example/session' }); }
+      if (url === 'https://upload.example/session') { W.uploads.yt.push(W.lastYt); return resp(200, { id: 'YT' + W.uploads.yt.length }); }
+      if (url.startsWith('https://www.googleapis.com/youtube/v3/videos')) return resp(200, { items: [{ status: { uploadStatus: 'uploaded', privacyStatus: W.lastYt.status.privacyStatus } }] });
+      if (url.startsWith('https://www.googleapis.com/youtube/v3/channels')) return resp(200, { items: [{ id: W.ytChannel || 'UCbrand', snippet: { title: 'Ch' }, contentDetails: { relatedPlaylists: { uploads: 'UU' } } }] });
+      if (url.startsWith('https://www.googleapis.com/youtube/v3/playlistItems')) return resp(200, { items: [] });
       if (url.includes('graph.facebook.com') && url.includes('video_reels') && o.payload && o.payload.upload_phase === 'start') return resp(200, { video_id: 'FBV' + (W.uploads.fb.length + 1), upload_url: 'x' });
       if (url.includes('rupload.facebook.com')) { W.uploads.fb.push(url.split('/').pop()); return resp(200, { success: true }); }
       if (url.includes('graph.facebook.com') && o.payload && o.payload.upload_phase === 'finish') { W.lastFbState = o.payload.video_state; return resp(200, { success: true }); }
@@ -74,8 +80,7 @@ function makeWorld(startIso) {
     Gmail: { Users: { Messages: { get: (u, id) => ({ labelIds: Object.values(W.threads).flatMap(t => t.msgs).find(m => m.id === id).labels }) } } },
     HtmlService: { createTemplateFromFile: () => ({ evaluate() { return { getContent: () => '<html>approval</html>' }; } }) },
     DriveApp: { getFolderById: () => ({ createFile: b => { const id = 'D' + Object.keys(W.drive).length; W.drive[id] = b; return { getId: () => id, addViewer() {} }; } }), getFileById: id => ({ getBlob: () => ({ getBytes: () => [1, 2, 3] }) }) },
-    YouTube: { Videos: { insert: (r) => { W.uploads.yt.push(r); W.lastYt = r; return { id: 'YT' + W.uploads.yt.length }; }, list: () => ({ items: [{ status: { uploadStatus: 'uploaded', privacyStatus: W.lastYt.status.privacyStatus } }] }) },
-      Channels: { list: () => ({ items: [{ id: W.ytChannel || 'UCbrand', snippet: { title: 'Ch' }, contentDetails: { relatedPlaylists: { uploads: 'UU' } } }] }) }, PlaylistItems: { list: () => ({ items: [] }) } }
+    ScriptApp: { getScriptId: () => 'SID' },
   };
   vm.createContext(ctx);
   for (const f of ['ApprovalCore.js', 'Code.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'apps_script', f), 'utf8'), ctx, { filename: f });
@@ -185,4 +190,19 @@ test('wrong YouTube channel: upload held, nothing posted, owner alerted', () => 
   assert.strictEqual(st.publish['STORY-001:youtube'].status, 'HOLD');
   assert.match(st.publish['STORY-001:youtube'].why, /UCpersonal/);
   assert.strictEqual(W.uploads.fb.length, 2, 'Facebook unaffected');
+});
+
+test('YouTube not connected: held, never falls back to the script owner account', () => {
+  const W = makeWorld('2026-12-06T10:05:00Z');
+  W.ctx.PropertiesService.getScriptProperties().setProperty('YT_REFRESH_TOKEN', null);
+  W.ctx.tick();
+  let st = W.get('state/approvals.json'); const rid = Object.keys(st.requests)[0];
+  W.reply(st.requests[rid].threadId, OWNER, 'APPROVE', { labels: ['SENT'] });
+  W.ctx.tick();
+  W.now = Date.parse('2026-12-06T12:01:00Z');
+  W.ctx.tick();
+  st = W.get('state/approvals.json');
+  assert.strictEqual(W.uploads.yt.length, 0);
+  assert.strictEqual(st.publish['STORY-001:youtube'].status, 'HOLD');
+  assert.match(st.publish['STORY-001:youtube'].why, /not connected/);
 });

@@ -1,11 +1,10 @@
-P1 image ok (172.8 neurons, rate measured 2026-12-07)
-P1 render 4.0s in 6.7s
+P1 render 4.0s in 9.3s
 P2 image ok (172.8 neurons, rate measured 2026-12-07)
-P2 render 6.0s in 9.6s
+P2 render 6.0s in 13.3s
 P3 image ok (172.8 neurons, rate measured 2026-12-07)
-P3 render 6.0s in 9.7s
+P3 render 6.0s in 13.3s
 P4 image ok (172.8 neurons, rate measured 2026-12-07)
-P4 render 8.0s in 13.3s
+P4 render 8.0s in 18.2s
 P5 image ok (172.8 neurons, rate measured 2026-12-07)
-P5 render 8.0s in 13.2s
-total 106.2s on 2 CPU
+P5 render 8.0s in 18.0s
+total 140.2s on 2 CPU

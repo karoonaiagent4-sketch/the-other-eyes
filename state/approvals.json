@@ -455,6 +455,13 @@
       "key": "STORY-007:youtube",
       "status": "PUBLISHED",
       "id": "_A6bHo2a5Yw"
+    },
+    {
+      "at": "2026-12-09T16:41:02.141Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "sendApprovalEmailIfDue: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json"
+      ]
     }
   ],
   "paused": false,

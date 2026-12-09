@@ -128,7 +128,7 @@ def enc(path):
 def main():
     t0 = time.time(); parts_old, parts_new = [], []
     for sid, st, dur, p in SHOTS:
-        base = grab(st + 0.05)                      # start frame = least zoomed published frame
+        base = grab(st + (1.0 if st == 0 else 0.05))   # S01 starts on a fade-in; others: least zoomed frame
         Image.fromarray(base).save(os.path.join(OUT, f"{sid}_still.jpg"), quality=85)
         td = time.time(); D = depth(base); log(f"{sid} depth {time.time()-td:.1f}s mean={D.mean():.2f}")
         Image.fromarray((D * 255).astype(np.uint8)).save(os.path.join(OUT, f"{sid}_depth.jpg"))

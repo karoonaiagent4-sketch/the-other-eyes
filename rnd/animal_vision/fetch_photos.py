@@ -1,9 +1,9 @@
 """Fetch free, commercial-use photo candidates for an animal-vision episode.
 Sources: Openverse (license_type=commercial) and Wikimedia Commons (all free licences, no NC).
 Writes rnd/animal_vision/out/<query-slug>/NN.jpg plus credits.json with licence + author + source URL."""
-import json, os, re, sys, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 UA = {"User-Agent": "TheOtherEyesBot/1.0 (educational shorts; github.com/karoonaiagent4-sketch/the-other-eyes)"}
-OUT = os.path.join(os.path.dirname(__file__), "out")
+OUT = os.path.join(os.path.dirname(__file__), "out2")
 QUERIES = json.load(open(os.path.join(os.path.dirname(__file__), "queries.json")))
 def get(url, raw=False):
     req = urllib.request.Request(url, headers=UA)
@@ -33,11 +33,11 @@ for q in QUERIES:
     slug = re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-"); d = os.path.join(OUT, slug); os.makedirs(d, exist_ok=True)
     cands = []
     for fn in (openverse, commons):
-        try: cands += fn(q, 6)
+        try: cands += fn(q, 5)
         except Exception as e: print("WARN", fn.__name__, q, e)
     for i, c in enumerate(cands):
         try:
-            open(os.path.join(d, f"{i:02d}.jpg"), "wb").write(get(c["url"], raw=True)); credits[f"{slug}/{i:02d}.jpg"] = c
+            time.sleep(1.5); open(os.path.join(d, f"{i:02d}.jpg"), "wb").write(get(c["url"], raw=True)); credits[f"{slug}/{i:02d}.jpg"] = c
         except Exception as e: print("WARN dl", c["url"], e)
     print(q, len(cands))
 json.dump(credits, open(os.path.join(OUT, "credits.json"), "w"), indent=1, ensure_ascii=False)

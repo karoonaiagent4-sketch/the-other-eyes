@@ -1,0 +1,375 @@
+{
+ "id": "CX-001",
+ "series": "BENCH REVIEWS",
+ "issue": "#1",
+ "animal": "pigeon",
+ "title": "A pigeon reviews a man with a sandwich #Shorts",
+ "synopsis_th": "นกพิราบรีวิวผู้ชายที่ไถมือถือจนลืมแซนด์วิช แล้วแอบคาบขอบขนมปังไป เกร็ด: นกพิราบจำหน้าคนได้แม้เปลี่ยนเสื้อ",
+ "description": "Episode one of Bench Reviews: a park pigeon rates a man, his phone, and one very unguarded sandwich.",
+ "hashtags": [
+  "#BenchReviews",
+  "#pigeon",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bench reviews",
+ "lines": [
+  "Park bench review. Episode one.",
+  "Today's subject: a man. With a sandwich.",
+  "He sits. He unwraps. He takes one bite.",
+  "Then he stares at his phone. For eleven minutes.",
+  "The sandwich: abandoned. Unguarded.",
+  "Rookie mistake.",
+  "I approach. Casual. Head bob. Head bob.",
+  "He looks up.",
+  "I am a statue. I live here now.",
+  "He goes back to his phone.",
+  "Crust secured.",
+  "Real fact: pigeons can tell people apart, even when they swap clothes.",
+  "So, yes. I'll remember you.",
+  "Five stars. Would bench again."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "10": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Pigeons tell people apart,",
+   "even in different clothes."
+  ],
+  "cite": "Belguermi et al. (2011), Animal Cognition"
+ },
+ "sources": [
+  "Belguermi, A. et al. (2011). Pigeons discriminate between human feeders. Animal Cognition. https://doi.org/10.1007/s10071-011-0420-7"
+ ],
+ "silence": [
+  [
+   7,
+   9
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 6,
+   "dt": 1.6,
+   "n": 4
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 500,
+     "y": 950,
+     "s": 2.0,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "EPISODE 1",
+     "x": 540,
+     "y": 1320,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "sandwich",
+      "phone": false
+     },
+     "set": [
+      {
+       "at": 2,
+       "dt": 2.2,
+       "kw": {
+        "eating": true
+       }
+      },
+      {
+       "at": 3,
+       "kw": {
+        "eating": false,
+        "look": "phone",
+        "phone": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "sandwich",
+     "x": 330,
+     "y": 1280,
+     "s": 0.9
+    },
+    {
+     "kind": "pigeon",
+     "x": 140,
+     "y": 1420,
+     "s": 0.6,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "THE SUBJECT",
+     "x": 300,
+     "y": 560,
+     "arrow": [
+      300,
+      600,
+      430,
+      740
+     ],
+     "until": 2
+    },
+    {
+     "kind": "counter",
+     "x": 890,
+     "y": 577,
+     "fmt": "{:02d}:00",
+     "n0": 0,
+     "n1": 11,
+     "over": [
+      3,
+      4
+     ],
+     "from": 3
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "sticker": {
+    "text": "ROOKIE MISTAKE.",
+    "at": 5
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "phone"
+     }
+    },
+    {
+     "kind": "spotlight",
+     "x": 330,
+     "y": 1250,
+     "r": 360
+    },
+    {
+     "kind": "sandwich",
+     "x": 330,
+     "y": 1250,
+     "s": 1.5
+    },
+    {
+     "kind": "tag",
+     "s": "UNGUARDED",
+     "x": 330,
+     "y": 1080
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "phone"
+     }
+    },
+    {
+     "kind": "sandwich",
+     "x": 330,
+     "y": 1280,
+     "s": 0.9
+    },
+    {
+     "kind": "pigeon",
+     "x": -150,
+     "y": 1440,
+     "s": 0.75,
+     "move": {
+      "at": 6,
+      "from": [
+       -150,
+       1440
+      ],
+      "to": [
+       260,
+       1380
+      ],
+      "dur": 2.6
+     },
+     "anim": [
+      "bobfast",
+      "walk"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "park",
+   "sticker": {
+    "text": "FREEZE.",
+    "at": 7
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "pigeon"
+     }
+    },
+    {
+     "kind": "sandwich",
+     "x": 330,
+     "y": 1280,
+     "s": 0.9
+    },
+    {
+     "kind": "plinth",
+     "x": 260,
+     "y": 1410,
+     "from": 8,
+     "dt": -0.2
+    },
+    {
+     "kind": "pigeon",
+     "x": 260,
+     "y": 1380,
+     "s": 0.75,
+     "set": [
+      {
+       "at": 8,
+       "dt": -0.2,
+       "y": 1290,
+       "kw": {
+        "stone": true
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "sticker": {
+    "text": "CRUST SECURED.",
+    "at": 10
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "phone"
+     }
+    },
+    {
+     "kind": "sandwich",
+     "x": 330,
+     "y": 1280,
+     "s": 0.9,
+     "until": 10,
+     "until_dt": -0.4
+    },
+    {
+     "kind": "pigeon",
+     "x": 260,
+     "y": 1380,
+     "s": 0.75,
+     "set": [
+      {
+       "at": 10,
+       "dt": -0.4,
+       "kw": {
+        "crust": true,
+        "look": -1
+       }
+      }
+     ],
+     "move": {
+      "at": 10,
+      "dt": -0.4,
+      "from": [
+       260,
+       1380
+      ],
+      "to": [
+       -200,
+       1420
+      ],
+      "dur": 2.2
+     },
+     "anim": [
+      "walk"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 11,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 500,
+     "y": 1150,
+     "s": 1.5,
+     "kw": {
+      "crust": true
+     },
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    },
+    {
+     "kind": "stars",
+     "from": 13,
+     "dt": -0.2,
+     "n": 5,
+     "y": 940
+    }
+   ]
+  }
+ ]
+}

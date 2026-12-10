@@ -5,12 +5,12 @@ on:
     - cron: "47 0 * * *"         # 07:47 Asia/Bangkok: 47 min after the Cloudflare daily reset (07:00), off the top of the hour so GitHub does not delay it. See docs/SCHEDULE.md
   push:                           # a merge that adds or edits episodes makes today's episodes at once (capped at stories_per_day per day)
     branches: [main]
-    paths: ["episodes/**", "worker/animal_vision.py"]
+    paths: ["episodes/comic/**"]
   repository_dispatch:
     types: [revise]               # sent by Apps Script when the owner asks for changes
   workflow_dispatch:
     inputs:
-      command: {description: "animal [AV-xxx] | retire ID.. | daily (old story format) | pilot | smoke | llmcompare | revise STORY-xxx note", default: "animal"}
+      command: {description: "comic [CX-xxx] | animal [AV-xxx] | retire ID.. | daily (old story format) | pilot | smoke | llmcompare | revise STORY-xxx note", default: "comic"}
 concurrency: {group: produce, cancel-in-progress: false}
 permissions: {contents: write, actions: read}
 jobs:
@@ -30,8 +30,15 @@ jobs:
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
-      - run: pip install numpy pillow kokoro-onnx soundfile
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}          # Chatterbox's pinned numpy/torch need 3.11
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter libcairo2-dev pkg-config
+      - run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts==0.1.7 pycairo numpy pillow kokoro-onnx soundfile
+      - name: Voice 2 for the comic format (Chatterbox, MIT licence, open weights), cached between runs
+        uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: chatterbox-0.1.7}
       - name: Free female voice (Kokoro v1.0, Apache-2.0) for animal-vision episodes, cached between runs
         uses: actions/cache@v4
         with: {path: ~/.cache/toe/kokoro, key: kokoro-onnx-v1.0}
@@ -47,7 +54,7 @@ jobs:
           if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
             python worker/pipeline.py revise "${{ github.event.client_payload.story_id }}" "${{ github.event.client_payload.note }}"
           else
-            python worker/pipeline.py ${{ inputs.command || 'animal' }}
+            python worker/pipeline.py ${{ inputs.command || 'comic' }}
           fi
       - name: List previews (one artifact per file keeps each under the 50 MB Apps Script fetch limit)
         id: list

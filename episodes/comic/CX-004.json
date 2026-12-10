@@ -1,0 +1,378 @@
+{
+ "id": "CX-004",
+ "series": "FIELD NOTES",
+ "issue": "#2",
+ "animal": "cat",
+ "title": "My cat on working from home (and the slow blink) #Shorts",
+ "synopsis_th": "แมวสังเกตคนทำงานที่บ้าน จ้องแล็ปท็อปทั้งวัน มันเลยเดินทับคีย์บอร์ด จนคนกะพริบตาช้าๆ ใส่ เกร็ด: แมวเข้าหาคนแปลกหน้าที่กะพริบตาช้าใส่มันมากกว่า",
+ "description": "Field notes, day 413: the human works from home now. My cat has thoughts, and one very bold blink.",
+ "hashtags": [
+  "#FieldNotes",
+  "#cat",
+  "#catsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more field notes",
+ "lines": [
+  "Field notes. Day four hundred and thirteen.",
+  "The human works from home now.",
+  "She stares at the laptop. All day.",
+  "She talks to tiny faces inside it.",
+  "So I walk across the keyboard. For science.",
+  "She says: Mochi, I'm on a call.",
+  "Then she looks at me. And slowly blinks.",
+  "Bold move.",
+  "In cat, that means: I trust you.",
+  "So I blink back.",
+  "Real fact: cats are more likely to approach a stranger who slow-blinks at them.",
+  "Now we're friends.",
+  "The meeting can wait."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "7": 0.45,
+  "9": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Cats approach strangers who",
+   "slow-blink at them more."
+  ],
+  "cite": "Humphrey et al. (2020), Scientific Reports 10:16503"
+ },
+ "sources": [
+  "Humphrey, T. et al. (2020). The role of cat eye narrowing movements in cat-human communication. Scientific Reports 10, 16503. https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/"
+ ],
+ "sfx": [
+  {
+   "kind": "keys",
+   "at": 4,
+   "dt": 1.1
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 900,
+     "s": 1.7,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1120,
+     "s": 1.1
+    },
+    {
+     "kind": "cat",
+     "x": 900,
+     "y": 1060,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "counter",
+     "x": 830,
+     "y": 420,
+     "fmt": "{}:00",
+     "n0": 9,
+     "n1": 17,
+     "over": [
+      2,
+      3
+     ],
+     "from": 2
+    },
+    {
+     "kind": "tag",
+     "s": "TINY FACES",
+     "x": 280,
+     "y": 1360,
+     "arrow": [
+      300,
+      1320,
+      420,
+      1000
+     ],
+     "from": 3
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "office",
+   "sticker": {
+    "text": "FOR SCIENCE.",
+    "at": 4,
+    "dt": 1.8,
+    "y": 470
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     },
+     "set": [
+      {
+       "at": 4,
+       "dt": 1.3,
+       "kw": {
+        "expr": "gasp"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1120,
+     "s": 1.1,
+     "typed": "jjjjjkkkkkk;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;",
+     "type_at": 4,
+     "type_dt": 1.1,
+     "anim": [
+      "type"
+     ]
+    },
+    {
+     "kind": "cat",
+     "x": 1250,
+     "y": 1030,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "move": {
+      "at": 4,
+      "from": [
+       1250,
+       1030
+      ],
+      "to": [
+       560,
+       1030
+      ],
+      "dur": 1.2
+     },
+     "set": [
+      {
+       "at": 4,
+       "dt": 1.2,
+       "kw": {
+        "lying": true
+       }
+      }
+     ],
+     "anim": [
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1120,
+     "s": 1.1
+    },
+    {
+     "kind": "cat",
+     "x": 560,
+     "y": 1030,
+     "s": 0.6,
+     "kw": {
+      "lying": true,
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "MOCHI, I'M\nON A CALL.",
+     "x": 760,
+     "y": 450,
+     "tail": [
+      620,
+      560
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "close",
+   "sticker": {
+    "text": "BOLD MOVE.",
+    "at": 7,
+    "y": 1300
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 560,
+     "s": 1.5,
+     "kw": {
+      "expr": "smile",
+      "look": "front",
+      "hold": "none"
+     },
+     "set": [
+      {
+       "at": 6,
+       "dt": 1.3,
+       "kw": {
+        "expr": "blink"
+       }
+      },
+      {
+       "at": 6,
+       "dt": 2.4,
+       "kw": {
+        "expr": "smile"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 880,
+     "s": 1.6,
+     "kw": {
+      "glasses": false
+     },
+     "set": [
+      {
+       "at": 9,
+       "dt": 0.3,
+       "kw": {
+        "blink": true
+       }
+      },
+      {
+       "at": 9,
+       "dt": 1.4,
+       "kw": {
+        "blink": false
+       }
+      }
+     ],
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "CAT FOR: I TRUST YOU",
+     "x": 540,
+     "y": 1330,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ]
+}

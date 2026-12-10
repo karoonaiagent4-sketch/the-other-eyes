@@ -1,0 +1,336 @@
+{
+ "id": "CX-003",
+ "series": "DAILY REPORT",
+ "issue": "#1",
+ "animal": "dog",
+ "title": "My dog's report on the 'outside shoes' #Shorts",
+ "synopsis_th": "หมารายงานวินาทีที่คนใส่รองเท้าออกนอกบ้าน คำว่า 'เดี๋ยวมา' ยาวนานเป็นร้อยปี เกร็ด: หมาทักทายแรงขึ้นเมื่อเราหายไป 2 ชม. เทียบกับ 30 นาที",
+ "description": "Daily report from Agent Biscuit: the human put on the outside shoes. What followed was the longest two hours in history.",
+ "hashtags": [
+  "#DailyReport",
+  "#dog",
+  "#dogsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily reports",
+ "lines": [
+  "Daily report. Agent Biscuit, reporting.",
+  "Subject: my human.",
+  "Oh no. She's putting on the shoes.",
+  "Not the house shoes. The outside shoes.",
+  "Then the keys. I know that sound.",
+  "She says: be good, I'll be back soon.",
+  "Soon.",
+  "She was gone for a hundred years.",
+  "The clock says two hours.",
+  "The clock is lying.",
+  "Real fact: dogs greet you more intensely after two hours away than after thirty minutes.",
+  "So yes. I was counting.",
+  "Welcome home. I missed you."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "6": 0.6,
+  "9": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Dogs greet you harder after",
+   "2 hours away than 30 minutes."
+  ],
+  "cite": "Rehn & Keeling (2011), Applied Animal Behaviour Science"
+ },
+ "sources": [
+  "Rehn, T. & Keeling, L. J. (2011). The effect of time left alone at home on dog welfare. Applied Animal Behaviour Science. https://research.slu.se/en/publications/the-effect-of-time-left-alone-at-home-on-dog-welfare/"
+ ],
+ "silence": [
+  [
+   6,
+   7
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "jingle",
+   "at": 4,
+   "dt": 0.2,
+   "n": 2,
+   "gap": 0.6
+  },
+  {
+   "kind": "ding",
+   "at": 12
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 920,
+     "s": 1.7,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag",
+      "breathe"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "AGENT BISCUIT",
+     "x": 540,
+     "y": 1380,
+     "size": 64
+    },
+    {
+     "kind": "tag",
+     "s": "SUBJECT: MY HUMAN",
+     "x": 540,
+     "y": 440,
+     "from": 1,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "at": 2,
+   "bg": "hall",
+   "sticker": {
+    "text": "OUTSIDE SHOES.",
+    "at": 3,
+    "dt": 1.0,
+    "y": 450
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "shoes",
+     "x": 780,
+     "y": 1300,
+     "s": 0.9
+    },
+    {
+     "kind": "tag",
+     "s": "NOT THE HOUSE ONES",
+     "x": 760,
+     "y": 1180,
+     "from": 3,
+     "size": 34
+    },
+    {
+     "kind": "dog",
+     "x": 170,
+     "y": 1360,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       1,
+       -1
+      ]
+     },
+     "anim": [
+      "blink"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "hall",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "kw": {
+      "expr": "smile",
+      "look": "front",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1290,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "ears_up": true
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "*JINGLE*",
+     "x": 560,
+     "y": 420,
+     "bg": "yel",
+     "from": 4,
+     "dt": 0.2
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "hall",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bubble",
+     "s": "BE GOOD!\nBACK SOON!",
+     "x": 680,
+     "y": 460,
+     "tail": [
+      470,
+      600
+     ]
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1290,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "tilt": 0.25
+     },
+     "anim": [
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "close",
+   "sticker": {
+    "text": "SOON.",
+    "at": 6,
+    "y": 1350
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 860,
+     "s": 1.6,
+     "kw": {
+      "mouth": "flat",
+      "look": [
+       0,
+       -1
+      ],
+      "tilt": -0.15
+     }
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "hall",
+   "sticker": {
+    "text": "LIES.",
+    "at": 9,
+    "y": 1000
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 780,
+     "y": 1280,
+     "s": 0.65,
+     "kw": {
+      "mouth": "flat",
+      "look": [
+       0,
+       1
+      ]
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "counter",
+     "x": 300,
+     "y": 800,
+     "fmt": "{} YEARS",
+     "n0": 1,
+     "n1": 100,
+     "over": [
+      7,
+      8
+     ],
+     "until": 8
+    },
+    {
+     "kind": "counter",
+     "x": 300,
+     "y": 800,
+     "fmt": "2 HOURS",
+     "n0": 0,
+     "n1": 0,
+     "over": [
+      8,
+      9
+     ],
+     "from": 8
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "mouth": "open",
+      "ears_up": true
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ]
+}

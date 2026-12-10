@@ -1,0 +1,269 @@
+{
+ "id": "CX-008",
+ "series": "DAILY REPORT",
+ "issue": "#3",
+ "animal": "dog",
+ "title": "My dog explains why every lamppost matters #Shorts",
+ "synopsis_th": "หมาอธิบายว่าการเดินเล่นคือการอ่านข่าว เสาไฟแต่ละต้นมีข่าวว่าใครมา กินอะไร รู้สึกยังไง เกร็ด: จมูกหมามีตัวรับกลิ่นได้ถึง 300 ล้าน คนมีราว 6 ล้าน",
+ "description": "Daily report from Agent Biscuit: the human thinks a walk is exercise. It is actually the news.",
+ "hashtags": [
+  "#DailyReport",
+  "#dog",
+  "#dogsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily reports",
+ "lines": [
+  "Daily report. Agent Biscuit, reporting.",
+  "Today: the walk.",
+  "The human walks. Fast. Straight ahead.",
+  "Like a robot.",
+  "But this lamppost? This is the news.",
+  "Who was here. What they ate. How they feel.",
+  "She pulls. I read.",
+  "Breaking news: the poodle is back.",
+  "Real fact: a dog's nose has up to three hundred million scent receptors. Yours has about six million.",
+  "So no, we're not just sniffing.",
+  "We're catching up."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "3": 0.45,
+  "7": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Dog nose: up to 300 million",
+   "scent receptors. You: about 6M."
+  ],
+  "cite": "NOVA, PBS: Dogs' Dazzling Sense of Smell"
+ },
+ "sources": [
+  "NOVA (PBS). Dogs' Dazzling Sense of Smell. https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell"
+ ],
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 7
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 920,
+     "s": 1.7,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag",
+      "breathe"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "AGENT BISCUIT",
+     "x": 540,
+     "y": 1380,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "street",
+   "sticker": {
+    "text": "LIKE A ROBOT.",
+    "at": 3,
+    "y": 480
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 860,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "front",
+      "hold": "none"
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "leash",
+     "from_xy": [
+      400,
+      1180
+     ],
+     "to_xy": [
+      770,
+      1330
+     ],
+     "slack": 60
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1380,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "lamppost",
+     "x": 760,
+     "y": 1560
+    },
+    {
+     "kind": "dog",
+     "x": 480,
+     "y": 1330,
+     "s": 0.7,
+     "kw": {
+      "look": [
+       1,
+       0
+      ],
+      "ears_up": true
+     },
+     "anim": [
+      "wag"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "THE NEWS",
+     "x": 760,
+     "y": 640,
+     "bg": "yel",
+     "size": 46
+    },
+    {
+     "kind": "tag",
+     "s": "WHO WAS HERE",
+     "x": 300,
+     "y": 520,
+     "from": 5
+    },
+    {
+     "kind": "tag",
+     "s": "WHAT THEY ATE",
+     "x": 330,
+     "y": 640,
+     "from": 5,
+     "dt": 1.0
+    },
+    {
+     "kind": "tag",
+     "s": "HOW THEY FEEL",
+     "x": 310,
+     "y": 760,
+     "from": 5,
+     "dt": 2.0
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "street",
+   "sticker": {
+    "text": "BREAKING NEWS!",
+    "at": 7,
+    "y": 480
+   },
+   "items": [
+    {
+     "kind": "lamppost",
+     "x": 860,
+     "y": 1560
+    },
+    {
+     "kind": "woman",
+     "x": 250,
+     "y": 860,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "leash",
+     "from_xy": [
+      320,
+      1180
+     ],
+     "to_xy": [
+      700,
+      1330
+     ],
+     "slack": 10
+    },
+    {
+     "kind": "dog",
+     "x": 730,
+     "y": 1380,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       1,
+       0
+      ]
+     },
+     "anim": [
+      "jiggle",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "mouth": "open",
+      "ears_up": true
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ]
+}

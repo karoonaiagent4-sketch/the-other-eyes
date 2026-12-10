@@ -531,10 +531,10 @@ if __name__ == "__main__":
         pl = Pipeline(); ids = sys.argv[2:]
         # The old story format is retired: take its unposted stories out of the queue for good (idempotent).
         # Posts already made stay on the platforms and in state/approvals.json.
-        old = [k for k, v in pl.p["stories"].items() if not k.startswith("AV-") and v.get("stage") != "RETIRED"]
+        old = [k for k, v in pl.p["stories"].items() if not k.startswith(("AV-", "CX-")) and v.get("stage") != "RETIRED"]
         for sid in old:
             pl.mark(sid, "RETIRED", "RETIRED", reason="old story format retired; channel switched to animal-vision explainers (owner, 2026-12-10)")
-        r = load("ready.json", {"stories": []}); keep = [x for x in r["stories"] if x["story_id"].startswith("AV-")]
+        r = load("ready.json", {"stories": []}); keep = [x for x in r["stories"] if x["story_id"].startswith(("AV-", "CX-"))]
         if len(keep) != len(r["stories"]): r["stories"] = keep; save("ready.json", r)
         today = bkk_now()[:10]
         made_today = {k for k, v in pl.p["stories"].items() if k.startswith("AV-") and any(
@@ -573,6 +573,56 @@ if __name__ == "__main__":
                 pl.mark(sid, "READY_FOR_APPROVAL", "OK", version=ver)
             except Exception as ex:
                 import traceback; traceback.print_exc(); pl.mark(sid, "HOLD", "HOLD", reason=f"animal render failed: {ex}"[:300])
+    elif cmd == "comic":
+        # Daily comic format (owner-approved 2026-12-10): an animal narrates what humans do, comic style B, Chatterbox voice 2.
+        # Hand-written episodes/comic/CX-*.json -> one vertical clip each; same approval email and publishing as before.
+        import shutil, comic_engine as ce
+        pl = Pipeline(); ids = sys.argv[2:]
+        old = [k for k, v in pl.p["stories"].items() if not k.startswith(("AV-", "CX-")) and v.get("stage") != "RETIRED"]
+        for sid in old:
+            pl.mark(sid, "RETIRED", "RETIRED", reason="old story format retired (owner, 2026-12-10)")
+        r = load("ready.json", {"stories": []}); keep = [x for x in r["stories"] if x["story_id"].startswith(("AV-", "CX-"))]
+        if len(keep) != len(r["stories"]): r["stories"] = keep; save("ready.json", r)
+        today = bkk_now()[:10]
+        made_today = {k for k, v in pl.p["stories"].items() if k.startswith("CX-") and any(
+            h["stage"] == "READY_FOR_APPROVAL" and h["status"] == "OK" and h["at"].startswith(today) for h in v.get("history", []))}
+        left = SETTINGS["stories_per_day"] - len(made_today)
+        if not ids and left <= 0:
+            print(f"comic: {len(made_today)} episodes already made today ({today}), nothing to do"); ids = None
+        edir = os.path.join(ROOT, "episodes", "comic")
+        if ids == []:
+            done_stages = {"READY_FOR_APPROVAL", "RETIRED", "PUBLISHED"}
+            def gave_up(e):   # a failed episode is retried once on a later run, then skipped so it cannot block the queue
+                return sum(1 for h in pl.p["stories"].get(e, {}).get("history", []) if h["stage"] == "HOLD") >= 2
+            todo = sorted(f[:-5] for f in os.listdir(edir) if f.startswith("CX-") and f.endswith(".json"))
+            ids = [e for e in todo if pl.p["stories"].get(e, {}).get("stage") not in done_stages and not gave_up(e)][:left]
+            if not ids: print("comic: no unproduced episodes left in episodes/comic/ (add more)")
+        for sid in ids or []:
+            try:
+                wd = os.path.join(ROOT, "work", sid); os.makedirs(wd, exist_ok=True); ver = "v1"
+                pl.mark(sid, "RENDER", "RUNNING", format="comic")
+                e, out, q = ce.produce(os.path.join(edir, sid + ".json"), wd, ver)
+                pl.mark(sid, "RENDER", "OK", duration_s=q["duration_s"])
+                pl.mark(sid, "QC", "OK" if q["verdict"] == "PASS" else "HOLD", **q)
+                if q["verdict"] != "PASS":
+                    pl.mark(sid, "HOLD", "HOLD", reason="; ".join(q["issues"])); continue
+                yt = os.path.join(wd, f"{sid}_16x9_{ver}.mp4"); shutil.copy(out, yt); os.utime(out)
+                files = {"16x9": os.path.basename(yt), "9x16": os.path.basename(out)}
+                shas = {a: hashlib.sha256(open(os.path.join(wd, f), "rb").read()).hexdigest() for a, f in files.items()}
+                copy = e.copy()
+                r = load("ready.json", {"stories": []}); r["stories"] = [x for x in r["stories"] if x["story_id"] != sid]
+                r["stories"].append({"story_id": sid, "title": e.ep["title"], "synopsis_th": e.ep.get("synopsis_th", ""), "version": ver,
+                    "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+                    "asset_hash": hashlib.sha256((shas["16x9"] + shas["9x16"]).encode()).hexdigest(),
+                    "copy_hash": hashlib.sha256(json.dumps(copy, sort_keys=True).encode()).hexdigest(), "copy": copy,
+                    "review": "PASS", "review_by_file": {"16x9": "PASS (vertical Short)", "9x16": "PASS"},
+                    "review_notes": [{"aspect": "9x16", "timecode": "-", "problem": f"Rule QC: {q['duration_s']} s, {q['lufs']} LUFS, {q['size_mb']} MB. Fact is from the episode's listed source.", "owner": "Final QC", "serious": False}],
+                    "review_notes_total": 1, "qc": {"youtube": "PASS", "facebook": "PASS"}, "files": files, "sha256": shas,
+                    "credits": {}, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
+                save("ready.json", r)
+                pl.mark(sid, "READY_FOR_APPROVAL", "OK", version=ver)
+            except Exception as ex:
+                import traceback; traceback.print_exc(); pl.mark(sid, "HOLD", "HOLD", reason=f"comic render failed: {ex}"[:300])
     elif cmd == "retire":
         # Take stories out of production for good (old format): drop from the approval queue, never resume.
         pl = Pipeline(); why = "retired: channel switched to animal-vision explainers (owner, 2026-12-10)"

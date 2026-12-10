@@ -1,0 +1,393 @@
+{
+ "id": "CX-002",
+ "series": "FIELD NOTES",
+ "issue": "#1",
+ "animal": "cat",
+ "title": "My cat's field notes on my phone habit #Shorts",
+ "synopsis_th": "แมวจดบันทึกว่าคนของมันจ้องสี่เหลี่ยมเรืองแสงทั้งวัน จนมันต้องไปนอนทับแล็ปท็อป เกร็ด: แมวโตแทบไม่ร้องเหมียวใส่กันเอง",
+ "description": "Field notes, day 412: my cat has been studying my phone habit. The findings are not flattering.",
+ "hashtags": [
+  "#FieldNotes",
+  "#cat",
+  "#catsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more field notes",
+ "lines": [
+  "Field notes. Day four hundred and twelve.",
+  "Subject: my human.",
+  "Every morning, she picks up the glowing rectangle.",
+  "Before breakfast. Before me.",
+  "She smiles at it.",
+  "She gasps at it.",
+  "So I sit right in front of her. Perfect posture. Full eye contact.",
+  "Nothing.",
+  "Time for a bigger rectangle.",
+  "And now she's looking at me.",
+  "Science.",
+  "Fun fact: adult cats hardly ever meow at each other.",
+  "We save the meow for you humans.",
+  "You clearly need it."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "7": 0.5,
+  "10": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Adult cats hardly ever",
+   "meow at each other."
+  ],
+  "cite": "The Conversation (2024): Why cats meow at humans more than each other"
+ },
+ "sources": [
+  "The Conversation (2024). Why cats meow at humans more than each other. https://theconversation.com/why-cats-meow-at-humans-more-than-each-other-232865"
+ ],
+ "silence": [
+  [
+   7,
+   8
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "keys",
+   "at": 8,
+   "dt": 1.2
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 900,
+     "s": 1.7,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "SUBJECT: MY HUMAN",
+     "x": 540,
+     "y": 440,
+     "from": 1,
+     "dt": -0.1,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "at": 2,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 620,
+     "kw": {
+      "expr": "neutral",
+      "look": "phone"
+     },
+     "anim": [
+      "glow"
+     ]
+    },
+    {
+     "kind": "cat",
+     "x": 860,
+     "y": 1330,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "THE SUBJECT",
+     "x": 300,
+     "y": 470,
+     "arrow": [
+      300,
+      510,
+      420,
+      600
+     ],
+     "from": 2,
+     "dt": 0.3
+    },
+    {
+     "kind": "tag",
+     "s": "RECTANGLE",
+     "x": 230,
+     "y": 1100,
+     "bg": "cyan",
+     "arrow": [
+      330,
+      1080,
+      440,
+      900
+     ],
+     "from": 3
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "close",
+   "sticker": {
+    "text": "SMILES AT IT",
+    "at": 4,
+    "y": 1250
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 520,
+     "s": 1.5,
+     "kw": {
+      "expr": "smile",
+      "look": "phone"
+     }
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "GASPS AT IT",
+    "at": 5,
+    "y": 1250
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 520,
+     "s": 1.5,
+     "kw": {
+      "expr": "gasp",
+      "look": "phone"
+     },
+     "anim": [
+      "shake"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "sticker": {
+    "text": "NOTHING.",
+    "at": 7,
+    "y": 1000
+   },
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 620,
+     "kw": {
+      "expr": "neutral",
+      "look": "phone",
+      "glow": 0.9
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1300,
+     "s": 0.85,
+     "kw": {
+      "look": [
+       0,
+       -1
+      ]
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "dots",
+     "x": 740,
+     "y": 1060,
+     "from": 7,
+     "dt": -0.2
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "desk",
+     "y": 1140
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1060,
+     "s": 1.3,
+     "typed": "asdfjkl;;;;;mmmmmmmmmmeowwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+     "type_at": 8,
+     "type_dt": 1.2,
+     "anim": [
+      "type"
+     ]
+    },
+    {
+     "kind": "cat",
+     "x": -200,
+     "y": 1000,
+     "s": 0.75,
+     "kw": {
+      "look": [
+       1,
+       0
+      ]
+     },
+     "move": {
+      "at": 8,
+      "from": [
+       -200,
+       1000
+      ],
+      "to": [
+       530,
+       1000
+      ],
+      "dur": 1.2
+     },
+     "set": [
+      {
+       "at": 8,
+       "dt": 1.15,
+       "kw": {
+        "lying": true
+       }
+      }
+     ],
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "PLAN B",
+     "x": 540,
+     "y": 470,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "room",
+   "sticker": {
+    "text": "SCIENCE.",
+    "at": 10,
+    "y": 980
+   },
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 620,
+     "kw": {
+      "expr": "annoyed",
+      "look": "cat",
+      "glow": 0.0
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 820,
+     "y": 1250,
+     "s": 0.8,
+     "kw": {
+      "smug": true,
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "!",
+     "x": 420,
+     "y": 470,
+     "size": 140,
+     "color": "yel",
+     "from": 9,
+     "dt": 0.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 11,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "set": [
+      {
+       "at": 13,
+       "dt": -0.1,
+       "kw": {
+        "smug": true
+       }
+      }
+     ],
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ]
+}

@@ -584,6 +584,177 @@
           "no_links_in_captions": true
         }
       }
+    },
+    "STORY-008_v1": {
+      "story": "STORY-008",
+      "version": "v1",
+      "reviewed_on": "2026-12-11",
+      "hook": {
+        "first_shot_s": 6.0,
+        "issues_in_first_5s": [
+          "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)",
+          "The protagonist (the pothole) is out of frame during the opening hook. The camera is looking down at the sky or a wet surface, not at the hole."
+        ],
+        "lint_hook_ok": false
+      },
+      "story_weak_points": [
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 60% inside the 9x16 frame",
+        "Key detail #1 only 65% inside the 9x16 frame",
+        "Key detail #1 only 70% inside the 9x16 frame",
+        "Key detail #1 only 77% inside the 9x16 frame",
+        "Key detail #1 only 94% inside the 9x16 frame",
+        "No sound made by the protagonist or by its contact with the world"
+      ],
+      "dragging_parts": [
+        "00:00:55.000: The text 'S07' appears floating in the center of the empty hole. This looks like a placeholder or a production error rather than a natural part of the world."
+      ],
+      "runtime": {
+        "seconds": 76.0,
+        "target": "60-90",
+        "shots": 8
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 10,
+        "key_cues_failed": 4
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.6,
+            "true_peak_dbfs": -3.6,
+            "lra_lu": 1.7
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 6
+      },
+      "ai_look_risks": [
+        "The shape of the pothole has morphed into a 'peanut' or 'double-bowl' shape with a distinct waist. This contradicts the circular shape seen in previous shots (S04) and the standard shape of a pothole."
+      ],
+      "title_thumbnail": {
+        "title": "The Pothole's Choice",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 60% inside the 9x16 frame",
+        "Key detail #1 only 65% inside the 9x16 frame",
+        "Key detail #1 only 70% inside the 9x16 frame",
+        "Key detail #1 only 77% inside the 9x16 frame",
+        "Key detail #1 only 94% inside the 9x16 frame",
+        "Key sound 'car engine low' not audible above the bed (+2.8 dB)",
+        "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)"
+      ],
+      "next_video_fix": {},
+      "performance": "no data yet",
+      "lint": {
+        "score": 92,
+        "checks": {
+          "hook_in_first_5s": false,
+          "runtime_60_90s": true,
+          "shots_8_to_14": true,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": true,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
+    },
+    "STORY-009_v1": {
+      "story": "STORY-009",
+      "version": "v1",
+      "reviewed_on": "2026-12-11",
+      "hook": {
+        "first_shot_s": 5.0,
+        "issues_in_first_5s": [
+          "Key sound 'ambulance' not audible above the bed (+2.9 dB)",
+          "The opening shot is a low-angle, ground-level view of the traffic light. The show bible requires the opening image to be at the protagonist's eye height (from the top of the light looking down)."
+        ],
+        "lint_hook_ok": true
+      },
+      "story_weak_points": [
+        "Key detail #1 only 42% inside the 9x16 frame",
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 70% inside the 9x16 frame",
+        "Key detail #1 only 75% inside the 16x9 frame",
+        "No sound made by the protagonist or by its contact with the world",
+        "Runtime 54.0s under the 60 s series minimum"
+      ],
+      "dragging_parts": [],
+      "runtime": {
+        "seconds": 54.0,
+        "target": "60-90",
+        "shots": 9
+      },
+      "picture_sound_match": {
+        "key_cues_checked": 18,
+        "key_cues_failed": 18
+      },
+      "edit_craft": {
+        "loudness": [
+          {
+            "integrated_lufs": -14.2,
+            "true_peak_dbfs": -3.8,
+            "lra_lu": 0.4
+          }
+        ],
+        "flicker_events": 0,
+        "loudness_jumps": 0,
+        "editing_issues": 19
+      },
+      "ai_look_risks": [
+        "Key sound 'amber flicker' not audible above the bed (+1.8 dB)",
+        "The top red lens of the traffic light appears to be melting or morphing into the glass of the green lens below it.",
+        "The traffic light housing is warped; the red lens is distorted and the amber lens below it looks like a melted blob rather than a standard lens."
+      ],
+      "title_thumbnail": {
+        "title": "The Traffic Light's Choice",
+        "ctr": "no data (not published or no analytics yet)"
+      },
+      "repeated_mistakes": [
+        "Key detail #1 only 42% inside the 9x16 frame",
+        "Key detail #1 only 53% inside the 9x16 frame",
+        "Key detail #1 only 70% inside the 9x16 frame",
+        "Key detail #1 only 75% inside the 16x9 frame",
+        "Key sound 'amber flicker' not audible above the bed (+1.8 dB)",
+        "Key sound 'ambulance' not audible above the bed (+1.5 dB)",
+        "Key sound 'ambulance' not audible above the bed (+1.6 dB)",
+        "Key sound 'ambulance' not audible above the bed (+2.9 dB)",
+        "Key sound 'lens fade' not audible above the bed (+2.1 dB)",
+        "Key sound 'light change' not audible above the bed (+1.5 dB)",
+        "Key sound 'light change' not audible above the bed (+1.7 dB)",
+        "Key sound 'light return' not audible above the bed (+2.0 dB)",
+        "Key sound 'sensor ping' not audible above the bed (+1.9 dB)",
+        "No sound made by the protagonist or by its contact with the world"
+      ],
+      "next_video_fix": {},
+      "performance": "no data yet",
+      "lint": {
+        "score": 85,
+        "checks": {
+          "hook_in_first_5s": true,
+          "runtime_60_90s": false,
+          "shots_8_to_14": true,
+          "one_central_question": true,
+          "ending_answer_given": true,
+          "pov_height_set": true,
+          "sound_planned_every_shot": true,
+          "protagonist_sound_present": false,
+          "key_sound_marked": true,
+          "facts_have_sources": true,
+          "title_max_100": true,
+          "simple_english_short_sentences": true,
+          "no_links_in_captions": true
+        }
+      }
     }
   }
 }

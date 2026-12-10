@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 02:55 (Asia/Bangkok)",
-  "last_daily": "2026-12-10",
+  "updated": "2026-12-11 03:13 (Asia/Bangkok)",
+  "last_daily": "2026-12-11",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -107,52 +107,52 @@
     "final_qc": {
       "name": "Final Quality Control Agent",
       "topic": "YouTube altered or synthetic content disclosure",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-11",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 3,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
+        "medium": 3,
         "high": 0
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 6,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     },
     "publishing": {
       "name": "Publishing Agent",
       "topic": "how YouTube says recommendations work (official sources only)",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-11",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 3,
       "by_reliability": {
         "low": 0,
         "medium": 0,
-        "high": 0
+        "high": 3
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 8,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     },
     "analytics": {
       "name": "Analytics Agent",
       "topic": "retention curve analysis",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-11",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 3,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
-        "high": 0
+        "medium": 2,
+        "high": 1
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 6,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     },
     "learning": {
@@ -173,8 +173,98 @@
       "applied": 0
     }
   },
-  "kb_total": 17,
+  "kb_total": 26,
   "kb_recent": [
+    {
+      "date": "2026-12-11",
+      "agent": "analytics",
+      "topic": "retention curve analysis",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การวัด retention ต้องมีขนาดตัวอย่างและพลังสถิติที่เพียงพอ",
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "title": "Power (statistics)"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "analytics",
+      "topic": "retention curve analysis",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "ค่าการเก็บรักษาที่สูงเกินไปอาจเป็นผลของ regression toward the mean",
+      "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+      "title": "Regression toward the mean"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "analytics",
+      "topic": "retention curve analysis",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "เมตริกการเก็บรักษาผู้ชมอาจมีความสัมพันธ์กับพฤติกรรมก่อนหน้า",
+      "url": "https://doi.org/10.1145/3543873.3584654",
+      "title": "Measuring e-Commerce Metric Changes in Online Experiments"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "publishing",
+      "topic": "how YouTube says recommendations work (official sources only)",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "อัปเดตใหม่มุ่งขยายผู้ชม",
+      "url": "https://www.youtube.com/watch?v=IaszQaGHi5w",
+      "title": "Made On YouTube 2026 | Creator Roundup"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "publishing",
+      "topic": "how YouTube says recommendations work (official sources only)",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube มีการทดสอบ A/B สำหรับภาพปก Shorts",
+      "url": "https://www.youtube.com/watch?v=D-FBTLrVsTM",
+      "title": "New! Custom Shorts thumbnails, Ask Studio multitasking, multi-track editing in YouTube Create"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "publishing",
+      "topic": "how YouTube says recommendations work (official sources only)",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การทดสอบ A/B ของภาพปกช่วยเพิ่มการคลิก",
+      "url": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+      "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "final_qc",
+      "topic": "YouTube altered or synthetic content disclosure",
+      "reliability": "medium",
+      "evidence_type": "opinion",
+      "key_point_th": "การเปิดเผยต้องทำอย่างชัดเจนและมองเห็นได้",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+      "title": "YouTube: disclosing altered or synthetic content"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "final_qc",
+      "topic": "YouTube altered or synthetic content disclosure",
+      "reliability": "medium",
+      "evidence_type": "hypothesis",
+      "key_point_th": "นโยบายการทำเงินของ YouTube ห้ามเนื้อหาที่ซ้ำหรือไม่เป็นของแท้",
+      "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+      "title": "YouTube channel monetization policies (reused / inauthentic content)"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "final_qc",
+      "topic": "YouTube altered or synthetic content disclosure",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube ต้องการให้ผู้สร้างเปิดเผยเนื้อหาที่ถูกดัดแปลงหรือสร้างด้วย AI",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+      "title": "YouTube: disclosing altered or synthetic content"
+    },
     {
       "date": "2026-12-10",
       "agent": "post_production_review",
@@ -204,96 +294,6 @@
       "key_point_th": "J cut ทำให้ผู้ชมคาดหวังภาพต่อไป",
       "url": "https://en.wikipedia.org/wiki/J_cut",
       "title": "J cut"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "editing_sound",
-      "topic": "why professional cuts hold attention (cut timing and rhythm)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การใช้ L cut ช่วยให้เสียงต่อเนื่อง",
-      "url": "https://en.wikipedia.org/wiki/L_cut",
-      "title": "L cut"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "editing_sound",
-      "topic": "why professional cuts hold attention (cut timing and rhythm)",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การตัดกระโดดทำให้ผู้ชมไม่เบื่อ",
-      "url": "https://doi.org/10.5210/fm.v26i2.10547",
-      "title": "The great jump cut (r)evolution: A case for studying the evolution of vlogging production techniques"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "visual_design",
-      "topic": "character consistency across AI-generated shots",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "เส้นนำสายตาช่วยให้ผู้ชมโฟกัสที่ตัวละครหลักอย่างต่อเนื่อง",
-      "url": "https://en.wikipedia.org/wiki/Leading_lines",
-      "title": "Leading lines"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "visual_design",
-      "topic": "character consistency across AI-generated shots",
-      "reliability": "medium",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การหมุนค่า KV‑cache ตามวิดีโอช่วยลดข้อผิดพลาดควิซท์ชันในช่วงเวลาต่อเนื่อง",
-      "url": "https://arxiv.org/pdf/2611.26334v1",
-      "title": "Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "visual_design",
-      "topic": "character consistency across AI-generated shots",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "CopyCat โมเดลช่วยให้รายละเอียดสีของตัวละครคงที่ระหว่างภาพ",
-      "url": "https://arxiv.org/pdf/2608.00674v1",
-      "title": "CopyCat: Improving Fine-Grained Subject Consistency in Subject-to-Image Models within Seconds"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "story_director",
-      "topic": "hook design in the first 3 seconds",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "วัตถุที่แสดงในตอนแรกต้องมีบทบาทต่อเนื่อง",
-      "url": "https://en.wikipedia.org/wiki/Chekhov's_gun",
-      "title": "Chekhov's gun"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "story_director",
-      "topic": "hook design in the first 3 seconds",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "จังหวะเร็วใน 3 วินาทีแรกช่วยดึงความสนใจ",
-      "url": "https://doi.org/10.3389/fpsyg.2026.1971219",
-      "title": "Linking perceived film and television narrative rhythm with audience emotional immersion: the mediating paths of attention allocation and narrative transportation"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "story_director",
-      "topic": "hook design in the first 3 seconds",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เปิดเรื่องด้วยมุมมองระดับตาเพื่อกระตุ้นความเห็นใจและการจมอยู่ในเรื่อง",
-      "url": "https://doi.org/10.1371/journal.pone.0259420",
-      "title": "How narrative transportation in movies affects audiences’ positive word-of-mouth: The mediating role of emotion"
-    },
-    {
-      "date": "2026-12-09",
-      "agent": "research",
-      "topic": "source verification and lateral reading",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เสียงที่ไม่ได้เชื่อมโดยตรงกับอาหารสามารถเปลี่ยนการรับรู้รสชาติของผู้บริโภคได้",
-      "url": "https://doi.org/10.1163/22134808-20191403",
-      "title": "Extrinsic Auditory Contributions to Food Perception & Consumer Behaviour: an Interdisciplinary Review"
     }
   ],
   "pending": [
@@ -374,6 +374,46 @@
         "https://doi.org/10.69560/cujast.1843247"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-007",
+      "role": "final_qc",
+      "created": "2026-12-11",
+      "lesson_en": "Add a synthetic‑content disclosure step to the publishing checklist.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าทุกคลิปที่ใช้ AI มีการเปิดเผยตามนโยบายของ YouTube",
+      "evidence": [
+        "https://support.google.com/youtube/answer/14328491?hl=en"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-008",
+      "role": "publishing",
+      "created": "2026-12-11",
+      "lesson_en": "Add thumbnail A/B test step to the production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อเพิ่มโอกาสที่อัลกอริทึมแนะนำวิดีโอ",
+      "evidence": [
+        "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+        "https://www.youtube.com/watch?v=D-FBTLrVsTM"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-009",
+      "role": "analytics",
+      "created": "2026-12-11",
+      "lesson_en": "Add a brief visual cue at the start to signal the upcoming decision point.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ชมเข้าใจเหตุการณ์สำคัญเร็วขึ้นและลดการละทิ้งตอนเริ่มต้น",
+      "evidence": [
+        "https://doi.org/10.1145/3543873.3584654"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [],
@@ -452,6 +492,39 @@
       "hypothesis": "Automated perceptual metric (C1) flags visual artefacts more accurately than manual review",
       "metric": "Precision of artefact flagging",
       "min_n": 10,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-008",
+      "role": "final_qc",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a visual overlay disclosure on synthetic videos will increase viewer trust scores.",
+      "metric": "Average viewer trust rating (1‑5) in post‑view survey",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-009",
+      "role": "publishing",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Dynamic thumbnails that achieve higher CTR will receive more recommendation impressions",
+      "metric": "Number of recommendation impressions per video",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-010",
+      "role": "analytics",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เปลี่ยน thumbnail ให้แสดงภาพจากระดับสายตาของตัวละครจะเพิ่ม retention ใน 10 วินาทีแรก",
+      "metric": "average view duration first 10 seconds",
+      "min_n": 30,
       "result": null,
       "n": 0
     }
@@ -578,9 +651,43 @@
       "protagonist": null
     },
     {
+      "story": "STORY-008",
+      "version": "v1",
+      "date": "2026-12-10",
+      "verdict": "PASS",
+      "revise_issues": 0,
+      "notes": 22,
+      "by_role": {
+        "story_director": 10,
+        "visual_design": 6,
+        "editing_sound": 6
+      },
+      "key_sound_fail_rate": 0.4,
+      "duration_s": 76.0,
+      "lint": 92,
+      "protagonist": "city pothole"
+    },
+    {
+      "story": "STORY-009",
+      "version": "v1",
+      "date": "2026-12-10",
+      "verdict": "PASS",
+      "revise_issues": 0,
+      "notes": 39,
+      "by_role": {
+        "story_director": 10,
+        "visual_design": 10,
+        "editing_sound": 19
+      },
+      "key_sound_fail_rate": 1.0,
+      "duration_s": 54.0,
+      "lint": 85,
+      "protagonist": null
+    },
+    {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -604,17 +711,22 @@
     {
       "collected_at": "2026-12-08T23:14:01.269Z",
       "videos_with_data": 0
+    },
+    {
+      "collected_at": "2026-12-09T23:14:01.254Z",
+      "videos_with_data": 4
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
   "sources": {
-    "ok": 26,
-    "error": 4,
+    "ok": 33,
+    "error": 5,
     "errors": {
       "openalex_strategy": "HTTPError: HTTP Error 429: Too Many Requests",
       "openalex_factcheck": "HTTPError: HTTP Error 429: Too Many Requests",
       "openalex_suspense": "HTTPError: HTTP Error 429: Too Many Requests",
-      "cf_changelog": "ParseError: no element found: line 9481, column 247"
+      "cf_changelog": "ParseError: no element found: line 9481, column 247",
+      "search_central": "HTTPError: HTTP Error 404: Not Found"
     }
   },
   "weekly": null

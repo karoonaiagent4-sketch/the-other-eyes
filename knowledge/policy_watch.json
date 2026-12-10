@@ -1,0 +1,23 @@
+{
+  "watch_yt_altered": {
+    "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "sha256": "1c5c0ed2f37d9cb164acc7ee22f48689d20ea43abe2ec14f059a9eb3f30c3d1c",
+    "checked": "2026-12-11",
+    "chars": 10092,
+    "last_change": "2026-12-11"
+  },
+  "watch_yt_inauthentic": {
+    "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+    "sha256": "ae1c29d1ccee092092e9242d293a95f98d4391cdb30c64574e9752fdc4d074ec",
+    "checked": "2026-12-11",
+    "chars": 28013,
+    "last_change": "2026-12-11"
+  },
+  "watch_meta_ai_label": {
+    "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+    "sha256": "bf535a8bf543873db2ecf72f71c6cb302ddf24f703ce29cf91f9c98ff546e67a",
+    "checked": "2026-12-11",
+    "chars": 15596,
+    "last_change": "2026-12-11"
+  }
+}

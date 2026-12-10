@@ -77,6 +77,46 @@
         "https://doi.org/10.69560/cujast.1843247"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-007",
+      "role": "final_qc",
+      "created": "2026-12-11",
+      "lesson_en": "Add a synthetic‑content disclosure step to the publishing checklist.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าทุกคลิปที่ใช้ AI มีการเปิดเผยตามนโยบายของ YouTube",
+      "evidence": [
+        "https://support.google.com/youtube/answer/14328491?hl=en"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-008",
+      "role": "publishing",
+      "created": "2026-12-11",
+      "lesson_en": "Add thumbnail A/B test step to the production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อเพิ่มโอกาสที่อัลกอริทึมแนะนำวิดีโอ",
+      "evidence": [
+        "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+        "https://www.youtube.com/watch?v=D-FBTLrVsTM"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-009",
+      "role": "analytics",
+      "created": "2026-12-11",
+      "lesson_en": "Add a brief visual cue at the start to signal the upcoming decision point.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ชมเข้าใจเหตุการณ์สำคัญเร็วขึ้นและลดการละทิ้งตอนเริ่มต้น",
+      "evidence": [
+        "https://doi.org/10.1145/3543873.3584654"
+      ],
+      "status": "pending"
     }
   ]
 }

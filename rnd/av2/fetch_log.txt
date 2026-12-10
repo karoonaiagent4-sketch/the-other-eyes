@@ -1,0 +1,37 @@
+WARN dl https://live.staticflickr.com/5834/20785035538_65f999f3ed_b.jpg HTTP Error 403: Forbidden
+woman looking at smartphone 10
+WARN dl https://live.staticflickr.com/3752/11575631103_c3387b13cb_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/119/270487090_f71920a6f8_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/7343/9920338006_c26a1a2936_b.jpg HTTP Error 403: Forbidden
+person using phone in bed 10
+WARN dl https://live.staticflickr.com/7297/12382472143_e61cdf7d0c_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/7764/26921029834_fc18b275a9_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/4028/4210142723_29db4244ce_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/8437/7854134224_056f0b1ece_b.jpg HTTP Error 403: Forbidden
+cat watching owner 10
+WARN dl https://live.staticflickr.com/1074/531719618_1249e62cfd.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/3309/3638385791_9d7308553e_b.jpg HTTP Error 403: Forbidden
+cat sitting on table 10
+WARN dl https://live.staticflickr.com/4769/25820660658_f64f65db4d_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/6209/6098494886_55d147b943_b.jpg HTTP Error 403: Forbidden
+cat paw on phone 10
+WARN dl https://upload.wikimedia.org/wikipedia/commons/c/c1/Cat_staring_at_camera.jpg HTTP Error 429: Too many requests (f061ab2)
+cat staring at camera 10
+WARN dl https://live.staticflickr.com/1020/682390157_3d1f46917e_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/222/500184773_a2b15657f1.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/1336/579761138_2384373a41_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/4042/4179761302_6222304e36_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/212/500139740_70992a4b40.jpg HTTP Error 403: Forbidden
+cat on laptop keyboard 10
+WARN dl https://live.staticflickr.com/5613/15722777471_76acd1f9af_b.jpg HTTP Error 403: Forbidden
+smartphone on floor 10
+WARN dl https://live.staticflickr.com/8285/29090607831_9bdc581654_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/7381/16363735956_d65e4d5215.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/2002/2892135489_ca0ff85f6d_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/3305/3641323612_1d746a9029_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/4022/4348618025_a013109949_b.jpg HTTP Error 403: Forbidden
+cat lying on floor looking up 10
+WARN dl https://live.staticflickr.com/2284/2269147676_9582ebd3a1_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/7047/6816038086_0158b0ef47_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/7540/16314362225_7740c415b3_b.jpg HTTP Error 403: Forbidden
+person laughing at phone 10

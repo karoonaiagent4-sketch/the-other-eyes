@@ -263,6 +263,256 @@
         "9x16": 16272486004
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "review_notes": [
+        {
+          "aspect": "16x9",
+          "timecode": "00:00:25.000",
+          "problem": "The water surface in the hole is flat and still. There are no visible raindrops falling into the hole or tiny splashes rising, as required by the shot list for S01.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:00:30.000",
+          "problem": "The visual transition from the filled hole (00:00:27.500) to the empty hole (00:00:30.000) is abrupt. The water disappears instantly without the 'drain out' action described in the story (S05).",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:00:37.500",
+          "problem": "The water in the hole is dry and empty, but the surrounding asphalt is heavily wet and glossy with large puddles. The lighting and mood feel disconnected (dry hole vs. wet road).",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:00:55.000",
+          "problem": "The text 'S07' appears floating in the center of the empty hole. This looks like a placeholder or a production error rather than a natural part of the world.",
+          "owner": "Editing & Sound",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S03",
+          "problem": "Key detail #1 only 53% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:00.000",
+          "problem": "The protagonist (the pothole) is out of frame during the opening hook. The camera is looking down at the sky or a wet surface, not at the hole.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:01:00.000",
+          "problem": "The shape of the pothole has morphed into a 'peanut' or 'double-bowl' shape with a distinct waist. This contradicts the circular shape seen in previous shots (S04) and the standard shape of a pothole.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:00.00",
+          "problem": "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "00:18.50",
+          "problem": "Key sound 'car engine low' not audible above the bed (+2.8 dB)",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "16x9+9x16",
+          "timecode": "plan",
+          "problem": "No sound made by the protagonist or by its contact with the world",
+          "owner": "Story Director",
+          "serious": false
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:01:07.500",
+          "problem": "The caption 'Empty again' appears in the bottom right corner. In a 16:9 frame, this is a safe area, but the text is small and low contrast against the dark asphalt.",
+          "owner": "Editing & Sound",
+          "serious": false
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S01",
+          "problem": "Key detail #1 only 70% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 19,
+      "story_id": "STORY-008",
+      "title": "The Pothole's Choice",
+      "synopsis_th": "ฝนตกลงในหลุมถนนมุมต่ำ มันรอคอยว่าจะเต็มหรือยังคงว่าง รถยนต์ผ่านมาทำให้เกิดการพ่นน้ำและทำให้หลุมว่างเปล่าอีกครั้ง",
+      "version": "v1",
+      "asset_hash": "472675ef1f258a843a766a2a02441f49e05b884c192751ca753fb1b3104022f6",
+      "copy_hash": "0d3c8cacef593f86908b55cf9d9b5ffc93d4b0427891136436ea83c69d7c2d55",
+      "copy": {
+        "youtube": {
+          "title": "The Pothole's Choice",
+          "description": "A pothole watches rain fill it. Will it stay empty? See how a passing car decides its fate.",
+          "synthetic_media_disclosure": true
+        },
+        "facebook": {
+          "title": "The Pothole's Choice",
+          "description": "Rain falls into a pothole. Will it fill up? A car splash changes everything. Watch the silent story.",
+          "is_ai_generated": true
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS · ข้อสังเกต 8 ข้อ (ดูด้านล่าง)",
+        "9x16": "PASS · ข้อสังเกต 14 ข้อ (ดูด้านล่าง)"
+      },
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "STORY-008_16x9_v1.mp4",
+        "9x16": "STORY-008_9x16_v1.mp4"
+      },
+      "artifacts": {
+        "16x9": 16361346551,
+        "9x16": 16361086102
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "review_notes": [
+        {
+          "aspect": "16x9",
+          "timecode": "00:00",
+          "problem": "The opening shot is a low-angle, ground-level view of the traffic light. The show bible requires the opening image to be at the protagonist's eye height (from the top of the light looking down).",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:12",
+          "problem": "The on-screen text 'Siren Detected' is extremely small and located near the bottom edge of the frame on the dark background.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:25",
+          "problem": "The lens color state is ambiguous. The top lens is glowing yellow/amber, but the middle lens also has a strong green glow, making it unclear which light is actually on.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:30",
+          "problem": "Visual continuity error with the ambulance. In the previous shot (00:25), the ambulance is on the left side of the frame, but in this shot (00:30), it has jumped to the right side.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "16x9",
+          "timecode": "00:40",
+          "problem": "The traffic light shows both the red and green lenses glowing simultaneously.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S01",
+          "problem": "Key detail #1 only 53% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S06",
+          "problem": "Key detail #1 only 53% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "S08",
+          "problem": "Key detail #1 only 42% inside the 9x16 frame",
+          "owner": "Story Director",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:05.000",
+          "problem": "The question text ('Will I give green to the ambulance in time?') is positioned on the right side of the frame and is cut off or obscured by the traffic light housing, making it unreadable.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:10.000",
+          "problem": "The 'Siren detected' label is partially cut off on the right edge of the frame.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:30.000",
+          "problem": "The top red lens of the traffic light appears to be melting or morphing into the glass of the green lens below it.",
+          "owner": "Visual Design",
+          "serious": true
+        },
+        {
+          "aspect": "9x16",
+          "timecode": "00:00:37.500",
+          "problem": "The traffic light housing is warped; the red lens is distorted and the amber lens below it looks like a melted blob rather than a standard lens.",
+          "owner": "Visual Design",
+          "serious": true
+        }
+      ],
+      "review_notes_total": 28,
+      "story_id": "STORY-009",
+      "title": "The Traffic Light's Choice",
+      "synopsis_th": "ไฟจราจรสูง 3 เมตรมองถนนและได้ยินเสียงไซเรนรถพยาบาล ต้องตัดสินใจว่าจะเปลี่ยนเป็นสีเขียวทันเวลาไหม ไฟเลือกให้สีเขียวพอดีกับรถพยาบาลผ่านไป",
+      "version": "v1",
+      "asset_hash": "6a81b649653f7867a87e92fd43bc553a494b2743c15982895240fa0cbaa08d33",
+      "copy_hash": "58dd5b564df4d4f844b83df5f242e9595ad1069c06ed71d523c4690b3fa1f646",
+      "copy": {
+        "youtube": {
+          "title": "The Traffic Light's Choice",
+          "description": "",
+          "synthetic_media_disclosure": true
+        },
+        "facebook": {
+          "title": "The Traffic Light's Choice",
+          "description": "",
+          "is_ai_generated": true
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS · ข้อสังเกต 17 ข้อ (ดูด้านล่าง)",
+        "9x16": "PASS · ข้อสังเกต 22 ข้อ (ดูด้านล่าง)"
+      },
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "STORY-009_16x9_v1.mp4",
+        "9x16": "STORY-009_9x16_v1.mp4"
+      },
+      "artifacts": {
+        "16x9": 16361366352,
+        "9x16": 16361456093
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

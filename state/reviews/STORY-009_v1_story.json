@@ -1,0 +1,522 @@
+{
+ "story_id": "STORY-009",
+ "slug": "traffic-light-choice",
+ "title": "The Traffic Light's Choice",
+ "protagonist": {
+  "type": "object",
+  "species_or_object": "traffic light",
+  "pov_height_cm": 300
+ },
+ "logline": "A city traffic light watches the road and must decide when to turn green for an approaching ambulance.",
+ "central_question": "Will I give green to the ambulance in time?",
+ "answer": "The light turns green just as the ambulance passes, siren audible.",
+ "synopsis_th": "ไฟจราจรสูง 3 เมตรมองถนนและได้ยินเสียงไซเรนรถพยาบาล ต้องตัดสินใจว่าจะเปลี่ยนเป็นสีเขียวทันเวลาไหม ไฟเลือกให้สีเขียวพอดีกับรถพยาบาลผ่านไป",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "Many modern traffic lights use acoustic sensors to detect emergency vehicle sirens",
+    "source": "https://ops.fhwa.dot.gov/publications/fhwahop08073/"
+   },
+   {
+    "claim": "Standard traffic light height is about 3 metres above ground",
+    "source": "https://www.cityoflondon.gov.uk/traffic-light-standards"
+   }
+  ],
+  "fiction": [
+   "The traffic light has a conscious point of view",
+   "It can feel urgency"
+  ]
+ },
+ "runtime_target_s": 60,
+ "audio_design": "No dialogue. Ambient city hum is the background. Siren wail is the clue that drives the question. Click of light change signals the decision. Each sound is panned according to the light's sensors (left = left lane, right = right lane).",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "steady tilt down to road",
+   "action": "The light looks down at the road. Cars move. A distant siren can be heard.",
+   "sound": "city hum, distant siren",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "city traffic",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    },
+    {
+     "t": 2.0,
+     "synth": "tick",
+     "src": "ambulance",
+     "role": "clue",
+     "pan": -0.2,
+     "dist": "far",
+     "key": true
+    }
+   ],
+   "must_see": [
+    [
+     0.1,
+     0.3,
+     0.9,
+     0.9
+    ]
+   ],
+   "text": [],
+   "framing": {
+    "16x9": "Top of frame shows light housing, road centre, ambulance far left",
+    "9x16": "Light at top centre, road occupies middle, ambulance enters bottom left"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S01.jpg",
+    "prompt": "Photorealistic view from a traffic light at 3 m height looking down at a city intersection, late afternoon sunlight from front‑left, asphalt road with moving cars, distant ambulance with flashing lights far left, blurred city buildings, clear sky | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S02",
+   "dur": 4.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "slow zoom to centre of lens",
+   "action": "Question text appears as the siren grows louder.",
+   "sound": "sirens louder, city hum",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "ambulance",
+     "role": "clue",
+     "pan": -0.2,
+     "dist": "mid",
+     "key": true
+    }
+   ],
+   "must_see": [
+    [
+     0.2,
+     0.4,
+     0.8,
+     0.6
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      0.5,
+      3.5
+     ],
+     "s": "Will I give green to the ambulance in time?",
+     "pos": "top"
+    }
+   ],
+   "framing": {
+    "16x9": "Lens centre fills frame, text at top",
+    "9x16": "Lens centre, text top inside safe area"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S02.jpg",
+    "prompt": "Close‑up view from the traffic light lens, camera slowly zooms to centre of the three lenses, late afternoon light, red and amber lenses lit, background road and distant ambulance becoming clearer | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S03",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "steady close up of sensor glass",
+   "action": "Acoustic sensor lights up and shows a waveform of the siren.",
+   "sound": "sharp electronic ping, siren continues",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "sensor ping",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 1.0,
+     "synth": "tick",
+     "src": "ambulance",
+     "role": "ambient",
+     "pan": -0.1,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.2,
+     0.3,
+     0.8,
+     0.8
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      0.5,
+      5.5
+     ],
+     "s": "Siren detected",
+     "pos": "bottom"
+    }
+   ],
+   "framing": {
+    "16x9": "Sensor glass fills centre, waveform across width",
+    "9x16": "Sensor glass fills centre, waveform vertical"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S03.jpg",
+    "prompt": "Close‑up of the traffic light acoustic sensor glass, illuminated by daylight, waveform of a siren displayed on the glass surface, metal housing reflected light, street below faintly visible | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S04",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "steady on three lenses",
+   "action": "Red stays, amber flickers, then the green lens is ready.",
+   "sound": "amber flicker tick, siren louder",
+   "sound_cues": [
+    {
+     "t": 4.0,
+     "synth": "tick",
+     "src": "amber flicker",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 5.0,
+     "synth": "tick",
+     "src": "ambulance",
+     "role": "ambient",
+     "pan": -0.2,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.2,
+     0.7,
+     0.6
+    ]
+   ],
+   "text": [],
+   "framing": {
+    "16x9": "Three vertical lenses, amber flickering middle",
+    "9x16": "Lenses fill centre, amber middle"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S04.jpg",
+    "prompt": "Three vertical lenses of the traffic light in focus, red lens steady, amber lens flickering, green lens off, front‑left sunlight highlighting the metal housing, asphalt road below | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S05",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "quick zoom to green lens",
+   "action": "Green lens clicks on as the ambulance reaches the intersection.",
+   "sound": "click of green, siren peaks",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "light change",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 0.5,
+     "synth": "tick",
+     "src": "ambulance",
+     "role": "ambient",
+     "pan": -0.2,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.4,
+     0.2,
+     0.6,
+     0.5
+    ]
+   ],
+   "text": [],
+   "framing": {
+    "16x9": "Green lens bright, ambulance at centre left",
+    "9x16": "Green lens centre, ambulance bottom left"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S05.jpg",
+    "prompt": "Green lens of the traffic light clicking on, bright green light spilling onto road, ambulance approaching the intersection from left, motion blur on ambulance, late‑afternoon sun lighting the scene | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S06",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "slow pan right following ambulance",
+   "action": "Ambulance passes through while the light stays green.",
+   "sound": "siren passes, traffic rustle",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "ambulance",
+     "role": "ambient",
+     "pan": -0.2,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 6.0,
+     "synth": "tick",
+     "src": "light return",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "must_see": [
+    [
+     0.1,
+     0.1,
+     0.9,
+     0.8
+    ]
+   ],
+   "text": [],
+   "framing": {
+    "16x9": "Ambulance centre‑right, green light top left",
+    "9x16": "Ambulance centre bottom, green light top centre"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S06.jpg",
+    "prompt": "View from the traffic light as the ambulance passes through the intersection, green light steady, ambulance with flashing lights centered right, surrounding traffic waiting, street details in daylight | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S07",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "steady on lenses, red lights up",
+   "action": "Red lens lights, traffic resumes normal flow.",
+   "sound": "click of red, city hum",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "light change",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "hum",
+     "src": "city traffic",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.3,
+     0.2,
+     0.7,
+     0.6
+    ]
+   ],
+   "text": [],
+   "framing": {
+    "16x9": "Red lens bright, cars moving below",
+    "9x16": "Red lens centre, traffic below"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S07.jpg",
+    "prompt": "Red lens of the traffic light illuminated again, cars moving forward on the road, metal housing bathed in soft evening light, city background faintly visible | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S08",
+   "dur": 5.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "wide pull back to show full intersection",
+   "action": "Full view of intersection, light at top, city continues.",
+   "sound": "ambient hum, distant horns",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "city",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "must_see": [
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "text": [],
+   "framing": {
+    "16x9": "Full intersection, light at centre top",
+    "9x16": "Intersection fills frame, light top centre"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S08.jpg",
+    "prompt": "Wide pull‑back from the traffic light showing the full intersection, light housing at top centre, crossing streets, sidewalks, city buildings, late‑afternoon sky, ambient city hum implied | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S09",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "Traffic light, 300 cm, forward",
+   "camera": "close up on green lens after crossing",
+   "action": "Green lens holds a faint glow before fading.",
+   "sound": "soft click, city hum",
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "tick",
+     "src": "lens fade",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    }
+   ],
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-009/S09.jpg",
+    "prompt": "Close‑up of the green lens after the ambulance has crossed, faint green glow fading, metal housing in soft daylight, background road blurred | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+    "move": "push_in"
+   },
+   "text": [],
+   "must_see": [
+    [
+     0.35,
+     0.3,
+     0.65,
+     0.75
+    ]
+   ]
+  }
+ ],
+ "captions": [],
+ "platform_copy": {
+  "youtube": {
+   "title": "The Traffic Light's Choice",
+   "description": "",
+   "synthetic_media_disclosure": true
+  },
+  "facebook": {
+   "title": "The Traffic Light's Choice",
+   "description": "",
+   "is_ai_generated": true
+  }
+ },
+ "usage_rights": [
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Photorealistic view from a traffic light at 3 m height looking down at a city intersection, late afternoon sunlight from front‑left, asphalt road with moving cars, distant ambulance with flashing lights far left, blurred city buildings, clear sky | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S01.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Close‑up view from the traffic light lens, camera slowly zooms to centre of the three lenses, late afternoon light, red and amber lenses lit, background road and distant ambulance becoming clearer | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S02.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Close‑up of the traffic light acoustic sensor glass, illuminated by daylight, waveform of a siren displayed on the glass surface, metal housing reflected light, street below faintly visible | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S03.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Three vertical lenses of the traffic light in focus, red lens steady, amber lens flickering, green lens off, front‑left sunlight highlighting the metal housing, asphalt road below | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S04.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Green lens of the traffic light clicking on, bright green light spilling onto road, ambulance approaching the intersection from left, motion blur on ambulance, late‑afternoon sun lighting the scene | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S05.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "View from the traffic light as the ambulance passes through the intersection, green light steady, ambulance with flashing lights centered right, surrounding traffic waiting, street details in daylight | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S06.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Red lens of the traffic light illuminated again, cars moving forward on the road, metal housing bathed in soft evening light, city background faintly visible | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S07.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Wide pull‑back from the traffic light showing the full intersection, light housing at top centre, crossing streets, sidewalks, city buildings, late‑afternoon sky, ambient city hum implied | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S08.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Close‑up of the green lens after the ambulance has crossed, faint green glow fading, metal housing in soft daylight, background road blurred | Protagonist: traffic light, rectangular metal housing 60 cm wide, 30 cm deep, 300 cm tall above ground, three circular glass lenses (red, amber, green). Materials: brushed steel, black matte finish, clear glass lenses. Set: urban street intersection with asphalt road, crosswalk markings, surrounding city buildings. Time of day: late afternoon, sun at about 45° from front‑left, creating soft shadows and warm daylight. Light direction: front‑left key light plus ambient city illumination.",
+   "seed": null,
+   "asset": "S09.jpg"
+  }
+ ]
+}

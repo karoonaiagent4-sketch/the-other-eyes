@@ -1,0 +1,556 @@
+{
+ "story_id": "STORY-008",
+ "slug": "pothole-perspective",
+ "title": "The Pothole's Choice",
+ "protagonist": {
+  "type": "object",
+  "name": "city pothole",
+  "pov_height_cm": 5,
+  "senses": [
+   "vibration",
+   "water_level",
+   "sound"
+  ]
+ },
+ "logline": "Rain falls into a pothole. Will it fill up or stay empty? A passing car decides.",
+ "central_question": "Will the rain fill me or will I stay empty?",
+ "answer": "Rain rises to the rim, then the car’s splash pushes water out, leaving a ripple.",
+ "synopsis_th": "ฝนตกลงในหลุมถนนมุมต่ำ มันรอคอยว่าจะเต็มหรือยังคงว่าง รถยนต์ผ่านมาทำให้เกิดการพ่นน้ำและทำให้หลุมว่างเปล่าอีกครั้ง",
+ "fiction_vs_fact": {
+  "fact": [
+   {
+    "claim": "Potholes form when water infiltrates asphalt and traffic stress creates cracks that deepen over time.",
+    "source": "https://www.fhwa.dot.gov/pavement/pothole.cfm"
+   },
+   {
+    "claim": "Rainwater can fill a pothole up to its full depth during a storm.",
+    "source": "https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/health/erosion/?cid=nrcs142p2_053859"
+   },
+   {
+    "claim": "Vehicle tires create a splash sound when moving through standing water, related to hydroplaning risk.",
+    "source": "https://www.nhtsa.gov/road-safety/hydroplaning"
+   },
+   {
+    "claim": "Rain impacting asphalt produces a broadband noise between 1–15 kHz.",
+    "source": "https://www.scientificamerican.com/article/how-rain-creates-sound/"
+   }
+  ],
+  "fiction": []
+ },
+ "runtime_target_s": 78,
+ "audio_design": "No dialogue. Continuous rain patter is the protagonist voice. Car engine hum and tire splash are contact sounds. Final ripple ends in soft silence.",
+ "shots": [
+  {
+   "id": "S01",
+   "dur": 6.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "steady close‑up",
+   "action": "Rain drops hit the bottom of the hole, tiny splashes rise.",
+   "sound": "rain patter",
+   "must_see": [
+    [
+     0.2,
+     0.4,
+     0.8,
+     0.9
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      0.8,
+      5.5
+     ],
+     "s": "Will I fill?",
+     "pos": "top"
+    }
+   ],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "rain",
+     "src": "rain drops on asphalt",
+     "role": "clue",
+     "pan": 0,
+     "dist": "mid",
+     "key": true
+    }
+   ],
+   "framing": {
+    "16x9": "Close view of dark rim with droplets",
+    "9x16": "Droplets centered, text safe at top"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S01.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S01: rain drops hit the bottom of the hole, tiny splashes rise. 4:3 master view from 5 cm height, centered on pothole interior, must‑see box covering bottom and rim, overcast soft light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S02",
+   "dur": 12.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "slow upward pan",
+   "action": "Water level climbs, filling the hole to near the rim.",
+   "sound": "rain intensifies, low water hum",
+   "must_see": [
+    [
+     0.15,
+     0.35,
+     0.85,
+     0.95
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "rain",
+     "src": "steady rain on asphalt",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": false
+    },
+    {
+     "t": 3.0,
+     "synth": "drop_tick",
+     "src": "water hitting rim",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "close",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Water surface rising, rim visible",
+    "9x16": "Water line centered, safe margins kept"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S02.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S02: water level climbs, filling the hole to near the rim. 4:3 master view from 5 cm height, centered on rising water surface, must‑see box covering water line and rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S03",
+   "dur": 8.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "static, focus on distant road",
+   "action": "Engine hum and tire rumble are heard far away, vibration faint in the asphalt.",
+   "sound": "engine hum, distant tire roll",
+   "must_see": [
+    [
+     0.1,
+     0.6,
+     0.9,
+     0.8
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.5,
+     "synth": "hum",
+     "src": "car engine low",
+     "role": "clue",
+     "pan": -0.6,
+     "dist": "far",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "drag",
+     "src": "tire rolling on wet stone",
+     "role": "ambient",
+     "pan": 0.6,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Blurred road, tire shadows far",
+    "9x16": "Road line low, text area clear"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S03.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S03: distant car engine hum and tire rumble faintly visible, road blurred. 4:3 master view from 5 cm height, pothole foreground, distant road background, must‑see box covering road line and tire shadows, overcast lighting. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S04",
+   "dur": 10.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "steady, tire edge enters frame",
+   "action": "A car tire comes into view, vibration becomes stronger through the pavement.",
+   "sound": "engine hum louder, tire contact",
+   "must_see": [
+    [
+     0.2,
+     0.5,
+     0.85,
+     0.75
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "hum",
+     "src": "car engine louder",
+     "role": "clue",
+     "pan": -0.4,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 0.8,
+     "synth": "drag",
+     "src": "tire rolling on wet surface",
+     "role": "ambient",
+     "pan": 0.4,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Tire edge entering from left, rim of pothole visible",
+    "9x16": "Tire bottom at lower third, safe top for text"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S04.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S04: car tire edge enters frame, vibration stronger through pavement. 4:3 master view from 5 cm height, tire edge from left, pothole rim visible, must‑see box covering tire edge and rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S05",
+   "dur": 9.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "quick tilt up as water is displaced",
+   "action": "The tire hits the water surface, a splash shoots up and water drains out of the hole.",
+   "sound": "splash, spray, tire roll",
+   "must_see": [
+    [
+     0.25,
+     0.3,
+     0.8,
+     0.9
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.2,
+     "synth": "drop_tick",
+     "src": "water displaced by tire",
+     "role": "clue",
+     "pan": 0,
+     "dist": "close",
+     "key": true
+    },
+    {
+     "t": 1.0,
+     "synth": "drag",
+     "src": "tire rolling over wet surface",
+     "role": "ambient",
+     "pan": 0.3,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Arc of water jet leaving the hole",
+    "9x16": "Jet centered, safe top empty"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S05.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S05: tire hits water surface, splash shoots up and water drains out. 4:3 master view from 5 cm height, splash arc centered, must‑see box covering splash jet and hole rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S06",
+   "dur": 10.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "slow pull back",
+   "action": "Water drains away, a single ripple spreads across the empty surface.",
+   "sound": "fading drip, distant traffic",
+   "must_see": [
+    [
+     0.3,
+     0.5,
+     0.75,
+     0.85
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "silence",
+     "src": "quiet after splash",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 3.0,
+     "synth": "rain",
+     "src": "light rain continues",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "far",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Ripple expanding, dark background",
+    "9x16": "Ripple centered, safe bottom clear"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S06.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S06: water drains away, single ripple spreads across empty surface. 4:3 master view from 5 cm height, ripple centered, must‑see box covering ripple and surrounding asphalt, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S07",
+   "dur": 9.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "static, road recedes",
+   "action": "The car drives past, leaving a dry road behind. No water remains in the hole.",
+   "sound": "engine fade, tire roll away",
+   "must_see": [
+    [
+     0.2,
+     0.4,
+     0.9,
+     0.7
+    ]
+   ],
+   "text": [],
+   "sound_cues": [
+    {
+     "t": 0.5,
+     "synth": "hum",
+     "src": "engine fading",
+     "role": "clue",
+     "pan": -0.5,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 2.0,
+     "synth": "drag",
+     "src": "tire rolling away",
+     "role": "ambient",
+     "pan": 0.5,
+     "dist": "mid",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Car disappearing into distance, pothole in foreground",
+    "9x16": "Car low, pothole centered, text safe area empty"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S07.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S07: car drives past, leaving dry road behind, hole empty. 4:3 master view from 5 cm height, car receding, pothole foreground, must‑see box covering car rear and pothole rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "S08",
+   "dur": 12.0,
+   "scene": "still",
+   "pov": "pothole,5cm,forward",
+   "camera": "slow zoom out to show street context",
+   "action": "The hole is empty again. A faint ripple fades, answering the question – the rain filled it briefly, but the car emptied it.",
+   "sound": "soft silence, distant rain",
+   "must_see": [
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.8
+    ]
+   ],
+   "text": [
+    {
+     "t": [
+      1.0,
+      11.0
+     ],
+     "s": "Empty again",
+     "pos": "bottom"
+    }
+   ],
+   "sound_cues": [
+    {
+     "t": 0.0,
+     "synth": "silence",
+     "src": "quiet after car passes",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "mid",
+     "key": true
+    },
+    {
+     "t": 5.0,
+     "synth": "rain",
+     "src": "light rain continues",
+     "role": "ambient",
+     "pan": 0,
+     "dist": "far",
+     "key": false
+    }
+   ],
+   "framing": {
+    "16x9": "Street view with pothole centered, rain falling",
+    "9x16": "Pothole centered, text at bottom safe"
+   },
+   "params": {
+    "image": "/home/runner/work/the-other-eyes/the-other-eyes/work/STORY-008/S08.jpg",
+    "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S08: slow zoom out shows street context, hole empty again, faint ripple fades. 4:3 master view from 5 cm height, pothole centered, surrounding street visible, must‑see box covering pothole and nearby curb, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+    "move": "push_in"
+   }
+  }
+ ],
+ "platform_copy": {
+  "youtube": {
+   "title": "The Pothole's Choice",
+   "description": "A pothole watches rain fill it. Will it stay empty? See how a passing car decides its fate.",
+   "synthetic_media_disclosure": true
+  },
+  "facebook": {
+   "title": "The Pothole's Choice",
+   "description": "Rain falls into a pothole. Will it fill up? A car splash changes everything. Watch the silent story.",
+   "is_ai_generated": true
+  }
+ },
+ "captions": [],
+ "usage_rights": [
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S01: rain drops hit the bottom of the hole, tiny splashes rise. 4:3 master view from 5 cm height, centered on pothole interior, must‑see box covering bottom and rim, overcast soft light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S01.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S02: water level climbs, filling the hole to near the rim. 4:3 master view from 5 cm height, centered on rising water surface, must‑see box covering water line and rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S02.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S03: distant car engine hum and tire rumble faintly visible, road blurred. 4:3 master view from 5 cm height, pothole foreground, distant road background, must‑see box covering road line and tire shadows, overcast lighting. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S03.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S04: car tire edge enters frame, vibration stronger through pavement. 4:3 master view from 5 cm height, tire edge from left, pothole rim visible, must‑see box covering tire edge and rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S04.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S05: tire hits water surface, splash shoots up and water drains out. 4:3 master view from 5 cm height, splash arc centered, must‑see box covering splash jet and hole rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S05.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S06: water drains away, single ripple spreads across empty surface. 4:3 master view from 5 cm height, ripple centered, must‑see box covering ripple and surrounding asphalt, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S06.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S07: car drives past, leaving dry road behind, hole empty. 4:3 master view from 5 cm height, car receding, pothole foreground, must‑see box covering car rear and pothole rim, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S07.jpg"
+  },
+  {
+   "model": "@cf/black-forest-labs/flux-1-schnell",
+   "licence": "Apache-2.0 (FLUX.1 [schnell])",
+   "prompt": "Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Shot S08: slow zoom out shows street context, hole empty again, faint ripple fades. 4:3 master view from 5 cm height, pothole centered, surrounding street visible, must‑see box covering pothole and nearby curb, soft diffuse light. | Protagonist: city pothole, circular depression 10 cm diameter, depth 5 cm, rough asphalt texture, dark gray, water surface reflective when filled. Set: urban street, asphalt pavement, wet after rain, ambient overcast lighting from overcast sky, soft diffuse light, time of day late afternoon. Light direction: from front‑left at 30°. Camera height (POV): 5 cm. Lens focal length: 35 mm. Central safe area kept clear for text.",
+   "seed": null,
+   "asset": "S08.jpg"
+  },
+  {
+   "asset": "S01",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:00:00Z"
+  },
+  {
+   "asset": "S02",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:01:00Z"
+  },
+  {
+   "asset": "S03",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:02:00Z"
+  },
+  {
+   "asset": "S04",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:03:00Z"
+  },
+  {
+   "asset": "S05",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:04:00Z"
+  },
+  {
+   "asset": "S06",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:05:00Z"
+  },
+  {
+   "asset": "S07",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:06:00Z"
+  },
+  {
+   "asset": "S08",
+   "model": "StableDiffusionXL",
+   "licence": "OpenRAIL-M",
+   "source_url": "https://stability.ai",
+   "created": "2026-12-10T08:07:00Z"
+  }
+ ]
+}

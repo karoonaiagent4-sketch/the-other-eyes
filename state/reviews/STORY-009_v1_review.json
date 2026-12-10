@@ -1,0 +1,437 @@
+{
+ "story_id": "STORY-009",
+ "version": "v1",
+ "files": {
+  "16x9": {
+   "file": "STORY-009_16x9_v1.mp4",
+   "sha256": "ea11157e28ba68f47a5d7acf9f64efd30fa3a04bfb0212ef9b2f2a7343a78184",
+   "verdict": "PASS",
+   "notes": 17,
+   "checks": {
+    "format": {
+     "dur": 54.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 11567279
+    },
+    "loudness": {
+     "integrated_lufs": -14.2,
+     "true_peak_dbfs": -3.8,
+     "lra_lu": 0.4
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 0.75,
+    "key_sound_cues_checked": 9,
+    "key_sound_cues_failed": 9
+   },
+   "issues": [
+    {
+     "timecode": "all",
+     "problem": "Runtime 54.0s under the 60 s series minimum",
+     "viewer_impact": "Too thin to carry a story arc; off-format for the channel",
+     "fix": "Rewrite with more beats (60-90 s)",
+     "owner": "Story Director",
+     "severity": "NOTE"
+    },
+    {
+     "timecode": "S08",
+     "problem": "Key detail #1 only 75% inside the 16x9 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "00:02.00",
+     "problem": "Key sound 'ambulance' not audible above the bed (+2.9 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:05.00",
+     "problem": "Key sound 'ambulance' not audible above the bed (+1.5 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:09.00",
+     "problem": "Key sound 'sensor ping' not audible above the bed (+1.9 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:19.00",
+     "problem": "Key sound 'amber flicker' not audible above the bed (+1.8 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:23.00",
+     "problem": "Key sound 'light change' not audible above the bed (+1.7 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:29.00",
+     "problem": "Key sound 'ambulance' not audible above the bed (+1.6 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:35.00",
+     "problem": "Key sound 'light return' not audible above the bed (+2.0 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:37.00",
+     "problem": "Key sound 'light change' not audible above the bed (+1.5 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:48.00",
+     "problem": "Key sound 'lens fade' not audible above the bed (+2.1 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "plan",
+     "problem": "No sound made by the protagonist or by its contact with the world",
+     "viewer_impact": "Protagonist feels pasted in",
+     "fix": "Add body/mechanism/contact sounds",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:00",
+     "problem": "The opening shot is a low-angle, ground-level view of the traffic light. The show bible requires the opening image to be at the protagonist's eye height (from the top of the light looking down).",
+     "viewer_impact": "The point of view is not established correctly. The audience does not feel like they are looking out from the traffic light's perspective as intended.",
+     "fix": "Re-render the opening shot with a high-angle POV, looking down from the top of the traffic light at the street and cars below.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:12",
+     "problem": "The on-screen text 'Siren Detected' is extremely small and located near the bottom edge of the frame on the dark background.",
+     "viewer_impact": "The text is unreadable on small screens, making the sensor interface beat invisible to the viewer.",
+     "fix": "Increase the font size of the 'Siren Detected' label or move it to a more prominent, centered position with higher contrast.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:25",
+     "problem": "The lens color state is ambiguous. The top lens is glowing yellow/amber, but the middle lens also has a strong green glow, making it unclear which light is actually on.",
+     "viewer_impact": "Creates confusion about the traffic light's state during the critical transition from red to green.",
+     "fix": "Adjust the lighting so that only the intended amber lens is glowing brightly, with the green lens remaining dark until the final reveal.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:30",
+     "problem": "Visual continuity error with the ambulance. In the previous shot (00:25), the ambulance is on the left side of the frame, but in this shot (00:30), it has jumped to the right side.",
+     "viewer_impact": "The jump in position breaks the sense of motion and continuity, making the ambulance appear to teleport.",
+     "fix": "Adjust the camera angle or ambulance position in the following shots to ensure smooth, logical movement across the frame.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:40",
+     "problem": "The traffic light shows both the red and green lenses glowing simultaneously.",
+     "viewer_impact": "This is a physically impossible state for a traffic light and breaks the audience's suspension of disbelief.",
+     "fix": "Ensure that only the red lens is illuminated in this shot, removing the glow from the green lens.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-009_9x16_v1.mp4",
+   "sha256": "571991e099bc2e4f3d925e6c30fe487424691ae1594a9d8fd68c047015c639e1",
+   "verdict": "PASS",
+   "notes": 22,
+   "checks": {
+    "format": {
+     "dur": 54.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 12025511
+    },
+    "loudness": {
+     "integrated_lufs": -14.2,
+     "true_peak_dbfs": -3.8,
+     "lra_lu": 0.4
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 0.422,
+    "key_sound_cues_checked": 9,
+    "key_sound_cues_failed": 9
+   },
+   "issues": [
+    {
+     "timecode": "all",
+     "problem": "Runtime 54.0s under the 60 s series minimum",
+     "viewer_impact": "Too thin to carry a story arc; off-format for the channel",
+     "fix": "Rewrite with more beats (60-90 s)",
+     "owner": "Story Director",
+     "severity": "NOTE"
+    },
+    {
+     "timecode": "S01",
+     "problem": "Key detail #1 only 53% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": true
+    },
+    {
+     "timecode": "S02",
+     "problem": "Key detail #1 only 70% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S03",
+     "problem": "Key detail #1 only 70% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S06",
+     "problem": "Key detail #1 only 53% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": true
+    },
+    {
+     "timecode": "S08",
+     "problem": "Key detail #1 only 42% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": true
+    },
+    {
+     "timecode": "00:02.00",
+     "problem": "Key sound 'ambulance' not audible above the bed (+2.9 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:05.00",
+     "problem": "Key sound 'ambulance' not audible above the bed (+1.5 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:09.00",
+     "problem": "Key sound 'sensor ping' not audible above the bed (+1.9 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:19.00",
+     "problem": "Key sound 'amber flicker' not audible above the bed (+1.8 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:23.00",
+     "problem": "Key sound 'light change' not audible above the bed (+1.7 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:29.00",
+     "problem": "Key sound 'ambulance' not audible above the bed (+1.6 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:35.00",
+     "problem": "Key sound 'light return' not audible above the bed (+2.0 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:37.00",
+     "problem": "Key sound 'light change' not audible above the bed (+1.5 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:48.00",
+     "problem": "Key sound 'lens fade' not audible above the bed (+2.1 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "plan",
+     "problem": "No sound made by the protagonist or by its contact with the world",
+     "viewer_impact": "Protagonist feels pasted in",
+     "fix": "Add body/mechanism/contact sounds",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:00:05.000",
+     "problem": "The question text ('Will I give green to the ambulance in time?') is positioned on the right side of the frame and is cut off or obscured by the traffic light housing, making it unreadable.",
+     "viewer_impact": "The central question of the story is lost, as the viewer cannot read the full prompt on a mobile screen.",
+     "fix": "Re-center the text or move it to the upper third of the frame to ensure full visibility against the background.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:10.000",
+     "problem": "The 'Siren detected' label is partially cut off on the right edge of the frame.",
+     "viewer_impact": "The crucial plot point (the reason for the decision) is visually compromised and hard to read.",
+     "fix": "Pull the text element inward or adjust the camera framing to include the full caption.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:30.000",
+     "problem": "The top red lens of the traffic light appears to be melting or morphing into the glass of the green lens below it.",
+     "viewer_impact": "This AI artifact breaks the photorealistic style and makes the object look broken or unstable.",
+     "fix": "Re-render the shot with a stricter geometry constraint to keep the lens housings distinct.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:37.500",
+     "problem": "The traffic light housing is warped; the red lens is distorted and the amber lens below it looks like a melted blob rather than a standard lens.",
+     "viewer_impact": "The object anatomy is incorrect, reducing the credibility of the 'machine POV'.",
+     "fix": "Retarget the generation to ensure the traffic light maintains a rigid, rectangular structure.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:42.500",
+     "problem": "The traffic light is missing its top red lens entirely; it only shows two lenses (amber and green).",
+     "viewer_impact": "Inconsistent object design compared to previous shots (S01-S03) where three lenses were visible.",
+     "fix": "Ensure the full three-lens assembly is present in the frame.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:55.000",
+     "problem": "The final frame is completely black.",
+     "viewer_impact": "The story ends abruptly without the intended 'faint glow' or city view, leaving the viewer confused.",
+     "fix": "Extend the final shot or add a fade-out transition instead of a hard cut to black.",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

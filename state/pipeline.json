@@ -1817,50 +1817,402 @@
         "Editing & Sound": 1
       },
       "status": "OK"
+    },
+    "STORY-008": {
+      "stage": "READY_FOR_APPROVAL",
+      "history": [
+        {
+          "at": "2026-12-10 09:38 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:39 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:39 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:40 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:40 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:41 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:41 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:45 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:45 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "00:00.00",
+              "problem": "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:18.50",
+              "problem": "Key sound 'car engine low' not audible above the bed (+2.8 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "plan",
+              "problem": "No sound made by the protagonist or by its contact with the world",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:25.000",
+              "problem": "The water surface in the hole is flat and still. There are no visible raindrops falling into the hole or tiny splashes rising, as required by the shot list for S01.",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:30.000",
+              "problem": "The visual transition from the filled hole (00:00:27.500) to the empty hole (00:00:30.000) is abrupt. The water disappears instantly without the 'drain out' action described in the story (S05).",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:37.500",
+              "problem": "The water in the hole is dry and empty, but the surrounding asphalt is heavily wet and glossy with large puddles. The lighting and mood feel disconnected (dry hole vs. wet road).",
+              "owner": "Visual Design",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:00:55.000",
+              "problem": "The text 'S07' appears floating in the center of the empty hole. This looks like a placeholder or a production error rather than a natural part of the world.",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:01:07.500",
+              "problem": "The caption 'Empty again' appears in the bottom right corner. In a 16:9 frame, this is a safe area, but the text is small and low contrast against the dark asphalt.",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S01",
+              "problem": "Key detail #1 only 70% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S02",
+              "problem": "Key detail #1 only 60% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S03",
+              "problem": "Key detail #1 only 53% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "9x16",
+              "timecode": "S04",
+              "problem": "Key detail #1 only 65% inside the 9x16 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "OK"
+    },
+    "STORY-009": {
+      "stage": "READY_FOR_APPROVAL",
+      "history": [
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "RESEARCH",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:46 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:48 (Asia/Bangkok)",
+          "stage": "SCRIPT",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:48 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:49 (Asia/Bangkok)",
+          "stage": "VISUALS",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:49 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:52 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:52 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:53 (Asia/Bangkok)",
+          "stage": "REVIEW",
+          "status": "OK",
+          "verdicts": {
+            "16x9": "PASS",
+            "9x16": "PASS"
+          },
+          "issues": [
+            {
+              "aspect": "16x9",
+              "timecode": "all",
+              "problem": "Runtime 54.0s under the 60 s series minimum",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "S08",
+              "problem": "Key detail #1 only 75% inside the 16x9 frame",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:02.00",
+              "problem": "Key sound 'ambulance' not audible above the bed (+2.9 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:05.00",
+              "problem": "Key sound 'ambulance' not audible above the bed (+1.5 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:09.00",
+              "problem": "Key sound 'sensor ping' not audible above the bed (+1.9 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:19.00",
+              "problem": "Key sound 'amber flicker' not audible above the bed (+1.8 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:23.00",
+              "problem": "Key sound 'light change' not audible above the bed (+1.7 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:29.00",
+              "problem": "Key sound 'ambulance' not audible above the bed (+1.6 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:35.00",
+              "problem": "Key sound 'light return' not audible above the bed (+2.0 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:37.00",
+              "problem": "Key sound 'light change' not audible above the bed (+1.5 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "00:48.00",
+              "problem": "Key sound 'lens fade' not audible above the bed (+2.1 dB)",
+              "owner": "Editing & Sound",
+              "severity": "NOTE"
+            },
+            {
+              "aspect": "16x9",
+              "timecode": "plan",
+              "problem": "No sound made by the protagonist or by its contact with the world",
+              "owner": "Story Director",
+              "severity": "NOTE"
+            }
+          ],
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:53 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "RUNNING",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:53 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-10 09:53 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "OK"
     }
   },
   "agents": {
     "research": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "RESEARCH",
       "status": "OK",
-      "at": "2026-12-09 09:16 (Asia/Bangkok)"
+      "at": "2026-12-10 09:46 (Asia/Bangkok)"
     },
     "story_director": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "SCRIPT",
       "status": "OK",
-      "at": "2026-12-09 09:17 (Asia/Bangkok)"
+      "at": "2026-12-10 09:48 (Asia/Bangkok)"
     },
     "visual_design": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "VISUALS",
       "status": "OK",
-      "at": "2026-12-09 09:18 (Asia/Bangkok)"
+      "at": "2026-12-10 09:49 (Asia/Bangkok)"
     },
     "editing_sound": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "RENDER",
       "status": "OK",
-      "at": "2026-12-09 17:12 (Asia/Bangkok)"
+      "at": "2026-12-10 09:52 (Asia/Bangkok)"
     },
     "post_production_review": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "REVIEW",
       "status": "OK",
-      "at": "2026-12-09 17:28 (Asia/Bangkok)"
+      "at": "2026-12-10 09:53 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "READY_FOR_APPROVAL",
       "status": "OK",
-      "at": "2026-12-09 17:28 (Asia/Bangkok)"
+      "at": "2026-12-10 09:53 (Asia/Bangkok)"
     },
     "final_qc": {
-      "story": "STORY-007",
+      "story": "STORY-009",
       "stage": "QC",
       "status": "OK",
-      "at": "2026-12-09 17:28 (Asia/Bangkok)"
+      "at": "2026-12-10 09:53 (Asia/Bangkok)"
     }
   }
 }

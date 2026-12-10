@@ -1,0 +1,278 @@
+{
+ "story_id": "STORY-008",
+ "version": "v1",
+ "files": {
+  "16x9": {
+   "file": "STORY-008_16x9_v1.mp4",
+   "sha256": "3928d09b40b98a554fd80eff68b9d0c78cea221eaf2bf2400df11cab29ab7f64",
+   "verdict": "PASS",
+   "notes": 8,
+   "checks": {
+    "format": {
+     "dur": 76.0,
+     "w": 1920,
+     "h": 1080,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 25764052
+    },
+    "loudness": {
+     "integrated_lufs": -14.6,
+     "true_peak_dbfs": -3.6,
+     "lra_lu": 1.7
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 1.0,
+    "key_sound_cues_checked": 5,
+    "key_sound_cues_failed": 2
+   },
+   "issues": [
+    {
+     "timecode": "00:00.00",
+     "problem": "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:18.50",
+     "problem": "Key sound 'car engine low' not audible above the bed (+2.8 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "plan",
+     "problem": "No sound made by the protagonist or by its contact with the world",
+     "viewer_impact": "Protagonist feels pasted in",
+     "fix": "Add body/mechanism/contact sounds",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:00:25.000",
+     "problem": "The water surface in the hole is flat and still. There are no visible raindrops falling into the hole or tiny splashes rising, as required by the shot list for S01.",
+     "viewer_impact": "The story fails to start. Without seeing the rain hitting the water, the viewer does not understand the source of the water or the passage of time.",
+     "fix": "Regenerate this section to include visible raindrops impacting the water surface and creating small, distinct splashes.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:30.000",
+     "problem": "The visual transition from the filled hole (00:00:27.500) to the empty hole (00:00:30.000) is abrupt. The water disappears instantly without the 'drain out' action described in the story (S05).",
+     "viewer_impact": "The visual narrative breaks; the water vanishes like a jump-cut error rather than being pushed out by a car splash.",
+     "fix": "Add frames showing the water level rapidly dropping or being displaced by the splash event before the hole is fully empty.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:37.500",
+     "problem": "The water in the hole is dry and empty, but the surrounding asphalt is heavily wet and glossy with large puddles. The lighting and mood feel disconnected (dry hole vs. wet road).",
+     "viewer_impact": "Creates visual confusion about the environment's state. It looks like a different scene.",
+     "fix": "Adjust the wetness of the surrounding asphalt to match the 'dry road' ending, or show the water draining away from the hole onto the road rather than just vanishing.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:55.000",
+     "problem": "The text 'S07' appears floating in the center of the empty hole. This looks like a placeholder or a production error rather than a natural part of the world.",
+     "viewer_impact": "Breaks immersion and looks like a mistake to the viewer.",
+     "fix": "Remove the 'S07' text overlay. The story is told through the visual of the empty hole.",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:01:07.500",
+     "problem": "The caption 'Empty again' appears in the bottom right corner. In a 16:9 frame, this is a safe area, but the text is small and low contrast against the dark asphalt.",
+     "viewer_impact": "The caption might be missed by viewers, especially on smaller screens.",
+     "fix": "Increase the font size and add a subtle drop shadow or background box to ensure readability.",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
+    }
+   ],
+   "hold_reasons": []
+  },
+  "9x16": {
+   "file": "STORY-008_9x16_v1.mp4",
+   "sha256": "4bb95f552bb59730f674bd116d2952ea7635100a453c6b2f53bcda4404089e8a",
+   "verdict": "PASS",
+   "notes": 14,
+   "checks": {
+    "format": {
+     "dur": 76.0,
+     "w": 1080,
+     "h": 1920,
+     "fps": 24.0,
+     "vcodec": "h264",
+     "acodec": "aac",
+     "bytes": 18154277
+    },
+    "loudness": {
+     "integrated_lufs": -14.6,
+     "true_peak_dbfs": -3.6,
+     "lra_lu": 1.7
+    },
+    "loudness_jumps_off_cut": 0,
+    "flicker_events": 0,
+    "must_see_min_visible": 0.527,
+    "key_sound_cues_checked": 5,
+    "key_sound_cues_failed": 2
+   },
+   "issues": [
+    {
+     "timecode": "S01",
+     "problem": "Key detail #1 only 70% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S02",
+     "problem": "Key detail #1 only 60% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S03",
+     "problem": "Key detail #1 only 53% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": true
+    },
+    {
+     "timecode": "S04",
+     "problem": "Key detail #1 only 65% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S05",
+     "problem": "Key detail #1 only 77% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S06",
+     "problem": "Key detail #1 only 94% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S07",
+     "problem": "Key detail #1 only 60% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "S08",
+     "problem": "Key detail #1 only 60% inside the 9x16 frame",
+     "viewer_impact": "Viewer misses a story beat",
+     "fix": "Re-frame crop / widen shot",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "serious": false
+    },
+    {
+     "timecode": "00:00.00",
+     "problem": "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:18.50",
+     "problem": "Key sound 'car engine low' not audible above the bed (+2.8 dB)",
+     "viewer_impact": "Viewer misses a story clue",
+     "fix": "Raise the cue or duck the bed around it",
+     "owner": "Editing & Sound",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "plan",
+     "problem": "No sound made by the protagonist or by its contact with the world",
+     "viewer_impact": "Protagonist feels pasted in",
+     "fix": "Add body/mechanism/contact sounds",
+     "owner": "Story Director",
+     "severity": "NOTE",
+     "note_reason": "sound-cue balance is a judgement call for the approver"
+    },
+    {
+     "timecode": "00:00:00.000",
+     "problem": "The protagonist (the pothole) is out of frame during the opening hook. The camera is looking down at the sky or a wet surface, not at the hole.",
+     "viewer_impact": "The viewer does not know who the story is about. The 'opening image at the protagonist's eye height' rule is not met, and the story fails to establish the setting.",
+     "fix": "Re-render S01 to show the inside of the pothole looking up, or a close-up of the water surface filling the hole, so the protagonist is immediately visible.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:01:00.000",
+     "problem": "The shape of the pothole has morphed into a 'peanut' or 'double-bowl' shape with a distinct waist. This contradicts the circular shape seen in previous shots (S04) and the standard shape of a pothole.",
+     "viewer_impact": "The change in geometry looks like an AI error or a warped object, breaking visual continuity and immersion.",
+     "fix": "Ensure the pothole geometry remains consistent (roughly circular/elliptical) across all shots. Correct the geometry in S08 to match the prior shots.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "serious": true,
+     "note_reason": "AI visual opinion: the approver decides"
+    },
+    {
+     "timecode": "00:00:55.000",
+     "problem": "The final shot shows a grey, dry-looking surface but retains the 'peanut' shape. It does not clearly look like an empty hole with a 'faint ripple' as described in S08.",
+     "viewer_impact": "The ending is ambiguous. It is hard to tell if the hole is empty or filled with shallow water/mud, weakening the resolution of the central question ('Will the rain fill me...').",
+     "fix": "Make the water level drop clearly visible or show a distinct ripple on the surface to confirm the 'empty' state.",
+     "owner": "Visual Design",
+     "severity": "NOTE",
+     "source": "vision",
+     "note_reason": "AI visual opinion: the approver decides"
+    }
+   ],
+   "hold_reasons": []
+  }
+ }
+}

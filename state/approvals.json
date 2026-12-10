@@ -692,6 +692,14 @@
       "key": "AV-002:facebook",
       "status": "PUBLISHED",
       "id": "1901406611719542"
+    },
+    {
+      "at": "2026-12-10T14:01:51.009Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "expireStep: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json",
+        "sendApprovalEmailIfDue: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/ready.json"
+      ]
     }
   ],
   "paused": false,

@@ -1,516 +1,162 @@
 {
   "stories": [
     {
-      "story_id": "ANT-TEST-001",
-      "title": "First Light",
-      "synopsis_th": "[ทดสอบระบบโพสต์] คลิป R&D 21 วินาที: มดคลานออกจากรูใต้ดินและเห็นท้องฟ้าครั้งแรก ไม่ใช่ตอนจริงของซีรีส์ (สั้นกว่าเกณฑ์ 60 วินาที) อนุมัติแล้วจะขึ้น YouTube แบบ Private และ Facebook แบบ Draft เท่านั้น ไม่มีใครเห็นนอกจากเจ้าของ",
-      "version": "v2",
-      "test": true,
-      "asset_hash": "84a84baaf8c8350d5f34474c5cc238c8ddf80525c2a3ab012188af0c1dcaf256",
-      "copy_hash": "d23f50cc4487038e9575974f1b69a5a6af4cebfd0b6e9f938bd38dbd04168985",
+      "story_id": "AV-001",
+      "title": "How your dog really sees a red ball #Shorts",
+      "synopsis_th": "สุนัขมีเซลล์รับสีแค่ 2 ชนิด (ฟ้า/เหลือง) ลูกบอลแดงบนหญ้าเขียวเลยกลืนหาย + ความคมชัด 20/75 + ชั้นสะท้อนแสงหลังจอตา เกร็ดเด็ด: เลือกของเล่นสีฟ้าหรือเหลือง",
+      "version": "v1",
+      "format": "animal-vision 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "2844e49402676307e477a8c0de43e160328199602bcbefaebbf1f90ef809bd69",
+      "copy_hash": "88de73b302b566c3b434c3d35b53cecdd610c99bbaf7da70dcdd0e2174543fb1",
       "copy": {
         "youtube": {
-          "title": "First Light | An ant sees the sky for the first time",
-          "description": "A test film from The Other Eyes: an ant leaves the dark of its tunnel and looks up at the open sky.\n\nImages are AI-generated stills with camera motion; sound is synthesized.\n\nFacebook: https://www.facebook.com/profile.php?id=61597257962865",
-          "tags": []
+          "title": "How your dog really sees a red ball #Shorts",
+          "description": "Dogs aren't colour-blind, but they only have two kinds of colour cones: one tuned to blue and one to yellow-green. That's why a red ball on green grass is so hard for them to spot. Here's how your dog's eyes work, and why a blue or yellow toy is the better pick.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Neitz, Geist & Jacobs (1989) Color vision in the dog. Visual Neuroscience 3:119-125\n• Miller & Murphy (1995) Vision in dogs. JAVMA 207:1623-1634\n• American College of Veterinary Ophthalmologists: Vision in pets, https://acvo.org/tips-treatments-tricks/vision-in-pets\n• Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• Matthew Bowden, Attribution: https://commons.wikimedia.org/wiki/File:Cricket_ball_on_grass.jpg\n• Slyronit, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:A_Close_Up_of_a_Beagle%E2%80%99s_face.jpg\n• Cpl. Cory D. Polom, USMC, Public domain: https://commons.wikimedia.org/wiki/File:Dog_saved_by_Marines_after_snake_bite_111215-M-EY704-025.jpg\n• A S M Jobaer, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Brown_and_white_dog_with_eyes_reflecting_light_at_night,_Bangladesh.jpg\n• Jennifer Bourn, CC0 1.0: https://wordpress.org/photos/photo/90161f31f9/\n\n#dogs #animalvision #science #dogfacts #Shorts"
         },
         "facebook": {
-          "description": "An ant leaves the dark of its tunnel and looks up at the open sky. A test film from The Other Eyes. AI-generated images, synthesized sound."
+          "description": "How your dog really sees a red ball #Shorts\n\nDogs aren't colour-blind, but they only have two kinds of colour cones: one tuned to blue and one to yellow-green. That's why a red ball on green grass is so hard for them to spot. Here's how your dog's eyes work, and why a blue or yellow toy is the better pick.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Neitz, Geist & Jacobs (1989) Color vision in the dog. Visual Neuroscience 3:119-125\n• Miller & Murphy (1995) Vision in dogs. JAVMA 207:1623-1634\n• American College of Veterinary Ophthalmologists: Vision in pets, https://acvo.org/tips-treatments-tricks/vision-in-pets\n• Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• Matthew Bowden, Attribution: https://commons.wikimedia.org/wiki/File:Cricket_ball_on_grass.jpg\n• Slyronit, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:A_Close_Up_of_a_Beagle%E2%80%99s_face.jpg\n• Cpl. Cory D. Polom, USMC, Public domain: https://commons.wikimedia.org/wiki/File:Dog_saved_by_Marines_after_snake_bite_111215-M-EY704-025.jpg\n• A S M Jobaer, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Brown_and_white_dog_with_eyes_reflecting_light_at_night,_Bangladesh.jpg\n• Jennifer Bourn, CC0 1.0: https://wordpress.org/photos/photo/90161f31f9/\n\n#dogs #animalvision #science #dogfacts #Shorts"
         }
       },
       "review": "PASS",
-      "review_note": "File checks (format, loudness -13.6 LUFS, true peak -2.3 dBTP, black frames, flicker, frozen picture) pass on both files; only finding is runtime 21 s < 60 s series minimum, accepted for this posting test. 16:9 is a blurred-fill version of the 9:16 render. Vision review passed on the R&D run of the 9:16 render.",
       "review_by_file": {
-        "16x9": "PASS",
+        "16x9": "PASS (vertical Short)",
         "9x16": "PASS"
       },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 42.6 s, -15.0 LUFS. Facts are from the episode's listed sources.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
       "qc": {
         "youtube": "PASS",
         "facebook": "PASS"
       },
       "files": {
-        "16x9": "ANT-TEST-001_16x9_v2.mp4",
-        "9x16": "ANT-TEST-001_9x16_v2.mp4"
+        "16x9": "AV-001_16x9_v1.mp4",
+        "9x16": "AV-001_9x16_v1.mp4"
       },
       "sha256": {
-        "16x9": "f1c6d3f1c5ff70faabc08c8c0f4a560422c40240f17bb72c5293c26b5c932d8a",
-        "9x16": "48a90f32c5eb1c41cf61cdc2151991f7c6558420d4ff43dcaba9bbb13a6b402a"
+        "16x9": "89e2386423c9ff460e4bb6ee12653e677a4564329167f48379889b425abd44c7",
+        "9x16": "89e2386423c9ff460e4bb6ee12653e677a4564329167f48379889b425abd44c7"
+      },
+      "credits": {
+        "ball": {
+          "title": "File:Cricket ball on grass.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Cricket_ball_on_grass.jpg",
+          "license": "Attribution",
+          "author": "Matthew Bowden",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cricket_ball_on_grass.jpg/1920px-Cricket_ball_on_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        "beagle": {
+          "title": "File:A Close Up of a Beagle’s face.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:A_Close_Up_of_a_Beagle%E2%80%99s_face.jpg",
+          "license": "CC BY-SA 4.0",
+          "author": "Slyronit",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_Close_Up_of_a_Beagle%E2%80%99s_face.jpg/1920px-A_Close_Up_of_a_Beagle%E2%80%99s_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        "shepherd": {
+          "title": "File:Dog saved by Marines after snake bite 111215-M-EY704-025.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Dog_saved_by_Marines_after_snake_bite_111215-M-EY704-025.jpg",
+          "license": "Public domain",
+          "author": "Cpl. Cory D. Polom, USMC",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dog_saved_by_Marines_after_snake_bite_111215-M-EY704-025.jpg/1920px-Dog_saved_by_Marines_after_snake_bite_111215-M-EY704-025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        "night": {
+          "title": "File:Brown and white dog with eyes reflecting light at night, Bangladesh.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Brown_and_white_dog_with_eyes_reflecting_light_at_night,_Bangladesh.jpg",
+          "license": "CC BY-SA 4.0",
+          "author": "A S M Jobaer",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Brown_and_white_dog_with_eyes_reflecting_light_at_night%2C_Bangladesh.jpg/1920px-Brown_and_white_dog_with_eyes_reflecting_light_at_night%2C_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        "tulips": {
+          "title": "Colorful Flower Garden",
+          "page": "https://wordpress.org/photos/photo/90161f31f9/",
+          "license": "CC0 1.0",
+          "author": "Jennifer Bourn",
+          "url": "https://pd.w.org/2022/01/90161f31f91ec5c90.29817726-1536x2048.jpg"
+        }
       },
       "artifacts": {
-        "16x9": 16240313473,
-        "9x16": 16242710569
+        "16x9": 16372068523,
+        "9x16": 16371948769
       },
       "status": "READY_FOR_APPROVAL"
     },
     {
-      "review_notes": [
-        {
-          "aspect": "16x9",
-          "timecode": "00:05-00:10",
-          "problem": "The bee's body proportions and wing attachment points are inconsistent (wrong anatomy). In S02 and S03, the wings look like separate, misaligned objects floating away from the thorax rather than attached to the body. The",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:25-00:30",
-          "problem": "The 'raindrop' on the wing is disproportionately large relative to the bee, appearing as a massive sphere of water that distorts the background completely. It looks more like a bubble than a raindrop on a wing.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:35-00:40",
-          "problem": "The flower petal in the foreground (S06, S07) appears to stretch and warp physically impossible between frames. It looks like liquid rather than a solid plant part.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S02",
-          "problem": "Key detail #1 only 53% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:00.000",
-          "problem": "The bee's anatomy is incorrect in the opening shot; it has a large, black, spherical head that is too heavy and glossy for a bee, and its wings appear to be growing out of the thorax rather than the correct joint. The sh",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:07.500",
-          "problem": "The raindrop appearing on the bee's wing (S06) is too large and perfectly spherical, sitting unnaturally on the delicate wing structure. It looks like a macro lens artifact rather than a physical raindrop.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:00.00",
-          "problem": "Key sound 'wing beat ~200Hz' not audible above the bed (+1.2 dB)",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:55",
-          "problem": "The bee's final resting position on the flower (S09) has a leg that appears to merge into the petal (melted joint).",
-          "owner": "Visual Design",
-          "serious": false
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S03",
-          "problem": "Key detail #1 only 70% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": false
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:17.500",
-          "problem": "In the decision shot (S04), the bee is positioned very close to a dark, blurry object (likely the hive) on the left, but the path to the flower is not clearly framed. The bee's gaze does not clearly indicate a choice bet",
-          "owner": "Story Director",
-          "serious": false
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:32.500",
-          "problem": "The transition from the rain (S03) to the hive entrance (S04) involves a sudden change in lighting and background. The background in S04 is significantly darker and less saturated than the previous shots, which feels lik",
-          "owner": "Visual Design",
-          "serious": false
-        }
-      ],
-      "review_notes_total": 11,
-      "story_id": "STORY-006",
-      "title": "Bee in the Rain",
-      "synopsis_th": "ผึ้งทำงานค้นหาดอกไม้ใหม่ แต่พายุฝนฉับพลันทำให้ต้องตัดสินใจว่าจะไปต่อหรือกลับรัง ดอกไม้ถูกละเลยและผึ้๻กลับมาพร้อมหยดฝนบนปีกเมื่อฝนหยุดลง",
+      "story_id": "AV-002",
+      "title": "Why horses struggle to see orange jumps #Shorts",
+      "synopsis_th": "ม้ามีเซลล์รับสี 2 ชนิด สีส้มบนเครื่องกีดขวางจึงกลืนกับหญ้า งานวิจัย Exeter พบว่าสีขาว เหลืองสด และฟ้าเห็นชัดกว่า + มุมมองเกือบ 350° มีจุดบอดหน้าจมูกและด้านหลัง เกร็ดเด็ด: เข้าหาม้าจากด้านข้าง",
       "version": "v1",
-      "asset_hash": "b2463d45c49e00a2870dd7a61597ba1b5f6c54764b41513baa52654bfe3b37ce",
-      "copy_hash": "b2dc126a795dae3bdc7018dd4335dafa643b8a6c870e1209d57b96befe21a815",
+      "format": "animal-vision 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "3e5809cbff72377fa23eafb934a86b29ad60698890e5bc96199776b2f4808630",
+      "copy_hash": "270ec979c0f1f616fb9dd10313b119ad5fa86343c18c9cc8dcb048df03ba942e",
       "copy": {
         "youtube": {
-          "title": "Bee in the Rain",
-          "description": "Bee in the Rain – Can the honeybee reach the flower before the storm? Watch the split‑second choice from the bee’s eye view. #Bee #Rain #Nature",
-          "synthetic_media_disclosure": true
+          "title": "Why horses struggle to see orange jumps #Shorts",
+          "description": "Horses have only two kinds of colour cones, so the orange used to mark racing jumps blends into the grass for them. Researchers at the University of Exeter found white, bright yellow and blue are far easier for horses to see. Plus: why you should never walk up straight behind a horse.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Carroll, Murphy, Neitz, Ver Hoeve & Neitz (2001) Photopigment basis for dichromatic color vision in the horse. Journal of Vision 1(2):80-87\n• Paul & Stevens (2020) Horse vision and obstacle visibility in horseracing. Applied Animal Behaviour Science 222:104882\n• UC Davis Center for Equine Health: Equine vision and performance, https://horsereport.vetmed.ucdavis.edu/node/1381\n• Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• rawpixel, CC0 1.0: https://www.rawpixel.com/image/5901644/photo-image-public-domain-green-nature\n• rawpixel, CC0 1.0: https://www.rawpixel.com/image/6036337/horse-eye-close-up-free-public-domain-cc0-photo\n• Richard Humphrey, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:A_hurdle_race_at_Fakenham_racecourse_on_Ladies_Day_2016_-_geograph.org.uk_-_4962203.jpg\n\n#horses #animalvision #science #equestrian #Shorts"
         },
         "facebook": {
-          "title": "Bee in the Rain",
-          "description": "A honeybee spots a bright flower, then a storm hits. See the choice it makes, all from its own perspective.",
-          "is_ai_generated": true
+          "description": "Why horses struggle to see orange jumps #Shorts\n\nHorses have only two kinds of colour cones, so the orange used to mark racing jumps blends into the grass for them. Researchers at the University of Exeter found white, bright yellow and blue are far easier for horses to see. Plus: why you should never walk up straight behind a horse.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Carroll, Murphy, Neitz, Ver Hoeve & Neitz (2001) Photopigment basis for dichromatic color vision in the horse. Journal of Vision 1(2):80-87\n• Paul & Stevens (2020) Horse vision and obstacle visibility in horseracing. Applied Animal Behaviour Science 222:104882\n• UC Davis Center for Equine Health: Equine vision and performance, https://horsereport.vetmed.ucdavis.edu/node/1381\n• Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• rawpixel, CC0 1.0: https://www.rawpixel.com/image/5901644/photo-image-public-domain-green-nature\n• rawpixel, CC0 1.0: https://www.rawpixel.com/image/6036337/horse-eye-close-up-free-public-domain-cc0-photo\n• Richard Humphrey, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:A_hurdle_race_at_Fakenham_racecourse_on_Ladies_Day_2016_-_geograph.org.uk_-_4962203.jpg\n\n#horses #animalvision #science #equestrian #Shorts"
         }
       },
       "review": "PASS",
       "review_by_file": {
-        "16x9": "PASS · ข้อสังเกต 5 ข้อ (ดูด้านล่าง)",
-        "9x16": "PASS · ข้อสังเกต 7 ข้อ (ดูด้านล่าง)"
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
       },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 44.03 s, -15.1 LUFS. Facts are from the episode's listed sources.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
       "qc": {
         "youtube": "PASS",
         "facebook": "PASS"
       },
       "files": {
-        "16x9": "STORY-006_16x9_v1.mp4",
-        "9x16": "STORY-006_9x16_v1.mp4"
+        "16x9": "AV-002_16x9_v1.mp4",
+        "9x16": "AV-002_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "1da8826c938c8c80ef9202e81a72b22820a4347d69fd567bf4b0959d4e92d247",
+        "9x16": "1da8826c938c8c80ef9202e81a72b22820a4347d69fd567bf4b0959d4e92d247"
+      },
+      "credits": {
+        "meadow": {
+          "title": "Clydesdale horses grazing",
+          "page": "https://www.rawpixel.com/image/5901644/photo-image-public-domain-green-nature",
+          "license": "CC0 1.0",
+          "author": "rawpixel",
+          "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3N2MjA5NDEzLWltYWdlLWt3dnVkYzhqLmpwZw.jpg"
+        },
+        "eye": {
+          "title": "Horse eye close up",
+          "page": "https://www.rawpixel.com/image/6036337/horse-eye-close-up-free-public-domain-cc0-photo",
+          "license": "CC0 1.0",
+          "author": "rawpixel",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJob3JzZV9leWVfaG9yc2VfZXllXzAtaW1hZ2Uta3liZGVzb3QuanBn.jpg"
+        },
+        "race": {
+          "title": "File:A hurdle race at Fakenham racecourse on Ladies Day 2016 - geograph.org.uk - 4962203.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:A_hurdle_race_at_Fakenham_racecourse_on_Ladies_Day_2016_-_geograph.org.uk_-_4962203.jpg",
+          "license": "CC BY-SA 2.0",
+          "author": "Richard Humphrey",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/A_hurdle_race_at_Fakenham_racecourse_on_Ladies_Day_2016_-_geograph.org.uk_-_4962203.jpg/1920px-A_hurdle_race_at_Fakenham_racecourse_on_Ladies_Day_2016_-_geograph.org.uk_-_4962203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
       },
       "artifacts": {
-        "16x9": 16271926631,
-        "9x16": 16272056462
-      },
-      "status": "READY_FOR_APPROVAL"
-    },
-    {
-      "review_notes": [
-        {
-          "aspect": "16x9",
-          "timecode": "00:00",
-          "problem": "The opening shot (S01) shows the bee inside a dark wood/rock cavity, not a wax cell. The shot list specifies 'wax cell' and 'hive entrance'.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:25",
-          "problem": "The bee is shown flying inside the orange honeycomb structure (S06). Bees do not fly between hexagonal cells; they crawl.",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S05",
-          "problem": "Key detail #1 only 53% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "S05",
-          "problem": "Key detail #1 only 94% inside the 16x9 frame",
-          "owner": "Story Director",
-          "serious": false
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:01.00",
-          "problem": "Key sound 'rain hitting hive entrance' not audible above the bed (+-3.0 dB)",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:19.00",
-          "problem": "Key sound 'pollen brushing legs' not audible above the bed (+0.6 dB)",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:26.20",
-          "problem": "Key sound 'raindrop hitting wing' starts -0.16 s off its action",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:41.40",
-          "problem": "Key sound 'rain hitting bee' starts -0.36 s off its action",
-          "owner": "Editing & Sound",
-          "serious": false
-        }
-      ],
-      "review_notes_total": 8,
-      "story_id": "STORY-007",
-      "title": "Bee in the Rain",
-      "synopsis_th": "ผึ้งทำงานต้องตัดสินใจว่าจะออกไปเก็บเกสรดอกไม้ก่อนฝนตกหนักหรือไม่ ถ้าออกสำเร็จจะกลับมาพร้อมเกสรบนขา ถ้าไม่สำเร็จจะอยู่ในรังแห้ง ๆ",
-      "version": "v1",
-      "asset_hash": "ba896de0c1780ac6054e9673c3882fb985edc5c51ac8beed9c8ec21d6fbe23f3",
-      "copy_hash": "e4a222404c81cbd4d54f7b623cd3818ffd6f73e447f5eef9d248806a2c48ad6f",
-      "copy": {
-        "youtube": {
-          "title": "Bee in the Rain – A Tiny Decision",
-          "description": "A honeybee must decide whether to brave a sudden rainstorm to collect pollen. Watch the bee’s point‑of‑view journey from the hive, through the storm, and back home. No narration – just the sounds of wings, rain, and the hive. #Bee #Nature #ShortFilm",
-          "tags": [
-            "bee",
-            "rain",
-            "nature",
-            "short film",
-            "POV"
-          ],
-          "synthetic_media_disclosure": true
-        },
-        "facebook": {
-          "title": "Bee in the Rain",
-          "description": "Can a tiny bee gather pollen before the rain stops it? See the whole story from the bee’s eye in 60 seconds. No words, just the sounds of the storm and the hive.",
-          "is_ai_generated": true
-        }
-      },
-      "review": "PASS",
-      "review_by_file": {
-        "16x9": "PASS · ข้อสังเกต 7 ข้อ (ดูด้านล่าง)",
-        "9x16": "PASS · ข้อสังเกต 5 ข้อ (ดูด้านล่าง)"
-      },
-      "qc": {
-        "youtube": "PASS",
-        "facebook": "PASS"
-      },
-      "files": {
-        "16x9": "STORY-007_16x9_v1.mp4",
-        "9x16": "STORY-007_9x16_v1.mp4"
-      },
-      "artifacts": {
-        "16x9": 16272347254,
-        "9x16": 16272486004
-      },
-      "status": "READY_FOR_APPROVAL"
-    },
-    {
-      "review_notes": [
-        {
-          "aspect": "16x9",
-          "timecode": "00:00:25.000",
-          "problem": "The water surface in the hole is flat and still. There are no visible raindrops falling into the hole or tiny splashes rising, as required by the shot list for S01.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:00:30.000",
-          "problem": "The visual transition from the filled hole (00:00:27.500) to the empty hole (00:00:30.000) is abrupt. The water disappears instantly without the 'drain out' action described in the story (S05).",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:00:37.500",
-          "problem": "The water in the hole is dry and empty, but the surrounding asphalt is heavily wet and glossy with large puddles. The lighting and mood feel disconnected (dry hole vs. wet road).",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:00:55.000",
-          "problem": "The text 'S07' appears floating in the center of the empty hole. This looks like a placeholder or a production error rather than a natural part of the world.",
-          "owner": "Editing & Sound",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S03",
-          "problem": "Key detail #1 only 53% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:00.000",
-          "problem": "The protagonist (the pothole) is out of frame during the opening hook. The camera is looking down at the sky or a wet surface, not at the hole.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:01:00.000",
-          "problem": "The shape of the pothole has morphed into a 'peanut' or 'double-bowl' shape with a distinct waist. This contradicts the circular shape seen in previous shots (S04) and the standard shape of a pothole.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:00.00",
-          "problem": "Key sound 'rain drops on asphalt' not audible above the bed (+1.1 dB)",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "00:18.50",
-          "problem": "Key sound 'car engine low' not audible above the bed (+2.8 dB)",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "16x9+9x16",
-          "timecode": "plan",
-          "problem": "No sound made by the protagonist or by its contact with the world",
-          "owner": "Story Director",
-          "serious": false
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:01:07.500",
-          "problem": "The caption 'Empty again' appears in the bottom right corner. In a 16:9 frame, this is a safe area, but the text is small and low contrast against the dark asphalt.",
-          "owner": "Editing & Sound",
-          "serious": false
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S01",
-          "problem": "Key detail #1 only 70% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": false
-        }
-      ],
-      "review_notes_total": 19,
-      "story_id": "STORY-008",
-      "title": "The Pothole's Choice",
-      "synopsis_th": "ฝนตกลงในหลุมถนนมุมต่ำ มันรอคอยว่าจะเต็มหรือยังคงว่าง รถยนต์ผ่านมาทำให้เกิดการพ่นน้ำและทำให้หลุมว่างเปล่าอีกครั้ง",
-      "version": "v1",
-      "asset_hash": "472675ef1f258a843a766a2a02441f49e05b884c192751ca753fb1b3104022f6",
-      "copy_hash": "0d3c8cacef593f86908b55cf9d9b5ffc93d4b0427891136436ea83c69d7c2d55",
-      "copy": {
-        "youtube": {
-          "title": "The Pothole's Choice",
-          "description": "A pothole watches rain fill it. Will it stay empty? See how a passing car decides its fate.",
-          "synthetic_media_disclosure": true
-        },
-        "facebook": {
-          "title": "The Pothole's Choice",
-          "description": "Rain falls into a pothole. Will it fill up? A car splash changes everything. Watch the silent story.",
-          "is_ai_generated": true
-        }
-      },
-      "review": "PASS",
-      "review_by_file": {
-        "16x9": "PASS · ข้อสังเกต 8 ข้อ (ดูด้านล่าง)",
-        "9x16": "PASS · ข้อสังเกต 14 ข้อ (ดูด้านล่าง)"
-      },
-      "qc": {
-        "youtube": "PASS",
-        "facebook": "PASS"
-      },
-      "files": {
-        "16x9": "STORY-008_16x9_v1.mp4",
-        "9x16": "STORY-008_9x16_v1.mp4"
-      },
-      "artifacts": {
-        "16x9": 16361346551,
-        "9x16": 16361086102
-      },
-      "status": "READY_FOR_APPROVAL"
-    },
-    {
-      "review_notes": [
-        {
-          "aspect": "16x9",
-          "timecode": "00:00",
-          "problem": "The opening shot is a low-angle, ground-level view of the traffic light. The show bible requires the opening image to be at the protagonist's eye height (from the top of the light looking down).",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:12",
-          "problem": "The on-screen text 'Siren Detected' is extremely small and located near the bottom edge of the frame on the dark background.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:25",
-          "problem": "The lens color state is ambiguous. The top lens is glowing yellow/amber, but the middle lens also has a strong green glow, making it unclear which light is actually on.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:30",
-          "problem": "Visual continuity error with the ambulance. In the previous shot (00:25), the ambulance is on the left side of the frame, but in this shot (00:30), it has jumped to the right side.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "16x9",
-          "timecode": "00:40",
-          "problem": "The traffic light shows both the red and green lenses glowing simultaneously.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S01",
-          "problem": "Key detail #1 only 53% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S06",
-          "problem": "Key detail #1 only 53% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "S08",
-          "problem": "Key detail #1 only 42% inside the 9x16 frame",
-          "owner": "Story Director",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:05.000",
-          "problem": "The question text ('Will I give green to the ambulance in time?') is positioned on the right side of the frame and is cut off or obscured by the traffic light housing, making it unreadable.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:10.000",
-          "problem": "The 'Siren detected' label is partially cut off on the right edge of the frame.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:30.000",
-          "problem": "The top red lens of the traffic light appears to be melting or morphing into the glass of the green lens below it.",
-          "owner": "Visual Design",
-          "serious": true
-        },
-        {
-          "aspect": "9x16",
-          "timecode": "00:00:37.500",
-          "problem": "The traffic light housing is warped; the red lens is distorted and the amber lens below it looks like a melted blob rather than a standard lens.",
-          "owner": "Visual Design",
-          "serious": true
-        }
-      ],
-      "review_notes_total": 28,
-      "story_id": "STORY-009",
-      "title": "The Traffic Light's Choice",
-      "synopsis_th": "ไฟจราจรสูง 3 เมตรมองถนนและได้ยินเสียงไซเรนรถพยาบาล ต้องตัดสินใจว่าจะเปลี่ยนเป็นสีเขียวทันเวลาไหม ไฟเลือกให้สีเขียวพอดีกับรถพยาบาลผ่านไป",
-      "version": "v1",
-      "asset_hash": "6a81b649653f7867a87e92fd43bc553a494b2743c15982895240fa0cbaa08d33",
-      "copy_hash": "58dd5b564df4d4f844b83df5f242e9595ad1069c06ed71d523c4690b3fa1f646",
-      "copy": {
-        "youtube": {
-          "title": "The Traffic Light's Choice",
-          "description": "",
-          "synthetic_media_disclosure": true
-        },
-        "facebook": {
-          "title": "The Traffic Light's Choice",
-          "description": "",
-          "is_ai_generated": true
-        }
-      },
-      "review": "PASS",
-      "review_by_file": {
-        "16x9": "PASS · ข้อสังเกต 17 ข้อ (ดูด้านล่าง)",
-        "9x16": "PASS · ข้อสังเกต 22 ข้อ (ดูด้านล่าง)"
-      },
-      "qc": {
-        "youtube": "PASS",
-        "facebook": "PASS"
-      },
-      "files": {
-        "16x9": "STORY-009_16x9_v1.mp4",
-        "9x16": "STORY-009_9x16_v1.mp4"
-      },
-      "artifacts": {
-        "16x9": 16361366352,
-        "9x16": 16361456093
+        "16x9": 16373206775,
+        "9x16": 16372178419
       },
       "status": "READY_FOR_APPROVAL"
     }

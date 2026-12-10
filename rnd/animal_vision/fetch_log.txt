@@ -1,0 +1,24 @@
+WARN dl https://live.staticflickr.com/3729/9045294987_6bda35b204_b.jpg HTTP Error 403: Forbidden
+red ball on grass 12
+WARN dl https://live.staticflickr.com/3321/3332261654_f6eced72d9_b.jpg HTTP Error 403: Forbidden
+dog playing with ball in grass 8
+WARN dl https://live.staticflickr.com/2944/15222306208_3ee48d2b70_b.jpg HTTP Error 403: Forbidden
+dog face close up 12
+WARN dl https://live.staticflickr.com/5334/9421180193_3455a7ba9b_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/5256/5575886288_7f4469bf49_b.jpg HTTP Error 403: Forbidden
+WARN dl https://upload.wikimedia.org/wikipedia/commons/4/42/Eye_of_a_dog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled HTTP Error 429: Too many requests (f061ab2)
+dog eye close up 12
+WARN dl https://upload.wikimedia.org/wikipedia/commons/0/06/Brown_and_white_dog_with_eyes_reflecting_light_at_night%2C_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original HTTP Error 429: Too many requests (f061ab2)
+dog eyeshine at night 6
+WARN dl https://live.staticflickr.com/65535/48242898637_9395fcc9f3_b.jpg HTTP Error 403: Forbidden
+colorful flower garden 12
+WARN dl https://live.staticflickr.com/954/28266367728_ec9d9cd31f_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/7006/6745467455_f4389e50b0_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/3818/13652398655_2d4c5ff539_b.jpg HTTP Error 403: Forbidden
+golden retriever running park 8
+WARN dl https://live.staticflickr.com/3157/2383759516_48694edb6d_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/3725/18778228259_9295d11def_b.jpg HTTP Error 403: Forbidden
+WARN dl https://live.staticflickr.com/65535/49432171506_60c10cc4a4_b.jpg HTTP Error 403: Forbidden
+WARN dl https://upload.wikimedia.org/wikipedia/commons/7/7c/Dog_looking_at_camera.jpg HTTP Error 429: Too many requests (f061ab2)
+WARN dl https://upload.wikimedia.org/wikipedia/commons/6/62/Dog_looking_into_camera_%2820897835243%29.jpg HTTP Error 429: Too many requests (f061ab2)
+dog looking at camera 12

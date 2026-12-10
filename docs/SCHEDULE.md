@@ -18,7 +18,7 @@ The Other Eyes ใช้โควตา Claude บัญชีเดียวก
 
 | งาน | เวลาไทย | cron (UTC) | ที่อยู่ |
 |---|---|---|---|
-| ผลิตเรื่องประจำวัน | ทุกวัน 07:47 | `47 0 * * *` | `.github/workflows/produce.yml` |
+| ผลิตตอน animal-vision ประจำวัน (2 ตอน) | ทุกวัน 07:47 และทันทีเมื่อ merge ตอนใหม่เข้า `episodes/` (ไม่เกิน 2 ตอน/วัน) | `47 0 * * *` | `.github/workflows/produce.yml` |
 | เรียนรู้ประจำคืน | ทุกวัน 01:47 | `47 18 * * *` | `.github/workflows/learn.yml` (PR #3) |
 | สรุปปรับปรุงรายสัปดาห์ | จันทร์ 02:53 | `53 19 * * 0` (อาทิตย์ UTC) | `.github/workflows/learn.yml` (PR #3) |
 | Apps Script `tick` | ทุก 10 นาที | time trigger | `apps_script/Code.js` |

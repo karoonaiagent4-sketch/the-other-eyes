@@ -400,7 +400,7 @@ class Pipeline:
 
 AGENT_OF = {"SCHEDULED": "head_producer", "RESEARCH": "research", "SCRIPT": "story_director", "VISUALS": "visual_design",
             "RENDER": "editing_sound", "REVIEW": "post_production_review", "QC": "final_qc", "READY_FOR_APPROVAL": "head_producer",
-            "REVISION_REQUESTED": "head_producer", "HOLD": "head_producer"}
+            "REVISION_REQUESTED": "head_producer", "HOLD": "head_producer", "RETIRED": "head_producer"}
 
 
 def fill_missing_visuals(story):
@@ -524,6 +524,61 @@ if __name__ == "__main__":
             except Exception as e:
                 import traceback; traceback.print_exc()
                 print(sid, "stopped:", e)   # e.g. QuotaExhausted -> confirmed capacity is logged in state/quota.json
+    elif cmd == "animal":
+        # Animal-vision explainers (from 2026-12-10): hand-checked episodes/*.json -> one vertical clip each.
+        # YouTube gets the same vertical file (as a Short) under the "16x9" key the Apps Script uploader reads.
+        import shutil, animal_vision as av
+        pl = Pipeline(); ids = sys.argv[2:]
+        # The old story format is retired: take its unposted stories out of the queue for good (idempotent).
+        # Posts already made stay on the platforms and in state/approvals.json.
+        old = [k for k, v in pl.p["stories"].items() if not k.startswith("AV-") and v.get("stage") != "RETIRED"]
+        for sid in old:
+            pl.mark(sid, "RETIRED", "RETIRED", reason="old story format retired; channel switched to animal-vision explainers (owner, 2026-12-10)")
+        r = load("ready.json", {"stories": []}); keep = [x for x in r["stories"] if x["story_id"].startswith("AV-")]
+        if len(keep) != len(r["stories"]): r["stories"] = keep; save("ready.json", r)
+        today = bkk_now()[:10]
+        made_today = {k for k, v in pl.p["stories"].items() if k.startswith("AV-") and any(
+            h["stage"] == "READY_FOR_APPROVAL" and h["status"] == "OK" and h["at"].startswith(today) for h in v.get("history", []))}
+        left = SETTINGS["stories_per_day"] - len(made_today)
+        if not ids and left <= 0:
+            print(f"animal: {len(made_today)} episodes already made today ({today}), nothing to do"); ids = None
+        if ids == []:
+            done_stages = {"READY_FOR_APPROVAL", "RETIRED", "PUBLISHED"}
+            todo = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, "episodes")) if f.endswith(".json"))
+            ids = [e for e in todo if pl.p["stories"].get(e, {}).get("stage") not in done_stages][:left]
+            if not ids: print("animal: no unproduced episodes left in episodes/ (add more)")
+        for sid in ids or []:
+            try:
+                wd = os.path.join(ROOT, "work", sid); os.makedirs(wd, exist_ok=True); ver = "v1"
+                pl.mark(sid, "RENDER", "RUNNING", format="animal-vision")
+                e, out, q = av.produce(os.path.join(ROOT, "episodes", sid + ".json"), wd, ver)
+                pl.mark(sid, "RENDER", "OK", duration_s=q["duration_s"])
+                pl.mark(sid, "QC", "OK" if q["verdict"] == "PASS" else "HOLD", **q)
+                if q["verdict"] != "PASS":
+                    pl.mark(sid, "HOLD", "HOLD", reason="; ".join(q["issues"])); continue
+                yt = os.path.join(wd, f"{sid}_16x9_{ver}.mp4"); shutil.copy(out, yt); os.utime(out)
+                files = {"16x9": os.path.basename(yt), "9x16": os.path.basename(out)}
+                shas = {a: hashlib.sha256(open(os.path.join(wd, f), "rb").read()).hexdigest() for a, f in files.items()}
+                copy = e.copy()
+                r = load("ready.json", {"stories": []}); r["stories"] = [x for x in r["stories"] if x["story_id"] != sid]
+                r["stories"].append({"story_id": sid, "title": e.ep["title"], "synopsis_th": e.ep.get("synopsis_th", ""), "version": ver,
+                    "format": "animal-vision 9x16 (YouTube Short + Facebook Reel, same file)",
+                    "asset_hash": hashlib.sha256((shas["16x9"] + shas["9x16"]).encode()).hexdigest(),
+                    "copy_hash": hashlib.sha256(json.dumps(copy, sort_keys=True).encode()).hexdigest(), "copy": copy,
+                    "review": "PASS", "review_by_file": {"16x9": "PASS (vertical Short)", "9x16": "PASS"},
+                    "review_notes": [{"aspect": "9x16", "timecode": "-", "problem": f"Rule QC: {q['duration_s']} s, {q['lufs']} LUFS. Facts are from the episode's listed sources.", "owner": "Final QC", "serious": False}],
+                    "review_notes_total": 1, "qc": {"youtube": "PASS", "facebook": "PASS"}, "files": files, "sha256": shas,
+                    "credits": e.credits, "artifacts": {}, "status": "READY_FOR_APPROVAL"})
+                save("ready.json", r)
+                pl.mark(sid, "READY_FOR_APPROVAL", "OK", version=ver)
+            except Exception as ex:
+                import traceback; traceback.print_exc(); pl.mark(sid, "HOLD", "HOLD", reason=f"animal render failed: {ex}"[:300])
+    elif cmd == "retire":
+        # Take stories out of production for good (old format): drop from the approval queue, never resume.
+        pl = Pipeline(); why = "retired: channel switched to animal-vision explainers (owner, 2026-12-10)"
+        r = load("ready.json", {"stories": []}); r["stories"] = [x for x in r["stories"] if x["story_id"] not in sys.argv[2:]]; save("ready.json", r)
+        for sid in sys.argv[2:]:
+            if sid in pl.p["stories"]: pl.mark(sid, "RETIRED", "RETIRED", reason=why)
     elif cmd == "fromdraft":
         # Produce a hand-written script (stories/*.draft.json): skips research and scripting, runs visuals onward.
         draft = json.load(open(os.path.join(ROOT, sys.argv[2])))

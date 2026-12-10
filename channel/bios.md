@@ -1,26 +1,32 @@
 # Channel bios (English, public)
 
+Updated 2026-12-10 for the animal-vision format. Paste these by hand: the bots do not edit channel profiles.
+
 ## Facebook Page: The Other Eyes
-Bio / Intro (max 101 characters, 90 used):
-> Short films seen through other eyes: animals, objects and machines. New stories every day.
+Bio / Intro (max 101 characters, 96 used):
+> See the world through animal eyes. Real photos, real science, one 40-second fact. New every day.
 
 About → Contact info → Websites:
 > https://www.youtube.com/@theothereyesstories
-> (or channel URL: https://www.youtube.com/channel/UCZrZxhBh30lu16sNkjsMpRA)
 
 About → Details (optional, longer text):
-> The Other Eyes tells short, original stories from a point of view that is not human: a robot vacuum at 2 AM, a cat at the window, a streetlight that sees everything. Every film is fiction, made with AI-generated images and original sound design, and labelled as AI-generated. Watch the full widescreen versions on YouTube: https://www.youtube.com/@theothereyesstories
-> (or channel URL: https://www.youtube.com/channel/UCZrZxhBh30lu16sNkjsMpRA)
+> How does a dog see a red ball? Why can't a horse see an orange fence? What does a bee see on a flower?
+> The Other Eyes shows real photos the way an animal's eyes would see them, explains how that eye works, and adds one surprising fact. Every episode is under a minute and lists its scientific sources.
+> Animal views are simulations based on published eye research. Photos are free-licence images, credited in every post.
+> Also on YouTube: https://www.youtube.com/@theothereyesstories
 
 ## YouTube: @theothereyesstories
 Channel description (max 1,000 characters):
-> What does the world look like to a robot vacuum, a house cat, or an old lamp?
+> See the world through animal eyes.
 >
-> The Other Eyes makes short original films told entirely from a non-human point of view. Each story is about one minute long and works with the sound on or off.
+> Dogs see two colours of the rainbow, horses see almost all the way around, and bees see light we can't. The Other Eyes takes real photos and shows them the way an animal's eyes would, explains how that eye works, and adds one surprising fact, all in under a minute.
 >
-> All stories are fiction. Pictures are made with AI image tools and edited by hand; sound is designed from scratch. Realistic AI content is labelled on every video.
+> Every episode lists its scientific sources in the description. Animal views are simulations based on published eye research, and photos are free-licence images, credited in every video.
 >
-> New stories every day. Vertical versions on Facebook: https://www.facebook.com/profile.php?id=61597257962865
+> Two new Shorts every day. Also on Facebook: https://www.facebook.com/profile.php?id=61597257962865
 
 Links (Customization → Basic info → Links):
 > Title: Facebook   URL: https://www.facebook.com/profile.php?id=61597257962865
+
+Channel keywords (optional):
+> animal vision, how animals see, dog vision, animal facts, science shorts, eyes

@@ -3,11 +3,14 @@ name: produce
 on:
   schedule:
     - cron: "47 0 * * *"         # 07:47 Asia/Bangkok: 47 min after the Cloudflare daily reset (07:00), off the top of the hour so GitHub does not delay it. See docs/SCHEDULE.md
+  push:                           # a merge that adds or edits episodes makes today's episodes at once (capped at stories_per_day per day)
+    branches: [main]
+    paths: ["episodes/**", "worker/animal_vision.py"]
   repository_dispatch:
     types: [revise]               # sent by Apps Script when the owner asks for changes
   workflow_dispatch:
     inputs:
-      command: {description: "daily | pilot | smoke | llmcompare | revise STORY-xxx note", default: "daily"}
+      command: {description: "animal [AV-xxx] | retire ID.. | daily (old story format) | pilot | smoke | llmcompare | revise STORY-xxx note", default: "animal"}
 concurrency: {group: produce, cancel-in-progress: false}
 permissions: {contents: write, actions: read}
 jobs:
@@ -28,7 +31,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
-      - run: pip install numpy pillow
+      - run: pip install numpy pillow kokoro-onnx soundfile
+      - name: Free female voice (Kokoro v1.0, Apache-2.0) for animal-vision episodes, cached between runs
+        uses: actions/cache@v4
+        with: {path: ~/.cache/toe/kokoro, key: kokoro-onnx-v1.0}
+      - run: |
+          d=~/.cache/toe/kokoro; mkdir -p $d; u=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -s $d/kokoro-v1.0.onnx ] || curl -sSfL -o $d/kokoro-v1.0.onnx $u/kokoro-v1.0.onnx
+          [ -s $d/voices-v1.0.bin ] || curl -sSfL -o $d/voices-v1.0.bin $u/voices-v1.0.bin
       - name: Restore work dir so a crashed or quota-stopped run resumes at its last OK stage
         uses: actions/cache@v4
         with: {path: work, key: "work-${{ github.run_id }}", restore-keys: "work-"}
@@ -37,7 +47,7 @@ jobs:
           if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
             python worker/pipeline.py revise "${{ github.event.client_payload.story_id }}" "${{ github.event.client_payload.note }}"
           else
-            python worker/pipeline.py ${{ inputs.command || 'daily' }}
+            python worker/pipeline.py ${{ inputs.command || 'animal' }}
           fi
       - name: List previews (one artifact per file keeps each under the 50 MB Apps Script fetch limit)
         id: list

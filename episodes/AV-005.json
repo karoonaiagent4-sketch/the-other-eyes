@@ -1,0 +1,111 @@
+{
+ "id": "AV-005",
+ "animal": "goat",
+ "you_label": "A GOAT SEES",
+ "title": "Why goats have rectangle pupils #Shorts",
+ "synopsis_th": "รูม่านตาแพะเป็นแนวนอน ช่วยให้มองเห็นพื้นดินรอบตัวกว้างเพื่อระวังผู้ล่า และเวลาก้มกินหญ้าตาหมุนได้ถึง 50° เพื่อให้รูม่านตาขนานพื้นตลอด (ราว 10 เท่าของคน) งานวิจัย Banks et al. 2015",
+ "description": "A goat's pupil is a wide horizontal rectangle. Researchers at UC Berkeley and Durham found it gives grazing animals a panoramic view of the ground, so they can spot predators early. And when a goat lowers its head to eat, its eyes rotate up to 50 degrees to keep those pupils level with the horizon.",
+ "hashtags": [
+  "#goats",
+  "#animalvision",
+  "#science",
+  "#animalfacts",
+  "#Shorts"
+ ],
+ "transform": {
+  "type": "dichromat",
+  "matrix": "deutan",
+  "blur": 3
+ },
+ "sim_note": "Goat views: dichromat simulation (Machado et al. 2009) based on Jacobs et al. 1998.",
+ "sources": [
+  "Banks, Sprague, Schmoll, Parnell & Love (2015) Why do animal eyes have pupils of different shapes? Science Advances 1:e1500391",
+  "UC Berkeley News (7 Aug 2015) Pupil shape linked to animals' ecological niche",
+  "Jacobs, Deegan & Neitz (1998) Photopigment basis for dichromatic color vision in cows, goats, and sheep. Visual Neuroscience 15:581-584"
+ ],
+ "photos": {
+  "eye": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Closeup_of_goat_eye.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=16423300",
+   "license": "CC BY 2.0",
+   "author": "Jo Naylor",
+   "title": "Closeup of goat eye"
+  },
+  "goat": {
+   "commons": "File:Close-up View of Goat (5716220917).png",
+   "author": "USDA Forest Service, Pacific Southwest Region"
+  },
+  "hills": {
+   "commons": "File:Sheep and goat of Kori Trek.jpg",
+   "author": "Rabindra10"
+  }
+ },
+ "beats": [
+  {
+   "type": "fact",
+   "photo": "eye",
+   "headline": "LOOK CLOSER",
+   "z0": 1.0,
+   "z1": 1.2,
+   "vo": [
+    "Look closely at a goat's eye.",
+    "The pupil isn't round. It's a wide, sideways rectangle."
+   ]
+  },
+  {
+   "type": "wipe",
+   "photo": "hills",
+   "headline": "HOW GOATS SEE",
+   "wipe_line": 1,
+   "vo": [
+    "That shape is no accident.",
+    "It stretches their view sideways, into a wide panorama of the ground around them."
+   ]
+  },
+  {
+   "type": "fact",
+   "photo": "goat",
+   "headline": "WHY IT MATTERS",
+   "view": "a",
+   "card": {
+    "title": "Watching for predators",
+    "lines": [
+     "Predators sneak up along the ground.",
+     "A wide, level view spots them early."
+    ],
+    "source": "Banks et al. 2015, Science Advances"
+   },
+   "vo": [
+    "Predators usually sneak up along the ground, so a wide, level view helps goats spot them early."
+   ],
+   "cx": 0.1,
+   "cy": 0.3
+  },
+  {
+   "type": "bars",
+   "photo": "goat",
+   "headline": "THE CLEVER PART",
+   "card_at": 0.8,
+   "title": "How far eyes can roll",
+   "rows": [
+    [
+     "YOU",
+     5,
+     "about 5°"
+    ],
+    [
+     "GOAT",
+     50,
+     "50° or more"
+    ]
+   ],
+   "source": "Banks et al. 2015; UC Berkeley 2015",
+   "vo": [
+    "Here's the clever part. When a goat lowers its head to eat, its eyes rotate up to fifty degrees,",
+    "keeping those pupils level with the horizon. About ten times more than your eyes can."
+   ],
+   "cx": 0.1,
+   "cy": 0.3
+  }
+ ]
+}

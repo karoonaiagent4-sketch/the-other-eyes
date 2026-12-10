@@ -1,0 +1,117 @@
+{
+ "id": "AV-003",
+ "animal": "bee",
+ "you_label": "A BEE SEES (FALSE COLOUR)",
+ "title": "Bees see a colour you can't #Shorts",
+ "synopsis_th": "ผึ้งมีตัวรับแสง 3 ชนิดเหมือนคน แต่เลื่อนไปทาง UV-ฟ้า-เขียว จึงเห็นสีแดงเป็นโทนมืด แต่ดอกป๊อปปี้สะท้อน UV ผึ้งเลยยังหาเจอ + ลวดลาย UV บนดอกไม้ชี้ทางไปหาน้ำหวาน (ภาพผึ้งเป็น false colour)",
+ "description": "Honeybees have three colour receptors, just like us, but theirs are shifted: ultraviolet, blue and green. Pure red looks dark to a bee, yet red poppies still get visits, because their petals reflect ultraviolet light. Many flowers even carry ultraviolet 'landing strips' that we can't see.",
+ "hashtags": [
+  "#bees",
+  "#animalvision",
+  "#science",
+  "#flowers",
+  "#Shorts"
+ ],
+ "transform": {
+  "type": "bee",
+  "blur": 4
+ },
+ "sim_note": "Bee views are a false-colour illustration (bee green->red, blue->green, UV->blue); a normal photo cannot record UV.",
+ "sources": [
+  "Peitsch et al. (1992) The spectral input systems of hymenopteran insects and their receptor-based colour vision. J Comp Physiol A 170:23-40",
+  "Chittka & Waser (1997) Why red flowers are not invisible to bees. Israel Journal of Plant Sciences 45:169-183",
+  "Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511"
+ ],
+ "photos": {
+  "poppies": {
+   "commons": "File:Czech Republic - landscape near Koryčany.jpg",
+   "author": "Pudelek"
+  },
+  "bee": {
+   "commons": "File:Honeybee on a Flower.jpg",
+   "author": "Toby Oggenfuss"
+  },
+  "sunflower": {
+   "commons": "File:Dülmen, Weddern, Sonnenblumen -- 2026 -- 2005.jpg",
+   "author": "Dietmar Rabich"
+  }
+ },
+ "beats": [
+  {
+   "type": "wipe",
+   "photo": "poppies",
+   "headline": "HOW BEES SEE THE WORLD",
+   "wipe_line": 1,
+   "cy": 0.7,
+   "vo": [
+    "A field of bright red poppies.",
+    "Now picture it through a honeybee's eyes. The red goes dark."
+   ]
+  },
+  {
+   "type": "chart",
+   "photo": "bee",
+   "headline": "THE EYE",
+   "switch_line": 1,
+   "range": [
+    300,
+    700
+   ],
+   "human_peaks": [
+    420,
+    534,
+    564
+   ],
+   "animal_peaks": [
+    344,
+    436,
+    544
+   ],
+   "title_animal": "BEE: UV, blue and green",
+   "bar_animal": "Bee colours shown in false colour",
+   "source": "Receptor peaks: Bowmaker & Dartnall 1980; Peitsch et al. 1992",
+   "vo": [
+    "You have three colour receptors, for blue, green and red.",
+    "A bee also has three, but they're shifted: ultraviolet, blue and green.",
+    "No red receptor at all."
+   ]
+  },
+  {
+   "type": "split",
+   "photo": "bee",
+   "headline": "NO RED, BUT ULTRAVIOLET",
+   "vo": [
+    "So how do bees find red poppies?",
+    "The petals also reflect ultraviolet light, a colour you can't see at all."
+   ]
+  },
+  {
+   "type": "fact",
+   "photo": "sunflower",
+   "headline": "HIDDEN SIGNS",
+   "view": "h",
+   "card": {
+    "title": "Ultraviolet landing strips",
+    "lines": [
+     "Many flowers carry UV patterns",
+     "that we can't see. They point",
+     "bees straight to the nectar."
+    ],
+    "source": "Chittka & Waser 1997"
+   },
+   "vo": [
+    "And many flowers carry hidden ultraviolet patterns, like landing strips pointing straight to the nectar."
+   ]
+  },
+  {
+   "type": "fact",
+   "photo": "sunflower",
+   "headline": "BEE VIEW",
+   "view": "a",
+   "label": "FALSE-COLOUR ILLUSTRATION",
+   "vo": [
+    "Same flower, two completely different pictures."
+   ]
+  }
+ ]
+}

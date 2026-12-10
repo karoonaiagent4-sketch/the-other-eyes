@@ -1,0 +1,41 @@
+{
+ "id": "AV-002", "animal": "horse", "you_label": "A HORSE SEES",
+ "title": "Why horses struggle to see orange jumps #Shorts",
+ "synopsis_th": "ม้ามีเซลล์รับสี 2 ชนิด สีส้มบนเครื่องกีดขวางจึงกลืนกับหญ้า งานวิจัย Exeter พบว่าสีขาว เหลืองสด และฟ้าเห็นชัดกว่า + มุมมองเกือบ 350° มีจุดบอดหน้าจมูกและด้านหลัง เกร็ดเด็ด: เข้าหาม้าจากด้านข้าง",
+ "description": "Horses have only two kinds of colour cones, so the orange used to mark racing jumps blends into the grass for them. Researchers at the University of Exeter found white, bright yellow and blue are far easier for horses to see. Plus: why you should never walk up straight behind a horse.",
+ "hashtags": ["#horses", "#animalvision", "#science", "#equestrian", "#Shorts"],
+ "transform": {"type": "dichromat", "matrix": "deutan", "blur": 3},
+ "sim_note": "Horse views: dichromat simulation (Machado et al. 2009) based on Carroll et al. 2001.",
+ "sources": [
+  "Carroll, Murphy, Neitz, Ver Hoeve & Neitz (2001) Photopigment basis for dichromatic color vision in the horse. Journal of Vision 1(2):80-87",
+  "Paul & Stevens (2020) Horse vision and obstacle visibility in horseracing. Applied Animal Behaviour Science 222:104882",
+  "UC Davis Center for Equine Health: Equine vision and performance, https://horsereport.vetmed.ucdavis.edu/node/1381",
+  "Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511"
+ ],
+ "photos": {
+  "meadow": {"url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3N2MjA5NDEzLWltYWdlLWt3dnVkYzhqLmpwZw.jpg", "page": "https://www.rawpixel.com/image/5901644/photo-image-public-domain-green-nature", "license": "CC0 1.0", "author": "rawpixel", "title": "Clydesdale horses grazing"},
+  "eye": {"url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJob3JzZV9leWVfaG9yc2VfZXllXzAtaW1hZ2Uta3liZGVzb3QuanBn.jpg", "page": "https://www.rawpixel.com/image/6036337/horse-eye-close-up-free-public-domain-cc0-photo", "license": "CC0 1.0", "author": "rawpixel", "title": "Horse eye close up"},
+  "race": {"commons": "File:A hurdle race at Fakenham racecourse on Ladies Day 2016 - geograph.org.uk - 4962203.jpg", "author": "Richard Humphrey"}
+ },
+ "beats": [
+  {"type": "wipe", "photo": "meadow", "headline": "HOW HORSES SEE THE WORLD", "cx": 0.55, "wipe_line": 1,
+   "vo": ["A summer meadow, the way you see it.", "And the same meadow, through a horse's eyes."]},
+  {"type": "chart", "photo": "eye", "headline": "THE EYE", "switch_line": 1, "z0": 1.0, "z1": 1.1,
+   "human_peaks": [420, 534, 564], "animal_peaks": [428, 539], "title_animal": "HORSE: only 2 colour cones",
+   "source": "Cone peaks: Bowmaker & Dartnall 1980; Carroll et al. 2001",
+   "vo": ["You have three kinds of colour cones.", "A horse has just two, tuned to blue and yellow-green.", "So reds and oranges fade into dull browns."]},
+  {"type": "wipe", "photo": "race", "headline": "THE ORANGE PROBLEM", "cx": 0.4, "wipe_line": 1,
+   "vo": ["That matters on a racecourse.", "In British racing, jumps have long been marked in orange."]},
+  {"type": "swatches", "photo": "race", "headline": "THE ORANGE PROBLEM", "title": "Jump marker colours",
+   "colors": [[255, 120, 0], [250, 250, 250], [235, 255, 0], [90, 170, 255]], "highlight": [1, 2, 3],
+   "line1": "White, bright yellow and blue stand out", "line2": "Orange blends into the turf",
+   "source": "Paul & Stevens 2020, University of Exeter",
+   "vo": ["Researchers at the University of Exeter found orange is hard for horses to pick out against grass.", "White, bright yellow and blue stand out much better."]},
+  {"type": "fov", "photo": "meadow", "headline": "ALMOST 360°", "title": "Field of view", "human_deg": 200, "animal_deg": 350,
+   "source": "UC Davis Center for Equine Health",
+   "vo": ["With eyes on the sides of the head, a horse sees almost all the way around.", "Except for two blind spots: right in front of its nose, and right behind it."]},
+  {"type": "fact", "photo": "eye", "headline": "SAFETY TIP", "view": "h",
+   "card": {"title": "Come from the side", "lines": ["Approach where the horse can see you.", "Never walk up straight behind it."], "source": "UC Davis Center for Equine Health"},
+   "vo": ["So when you walk up to a horse, come from the side, where it can actually see you."]}
+ ]
+}

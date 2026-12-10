@@ -2,7 +2,7 @@ name: voice-test
 on:
   push:
     branches: ["claude/voice-test-1796913394"]
-    paths: ["voice/gen.py", "voice/lines.json", ".github/workflows/voice-test.yml"]
+    paths: ["voice/*.wav", "voice/gen.py", "voice/lines.json", ".github/workflows/voice-test.yml"]
 permissions:
   contents: write
 jobs:

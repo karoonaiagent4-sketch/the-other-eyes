@@ -1,0 +1,22 @@
+name: voice-test
+on:
+  push:
+    branches: ["claude/voice-test-1796913394"]
+    paths: ["voice/gen.py", "voice/lines.json", ".github/workflows/voice-test.yml"]
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts
+      - run: python voice/gen.py
+      - run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add voice/out && git commit -m "voice test output [skip ci]" && git push

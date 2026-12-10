@@ -364,8 +364,8 @@ POV_PRESETS = {
     "dart": dict(z=(1.08, 1.65), par=40, roll=6.0, bob=0.0060, drift=(-0.03, 0.04), blur=1.0, shake="wing", dart=True),
     "walk": dict(z=(1.06, 1.30), par=28, roll=1.5, bob=0.0060, drift=(0.0, 0.0), blur=0.2, shake="step"),
 }
-_FLY = ("fly", "flies", "flying", "flight", "glide", "gliding", "dart", "darts", "darting", "hover", "hovers", "hovering", "soar", "swoop", "buzz")
-_WALK = ("walk", "walks", "walking", "step", "steps", "stepping", "crawl", "crawls", "crawling", "handheld", "creep", "scurry", "trot", "pad", "pads")
+_FLY = ("fly", "flie", "flight", "glid", "hover", "soar", "buzz", "flutter")   # word stems
+_WALK = ("walk", "step", "crawl", "handheld", "creep", "scurr", "trot", "pads", "padding")
 _RAIN = ("rain", "raining", "drizzle", "downpour", "storm", "raindrop")
 
 
@@ -374,12 +374,13 @@ def pov_preset(p):
     if p.get("pov_mode") in POV_PRESETS:
         return p["pov_mode"]
     txt = " ".join(str(p.get(k, "")) for k in ("camera", "pov")).lower()
-    words = set("".join(c if c.isalpha() else " " for c in txt).split())
-    if words & {"dart", "darts", "darting", "swoop"}:
+    words = "".join(c if c.isalpha() else " " for c in txt).split()
+    has = lambda stems: any(w.startswith(st) for w in words for st in stems)   # stems: glide/glides/gliding
+    if has(("dart", "swoop")):
         return "dart"
-    if words & set(_FLY):
+    if has(_FLY):
         return "fly"
-    if words & set(_WALK):
+    if has(_WALK):
         return "walk"
     return None
 

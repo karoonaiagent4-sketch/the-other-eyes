@@ -7,7 +7,14 @@ and update this page in the same commit when a fact below changes.
 Last checked: 2026-12-08 (main @ fa580fb). Text and frame review now run on Groq with Cloudflare as fallback (PR 6, 7); check `LLM_*_PROVIDERS` in `worker/llm.py`.
 
 ## What this is
-Automated studio for original non-human POV short films: 2 stories/day, YouTube 16:9 + Facebook Reels 9:16,
+**Since 2026-12-10: animal-vision explainers.** One animal + one key fact per episode, 30-45 s vertical, English female
+voice-over (Kokoro, free), real free-licence photos colour-transformed to simulate the animal's eyes, plus graphics.
+2 episodes/day; the same vertical file goes to YouTube (as a Short) and Facebook (Reel). Episodes are hand-checked JSON in
+`episodes/` (facts carry sources, photos are named Commons files or CC0 URLs); `python worker/pipeline.py animal` renders the
+next unproduced ones (`worker/animal_vision.py`). Add new episodes to `episodes/` before the library runs out (6 at launch).
+The old non-human POV story format (below) is retired; its unposted stories are marked RETIRED.
+
+Old format, for reference: automated studio for original non-human POV short films: 2 stories/day, YouTube 16:9 + Facebook Reels 9:16,
 free tiers only. Nothing goes public without an email approval bound to the file hash. `config/settings.json` `mode`
 is `test` (YouTube private, Facebook draft).
 

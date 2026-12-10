@@ -1,0 +1,34 @@
+{
+ "id": "AV-004", "animal": "cow", "you_label": "A COW SEES",
+ "title": "Does red really make bulls angry? #Shorts",
+ "synopsis_th": "วัวมีเซลล์รับสีแค่ 2 ชนิด สีแดงจึงไม่เด่นสำหรับวัว ในการทดลองชื่อดัง กระทิงพุ่งใส่ผ้าที่ขยับไม่ว่าสีอะไร และไม่สนผ้าแดงที่อยู่นิ่ง เกร็ดเด็ด: สิ่งที่กระตุ้นคือการเคลื่อนไหว",
+ "description": "Cattle have only two kinds of colour cones, so a red cape doesn't look especially red to a bull. In a well-known test, bulls charged at moving cloth of any colour and ignored a red one that stayed still. It's the movement, not the colour.",
+ "hashtags": ["#cows", "#animalvision", "#science", "#mythbusting", "#Shorts"],
+ "transform": {"type": "dichromat", "matrix": "deutan", "blur": 3},
+ "sim_note": "Cattle views: dichromat simulation (Machado et al. 2009) based on Jacobs et al. 1998.",
+ "sources": [
+  "Jacobs, Deegan & Neitz (1998) Photopigment basis for dichromatic color vision in cows, goats, and sheep. Visual Neuroscience 15:581-584",
+  "MythBusters (2007), 'Red Rag to a Bull': bulls charged moving targets regardless of colour"
+ ],
+ "photos": {
+  "face": {"commons": "File:Veterinary Services (34498666004).jpg", "author": "USDA APHIS"},
+  "herd": {"commons": "File:Grazing cattle on a pasture in eastern New Mexico.jpg", "author": "Quintin Soloviev"},
+  "poppies": {"commons": "File:Czech Republic - landscape near Koryčany.jpg", "author": "Pudelek"}
+ },
+ "beats": [
+  {"type": "fact", "photo": "face", "headline": "RED MAKES BULLS ANGRY?", "cy": 0.3,
+   "vo": ["Wave a red cape, and the bull charges. Because bulls hate red, right?", "Not quite."]},
+  {"type": "wipe", "photo": "herd", "headline": "HOW CATTLE SEE", "wipe_line": 1,
+   "vo": ["Cattle have only two kinds of colour cones, like dogs and horses.", "Here's a pasture through their eyes."]},
+  {"type": "swatches", "photo": "herd", "headline": "THE RED CAPE", "title": "Cape colours",
+   "colors": [[200, 20, 30], [255, 200, 0], [30, 90, 230], [40, 160, 60]], "highlight": [0],
+   "line1": "To a bull, red is just a dull olive", "line2": "It doesn't stand out at all",
+   "source": "Dichromat simulation, cattle cones: Jacobs et al. 1998",
+   "vo": ["So that bright red cape? To a bull it's a dull, muddy colour. Nothing special."]},
+  {"type": "split", "photo": "poppies", "headline": "RED ON GREEN",
+   "vo": ["Red and green blur together for them, just like these poppies in a field."]},
+  {"type": "fact", "photo": "face", "headline": "WHAT REALLY WORKS", "view": "a", "cy": 0.3,
+   "card": {"title": "It's the movement", "lines": ["In a well-known test, bulls charged", "moving cloth of any colour,", "and ignored a red one held still."], "source": "MythBusters 2007; Jacobs et al. 1998"},
+   "vo": ["In a famous test, bulls charged moving cloth of any colour, and ignored a red one that stayed still.", "It's the movement, not the colour."]}
+ ]
+}

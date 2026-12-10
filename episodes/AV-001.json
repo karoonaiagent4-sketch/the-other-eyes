@@ -1,0 +1,44 @@
+{
+ "id": "AV-001", "animal": "dog", "you_label": "YOUR DOG SEES",
+ "title": "How your dog really sees a red ball #Shorts",
+ "synopsis_th": "สุนัขมีเซลล์รับสีแค่ 2 ชนิด (ฟ้า/เหลือง) ลูกบอลแดงบนหญ้าเขียวเลยกลืนหาย + ความคมชัด 20/75 + ชั้นสะท้อนแสงหลังจอตา เกร็ดเด็ด: เลือกของเล่นสีฟ้าหรือเหลือง",
+ "description": "Dogs aren't colour-blind, but they only have two kinds of colour cones: one tuned to blue and one to yellow-green. That's why a red ball on green grass is so hard for them to spot. Here's how your dog's eyes work, and why a blue or yellow toy is the better pick.",
+ "hashtags": ["#dogs", "#animalvision", "#science", "#dogfacts", "#Shorts"],
+ "transform": {"type": "dichromat", "matrix": "deutan", "blur": 5},
+ "sim_note": "Dog views: dichromat simulation (Machado et al. 2009) + acuity blur.",
+ "sources": [
+  "Neitz, Geist & Jacobs (1989) Color vision in the dog. Visual Neuroscience 3:119-125",
+  "Miller & Murphy (1995) Vision in dogs. JAVMA 207:1623-1634",
+  "American College of Veterinary Ophthalmologists: Vision in pets, https://acvo.org/tips-treatments-tricks/vision-in-pets",
+  "Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511"
+ ],
+ "photos": {
+  "ball": {"commons": "File:Cricket ball on grass.jpg", "author": "Matthew Bowden"},
+  "beagle": {"commons": "File:A Close Up of a Beagle’s face.jpg", "author": "Slyronit"},
+  "shepherd": {"commons": "File:Dog saved by Marines after snake bite 111215-M-EY704-025.jpg", "author": "Cpl. Cory D. Polom, USMC"},
+  "night": {"commons": "File:Brown and white dog with eyes reflecting light at night, Bangladesh.jpg", "author": "A S M Jobaer"},
+  "tulips": {"url": "https://pd.w.org/2022/01/90161f31f91ec5c90.29817726-1536x2048.jpg", "page": "https://wordpress.org/photos/photo/90161f31f9/", "license": "CC0 1.0", "author": "Jennifer Bourn", "title": "Colorful Flower Garden"}
+ },
+ "beats": [
+  {"type": "wipe", "photo": "ball", "headline": "HOW DOGS SEE THE WORLD", "wipe_line": 1,
+   "vo": ["You throw a red ball onto green grass.", "To you, it pops. To your dog, it almost disappears."]},
+  {"type": "chart", "photo": "beagle", "headline": "THE EYE", "cy": 0.35, "z0": 1.05, "z1": 1.15, "switch_line": 2,
+   "human_peaks": [420, 534, 564], "animal_peaks": [429, 555], "title_animal": "DOG: only 2 colour cones",
+   "source": "Cone peaks: Bowmaker & Dartnall 1980; Neitz et al. 1989",
+   "vo": ["Here's why.", "Your eyes have three kinds of colour cones.", "A dog's eyes have only two.", "One is tuned to blue. The other to yellow-green."]},
+  {"type": "split", "photo": "tulips", "headline": "RED + GREEN = SAME-ISH",
+   "vo": ["So reds and greens blur into the same dull yellow-brown."]},
+  {"type": "wipe", "photo": "shepherd", "headline": "RED + GREEN = SAME-ISH", "cx": 0.3,
+   "vo": ["And that bright red ball? It melts into the lawn."]},
+  {"type": "bars", "photo": "shepherd", "headline": "SOFTER FOCUS", "cx": 0.3, "z0": 1.08, "z1": 1.12, "blur_in": true, "card_at": 1.7,
+   "title": "Sharpness: about 20/75", "rows": [["YOU", 75, "75 ft"], ["DOG", 20, "20 ft"]],
+   "source": "Same detail, much closer (Miller & Murphy 1995)",
+   "vo": ["Their world is softer, too. A dog needs to stand at twenty feet to see what you can see from seventy-five."]},
+  {"type": "eye", "photo": "night", "headline": "NIGHT VISION", "cx": 0.62, "cy": 0.3, "z1": 1.35, "card_until": 5.2,
+   "vo": ["But at night, a mirror-like layer behind the retina bounces light back for a second chance.", "That's the glow you see in their eyes."]},
+  {"type": "swatches", "photo": "ball", "headline": "PRO TIP", "title": "Toy colours",
+   "colors": [[220, 30, 30], [255, 140, 0], [40, 170, 60], [30, 90, 230], [255, 215, 0]], "highlight": [3, 4],
+   "line1": "Blue and yellow stay bright for dogs", "line2": "Red, orange and green look alike",
+   "vo": ["So next time, pick a blue or yellow toy. Your dog will actually see it."]}
+ ]
+}

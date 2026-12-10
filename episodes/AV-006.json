@@ -1,0 +1,30 @@
+{
+ "id": "AV-006", "animal": "cat", "you_label": "YOUR CAT SEES",
+ "title": "How your cat sees in the dark #Shorts",
+ "synopsis_th": "แมวเห็นสีจางกว่าและภาพนุ่มกว่าคน แต่ในที่มืดใช้แสงเพียงราว 1 ใน 6 ของที่คนต้องใช้ เพราะมีชั้นสะท้อนแสงหลังจอตา (tapetum) ที่ทำให้ตาเรืองแสง",
+ "description": "Cats see fewer colours and less fine detail than we do, but in dim light they need only about a sixth of the light we need. A mirror-like layer behind the retina gives every bit of light a second chance, and that's the glow you see in their eyes at night.",
+ "hashtags": ["#cats", "#animalvision", "#science", "#catfacts", "#Shorts"],
+ "transform": {"type": "desaturate", "matrix": "deutan", "chroma": 0.45, "blur": 6},
+ "sim_note": "Cat views: reduced colour + acuity blur, an approximation of published findings (Miller).",
+ "sources": [
+  "Miller, P.E. Vision in animals: what do dogs and cats see? (Veterinary Information Network), https://vin.com/doc/?id=3866640",
+  "Miller & Murphy (1995) Vision in dogs. JAVMA 207:1623-1634 (comparisons with cats)"
+ ],
+ "photos": {
+  "face": {"commons": "File:Cat close-up 2004 b.jpg", "author": "Cayambe"},
+  "night": {"commons": "File:Cat's glowing eyes at night , Bangladesh.jpg", "author": "Tanvir Rahat"},
+  "flower": {"commons": "File:Meadow Geranium at Valley of flowers national park, India.jpg", "author": "Rohit Sharma"}
+ },
+ "beats": [
+  {"type": "wipe", "photo": "face", "headline": "HOW CATS SEE THE WORLD", "wipe_line": 1,
+   "vo": ["Your cat is looking right at you.", "But its picture of you is softer, with far fewer colours."]},
+  {"type": "split", "photo": "flower", "headline": "FEWER COLOURS",
+   "vo": ["Cats do have colour cones, but tests show they tell colours apart poorly. Their world looks washed out."]},
+  {"type": "bars", "photo": "night", "headline": "NIGHT VISION", "view": "h", "card_at": 0.6, "z1": 1.15,
+   "title": "Light needed to see", "rows": [["YOU", 6, "6x"], ["CAT", 1, "1x"]],
+   "source": "Human threshold is about 6x the cat's (Miller, VIN)",
+   "vo": ["But when the lights go down, cats win.", "They need only about a sixth of the light you need to see."]},
+  {"type": "eye", "photo": "night", "headline": "THE SECRET", "z1": 1.3, "card_until": 4.6,
+   "vo": ["A mirror-like layer behind the retina bounces light back through it for a second chance.", "That's the glow in their eyes at night."]}
+ ]
+}

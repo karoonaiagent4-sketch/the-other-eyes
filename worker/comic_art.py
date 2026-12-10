@@ -484,6 +484,30 @@ def shoes(ctx, x, y, s=1.0, color=RED):
     ctx.restore()
 
 
+def cake(ctx, x, y, s=1.0, candle=False):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -150, -60, 300, 120, 16); stroke_fill(ctx, (0.80, 0.55, 0.35))
+    rrect(ctx, -110, -150, 220, 95, 14); stroke_fill(ctx, (0.98, 0.80, 0.85))
+    ctx.move_to(-150, -40); ctx.curve_to(-100, 0, -60, -50, 0, -20); ctx.curve_to(60, 10, 100, -40, 150, -30); ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(14); ctx.stroke()
+    ellipse(ctx, 0, -165, 20, 20); stroke_fill(ctx, RED, 5)
+    if candle: rrect(ctx, 30, -220, 16, 70, 5); stroke_fill(ctx, GLOW, 4); ellipse(ctx, 38, -232, 10, 16); stroke_fill(ctx, CYEL, 4)
+    ctx.restore()
+
+
+def ball(ctx, x, y, s=1.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ellipse(ctx, 0, 0, 50, 50); stroke_fill(ctx, (0.80, 0.95, 0.25))
+    ctx.move_to(-45, -20); ctx.curve_to(-10, -5, -10, 25, -30, 40); ctx.move_to(45, 20); ctx.curve_to(10, 5, 10, -25, 30, -40)
+    ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(7); ctx.stroke()
+    ctx.restore()
+
+
+def mat(ctx, x, y, s=1.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.move_to(-420, 0); ctx.line_to(420, 0); ctx.line_to(360, 90); ctx.line_to(-360, 90); ctx.close_path(); stroke_fill(ctx, (0.55, 0.40, 0.80))
+    ctx.restore()
+
+
 def treats(ctx, x, y, s=1.0, tilt=0.0):
     ctx.save(); ctx.translate(x, y); ctx.rotate(tilt); ctx.scale(s, s)
     ctx.move_to(-80, -110); ctx.line_to(80, -110); ctx.line_to(95, 110); ctx.line_to(-95, 110); ctx.close_path(); stroke_fill(ctx, (0.55, 0.35, 0.75))

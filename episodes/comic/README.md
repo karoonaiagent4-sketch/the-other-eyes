@@ -8,11 +8,20 @@ and queues them for the usual 14:30 approval email. `worker/comic_engine.py` ren
 
 Series so far: BENCH REVIEWS (pigeon), FIELD NOTES (cat "Mochi"), DAILY REPORT (dog "Agent Biscuit").
 
+## Topics: keep them varied
+
+Owner, 2026-12-10: stories must not be only about people on their phones. Give every episode a `topic` and pick
+from the whole range of human life: cooking, exercise, queuing, shopping, sleeping, dating, office life, cleaning,
+travel, celebrations, reading, leaving home, talking to pets, walks, yoga, and so on. Mark phone, laptop and TV stories
+`"topic": "screens"`. The daily run holds back a `screens` story while one of the last 3 clips (or one already picked
+in the same run) was also `screens`, and uses it later.
+
 ## File format (CX-xxx.json)
 
 | key | what |
 |---|---|
 | `id`, `series`, `issue` | `CX-009`, header title, badge (`#4`) |
+| `topic` | the human habit the story is about; `screens` for phone/laptop/TV stories (see above) |
 | `title`, `description`, `hashtags`, `synopsis_th` | post copy; Thai synopsis goes in the approval email |
 | `lines` | narration, one short sentence each (keep 30-45 s total, ~11-14 lines) |
 | `pauses` | `{"line index": seconds}` extra pause after a line (default 0.30) |
@@ -26,12 +35,12 @@ Series so far: BENCH REVIEWS (pigeon), FIELD NOTES (cat "Mochi"), DAILY REPORT (
 Backgrounds: `burst` (title/fact), `park`, `room`, `hall`, `kitchen`, `office`, `street`, `close`.
 
 Items (`x`, `y`, `s` scale, `kw` drawing options, `from`/`until` line, `dt` seconds,
-`set: [{"at", "dt", "kw", "x", "y"}]` changes, `move: {"at", "dt", "from", "to", "dur"}`,
+`rot` radians, `set: [{"at", "dt", "kw" (may hold rot), "x", "y"}]` changes, `move: {"at", "dt", "from", "to", "dur"}`,
 `anim: [bob, bobfast, walk, tail, wag, blink, breathe, shake, jiggle, glow, type]`):
 - cast: `cat` (look, blink, smug, lying, glasses), `dog` (look, tilt, mouth smile|open|flat, ears_up, blink),
   `pigeon` (bob, stone, crust, look ±1), `woman` (expr smile|neutral|gasp|annoyed|blink, look, hold phone|book|keys|none, glow),
   `man` (look, phone, eating)
-- props: `sandwich`, `laptop` (typed), `sofa`, `desk`, `shoes`, `keys`, `book`, `bowl` (label, full), `treats`, `lamppost`
+- props: `cake` (candle), `ball`, `mat`, `sandwich`, `laptop` (typed), `sofa`, `desk`, `shoes`, `keys`, `book`, `bowl` (label, full), `treats`, `lamppost`
 - overlays: `text`, `tag` (+arrow), `bubble` (s, tail), `counter` (fmt, n0, n1, over), `dots`, `spotlight`, `plinth`, `leash`, `fact`, `stars`
 
 Check a new file before merging: `TOE_TTS=kokoro python worker/comic_engine.py episodes/comic/CX-009.json /tmp/cx stills`

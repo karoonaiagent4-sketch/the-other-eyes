@@ -90,12 +90,13 @@
      "y": 620,
      "kw": {
       "expr": "neutral",
-      "look": "phone"
+      "look": "front",
+      "hold": "none"
      }
     },
     {
      "kind": "bubble",
-     "s": "PER MY LAST\nEMAIL...",
+     "s": "GOOD MORNING,\nDAVID.",
      "x": 560,
      "y": 450,
      "tail": [
@@ -282,5 +283,6 @@
     }
    ]
   }
- ]
+ ],
+ "topic": "talking to pets"
 }

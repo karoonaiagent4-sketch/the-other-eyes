@@ -149,7 +149,7 @@ def _dots():
 
 # ------------------------------------------------------------------ episode
 CHAR = {"cat": A.cat, "dog": A.dog, "pigeon": A.pigeon, "woman": A.woman, "man": A.man}
-PROP = {"treats": A.treats, "sandwich": A.sandwich, "laptop": A.laptop, "sofa": A.sofa, "shoes": A.shoes, "keys": A.keys, "book": A.book,
+PROP = {"cake": A.cake, "ball": A.ball, "mat": A.mat, "treats": A.treats, "sandwich": A.sandwich, "laptop": A.laptop, "sofa": A.sofa, "shoes": A.shoes, "keys": A.keys, "book": A.book,
         "bowl": A.bowl, "lamppost": A.lamppost, "desk": A.desk}
 
 
@@ -212,6 +212,13 @@ class Episode:
         if "from" in it and t < self.T(it["from"], it.get("dt", 0)): return
         if "until" in it and t >= self.T(it["until"], it.get("until_dt", 0)): return
         k = it["kind"]; x, y, s, kw = self._kw(it, t, t0)
+        rot = kw.pop("rot", it.get("rot", 0.0))
+        if rot:
+            ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.translate(-x, -y)
+        self._draw(ctx, it, k, x, y, s, kw, t, t0)
+        if rot: ctx.restore()
+
+    def _draw(self, ctx, it, k, x, y, s, kw, t, t0):
         if k in CHAR:
             fn = CHAR[k]
             if it.get("shadow", True): A.shadow(ctx, fn, x, y, s, **kw)

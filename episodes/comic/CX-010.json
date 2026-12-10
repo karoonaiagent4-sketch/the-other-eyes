@@ -1,0 +1,262 @@
+{
+ "id": "CX-010",
+ "series": "FIELD NOTES",
+ "issue": "#4",
+ "animal": "cat",
+ "title": "My cat's field notes on my baking #Shorts",
+ "synopsis_th": "แมวดูคนทำเค้กที่หวานมาก ลองเลียช้อนแล้วไม่รู้สึกอะไรเลย เกร็ด: แมวรับรสหวานไม่ได้ เพราะยีนรับรสหวานของมันเสีย",
+ "description": "Field notes, day 415: the human is baking. There is a lot of sugar involved. My cat tries it, for science.",
+ "hashtags": [
+  "#FieldNotes",
+  "#cat",
+  "#catsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more field notes",
+ "lines": [
+  "Field notes. Day four hundred and fifteen.",
+  "The human is making a cake.",
+  "Flour. Eggs. Butter. Sugar. So much sugar.",
+  "She keeps tasting it.",
+  "Mmm, she says. So sweet.",
+  "I lick the spoon. For science.",
+  "Nothing.",
+  "Real fact: cats can't taste sweet things. Their sweet-taste gene doesn't work.",
+  "So the cake is yours.",
+  "The butter, however, is mine."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "6": 0.5
+ },
+ "fact": {
+  "rows": [
+   "Cats can't taste sweet.",
+   "Their sweet-taste gene is broken."
+  ],
+  "cite": "Li et al. (2005), PLoS Genetics 1(1): e3"
+ },
+ "sources": [
+  "Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522"
+ ],
+ "silence": [
+  [
+   6,
+   7
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 2,
+   "dt": 0.2,
+   "n": 4,
+   "gap": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 900,
+     "s": 1.7,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 640,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "cake",
+     "x": 650,
+     "y": 1090,
+     "s": 0.9
+    },
+    {
+     "kind": "cat",
+     "x": 900,
+     "y": 1000,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "FLOUR",
+     "x": 600,
+     "y": 470,
+     "from": 2,
+     "dt": 0.1
+    },
+    {
+     "kind": "tag",
+     "s": "EGGS",
+     "x": 820,
+     "y": 540,
+     "from": 2,
+     "dt": 0.55
+    },
+    {
+     "kind": "tag",
+     "s": "BUTTER",
+     "x": 620,
+     "y": 620,
+     "from": 2,
+     "dt": 1.0
+    },
+    {
+     "kind": "tag",
+     "s": "SO MUCH SUGAR",
+     "x": 760,
+     "y": 720,
+     "from": 2,
+     "dt": 1.45,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 640,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "cake",
+     "x": 650,
+     "y": 1090,
+     "s": 0.9
+    },
+    {
+     "kind": "cat",
+     "x": 900,
+     "y": 1000,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "MMM!\nSO SWEET!",
+     "x": 640,
+     "y": 450,
+     "tail": [
+      420,
+      560
+     ],
+     "from": 4
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "NOTHING.",
+    "at": 6,
+    "y": 1320
+   },
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 860,
+     "s": 1.6,
+     "kw": {
+      "look": [
+       0,
+       0
+      ]
+     },
+     "set": [
+      {
+       "at": 6,
+       "kw": {
+        "smug": true
+       }
+      }
+     ],
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "dots",
+     "x": 800,
+     "y": 500,
+     "from": 6
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ],
+ "topic": "cooking"
+}

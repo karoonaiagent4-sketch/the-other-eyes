@@ -595,7 +595,20 @@ if __name__ == "__main__":
             def gave_up(e):   # a failed episode is retried once on a later run, then skipped so it cannot block the queue
                 return sum(1 for h in pl.p["stories"].get(e, {}).get("history", []) if h["stage"] == "HOLD") >= 2
             todo = sorted(f[:-5] for f in os.listdir(edir) if f.startswith("CX-") and f.endswith(".json"))
-            ids = [e for e in todo if pl.p["stories"].get(e, {}).get("stage") not in done_stages and not gave_up(e)][:left]
+            ready = [e for e in todo if pl.p["stories"].get(e, {}).get("stage") not in done_stages and not gave_up(e)]
+            # Variety rule (owner, 2026-12-10: "not only people on their phones"): a "screens" story waits while one of the
+            # last 3 made clips (or one picked this run) was also about screens; it still runs if nothing else is left.
+            topic = lambda e: json.load(open(os.path.join(edir, e + ".json"))).get("topic", "")
+            made = sorted((max(h["at"] for h in v["history"] if h["stage"] == "READY_FOR_APPROVAL"), k) for k, v in pl.p["stories"].items()
+                          if k.startswith("CX-") and any(h["stage"] == "READY_FOR_APPROVAL" for h in v.get("history", [])))
+            recent = [topic(k) for _, k in made[-3:] if os.path.exists(os.path.join(edir, k + ".json"))]
+            ids = []
+            for e in ready:
+                if len(ids) >= left: break
+                if topic(e) == "screens" and "screens" in recent + [topic(i) for i in ids]: continue
+                ids.append(e)
+            for e in ready:
+                if len(ids) < left and e not in ids: ids.append(e)
             if not ids: print("comic: no unproduced episodes left in episodes/comic/ (add more)")
         for sid in ids or []:
             try:

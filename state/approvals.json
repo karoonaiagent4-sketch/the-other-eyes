@@ -311,6 +311,38 @@
           "status": "in_progress"
         }
       }
+    },
+    "AV-001:youtube": {
+      "status": "QUEUED",
+      "slot": "2026-12-10T12:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "2844e49402676307e477a8c0de43e160328199602bcbefaebbf1f90ef809bd69",
+      "requestId": "APR-20261210-1",
+      "movedFromProposed": false
+    },
+    "AV-001:facebook": {
+      "status": "QUEUED",
+      "slot": "2026-12-10T12:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "2844e49402676307e477a8c0de43e160328199602bcbefaebbf1f90ef809bd69",
+      "requestId": "APR-20261210-1",
+      "movedFromProposed": false
+    },
+    "AV-002:youtube": {
+      "status": "QUEUED",
+      "slot": "2026-12-10T12:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "3e5809cbff72377fa23eafb934a86b29ad60698890e5bc96199776b2f4808630",
+      "requestId": "APR-20261210-1",
+      "movedFromProposed": false
+    },
+    "AV-002:facebook": {
+      "status": "QUEUED",
+      "slot": "2026-12-10T12:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "3e5809cbff72377fa23eafb934a86b29ad60698890e5bc96199776b2f4808630",
+      "requestId": "APR-20261210-1",
+      "movedFromProposed": false
     }
   },
   "log": [
@@ -544,6 +576,30 @@
       "storyId": "AV-002",
       "method": "reply",
       "assetVersion": "v1"
+    },
+    {
+      "at": "2026-12-10T09:50:17.223Z",
+      "event": "QUEUED",
+      "key": "AV-001:youtube",
+      "slot": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "at": "2026-12-10T09:50:17.224Z",
+      "event": "QUEUED",
+      "key": "AV-001:facebook",
+      "slot": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "at": "2026-12-10T09:50:17.224Z",
+      "event": "QUEUED",
+      "key": "AV-002:youtube",
+      "slot": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "at": "2026-12-10T09:50:17.224Z",
+      "event": "QUEUED",
+      "key": "AV-002:facebook",
+      "slot": "2026-12-10T12:00:00.000Z"
     }
   ],
   "paused": false,

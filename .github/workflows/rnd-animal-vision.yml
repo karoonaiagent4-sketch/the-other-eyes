@@ -1,0 +1,22 @@
+# R&D: fetch free photo candidates for the animal-vision sample. Runs only on this branch.
+name: rnd-animal-vision
+on:
+  push:
+    branches: [claude/project-thread-p555kt]
+    paths: ["rnd/animal_vision/queries.json", ".github/workflows/rnd-animal-vision.yml"]
+concurrency: {group: rnd-animal-vision, cancel-in-progress: true}
+permissions: {contents: write}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 rnd/animal_vision/fetch_photos.py 2>&1 | tee rnd/animal_vision/fetch_log.txt
+      - name: Shrink and commit
+        run: |
+          sudo apt-get install -y -qq imagemagick >/dev/null || true
+          find rnd/animal_vision/out -name '*.jpg' -exec mogrify -resize '1600x1600>' -quality 88 {} \; || true
+          git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"
+          git add -f rnd/animal_vision && git commit -m "rnd-animal-vision photos ${{ github.run_id }} [skip ci]" || true
+          git pull --rebase origin claude/project-thread-p555kt && git push origin HEAD:claude/project-thread-p555kt

@@ -2310,7 +2310,7 @@
       "status": "OK"
     },
     "AV-003": {
-      "stage": "READY_FOR_APPROVAL",
+      "stage": "RETIRED",
       "history": [
         {
           "at": "2026-12-11 09:32 (Asia/Bangkok)",
@@ -2342,13 +2342,20 @@
           "status": "OK",
           "version": "v1",
           "gen": 0
+        },
+        {
+          "at": "2026-12-11 10:56 (Asia/Bangkok)",
+          "stage": "RETIRED",
+          "status": "RETIRED",
+          "reason": "animal-vision format replaced by the comic format before approval (owner, 2026-12-11)",
+          "gen": 0
         }
       ],
       "loops": {},
-      "status": "OK"
+      "status": "RETIRED"
     },
     "AV-004": {
-      "stage": "READY_FOR_APPROVAL",
+      "stage": "RETIRED",
       "history": [
         {
           "at": "2026-12-11 09:35 (Asia/Bangkok)",
@@ -2380,6 +2387,91 @@
           "status": "OK",
           "version": "v1",
           "gen": 0
+        },
+        {
+          "at": "2026-12-11 10:56 (Asia/Bangkok)",
+          "stage": "RETIRED",
+          "status": "RETIRED",
+          "reason": "animal-vision format replaced by the comic format before approval (owner, 2026-12-11)",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "RETIRED"
+    },
+    "CX-001": {
+      "stage": "READY_FOR_APPROVAL",
+      "history": [
+        {
+          "at": "2026-12-11 10:56 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "format": "comic",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-11 11:07 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "duration_s": 39.88,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-11 11:07 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "verdict": "PASS",
+          "issues": [],
+          "duration_s": 39.88,
+          "lufs": -15.4,
+          "size_mb": 12.5,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-11 11:07 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "OK"
+    },
+    "CX-003": {
+      "stage": "READY_FOR_APPROVAL",
+      "history": [
+        {
+          "at": "2026-12-11 11:07 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "format": "comic",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-11 11:17 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "duration_s": 36.15,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-11 11:17 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "verdict": "PASS",
+          "issues": [],
+          "duration_s": 36.15,
+          "lufs": -15.1,
+          "size_mb": 13.9,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-11 11:17 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
         }
       ],
       "loops": {},
@@ -2406,10 +2498,10 @@
       "at": "2026-12-10 09:49 (Asia/Bangkok)"
     },
     "editing_sound": {
-      "story": "AV-004",
+      "story": "CX-003",
       "stage": "RENDER",
       "status": "OK",
-      "at": "2026-12-11 09:37 (Asia/Bangkok)"
+      "at": "2026-12-11 11:17 (Asia/Bangkok)"
     },
     "post_production_review": {
       "story": "STORY-009",
@@ -2418,16 +2510,16 @@
       "at": "2026-12-10 09:53 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "AV-004",
+      "story": "CX-003",
       "stage": "READY_FOR_APPROVAL",
       "status": "OK",
-      "at": "2026-12-11 09:37 (Asia/Bangkok)"
+      "at": "2026-12-11 11:17 (Asia/Bangkok)"
     },
     "final_qc": {
-      "story": "AV-004",
+      "story": "CX-003",
       "stage": "QC",
       "status": "OK",
-      "at": "2026-12-11 09:37 (Asia/Bangkok)"
+      "at": "2026-12-11 11:17 (Asia/Bangkok)"
     }
   }
 }

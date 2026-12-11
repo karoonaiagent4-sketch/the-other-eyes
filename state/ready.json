@@ -161,20 +161,20 @@
       "status": "READY_FOR_APPROVAL"
     },
     {
-      "story_id": "AV-003",
-      "title": "Bees see a colour you can't #Shorts",
-      "synopsis_th": "ผึ้งมีตัวรับแสง 3 ชนิดเหมือนคน แต่เลื่อนไปทาง UV-ฟ้า-เขียว จึงเห็นสีแดงเป็นโทนมืด แต่ดอกป๊อปปี้สะท้อน UV ผึ้งเลยยังหาเจอ + ลวดลาย UV บนดอกไม้ชี้ทางไปหาน้ำหวาน (ภาพผึ้งเป็น false colour)",
+      "story_id": "CX-001",
+      "title": "A pigeon reviews a man with a sandwich #Shorts",
+      "synopsis_th": "นกพิราบรีวิวผู้ชายที่ไถมือถือจนลืมแซนด์วิช แล้วแอบคาบขอบขนมปังไป เกร็ด: นกพิราบจำหน้าคนได้แม้เปลี่ยนเสื้อ",
       "version": "v1",
-      "format": "animal-vision 9x16 (YouTube Short + Facebook Reel, same file)",
-      "asset_hash": "0524f37ed7d989717d56710606fa5bbfb5ff75206c402ee7adac9b1ecf60b5b8",
-      "copy_hash": "702370d01029c68552a42f95dbf28a4f659ef57d3a03b4cb0f7cf09bf04f2b75",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "06e89149e112f6863229576ab5a157c0faf1c0b9cde5105f64657a4178f7d824",
+      "copy_hash": "820581fc8eef067fb886e4b789fc3ab070aa48fa9842175640978a07d90f0e0a",
       "copy": {
         "youtube": {
-          "title": "Bees see a colour you can't #Shorts",
-          "description": "Honeybees have three colour receptors, just like us, but theirs are shifted: ultraviolet, blue and green. Pure red looks dark to a bee, yet red poppies still get visits, because their petals reflect ultraviolet light. Many flowers even carry ultraviolet 'landing strips' that we can't see.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Peitsch et al. (1992) The spectral input systems of hymenopteran insects and their receptor-based colour vision. J Comp Physiol A 170:23-40\n• Chittka & Waser (1997) Why red flowers are not invisible to bees. Israel Journal of Plant Sciences 45:169-183\n• Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• Pudelek, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg\n• Toby Oggenfuss, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Honeybee_on_a_Flower.jpg\n• Dietmar Rabich, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Weddern,_Sonnenblumen_--_2026_--_2005.jpg\n\n#bees #animalvision #science #flowers #Shorts"
+          "title": "A pigeon reviews a man with a sandwich #Shorts",
+          "description": "Episode one of Bench Reviews: a park pigeon rates a man, his phone, and one very unguarded sandwich.\n\nReal fact: Pigeons tell people apart, even in different clothes.\nSources:\n• Belguermi, A. et al. (2011). Pigeons discriminate between human feeders. Animal Cognition. https://doi.org/10.1007/s10071-011-0420-7\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
         },
         "facebook": {
-          "description": "Bees see a colour you can't #Shorts\n\nHoneybees have three colour receptors, just like us, but theirs are shifted: ultraviolet, blue and green. Pure red looks dark to a bee, yet red poppies still get visits, because their petals reflect ultraviolet light. Many flowers even carry ultraviolet 'landing strips' that we can't see.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Peitsch et al. (1992) The spectral input systems of hymenopteran insects and their receptor-based colour vision. J Comp Physiol A 170:23-40\n• Chittka & Waser (1997) Why red flowers are not invisible to bees. Israel Journal of Plant Sciences 45:169-183\n• Bowmaker & Dartnall (1980) Visual pigments of rods and cones in a human retina. J Physiol 298:501-511\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• Pudelek, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg\n• Toby Oggenfuss, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Honeybee_on_a_Flower.jpg\n• Dietmar Rabich, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Weddern,_Sonnenblumen_--_2026_--_2005.jpg\n\n#bees #animalvision #science #flowers #Shorts"
+          "description": "A pigeon reviews a man with a sandwich #Shorts\n\nEpisode one of Bench Reviews: a park pigeon rates a man, his phone, and one very unguarded sandwich.\n\nReal fact: Pigeons tell people apart, even in different clothes.\nSources:\n• Belguermi, A. et al. (2011). Pigeons discriminate between human feeders. Animal Cognition. https://doi.org/10.1007/s10071-011-0420-7\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
         }
       },
       "review": "PASS",
@@ -186,7 +186,7 @@
         {
           "aspect": "9x16",
           "timecode": "-",
-          "problem": "Rule QC: 33.95 s, -14.9 LUFS. Facts are from the episode's listed sources.",
+          "problem": "Rule QC: 39.88 s, -15.4 LUFS, 12.5 MB. Fact is from the episode's listed source.",
           "owner": "Final QC",
           "serious": false
         }
@@ -197,57 +197,35 @@
         "facebook": "PASS"
       },
       "files": {
-        "16x9": "AV-003_16x9_v1.mp4",
-        "9x16": "AV-003_9x16_v1.mp4"
+        "16x9": "CX-001_16x9_v1.mp4",
+        "9x16": "CX-001_9x16_v1.mp4"
       },
       "sha256": {
-        "16x9": "f247850f702742e2a5be8a90d01eb7deeff7fc1f64051ac8f9c7660afaf9ce30",
-        "9x16": "f247850f702742e2a5be8a90d01eb7deeff7fc1f64051ac8f9c7660afaf9ce30"
+        "16x9": "df52b8b51371861fcea98ddf7dc032d73cb7869f19051883ce0e15b93d6e62e3",
+        "9x16": "df52b8b51371861fcea98ddf7dc032d73cb7869f19051883ce0e15b93d6e62e3"
       },
-      "credits": {
-        "poppies": {
-          "title": "File:Czech Republic - landscape near Koryčany.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg",
-          "license": "CC BY-SA 4.0",
-          "author": "Pudelek",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg/1920px-Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        },
-        "bee": {
-          "title": "File:Honeybee on a Flower.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Honeybee_on_a_Flower.jpg",
-          "license": "CC BY-SA 4.0",
-          "author": "Toby Oggenfuss",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Honeybee_on_a_Flower.jpg/1920px-Honeybee_on_a_Flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        },
-        "sunflower": {
-          "title": "File:Dülmen, Weddern, Sonnenblumen -- 2026 -- 2005.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Weddern,_Sonnenblumen_--_2026_--_2005.jpg",
-          "license": "CC BY-SA 4.0",
-          "author": "Dietmar Rabich",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/D%C3%BClmen%2C_Weddern%2C_Sonnenblumen_--_2026_--_2005.jpg/1920px-D%C3%BClmen%2C_Weddern%2C_Sonnenblumen_--_2026_--_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        }
-      },
+      "credits": {},
       "artifacts": {
-        "16x9": 16479394064,
-        "9x16": 16480431516
+        "16x9": 16485872859,
+        "9x16": 16486337356
       },
       "status": "READY_FOR_APPROVAL"
     },
     {
-      "story_id": "AV-004",
-      "title": "Does red really make bulls angry? #Shorts",
-      "synopsis_th": "วัวมีเซลล์รับสีแค่ 2 ชนิด สีแดงจึงไม่เด่นสำหรับวัว ในการทดลองชื่อดัง กระทิงพุ่งใส่ผ้าที่ขยับไม่ว่าสีอะไร และไม่สนผ้าแดงที่อยู่นิ่ง เกร็ดเด็ด: สิ่งที่กระตุ้นคือการเคลื่อนไหว",
+      "story_id": "CX-003",
+      "title": "My dog's report on the 'outside shoes' #Shorts",
+      "synopsis_th": "หมารายงานวินาทีที่คนใส่รองเท้าออกนอกบ้าน คำว่า 'เดี๋ยวมา' ยาวนานเป็นร้อยปี เกร็ด: หมาทักทายแรงขึ้นเมื่อเราหายไป 2 ชม. เทียบกับ 30 นาที",
       "version": "v1",
-      "format": "animal-vision 9x16 (YouTube Short + Facebook Reel, same file)",
-      "asset_hash": "3f7a025eda1c8ad54cc613fc0ae10eda5977a6eaa1515b55fa1a33e8f2ed5dcd",
-      "copy_hash": "3b42265b5fed887e420ff51f4be75118eeff775081e815875d872b3fff5d91b9",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "1f61283b9745c2ee0e9e443d89212dbaf92ba41b378002d7a5c6e58c95a2f5f8",
+      "copy_hash": "b364da0d182743431540c2dd6bac922df96a54a38e09f02fab7857559e1499ea",
       "copy": {
         "youtube": {
-          "title": "Does red really make bulls angry? #Shorts",
-          "description": "Cattle have only two kinds of colour cones, so a red cape doesn't look especially red to a bull. In a well-known test, bulls charged at moving cloth of any colour and ignored a red one that stayed still. It's the movement, not the colour.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Jacobs, Deegan & Neitz (1998) Photopigment basis for dichromatic color vision in cows, goats, and sheep. Visual Neuroscience 15:581-584\n• MythBusters (2007), 'Red Rag to a Bull': bulls charged moving targets regardless of colour\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• USDA APHIS, Public domain: https://commons.wikimedia.org/wiki/File:Veterinary_Services_(34498666004).jpg\n• Quintin Soloviev, CC0: https://commons.wikimedia.org/wiki/File:Grazing_cattle_on_a_pasture_in_eastern_New_Mexico.jpg\n• Pudelek, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg\n\n#cows #animalvision #science #mythbusting #Shorts"
+          "title": "My dog's report on the 'outside shoes' #Shorts",
+          "description": "Daily report from Agent Biscuit: the human put on the outside shoes. What followed was the longest two hours in history.\n\nReal fact: Dogs greet you harder after 2 hours away than 30 minutes.\nSources:\n• Rehn, T. & Keeling, L. J. (2011). The effect of time left alone at home on dog welfare. Applied Animal Behaviour Science. https://research.slu.se/en/publications/the-effect-of-time-left-alone-at-home-on-dog-welfare/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
         },
         "facebook": {
-          "description": "Does red really make bulls angry? #Shorts\n\nCattle have only two kinds of colour cones, so a red cape doesn't look especially red to a bull. In a well-known test, bulls charged at moving cloth of any colour and ignored a red one that stayed still. It's the movement, not the colour.\n\nAnimal views are simulations based on published research, applied to real photos.\n\nSources:\n• Jacobs, Deegan & Neitz (1998) Photopigment basis for dichromatic color vision in cows, goats, and sheep. Visual Neuroscience 15:581-584\n• MythBusters (2007), 'Red Rag to a Bull': bulls charged moving targets regardless of colour\n\nPhotos (free licences, via Wikimedia Commons / Openverse):\n• USDA APHIS, Public domain: https://commons.wikimedia.org/wiki/File:Veterinary_Services_(34498666004).jpg\n• Quintin Soloviev, CC0: https://commons.wikimedia.org/wiki/File:Grazing_cattle_on_a_pasture_in_eastern_New_Mexico.jpg\n• Pudelek, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg\n\n#cows #animalvision #science #mythbusting #Shorts"
+          "description": "My dog's report on the 'outside shoes' #Shorts\n\nDaily report from Agent Biscuit: the human put on the outside shoes. What followed was the longest two hours in history.\n\nReal fact: Dogs greet you harder after 2 hours away than 30 minutes.\nSources:\n• Rehn, T. & Keeling, L. J. (2011). The effect of time left alone at home on dog welfare. Applied Animal Behaviour Science. https://research.slu.se/en/publications/the-effect-of-time-left-alone-at-home-on-dog-welfare/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
         }
       },
       "review": "PASS",
@@ -259,7 +237,7 @@
         {
           "aspect": "9x16",
           "timecode": "-",
-          "problem": "Rule QC: 30.94 s, -14.9 LUFS. Facts are from the episode's listed sources.",
+          "problem": "Rule QC: 36.15 s, -15.1 LUFS, 13.9 MB. Fact is from the episode's listed source.",
           "owner": "Final QC",
           "serious": false
         }
@@ -270,39 +248,17 @@
         "facebook": "PASS"
       },
       "files": {
-        "16x9": "AV-004_16x9_v1.mp4",
-        "9x16": "AV-004_9x16_v1.mp4"
+        "16x9": "CX-003_16x9_v1.mp4",
+        "9x16": "CX-003_9x16_v1.mp4"
       },
       "sha256": {
-        "16x9": "167ce580b49d214794867e273769ef90e11b363358637ab20a15a0b08feb20d2",
-        "9x16": "167ce580b49d214794867e273769ef90e11b363358637ab20a15a0b08feb20d2"
+        "16x9": "4183fd678b0f418bc985667b41511876fbc3dd1f3e42c2fb220250c91ffca5fb",
+        "9x16": "4183fd678b0f418bc985667b41511876fbc3dd1f3e42c2fb220250c91ffca5fb"
       },
-      "credits": {
-        "face": {
-          "title": "File:Veterinary Services (34498666004).jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Veterinary_Services_(34498666004).jpg",
-          "license": "Public domain",
-          "author": "USDA APHIS",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Veterinary_Services_%2834498666004%29.jpg/1920px-Veterinary_Services_%2834498666004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        },
-        "herd": {
-          "title": "File:Grazing cattle on a pasture in eastern New Mexico.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Grazing_cattle_on_a_pasture_in_eastern_New_Mexico.jpg",
-          "license": "CC0",
-          "author": "Quintin Soloviev",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Grazing_cattle_on_a_pasture_in_eastern_New_Mexico.jpg/1920px-Grazing_cattle_on_a_pasture_in_eastern_New_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        },
-        "poppies": {
-          "title": "File:Czech Republic - landscape near Koryčany.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg",
-          "license": "CC BY-SA 4.0",
-          "author": "Pudelek",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg/1920px-Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        }
-      },
+      "credits": {},
       "artifacts": {
-        "16x9": 16480785819,
-        "9x16": 16480810784
+        "16x9": 16486287368,
+        "9x16": 16486217397
       },
       "status": "READY_FOR_APPROVAL"
     }

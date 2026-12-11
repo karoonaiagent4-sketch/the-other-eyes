@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-11 03:13 (Asia/Bangkok)",
-  "last_daily": "2026-12-11",
+  "updated": "2026-12-12 03:08 (Asia/Bangkok)",
+  "last_daily": "2026-12-12",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "creative direction for a series identity",
-      "last": "2026-12-09",
+      "topic": "content strategy for short fiction channels",
+      "last": "2026-12-12",
       "mode": "learned",
       "why": null,
-      "entries": 3,
+      "entries": 6,
       "by_reliability": {
         "low": 0,
         "medium": 0,
-        "high": 3
+        "high": 6
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 8,
-      "proposals": 1,
+      "proposals": 2,
       "applied": 0
     },
     "research": {
       "name": "Research Agent",
-      "topic": "source verification and lateral reading",
-      "last": "2026-12-09",
+      "topic": "finding primary sources for animal behaviour",
+      "last": "2026-12-12",
       "mode": "learned",
       "why": null,
-      "entries": 3,
+      "entries": 6,
       "by_reliability": {
         "low": 0,
         "medium": 0,
-        "high": 3
+        "high": 6
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 7,
-      "proposals": 1,
+      "proposals": 2,
       "applied": 0
     },
     "story_director": {
@@ -158,23 +158,113 @@
     "learning": {
       "name": "Learning & Experimentation Agent",
       "topic": "evaluating LLM output against a rubric",
-      "last": null,
-      "mode": "not_started",
+      "last": "2026-12-12",
+      "mode": "learned",
       "why": null,
-      "entries": 0,
+      "entries": 3,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
+        "medium": 3,
         "high": 0
       },
-      "topics_covered": 0,
+      "topics_covered": 1,
       "topics_total": 4,
-      "proposals": 0,
+      "proposals": 1,
       "applied": 0
     }
   },
-  "kb_total": 26,
+  "kb_total": 35,
   "kb_recent": [
+    {
+      "date": "2026-12-12",
+      "agent": "research",
+      "topic": "finding primary sources for animal behaviour",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "หลักสูตรลาตีราดิ่งเพิ่มความสามารถแยกข่าวเท็จ",
+      "url": "https://doi.org/10.17605/osf.io/dvmjg",
+      "title": "Evaluating the effectiveness of digital literacy curriculum: An RCT in Catalan high schools"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "research",
+      "topic": "finding primary sources for animal behaviour",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การสอนทำให้ผู้เรียนใช้ลาตีราดิ่งบ่อย",
+      "url": "https://doi.org/10.1177/23328584231192106",
+      "title": "Instruction Increases Canadian Students’ Preference for and Use of Lateral Reading Strategies to Fact-Check Online Information"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "research",
+      "topic": "finding primary sources for animal behaviour",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ลาตีราดิ่งช่วยให้ค้นแหล่งข้อมูลต้นฉบับได้เร็ว",
+      "url": "https://openalex.org/W3163064821",
+      "title": "Unpacking Lateral Reading through Practice and Reflection: Metacognitive Strategies of Critical Source Evaluation"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "head_producer",
+      "topic": "content strategy for short fiction channels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้เมตริกความคล้ายเนื้อหาและความใกล้ชิดผู้ชมเพื่อหาผู้สนับสนุนที่เหมาะ",
+      "url": "https://doi.org/10.1287/mnsc.2023.01192",
+      "title": "Social Media Sponsorship: Metrics and Strategies for Finding the Right Content Creator-Sponsor Matches"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "head_producer",
+      "topic": "content strategy for short fiction channels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เนื้อหา, บริบท, ผู้สร้างมีผลต่อการมีส่วนร่วม",
+      "url": "https://doi.org/10.24251/hicss.2017.136",
+      "title": "The Impact of Content, Context, and Creator on User Engagement in Social Media Marketing"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "head_producer",
+      "topic": "content strategy for short fiction channels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้หลายแพลตฟอร์มเพื่อเชื่อมต่อผู้ชมต่อเนื่อง",
+      "url": "https://doi.org/10.5753/webmedia.2026.30383",
+      "title": "Characterizing Cross-Platform Engagement Strategies of Brazilian Online Gaming Content Creators"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "learning",
+      "topic": "evaluating LLM output against a rubric",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Rubric ที่ใช้ในการประเมินสีของปลาหมึกอาจเปลี่ยนคะแนนเมื่อมีการปรับเล็กน้อย",
+      "url": "https://arxiv.org/pdf/2612.05184v1",
+      "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "learning",
+      "topic": "evaluating LLM output against a rubric",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "LLM‑as‑judge มีความอ่อนไหวต่อการเปลี่ยนรูปแบบประโยค ทำให้การให้คะแนนการจัดกรอบภาพอาจแปรผัน",
+      "url": "https://arxiv.org/pdf/2610.38076v2",
+      "title": "Prompt Lottery in LLM-as-a-Judge: Measuring and Mitigating Sensitivity to Syntactic Rephrasing"
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "learning",
+      "topic": "evaluating LLM output against a rubric",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การประเมินโดย LLM อาจเปลี่ยนคะแนนเมื่อสเกลกลับด้าน ทำให้การให้คะแนนเสียงอาจไม่สอดคล้อง",
+      "url": "https://arxiv.org/pdf/2611.25588v1",
+      "title": "Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges"
+    },
     {
       "date": "2026-12-11",
       "agent": "analytics",
@@ -204,96 +294,6 @@
       "key_point_th": "เมตริกการเก็บรักษาผู้ชมอาจมีความสัมพันธ์กับพฤติกรรมก่อนหน้า",
       "url": "https://doi.org/10.1145/3543873.3584654",
       "title": "Measuring e-Commerce Metric Changes in Online Experiments"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "publishing",
-      "topic": "how YouTube says recommendations work (official sources only)",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "อัปเดตใหม่มุ่งขยายผู้ชม",
-      "url": "https://www.youtube.com/watch?v=IaszQaGHi5w",
-      "title": "Made On YouTube 2026 | Creator Roundup"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "publishing",
-      "topic": "how YouTube says recommendations work (official sources only)",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube มีการทดสอบ A/B สำหรับภาพปก Shorts",
-      "url": "https://www.youtube.com/watch?v=D-FBTLrVsTM",
-      "title": "New! Custom Shorts thumbnails, Ask Studio multitasking, multi-track editing in YouTube Create"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "publishing",
-      "topic": "how YouTube says recommendations work (official sources only)",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การทดสอบ A/B ของภาพปกช่วยเพิ่มการคลิก",
-      "url": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
-      "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "final_qc",
-      "topic": "YouTube altered or synthetic content disclosure",
-      "reliability": "medium",
-      "evidence_type": "opinion",
-      "key_point_th": "การเปิดเผยต้องทำอย่างชัดเจนและมองเห็นได้",
-      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
-      "title": "YouTube: disclosing altered or synthetic content"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "final_qc",
-      "topic": "YouTube altered or synthetic content disclosure",
-      "reliability": "medium",
-      "evidence_type": "hypothesis",
-      "key_point_th": "นโยบายการทำเงินของ YouTube ห้ามเนื้อหาที่ซ้ำหรือไม่เป็นของแท้",
-      "url": "https://support.google.com/youtube/answer/1311392?hl=en",
-      "title": "YouTube channel monetization policies (reused / inauthentic content)"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "final_qc",
-      "topic": "YouTube altered or synthetic content disclosure",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube ต้องการให้ผู้สร้างเปิดเผยเนื้อหาที่ถูกดัดแปลงหรือสร้างด้วย AI",
-      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
-      "title": "YouTube: disclosing altered or synthetic content"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "post_production_review",
-      "topic": "detecting visual artefacts in AI images",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "อ้างอิงประเภทการบิดเบือนเช่น JPEG compression ในการประเมินคุณภาพภาพ 360°",
-      "url": "https://doi.org/10.1109/iscas.2018.8351786",
-      "title": "Perceptual Quality Assessment of Omnidirectional Images"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "post_production_review",
-      "topic": "detecting visual artefacts in AI images",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้เมตริกคุณภาพภาพเชิงรับรู้เพื่อจับข้อบกพร่องเชิงภาพ",
-      "url": "https://doi.org/10.69560/cujast.1843247",
-      "title": "A Siamese Neural Network-Based Perceptual Quality Metric for Image and Video Assessment"
-    },
-    {
-      "date": "2026-12-10",
-      "agent": "editing_sound",
-      "topic": "why professional cuts hold attention (cut timing and rhythm)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "J cut ทำให้ผู้ชมคาดหวังภาพต่อไป",
-      "url": "https://en.wikipedia.org/wiki/J_cut",
-      "title": "J cut"
     }
   ],
   "pending": [
@@ -414,43 +414,49 @@
         "https://doi.org/10.1145/3543873.3584654"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-010",
+      "role": "learning",
+      "created": "2026-12-12",
+      "lesson_en": "Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้เสียงสำคัญได้ยินชัดเจนตามปัญหา P1",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.25588v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-011",
+      "role": "head_producer",
+      "created": "2026-12-12",
+      "lesson_en": "Add a sound‑level check to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อแก้ปัญหาเสียงสำคัญไม่ดังพอในหลายเรื่อง",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Content_strategy"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-012",
+      "role": "research",
+      "created": "2026-12-12",
+      "lesson_en": "Add a brief lateral reading checklist to the research workflow",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมหาแหล่งข้อมูลหลักได้เร็ว",
+      "evidence": [
+        "https://openalex.org/W3163064821"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [],
   "experiments": [
-    {
-      "id": "EXP-001",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a consistent visual anchor at the start of each episode will increase average watch time",
-      "metric": "Average watch time (seconds)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-002",
-      "role": "research",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a brief source‑verification checklist before final edit will increase factual accuracy scores.",
-      "metric": "Number of factual errors per episode (post‑production review)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-003",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "If the opening 3‑second shot shows a distinct object at eye level, more viewers will stay past 5 seconds.",
-      "metric": "Retention rate at 5 seconds",
-      "min_n": 100,
-      "result": null,
-      "n": 0
-    },
     {
       "id": "EXP-004",
       "role": "story_director",
@@ -525,6 +531,39 @@
       "hypothesis": "เปลี่ยน thumbnail ให้แสดงภาพจากระดับสายตาของตัวละครจะเพิ่ม retention ใน 10 วินาทีแรก",
       "metric": "average view duration first 10 seconds",
       "min_n": 30,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-011",
+      "role": "learning",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Raising the key sound level by 3 dB will increase 5‑second viewer retention.",
+      "metric": "average retention at 5 s (%)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-012",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Posting a short teaser on Discord 24 hours before a YouTube short increases first‑24‑hour view count",
+      "metric": "views in first 24 h",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-013",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A short lateral‑reading tutorial before research increases the number of peer‑reviewed animal‑behaviour papers found",
+      "metric": "% of searches that return primary peer‑reviewed sources",
+      "min_n": 5,
       "result": null,
       "n": 0
     }
@@ -687,7 +726,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -715,15 +754,17 @@
     {
       "collected_at": "2026-12-09T23:14:01.254Z",
       "videos_with_data": 4
+    },
+    {
+      "collected_at": "2026-12-10T23:14:01.429Z",
+      "videos_with_data": 6
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
   "sources": {
-    "ok": 33,
-    "error": 5,
+    "ok": 36,
+    "error": 3,
     "errors": {
-      "openalex_strategy": "HTTPError: HTTP Error 429: Too Many Requests",
-      "openalex_factcheck": "HTTPError: HTTP Error 429: Too Many Requests",
       "openalex_suspense": "HTTPError: HTTP Error 429: Too Many Requests",
       "cf_changelog": "ParseError: no element found: line 9481, column 247",
       "search_central": "HTTPError: HTTP Error 404: Not Found"

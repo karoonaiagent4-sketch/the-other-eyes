@@ -29,5 +29,11 @@
     "cf_llm_requests": 1,
     "learn_neurons": 0.0,
     "learn_calls": 4
+  },
+  "2026-12-11": {
+    "groq_requests": 4,
+    "groq_tokens": 15885,
+    "learn_neurons": 0,
+    "learn_calls": 4
   }
 }

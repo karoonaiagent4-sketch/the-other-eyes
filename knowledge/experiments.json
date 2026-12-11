@@ -64,6 +64,10 @@
         {
           "date": "2026-12-11",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-12",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -149,6 +153,48 @@
       "variant": "eye‑level thumbnail",
       "metric": "average view duration first 10 seconds",
       "min_n": 30,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-011",
+      "role": "learning",
+      "created": "2026-12-12",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Raising the key sound level by 3 dB will increase 5‑second viewer retention.",
+      "factor": "audio gain of key sound",
+      "baseline": "+0 dB (current mix)",
+      "variant": "+3 dB",
+      "metric": "average retention at 5 s (%)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-012",
+      "role": "head_producer",
+      "created": "2026-12-12",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Posting a short teaser on Discord 24 hours before a YouTube short increases first‑24‑hour view count",
+      "factor": "cross‑platform teaser",
+      "baseline": "no teaser posted",
+      "variant": "teaser posted on Discord",
+      "metric": "views in first 24 h",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-013",
+      "role": "research",
+      "created": "2026-12-12",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A short lateral‑reading tutorial before research increases the number of peer‑reviewed animal‑behaviour papers found",
+      "factor": "tutorial vs no tutorial",
+      "baseline": "Current research process without tutorial",
+      "variant": "Add 5‑minute tutorial on checking external sources",
+      "metric": "% of searches that return primary peer‑reviewed sources",
+      "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }
   ]

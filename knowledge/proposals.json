@@ -117,6 +117,45 @@
         "https://doi.org/10.1145/3543873.3584654"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-010",
+      "role": "learning",
+      "created": "2026-12-12",
+      "lesson_en": "Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้เสียงสำคัญได้ยินชัดเจนตามปัญหา P1",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.25588v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-011",
+      "role": "head_producer",
+      "created": "2026-12-12",
+      "lesson_en": "Add a sound‑level check to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อแก้ปัญหาเสียงสำคัญไม่ดังพอในหลายเรื่อง",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Content_strategy"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-012",
+      "role": "research",
+      "created": "2026-12-12",
+      "lesson_en": "Add a brief lateral reading checklist to the research workflow",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมหาแหล่งข้อมูลหลักได้เร็ว",
+      "evidence": [
+        "https://openalex.org/W3163064821"
+      ],
+      "status": "pending"
     }
   ]
 }

@@ -581,7 +581,13 @@ if __name__ == "__main__":
         old = [k for k, v in pl.p["stories"].items() if not k.startswith(("AV-", "CX-")) and v.get("stage") != "RETIRED"]
         for sid in old:
             pl.mark(sid, "RETIRED", "RETIRED", reason="old story format retired (owner, 2026-12-10)")
-        r = load("ready.json", {"stories": []}); keep = [x for x in r["stories"] if x["story_id"].startswith(("AV-", "CX-"))]
+        # Owner, 2026-12-11: comic format from today. Animal-vision clips not yet approved leave the queue for good;
+        # approved ones (AV-001/002) keep their place and still publish.
+        approved = {k for k, v in load("approvals.json", {}).get("approvals", {}).items() if v.get("status") == "APPROVED"}
+        for sid in [k for k, v in pl.p["stories"].items() if k.startswith("AV-") and k not in approved and v.get("stage") != "RETIRED"]:
+            pl.mark(sid, "RETIRED", "RETIRED", reason="animal-vision format replaced by the comic format before approval (owner, 2026-12-11)")
+        r = load("ready.json", {"stories": []})
+        keep = [x for x in r["stories"] if x["story_id"].startswith("CX-") or (x["story_id"].startswith("AV-") and x["story_id"] in approved)]
         if len(keep) != len(r["stories"]): r["stories"] = keep; save("ready.json", r)
         today = bkk_now()[:10]
         made_today = {k for k, v in pl.p["stories"].items() if k.startswith("CX-") and any(

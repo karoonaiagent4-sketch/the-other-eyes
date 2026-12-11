@@ -1,34 +1,34 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-11",
     "items": 20,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-11",
     "items": 15,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "label": "YouTube Creators channel (titles + descriptions only)"
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-11",
     "items": 15,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-11",
     "items": 10,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
@@ -237,5 +237,68 @@
     "error": null,
     "checked": "2026-12-10",
     "label": "wiki_evergreen_qa"
+  },
+  "watch_yt_altered": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 1,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "YouTube: disclosing altered or synthetic content"
+  },
+  "watch_yt_inauthentic": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 1,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "YouTube channel monetization policies (reused / inauthentic content)"
+  },
+  "watch_meta_ai_label": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 1,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "Meta: labeling AI-generated content"
+  },
+  "wiki_evergreen_compliance": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 5,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "wiki_evergreen_compliance"
+  },
+  "search_central": {
+    "last_status": "error",
+    "items": 0,
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "checked": "2026-12-11",
+    "label": "Google Search Central blog"
+  },
+  "openalex_experiments": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "online controlled experiments A/B testing pitfalls"
+  },
+  "wiki_evergreen_stats": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 5,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "wiki_evergreen_stats"
+  },
+  "hn_analytics": {
+    "last_status": "ok",
+    "last_ok": "2026-12-11",
+    "items": 15,
+    "error": null,
+    "checked": "2026-12-11",
+    "label": "A/B testing"
   }
 }

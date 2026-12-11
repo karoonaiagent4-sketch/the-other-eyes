@@ -20,12 +20,14 @@
     "frame_reviews": 12
   },
   "2026-12-10": {
-    "groq_requests": 13,
-    "groq_tokens": 64903,
+    "groq_requests": 17,
+    "groq_tokens": 79940,
     "cf_images": 17,
     "cf_neurons": 3051.000000000001,
     "frame_reviews": 4,
     "fallback_groq": 1,
-    "cf_llm_requests": 1
+    "cf_llm_requests": 1,
+    "learn_neurons": 0.0,
+    "learn_calls": 4
   }
 }

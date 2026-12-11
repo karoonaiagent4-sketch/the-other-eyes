@@ -60,6 +60,10 @@
         {
           "date": "2026-12-10",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-11",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -103,6 +107,48 @@
       "variant": "Metric‑based detection precision 90%",
       "metric": "Precision of artefact flagging",
       "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-008",
+      "role": "final_qc",
+      "created": "2026-12-11",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a visual overlay disclosure on synthetic videos will increase viewer trust scores.",
+      "factor": "Presence of visual disclosure overlay",
+      "baseline": "No overlay",
+      "variant": "Overlay with text \"AI‑generated content\"",
+      "metric": "Average viewer trust rating (1‑5) in post‑view survey",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-009",
+      "role": "publishing",
+      "created": "2026-12-11",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Dynamic thumbnails that achieve higher CTR will receive more recommendation impressions",
+      "factor": "Thumbnail type (static vs dynamic with higher CTR)",
+      "baseline": "Static thumbnail",
+      "variant": "Dynamic thumbnail selected via A/B testing with higher CTR",
+      "metric": "Number of recommendation impressions per video",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-010",
+      "role": "analytics",
+      "created": "2026-12-11",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เปลี่ยน thumbnail ให้แสดงภาพจากระดับสายตาของตัวละครจะเพิ่ม retention ใน 10 วินาทีแรก",
+      "factor": "thumbnail style",
+      "baseline": "current thumbnail",
+      "variant": "eye‑level thumbnail",
+      "metric": "average view duration first 10 seconds",
+      "min_n": 30,
       "note": "Needs production change to run; waits for owner approval."
     }
   ]

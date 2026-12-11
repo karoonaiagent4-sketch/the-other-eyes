@@ -1,0 +1,312 @@
+{
+ "id": "CX-005",
+ "series": "BENCH REVIEWS",
+ "issue": "#2",
+ "animal": "pigeon",
+ "title": "A pigeon reviews a woman reading a book #Shorts",
+ "synopsis_th": "นกพิราบรีวิวผู้หญิงที่นั่งอ่านหนังสือบนม้านั่ง ไม่มีเศษขนมให้สักชิ้น เลยแอบอ่านข้ามไหล่ เกร็ด: นกพิราบเคยเรียนแยกคำภาษาอังกฤษจริงกับคำมั่วได้",
+ "description": "Bench Reviews, episode two: no sandwich, no crumbs, just a woman and a book. Our critic is not impressed. At first.",
+ "hashtags": [
+  "#BenchReviews",
+  "#pigeon",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bench reviews",
+ "lines": [
+  "Bench review. Episode two.",
+  "Today's subject: a woman. With a book.",
+  "She opens it. She reads. She turns a page.",
+  "No sandwich. No crumbs. Nothing.",
+  "One hour. Still reading.",
+  "I check under the bench. Empty.",
+  "Zero stars?",
+  "So I read over her shoulder.",
+  "Plot twist.",
+  "Real fact: pigeons have learned to tell real English words from made-up ones.",
+  "So I can read. A little.",
+  "Four stars. Would read again."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "6": 0.5,
+  "8": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Pigeons learned to tell real",
+   "words from made-up ones."
+  ],
+  "cite": "Scarf et al. (2016), PNAS 113(40)"
+ },
+ "sources": [
+  "Scarf, D. et al. (2016). Orthographic processing in pigeons (Columba livia). PNAS 113(40), 11272-11276. https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/"
+ ],
+ "silence": [
+  [
+   6,
+   7
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "n": 4
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 500,
+     "y": 950,
+     "s": 2.0,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "EPISODE 2",
+     "x": 540,
+     "y": 1320,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 140,
+     "y": 1420,
+     "s": 0.6,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "THE SUBJECT",
+     "x": 300,
+     "y": 560,
+     "arrow": [
+      300,
+      600,
+      450,
+      700
+     ],
+     "until": 2
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "sticker": {
+    "text": "NO CRUMBS.",
+    "at": 3,
+    "dt": 1.0,
+    "y": 520
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 140,
+     "y": 1420,
+     "s": 0.6,
+     "kw": {
+      "look": 1
+     }
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 600,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "counter",
+     "x": 860,
+     "y": 520,
+     "fmt": "{} MIN",
+     "n0": 0,
+     "n1": 60,
+     "over": [
+      4,
+      5
+     ]
+    },
+    {
+     "kind": "pigeon",
+     "x": 140,
+     "y": 1420,
+     "s": 0.6,
+     "move": {
+      "at": 5,
+      "from": [
+       140,
+       1420
+      ],
+      "to": [
+       640,
+       1450
+      ],
+      "dur": 1.6
+     },
+     "anim": [
+      "bobfast",
+      "walk"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "EMPTY",
+     "x": 640,
+     "y": 1260,
+     "from": 5,
+     "dt": 1.6
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "close",
+   "sticker": {
+    "text": "ZERO STARS?",
+    "at": 6,
+    "y": 1320
+   },
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 480,
+     "y": 880,
+     "s": 2.0
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "park",
+   "sticker": {
+    "text": "PLOT TWIST.",
+    "at": 8,
+    "y": 520
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 560,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "book"
+     },
+     "set": [
+      {
+       "at": 8,
+       "kw": {
+        "expr": "gasp"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "pigeon",
+     "x": 1200,
+     "y": 900,
+     "s": 0.6,
+     "kw": {
+      "look": -1
+     },
+     "move": {
+      "at": 7,
+      "from": [
+       1200,
+       900
+      ],
+      "to": [
+       820,
+       900
+      ],
+      "dur": 1.0
+     },
+     "anim": [
+      "bob"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 500,
+     "y": 1150,
+     "s": 1.5,
+     "kw": {},
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    },
+    {
+     "kind": "stars",
+     "from": 11,
+     "dt": -0.2,
+     "n": 4,
+     "y": 940
+    }
+   ]
+  }
+ ],
+ "topic": "reading"
+}

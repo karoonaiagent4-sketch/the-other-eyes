@@ -1,0 +1,288 @@
+{
+ "id": "CX-006",
+ "series": "DAILY REPORT",
+ "issue": "#2",
+ "animal": "dog",
+ "title": "My dog's report on my 'dog voice' #Shorts",
+ "synopsis_th": "หมารายงานว่าคนมีสองเสียง เสียงหนึ่งไว้คุยกับคน อีกเสียงไว้ถาม 'ใครเป็นเด็กดี' แต่ไม่เคยบอกคำตอบ เกร็ด: หมาชอบอยู่กับคนที่พูดเสียงสูงแบบคุยกับหมา",
+ "description": "Daily report from Agent Biscuit: the human has a second voice, used only for one question. She never gives the answer.",
+ "hashtags": [
+  "#DailyReport",
+  "#dog",
+  "#dogsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily reports",
+ "lines": [
+  "Daily report. Agent Biscuit, reporting.",
+  "The human has two voices.",
+  "One for other humans.",
+  "And one just for me.",
+  "Who's a good boy? Who's a good boy?",
+  "I don't know. She never says.",
+  "I have asked. Many times.",
+  "She just says it again. Louder.",
+  "Real fact: dogs prefer to spend time with people who use that high, sing-song dog voice.",
+  "So keep talking.",
+  "One day she'll tell me who."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "5": 0.45,
+  "7": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Dogs prefer people who use",
+   "that high, sing-song dog voice."
+  ],
+  "cite": "Benjamin & Slocombe (2018), Animal Cognition"
+ },
+ "sources": [
+  "Benjamin, A. & Slocombe, K. (2018). 'Who's a good boy?!' Dogs prefer naturalistic dog-directed speech. Animal Cognition. https://doi.org/10.1007/s10071-018-1172-4"
+ ],
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 4
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 920,
+     "s": 1.7,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag",
+      "breathe"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "AGENT BISCUIT",
+     "x": 540,
+     "y": 1380,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 620,
+     "kw": {
+      "expr": "neutral",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bubble",
+     "s": "GOOD MORNING,\nDAVID.",
+     "x": 560,
+     "y": 450,
+     "tail": [
+      520,
+      560
+     ],
+     "from": 2
+    },
+    {
+     "kind": "dog",
+     "x": 860,
+     "y": 1330,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "blink"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 620,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1250,
+     "s": 0.8,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "ears_up": true
+     },
+     "set": [
+      {
+       "at": 4,
+       "dt": 0.6,
+       "kw": {
+        "tilt": 0.3
+       }
+      }
+     ],
+     "anim": [
+      "wag"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "WHO'S A\nGOOD BOY?!",
+     "x": 600,
+     "y": 450,
+     "tail": [
+      470,
+      560
+     ],
+     "size": 60,
+     "from": 4
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "NO IDEA.",
+    "at": 5,
+    "dt": 0.8,
+    "y": 1320
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 860,
+     "s": 1.6,
+     "kw": {
+      "mouth": "flat",
+      "tilt": -0.3,
+      "look": [
+       0,
+       -1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "sticker": {
+    "text": "LOUDER.",
+    "at": 7,
+    "dt": 0.6,
+    "y": 1080
+   },
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 620,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1250,
+     "s": 0.8,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "tilt": -0.3
+     },
+     "anim": [
+      "wag"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "WHO'S A\nGOOD BOY?!",
+     "x": 600,
+     "y": 450,
+     "tail": [
+      470,
+      560
+     ],
+     "size": 74,
+     "from": 7
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "mouth": "open",
+      "tilt": 0.2
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ],
+ "topic": "talking to pets"
+}

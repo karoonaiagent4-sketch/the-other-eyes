@@ -7,7 +7,14 @@ and update this page in the same commit when a fact below changes.
 Last checked: 2026-12-08 (main @ fa580fb). Text and frame review now run on Groq with Cloudflare as fallback (PR 6, 7); check `LLM_*_PROVIDERS` in `worker/llm.py`.
 
 ## What this is
-**Since 2026-12-10: animal-vision explainers.** One animal + one key fact per episode, 30-45 s vertical, English female
+**Daily format from 2026-12-11: comic "animal watches humans" clips** (owner-approved 2026-12-10). An animal narrates a
+funny observation of human behaviour, ending on one sourced real fact; comic style B drawn in code (pycairo), Chatterbox
+"voice 2" (open source, free; synthetic reference `assets/voice/ref_heart.wav`), original music/SFX. 2/day, 30-45 s vertical,
+same file to YouTube Shorts and Facebook Reels, same approval email. Episodes: `episodes/comic/CX-*.json` (format in its
+README; 8 at launch = 4 days, series BENCH REVIEWS / FIELD NOTES / DAILY REPORT). `python worker/pipeline.py comic`
+(the daily default) renders the next ones with `worker/comic_engine.py` + `worker/comic_art.py`. Add more before the library runs out.
+
+**2026-12-10 only: animal-vision explainers** (AV-001/002 were made; the rest of `episodes/AV-*` is parked). One animal + one key fact per episode, 30-45 s vertical, English female
 voice-over (Kokoro, free), real free-licence photos colour-transformed to simulate the animal's eyes, plus graphics.
 2 episodes/day; the same vertical file goes to YouTube (as a Short) and Facebook (Reel). Episodes are hand-checked JSON in
 `episodes/` (facts carry sources, photos are named Commons files or CC0 URLs); `python worker/pipeline.py animal` renders the

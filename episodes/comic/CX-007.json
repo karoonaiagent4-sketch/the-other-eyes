@@ -1,0 +1,297 @@
+{
+ "id": "CX-007",
+ "series": "FIELD NOTES",
+ "issue": "#3",
+ "animal": "cat",
+ "title": "My cat has decided it is not called Mochi #Shorts",
+ "synopsis_th": "แมวได้ยินคนเรียก 'โมจิ' ทั้งวันแล้วตัดสินใจว่าโมจิไม่ใช่มัน จนได้ยินเสียงเขย่าถุงขนม เกร็ด: แมวแยกชื่อตัวเองออกจากคำอื่นได้",
+ "description": "Field notes, day 414: the human keeps saying one word. My cat has investigated and concluded it is not about him. Until the treats come out.",
+ "hashtags": [
+  "#FieldNotes",
+  "#cat",
+  "#catsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more field notes",
+ "lines": [
+  "Field notes. Day four hundred and fourteen.",
+  "The human keeps saying one word: Mochi.",
+  "Mochi, dinner.",
+  "Mochi, no.",
+  "Mochi, get off the counter.",
+  "I have decided. Mochi is not me.",
+  "Mochi is a mystery.",
+  "Then she shakes the treat bag.",
+  "Fine. I am Mochi.",
+  "Real fact: cats can tell their own name apart from other words.",
+  "They just don't always answer.",
+  "Nothing personal."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "6": 0.45,
+  "8": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Cats can tell their own name",
+   "apart from other words."
+  ],
+  "cite": "Saito et al. (2019), Scientific Reports 9:5394"
+ },
+ "sources": [
+  "Saito, A. et al. (2019). Domestic cats (Felis catus) discriminate their names from other words. Scientific Reports 9, 5394. https://pmc.ncbi.nlm.nih.gov/articles/PMC6449508"
+ ],
+ "sfx": [
+  {
+   "kind": "keys",
+   "at": 7,
+   "dt": 0.2,
+   "n": 2,
+   "gap": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 900,
+     "s": 1.7,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 640,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     },
+     "set": [
+      {
+       "at": 3,
+       "kw": {
+        "expr": "annoyed"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "bowl",
+     "x": 880,
+     "y": 1130,
+     "s": 0.6,
+     "kw": {
+      "label": "MOCHI",
+      "full": true
+     },
+     "from": 2
+    },
+    {
+     "kind": "cat",
+     "x": 720,
+     "y": 1000,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "MOCHI!",
+     "x": 620,
+     "y": 440,
+     "tail": [
+      420,
+      560
+     ],
+     "from": 1,
+     "dt": 1.2,
+     "until": 2
+    },
+    {
+     "kind": "bubble",
+     "s": "MOCHI, DINNER.",
+     "x": 620,
+     "y": 440,
+     "tail": [
+      420,
+      560
+     ],
+     "from": 2,
+     "until": 3
+    },
+    {
+     "kind": "bubble",
+     "s": "MOCHI, NO.",
+     "x": 620,
+     "y": 440,
+     "tail": [
+      420,
+      560
+     ],
+     "from": 3,
+     "until": 4
+    },
+    {
+     "kind": "bubble",
+     "s": "MOCHI, OFF THE\nCOUNTER!",
+     "x": 620,
+     "y": 440,
+     "tail": [
+      420,
+      560
+     ],
+     "from": 4
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "NOT ME.",
+    "at": 5,
+    "dt": 0.9,
+    "y": 1320
+   },
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 860,
+     "s": 1.6,
+     "kw": {
+      "smug": true,
+      "look": [
+       1,
+       0
+      ]
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "WHO IS MOCHI?",
+     "x": 540,
+     "y": 1500,
+     "from": 6,
+     "size": 44,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "kitchen",
+   "sticker": {
+    "text": "I AM MOCHI.",
+    "at": 8,
+    "y": 1400
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 640,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "treats",
+     "x": 470,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "tilt": 0.0
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "cat",
+     "x": 1250,
+     "y": 1000,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "move": {
+      "at": 7,
+      "dt": 0.7,
+      "from": [
+       1250,
+       1000
+      ],
+      "to": [
+       760,
+       1000
+      ],
+      "dur": 0.5
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ],
+ "topic": "names and dinner"
+}

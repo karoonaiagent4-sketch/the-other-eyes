@@ -1,0 +1,267 @@
+{
+ "id": "CX-011",
+ "series": "DAILY REPORT",
+ "issue": "#4",
+ "animal": "dog",
+ "title": "My dog thinks my yoga is an invitation #Shorts",
+ "synopsis_th": "หมาเห็นคนทำโยคะท่าก้มตัว คิดว่าเป็นท่าชวนเล่น เลยคาบลูกบอลมาสองลูก เกร็ด: หมาใช้ท่าก้มตัวชวนเล่นเพื่อบอกว่าต่อจากนี้คือการเล่น",
+ "description": "Daily report from Agent Biscuit: the human put her hands down and her tail up. In dog, that only means one thing.",
+ "hashtags": [
+  "#DailyReport",
+  "#dog",
+  "#dogsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily reports",
+ "lines": [
+  "Daily report. Agent Biscuit, reporting.",
+  "The human rolled out a mat.",
+  "She put her hands down. And her tail up.",
+  "That is a play bow.",
+  "She wants to play. Finally.",
+  "I bring the ball. I bring two balls.",
+  "She says: Biscuit, this is yoga.",
+  "I don't know what yoga is. But I won.",
+  "Real fact: dogs use the play bow to signal that what comes next is just play.",
+  "So next time, just ask."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "3": 0.4,
+  "7": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Dogs play-bow to say:",
+   "what comes next is just play."
+  ],
+  "cite": "Bekoff (1995), Behaviour 132: 419-429"
+ },
+ "sources": [
+  "Bekoff, M. (1995). Play signals as punctuation: the structure of social play in canids. Behaviour 132(5-6), 419-429."
+ ],
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 3
+  },
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 0.3,
+   "n": 2,
+   "gap": 0.6
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 920,
+     "s": 1.7,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag",
+      "breathe"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "AGENT BISCUIT",
+     "x": 540,
+     "y": 1380,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "room",
+   "sticker": {
+    "text": "PLAY BOW?!",
+    "at": 3,
+    "y": 460
+   },
+   "items": [
+    {
+     "kind": "mat",
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 760,
+     "kw": {
+      "expr": "neutral",
+      "look": "front",
+      "hold": "none"
+     },
+     "set": [
+      {
+       "at": 2,
+       "dt": 0.3,
+       "kw": {
+        "rot": 1.15,
+        "expr": "smile"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "dog",
+     "x": 860,
+     "y": 1300,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "set": [
+      {
+       "at": 3,
+       "kw": {
+        "ears_up": true,
+        "mouth": "open"
+       }
+      }
+     ],
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "mat",
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 760,
+     "kw": {
+      "expr": "smile",
+      "look": "front",
+      "hold": "none",
+      "rot": 1.15
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 860,
+     "y": 1300,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "ears_up": true,
+      "mouth": "open"
+     },
+     "anim": [
+      "wag",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "ball",
+     "x": 700,
+     "y": 1380,
+     "from": 5,
+     "dt": 0.3
+    },
+    {
+     "kind": "ball",
+     "x": 600,
+     "y": 1400,
+     "from": 5,
+     "dt": 0.9
+    },
+    {
+     "kind": "bubble",
+     "s": "BISCUIT, THIS\nIS YOGA.",
+     "x": 560,
+     "y": 440,
+     "tail": [
+      420,
+      560
+     ],
+     "from": 6
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "sticker": {
+    "text": "I WON.",
+    "at": 7,
+    "dt": 1.4,
+    "y": 1320
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 860,
+     "s": 1.6,
+     "kw": {
+      "mouth": "open",
+      "ears_up": true
+     },
+     "anim": [
+      "wag"
+     ]
+    },
+    {
+     "kind": "ball",
+     "x": 760,
+     "y": 1150,
+     "s": 1.4
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1120,
+     "s": 1.2,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    }
+   ]
+  }
+ ],
+ "topic": "yoga"
+}

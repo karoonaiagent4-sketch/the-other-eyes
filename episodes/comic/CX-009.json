@@ -1,0 +1,378 @@
+{
+ "id": "CX-009",
+ "series": "BENCH REVIEWS",
+ "issue": "#3",
+ "animal": "pigeon",
+ "title": "A pigeon reviews a man jogging in circles #Shorts",
+ "synopsis_th": "นกพิราบงงกับผู้ชายที่วิ่งผ่านม้านั่งรอบแล้วรอบเล่า ไม่ได้ไปไหนสักที เกร็ด: นกพิราบหาทางกลับบ้านได้จากระยะหลายร้อยกิโลเมตร",
+ "description": "Bench Reviews, episode three: a man runs past the same bench again and again. He has no food and no destination. Our critic has questions.",
+ "hashtags": [
+  "#BenchReviews",
+  "#pigeon",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bench reviews",
+ "lines": [
+  "Bench review. Episode three.",
+  "Today's subject: a man. Running.",
+  "He runs past my bench.",
+  "Then he runs past again.",
+  "And again. Same bench. Same man.",
+  "He is not going anywhere. He just runs in circles.",
+  "No food. No destination.",
+  "Very confusing.",
+  "Real fact: homing pigeons can find their way home from hundreds of kilometres away.",
+  "And this guy can't even leave the park.",
+  "Two stars. Would watch again."
+ ],
+ "pauses": {
+  "0": 0.45,
+  "7": 0.45
+ },
+ "fact": {
+  "rows": [
+   "Homing pigeons find home from",
+   "hundreds of kilometres away."
+  ],
+  "cite": "Walcott (1996), Journal of Experimental Biology 199(1)"
+ },
+ "sources": [
+  "Walcott, C. (1996). Pigeon homing: observations, experiments and confusions. Journal of Experimental Biology 199(1)."
+ ],
+ "silence": [
+  [
+   7,
+   8
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 2,
+   "n": 3,
+   "gap": 0.2
+  },
+  {
+   "kind": "boop",
+   "at": 3,
+   "n": 3,
+   "gap": 0.2
+  },
+  {
+   "kind": "boop",
+   "at": 4,
+   "n": 3,
+   "gap": 0.2
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 500,
+     "y": 950,
+     "s": 2.0,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "EPISODE 3",
+     "x": 540,
+     "y": 1320,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 1,
+     "dt": 0.6,
+     "until_dt": 0.6,
+     "until": 2,
+     "move": {
+      "at": 1,
+      "dt": 0.6,
+      "from": [
+       -300,
+       820
+      ],
+      "to": [
+       1400,
+       820
+      ],
+      "dur": 1.5
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 2,
+     "dt": 0.2,
+     "until_dt": 0.0,
+     "until": 3,
+     "move": {
+      "at": 2,
+      "dt": 0.2,
+      "from": [
+       -300,
+       820
+      ],
+      "to": [
+       1400,
+       820
+      ],
+      "dur": 1.5
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 3,
+     "dt": 0.2,
+     "until_dt": 0.0,
+     "until": 4,
+     "move": {
+      "at": 3,
+      "dt": 0.2,
+      "from": [
+       -300,
+       820
+      ],
+      "to": [
+       1400,
+       820
+      ],
+      "dur": 1.5
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 4,
+     "dt": 0.0,
+     "until_dt": 1.6,
+     "until": 4,
+     "move": {
+      "at": 4,
+      "dt": 0.0,
+      "from": [
+       -300,
+       820
+      ],
+      "to": [
+       1400,
+       820
+      ],
+      "dur": 1.5
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 4,
+     "dt": 1.6,
+     "until_dt": 1.0,
+     "until": 5,
+     "move": {
+      "at": 4,
+      "dt": 1.6,
+      "from": [
+       -300,
+       820
+      ],
+      "to": [
+       1400,
+       820
+      ],
+      "dur": 1.5
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "pigeon",
+     "x": 160,
+     "y": 1420,
+     "s": 0.6,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "counter",
+     "x": 800,
+     "y": 520,
+     "fmt": "LAP {}",
+     "n0": 1,
+     "n1": 5,
+     "over": [
+      2,
+      5
+     ],
+     "from": 2
+    },
+    {
+     "kind": "tag",
+     "s": "THE SUBJECT",
+     "x": 300,
+     "y": 560,
+     "from": 1,
+     "until": 2
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "park",
+   "sticker": {
+    "text": "CIRCLES.",
+    "at": 5,
+    "dt": 1.2,
+    "y": 500
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 820,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "move": {
+      "at": 5,
+      "from": [
+       -300,
+       820
+      ],
+      "to": [
+       1400,
+       820
+      ],
+      "dur": 1.6
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 160,
+     "y": 1420,
+     "s": 0.6,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "?",
+     "x": 300,
+     "y": 1230,
+     "size": 120,
+     "color": "yel",
+     "from": 6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "sticker": {
+    "text": "VERY CONFUSING.",
+    "at": 7,
+    "y": 1320
+   },
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 480,
+     "y": 880,
+     "s": 2.0
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 500,
+     "y": 1150,
+     "s": 1.5,
+     "kw": {},
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 640
+    },
+    {
+     "kind": "stars",
+     "from": 10,
+     "dt": -0.2,
+     "n": 2,
+     "y": 940
+    }
+   ]
+  }
+ ],
+ "topic": "exercise"
+}

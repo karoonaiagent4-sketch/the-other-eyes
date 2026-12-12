@@ -261,6 +261,108 @@
         "9x16": 16486217397
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-004",
+      "title": "My cat on working from home (and the slow blink) #Shorts",
+      "synopsis_th": "แมวสังเกตคนทำงานที่บ้าน จ้องแล็ปท็อปทั้งวัน มันเลยเดินทับคีย์บอร์ด จนคนกะพริบตาช้าๆ ใส่ เกร็ด: แมวเข้าหาคนแปลกหน้าที่กะพริบตาช้าใส่มันมากกว่า",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "86142273a9e3407ad86accf2719187e9bdb0ebdd75d33fd6d2c7eb00277a0a6d",
+      "copy_hash": "d13e3aa158ae27da4906c2e20382ebbc5eadba4f3af19e6c71e49dd45752cb74",
+      "copy": {
+        "youtube": {
+          "title": "My cat on working from home (and the slow blink) #Shorts",
+          "description": "Field notes, day 413: the human works from home now. My cat has thoughts, and one very bold blink.\n\nReal fact: Cats approach strangers who slow-blink at them more.\nSources:\n• Humphrey, T. et al. (2020). The role of cat eye narrowing movements in cat-human communication. Scientific Reports 10, 16503. https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat on working from home (and the slow blink) #Shorts\n\nField notes, day 413: the human works from home now. My cat has thoughts, and one very bold blink.\n\nReal fact: Cats approach strangers who slow-blink at them more.\nSources:\n• Humphrey, T. et al. (2020). The role of cat eye narrowing movements in cat-human communication. Scientific Reports 10, 16503. https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 34.99 s, -15.4 LUFS, 11.4 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-004_16x9_v1.mp4",
+        "9x16": "CX-004_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "ba2a4ae348c6ac72a4eb06da66fcf8a998ff2d2ee7ce7b9e2471776a4e1eba5b",
+        "9x16": "ba2a4ae348c6ac72a4eb06da66fcf8a998ff2d2ee7ce7b9e2471776a4e1eba5b"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16594696632,
+        "9x16": 16594547520
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-005",
+      "title": "A pigeon reviews a woman reading a book #Shorts",
+      "synopsis_th": "นกพิราบรีวิวผู้หญิงที่นั่งอ่านหนังสือบนม้านั่ง ไม่มีเศษขนมให้สักชิ้น เลยแอบอ่านข้ามไหล่ เกร็ด: นกพิราบเคยเรียนแยกคำภาษาอังกฤษจริงกับคำมั่วได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "541a8aeec4631d4e3f623ca9277ef77b819c5804b6ebba2a105cd2b397d431dc",
+      "copy_hash": "82bc78452172a8f6f41ae9bffac816f8c6b6b6d913721479dfc64326385496fa",
+      "copy": {
+        "youtube": {
+          "title": "A pigeon reviews a woman reading a book #Shorts",
+          "description": "Bench Reviews, episode two: no sandwich, no crumbs, just a woman and a book. Our critic is not impressed. At first.\n\nReal fact: Pigeons learned to tell real words from made-up ones.\nSources:\n• Scarf, D. et al. (2016). Orthographic processing in pigeons (Columba livia). PNAS 113(40), 11272-11276. https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A pigeon reviews a woman reading a book #Shorts\n\nBench Reviews, episode two: no sandwich, no crumbs, just a woman and a book. Our critic is not impressed. At first.\n\nReal fact: Pigeons learned to tell real words from made-up ones.\nSources:\n• Scarf, D. et al. (2016). Orthographic processing in pigeons (Columba livia). PNAS 113(40), 11272-11276. https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.6 s, -15.2 LUFS, 11.2 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-005_16x9_v1.mp4",
+        "9x16": "CX-005_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "95630a3dfcf43aba3f376ca0fc2f220619bb7db01207d2a54fe1602b6be47988",
+        "9x16": "95630a3dfcf43aba3f376ca0fc2f220619bb7db01207d2a54fe1602b6be47988"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16594636813,
+        "9x16": 16594601995
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

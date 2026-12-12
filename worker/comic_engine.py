@@ -165,7 +165,22 @@ class Episode:
         n = len(ep["lines"])
         # Story rules (owner, 2026-12-12: clips must be easy to follow for a global audience). Only new-style episodes
         # (with "beats") are checked, so clips already made stay valid.
-        if "beats" in ep:
+        if ep.get("hook"):
+            # Retention rules, v3 format (owner, 2026-12-12: "make clips people don't swipe away"):
+            # a hook from frame 0, who is talking by line 1, a tease of the payoff by line 2, short, and an ending that loops.
+            b = ep.get("beats", {}); order = ["hook", "setup", "tease", "problem", "attempt", "twist", "fact", "ending"]
+            if any(k not in b for k in order): raise ValueError(f"{ep['id']}: beats needs {order}")
+            if b["hook"] != 0 or b["setup"] > 1 or b["tease"] > 2 or b["ending"] != n - 1: raise ValueError(f"{ep['id']}: hook is line 0, setup by line 1, tease by line 2, ending last")
+            if [b[k] for k in order] != sorted(b[k] for k in order) or len({b[k] for k in order[1:]}) != len(order) - 1:
+                raise ValueError(f"{ep['id']}: beats must be in order {' < '.join(order)}")
+            if not re.match(r"I'm ", ep["lines"][b["setup"]]): raise ValueError(f"{ep['id']}: the setup line must say who is talking (\"I'm ...\")")
+            if not ep["lines"][b["fact"]].startswith("Real fact:"): raise ValueError(f"{ep['id']}: the fact line must start with 'Real fact:'")
+            if not ep.get("premise"): raise ValueError(f"{ep['id']}: premise is required")
+            if n > 12: raise ValueError(f"{ep['id']}: {n} lines; keep it to 12 or fewer")
+            if sum(len(l.split()) for l in ep["lines"]) > 80: raise ValueError(f"{ep['id']}: over 80 words; cut the script (aim for 25-30 s)")
+            for i, l in enumerate(ep["lines"]):
+                if len(l.split()) > (24 if i == b["fact"] else 14): raise ValueError(f"{ep['id']}: line {i} is too long")
+        elif "beats" in ep:
             b = ep["beats"]; order = ["setup", "problem", "attempt", "twist", "fact", "ending"]
             if any(k not in b for k in order): raise ValueError(f"{ep['id']}: beats needs {order}")
             if b["setup"] != 0 or b["ending"] != n - 1: raise ValueError(f"{ep['id']}: setup must be line 0 and ending the last line")
@@ -189,10 +204,19 @@ class Episode:
         ep = self.ep
         self.vo, self.tim = voice(ep["lines"], ep.get("pauses", {}), self.wd)
         self.L = [a for a, b, s in self.tim]
-        self.total = self.tim[-1][1] + TAIL
+        self.v3 = bool(ep.get("hook"))
+        self.total = self.tim[-1][1] + (0.35 if self.v3 and ep.get("loop") else TAIL)   # a loop ends right on the last word
         sc = sorted(ep["scenes"], key=lambda s: s["at"]); self.scenes = sc
         self.cuts = [self.L[s["at"]] for s in sc[1:]]
         self.hits = sorted(self.T(s["sticker"]["at"], s["sticker"].get("dt", 0)) for s in sc if s.get("sticker"))
+        self.punches = []
+        if self.v3:
+            self.hits = sorted(self.hits + [0.02])                       # frame 0 opens on a pop and a shake
+            edges = [0.0] + self.cuts + [self.total]
+            for a, b in zip(edges, edges[1:]):                           # a new framing at least every ~2.5 s
+                k = a + 2.4
+                while k < b - 0.9: self.punches.append(k); k += 2.4
+            self.hook_until = self.tim[0][1] + 0.15
 
     def T(self, line, dt=0.0):
         return self.L[min(int(line), len(self.L) - 1)] + float(dt)
@@ -276,7 +300,7 @@ class Episode:
 
     def frame(self, t):
         surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
-        A.cam(ctx, t, self.cuts, self.hits, self.total)
+        A.cam(ctx, t, self.cuts, self.hits, self.total, self.punches)
         sc = [s for s in self.scenes if self.L[s["at"]] <= t + 1e-6] or self.scenes[:1]; sc = sc[-1]
         t0 = self.L[sc["at"]]
         bg = sc.get("bg", "burst")
@@ -288,10 +312,17 @@ class Episode:
         if st: A.burst(ctx, st["text"], self.T(st["at"], st.get("dt", 0)), t, y=max(top, st.get("y", 560)))
         ctx.restore()
         A.border(ctx)
-        A.title(ctx, t, self.ep["series"], self.ep["issue"])
-        if self.ep.get("premise"): A.premise(ctx, self.ep["premise"])
-        A.narration(ctx, t, self.tim)
-        if t > self.total - 2.6: A.text(ctx, self.ep.get("outro", "Follow for more"), W / 2, 1700, 46, (1, 1, 1), outline=10)
+        if self.v3:
+            if t >= self.hook_until:                                     # frame 0 is image + hook only
+                A.title(ctx, t, self.ep["series"], self.ep["issue"]); A.premise(ctx, self.ep["premise"])
+                A.captions(ctx, t, self.tim)
+            A.hook(ctx, t, self.ep["hook"], self.hook_until)
+            if t > self.total - 2.6: A.text(ctx, self.ep.get("outro", "Follow for more"), W / 2, 1600, 46, (1, 1, 1), outline=10)
+        else:
+            A.title(ctx, t, self.ep["series"], self.ep["issue"])
+            if self.ep.get("premise"): A.premise(ctx, self.ep["premise"])
+            A.narration(ctx, t, self.tim)
+            if t > self.total - 2.6: A.text(ctx, self.ep.get("outro", "Follow for more"), W / 2, 1700, 46, (1, 1, 1), outline=10)
         a = np.frombuffer(surf.get_data(), np.uint8).reshape(H, W, 4)[:, :, [2, 1, 0]].astype(np.float32) * _dots()
         return a.clip(0, 255).astype(np.uint8)
 
@@ -305,6 +336,7 @@ class Episode:
             duck[int((self.T(a) - 0.1) * SR):int(self.T(b) * SR)] = 0.0; put(sfx_record(), self.T(a) - 0.45)
         m += music(self.total)[:n] * duck[:n]
         for c in self.cuts: put(sfx_whoosh(), c - 0.25)
+        for c in getattr(self, "punches", []): put(tone(1800, 0.06, 0.06, 40), c)   # tiny tick on each punch-in
         for h in self.hits: put(sfx_pop(), h)
         for fx in self.ep.get("sfx", []):
             for k in range(fx.get("n", 1)): put(SFX[fx["kind"]](), self.T(fx["at"], fx.get("dt", 0)) + k * fx.get("gap", 0.3))
@@ -338,7 +370,7 @@ def qc(path, total):
     lufs = re.findall(r"I:\s+(-?[\d.]+) LUFS", subprocess.run(["ffmpeg", "-i", path, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr)
     lufs = float(lufs[-1]) if lufs else None; mb = int(pr["format"]["size"]) / 1e6
     issues = []
-    if not 25 <= dur <= 60: issues.append(f"duration {dur:.1f}s outside 25-60s")
+    if not 20 <= dur <= 60: issues.append(f"duration {dur:.1f}s outside 20-60s")
     if wh != (1080, 1920): issues.append(f"size {wh}")
     if lufs is None or abs(lufs + 14) > 2: issues.append(f"loudness {lufs} LUFS")
     if mb > 45: issues.append(f"file {mb:.0f} MB (email preview limit)")

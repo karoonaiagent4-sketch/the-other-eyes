@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 08:01 (Asia/Bangkok)",
-  "last_daily": "2026-12-12",
+  "updated": "2026-12-13 03:02 (Asia/Bangkok)",
+  "last_daily": "2026-12-13",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -17,7 +17,7 @@
       "topics_covered": 2,
       "topics_total": 8,
       "proposals": 2,
-      "applied": 0
+      "applied": 2
     },
     "research": {
       "name": "Research Agent",
@@ -34,58 +34,58 @@
       "topics_covered": 2,
       "topics_total": 7,
       "proposals": 2,
-      "applied": 0
+      "applied": 2
     },
     "story_director": {
       "name": "Story Director",
-      "topic": "hook design in the first 3 seconds",
-      "last": "2026-12-09",
+      "topic": "curiosity gap and open loops",
+      "last": "2026-12-13",
       "mode": "learned",
       "why": null,
-      "entries": 3,
-      "by_reliability": {
-        "low": 0,
-        "medium": 1,
-        "high": 2
-      },
-      "topics_covered": 1,
-      "topics_total": 8,
-      "proposals": 1,
-      "applied": 0
-    },
-    "visual_design": {
-      "name": "Visual Design Agent",
-      "topic": "character consistency across AI-generated shots",
-      "last": "2026-12-10",
-      "mode": "learned",
-      "why": null,
-      "entries": 3,
-      "by_reliability": {
-        "low": 0,
-        "medium": 3,
-        "high": 0
-      },
-      "topics_covered": 1,
-      "topics_total": 8,
-      "proposals": 1,
-      "applied": 0
-    },
-    "editing_sound": {
-      "name": "Editing & Sound Agent",
-      "topic": "why professional cuts hold attention (cut timing and rhythm)",
-      "last": "2026-12-10",
-      "mode": "learned",
-      "why": null,
-      "entries": 3,
+      "entries": 6,
       "by_reliability": {
         "low": 0,
         "medium": 2,
+        "high": 4
+      },
+      "topics_covered": 2,
+      "topics_total": 8,
+      "proposals": 2,
+      "applied": 1
+    },
+    "visual_design": {
+      "name": "Visual Design Agent",
+      "topic": "subject size and readability on phone screens",
+      "last": "2026-12-13",
+      "mode": "learned",
+      "why": null,
+      "entries": 5,
+      "by_reliability": {
+        "low": 0,
+        "medium": 4,
         "high": 1
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 8,
-      "proposals": 1,
-      "applied": 0
+      "proposals": 2,
+      "applied": 1
+    },
+    "editing_sound": {
+      "name": "Editing & Sound Agent",
+      "topic": "making key sounds audible over ambience (mixing and ducking)",
+      "last": "2026-12-13",
+      "mode": "learned",
+      "why": null,
+      "entries": 6,
+      "by_reliability": {
+        "low": 0,
+        "medium": 5,
+        "high": 1
+      },
+      "topics_covered": 2,
+      "topics_total": 8,
+      "proposals": 2,
+      "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
@@ -102,7 +102,7 @@
       "topics_covered": 1,
       "topics_total": 5,
       "proposals": 1,
-      "applied": 0
+      "applied": 1
     },
     "final_qc": {
       "name": "Final Quality Control Agent",
@@ -119,7 +119,7 @@
       "topics_covered": 1,
       "topics_total": 6,
       "proposals": 1,
-      "applied": 0
+      "applied": 1
     },
     "publishing": {
       "name": "Publishing Agent",
@@ -136,7 +136,7 @@
       "topics_covered": 1,
       "topics_total": 8,
       "proposals": 1,
-      "applied": 0
+      "applied": 1
     },
     "analytics": {
       "name": "Analytics Agent",
@@ -153,7 +153,7 @@
       "topics_covered": 1,
       "topics_total": 6,
       "proposals": 1,
-      "applied": 0
+      "applied": 1
     },
     "learning": {
       "name": "Learning & Experimentation Agent",
@@ -170,11 +170,91 @@
       "topics_covered": 1,
       "topics_total": 4,
       "proposals": 1,
-      "applied": 0
+      "applied": 1
     }
   },
-  "kb_total": 35,
+  "kb_total": 43,
   "kb_recent": [
+    {
+      "date": "2026-12-13",
+      "agent": "editing_sound",
+      "topic": "making key sounds audible over ambience (mixing and ducking)",
+      "reliability": "medium",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ใช้ SonicRender สร้าง Audio Scene Graph เพื่อกำหนดการ ducking อัตโนมัติ",
+      "url": "https://arxiv.org/pdf/2611.30241v1",
+      "title": "SonicRender: Structured and Time-Grounded Rendering of Multi-Event Audio Scene Generation"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "editing_sound",
+      "topic": "making key sounds audible over ambience (mixing and ducking)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "ตั้งค่า loudness ที่ -14 LUFS และให้เสียงสำคัญสูงกว่า ambient อย่างน้อย 3 dB",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+      "title": "EBU R 128"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "editing_sound",
+      "topic": "making key sounds audible over ambience (mixing and ducking)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้ Foley บันทึกเสียงสำคัญแยกจากพื้นหลัง",
+      "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
+      "title": "Foley (sound design)"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "visual_design",
+      "topic": "subject size and readability on phone screens",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "วางองค์ประกอบสำคัญบนจุดตัดของกฎสามส่วนเพื่อเพิ่มการมองเห็น",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+      "title": "Rule of thirds"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "visual_design",
+      "topic": "subject size and readability on phone screens",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "วัตถุหลักควรครอบคลุมประมาณ 30% ของความสูงเฟรมในวิดีโอแนวตั้ง",
+      "url": "https://doi.org/10.47941/ijhss.3599",
+      "title": "The Thumb-Object Rule: Neuroscience Strategies for Enhancing Viewer Attention in Vertical Short Videos"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "story_director",
+      "topic": "curiosity gap and open loops",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การแสดงแทนการบรรยายทำให้ผู้ชมต้องสังเกตและเติมเต็มเรื่องราวเอง ช่วยให้รายละเอียดสำคัญอยู่ในกรอบ 9x16",
+      "url": "https://en.wikipedia.org/wiki/Show%2C_don't_tell",
+      "title": "Show, don't tell"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "story_director",
+      "topic": "curiosity gap and open loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความตึงเครียดจากการค้างคาเปิดลูปทำให้ผู้ชมมีอารมณ์ตอบสนองสูง",
+      "url": "https://doi.org/10.1080/09540091.2017.1345856",
+      "title": "A computational model of the cognitive impact of decorative elements on the perception of suspense"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "story_director",
+      "topic": "curiosity gap and open loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เปิดช่องว่างความสงสัยในตอนเริ่มช่วยเพิ่มการมีส่วนร่วมและการพาตัวผู้ชมเข้าสู่เรื่องราว",
+      "url": "https://openalex.org/W7236532125",
+      "title": "Effect of Select Interpretive Story-Telling Techniques on Narrative Transportation and Engagement Among Youth Educational Travelers"
+    },
     {
       "date": "2026-12-12",
       "agent": "research",
@@ -214,89 +294,51 @@
       "key_point_th": "ใช้เมตริกความคล้ายเนื้อหาและความใกล้ชิดผู้ชมเพื่อหาผู้สนับสนุนที่เหมาะ",
       "url": "https://doi.org/10.1287/mnsc.2023.01192",
       "title": "Social Media Sponsorship: Metrics and Strategies for Finding the Right Content Creator-Sponsor Matches"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "head_producer",
-      "topic": "content strategy for short fiction channels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เนื้อหา, บริบท, ผู้สร้างมีผลต่อการมีส่วนร่วม",
-      "url": "https://doi.org/10.24251/hicss.2017.136",
-      "title": "The Impact of Content, Context, and Creator on User Engagement in Social Media Marketing"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "head_producer",
-      "topic": "content strategy for short fiction channels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้หลายแพลตฟอร์มเพื่อเชื่อมต่อผู้ชมต่อเนื่อง",
-      "url": "https://doi.org/10.5753/webmedia.2026.30383",
-      "title": "Characterizing Cross-Platform Engagement Strategies of Brazilian Online Gaming Content Creators"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "learning",
-      "topic": "evaluating LLM output against a rubric",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "Rubric ที่ใช้ในการประเมินสีของปลาหมึกอาจเปลี่ยนคะแนนเมื่อมีการปรับเล็กน้อย",
-      "url": "https://arxiv.org/pdf/2612.05184v1",
-      "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "learning",
-      "topic": "evaluating LLM output against a rubric",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "LLM‑as‑judge มีความอ่อนไหวต่อการเปลี่ยนรูปแบบประโยค ทำให้การให้คะแนนการจัดกรอบภาพอาจแปรผัน",
-      "url": "https://arxiv.org/pdf/2610.38076v2",
-      "title": "Prompt Lottery in LLM-as-a-Judge: Measuring and Mitigating Sensitivity to Syntactic Rephrasing"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "learning",
-      "topic": "evaluating LLM output against a rubric",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การประเมินโดย LLM อาจเปลี่ยนคะแนนเมื่อสเกลกลับด้าน ทำให้การให้คะแนนเสียงอาจไม่สอดคล้อง",
-      "url": "https://arxiv.org/pdf/2611.25588v1",
-      "title": "Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "analytics",
-      "topic": "retention curve analysis",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การวัด retention ต้องมีขนาดตัวอย่างและพลังสถิติที่เพียงพอ",
-      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
-      "title": "Power (statistics)"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "analytics",
-      "topic": "retention curve analysis",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ค่าการเก็บรักษาที่สูงเกินไปอาจเป็นผลของ regression toward the mean",
-      "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
-      "title": "Regression toward the mean"
-    },
-    {
-      "date": "2026-12-11",
-      "agent": "analytics",
-      "topic": "retention curve analysis",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "เมตริกการเก็บรักษาผู้ชมอาจมีความสัมพันธ์กับพฤติกรรมก่อนหน้า",
-      "url": "https://doi.org/10.1145/3543873.3584654",
-      "title": "Measuring e-Commerce Metric Changes in Online Experiments"
     }
   ],
   "pending": [
+    {
+      "id": "PROP-013",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "lesson_en": "Add ‘Include a curiosity question in opening 3‑5 s’ to the hook checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "คำถามเปิดลูปทำให้ผู้ชมต้องการดูต่อเพื่อหาคำตอบ เพิ่มการเก็บรักษาและคลิกผ่าน",
+      "evidence": [
+        "https://openalex.org/W7236532125"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-014",
+      "role": "visual_design",
+      "created": "2026-12-13",
+      "lesson_en": "Add size guideline to prompt checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้วัตถุสำคัญเห็นชัดบนหน้าจอมือถือ",
+      "evidence": [
+        "https://doi.org/10.47941/ijhss.3599"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-015",
+      "role": "editing_sound",
+      "created": "2026-12-13",
+      "lesson_en": "Add a checklist item to verify key sound is at least +3 dB above ambient",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ตรวจสอบมั่นใจว่าเสียงสำคัญได้ยินชัดเจนตามมาตรฐาน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/EBU_R_128",
+        "https://en.wikipedia.org/wiki/Foley_(sound_design)"
+      ],
+      "status": "pending"
+    }
+  ],
+  "applied": [
     {
       "id": "PROP-001",
       "role": "head_producer",
@@ -308,9 +350,11 @@
       "evidence": [
         "https://www.youtube.com/watch?v=okO9m1eRYTY"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 1,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-002",
@@ -323,9 +367,11 @@
       "evidence": [
         "https://doi.org/10.53765/20512201.29.3.104"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 2,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-003",
@@ -338,9 +384,11 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 3,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-004",
@@ -353,9 +401,11 @@
       "evidence": [
         "https://arxiv.org/pdf/2608.00674v1"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 4,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-005",
@@ -368,9 +418,11 @@
       "evidence": [
         "https://doi.org/10.5210/fm.v26i2.10547"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 5,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-006",
@@ -383,9 +435,11 @@
       "evidence": [
         "https://doi.org/10.69560/cujast.1843247"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 6,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-007",
@@ -398,9 +452,11 @@
       "evidence": [
         "https://support.google.com/youtube/answer/14328491?hl=en"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 7,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-008",
@@ -414,9 +470,11 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
         "https://www.youtube.com/watch?v=D-FBTLrVsTM"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 8,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-009",
@@ -429,9 +487,11 @@
       "evidence": [
         "https://doi.org/10.1145/3543873.3584654"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 9,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-010",
@@ -444,9 +504,11 @@
       "evidence": [
         "https://arxiv.org/pdf/2611.25588v1"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 10,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-011",
@@ -459,9 +521,11 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Content_strategy"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 11,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-012",
@@ -474,57 +538,14 @@
       "evidence": [
         "https://openalex.org/W3163064821"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 12,
+      "applied_at": "2026-12-13"
     }
   ],
-  "applied": [],
   "experiments": [
-    {
-      "id": "EXP-004",
-      "role": "story_director",
-      "status": "running",
-      "type": "offline_script_ab",
-      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
-      "metric": "story_lint score (13 deterministic checks)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-005",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "CopyCat refinement increases perceived clarity of octopus color change.",
-      "metric": "Average viewer rating of color‑change visibility (1‑5)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-006",
-      "role": "editing_sound",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "เพิ่มความถี่การตัดใน 3 วินาทีแรกจะเพิ่มการรักษาผู้ชม",
-      "metric": "viewer retention at 10 seconds",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-007",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Automated perceptual metric (C1) flags visual artefacts more accurately than manual review",
-      "metric": "Precision of artefact flagging",
-      "min_n": 10,
-      "result": null,
-      "n": 0
-    },
     {
       "id": "EXP-008",
       "role": "final_qc",
@@ -590,9 +611,53 @@
       "min_n": 5,
       "result": null,
       "n": 0
+    },
+    {
+      "id": "EXP-014",
+      "role": "story_director",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a clear open‑loop question in the first 5 seconds will increase average watch time",
+      "metric": "average watch time per viewer (seconds)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-015",
+      "role": "story_director",
+      "status": "running",
+      "type": "offline_script_ab",
+      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
+      "metric": "story_lint score (13 deterministic checks)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-016",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the main subject height to 30% of the vertical frame improves viewer recall on mobile",
+      "metric": "Recall score in post‑viewing questionnaire",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-017",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Automated ducking via an audio scene graph will make key sounds clearer than manual gain adjustments",
+      "metric": "Key sound loudness relative to background (dB) and reviewer rating",
+      "min_n": 5,
+      "result": null,
+      "n": 0
     }
   ],
-  "playbook_version": 0,
+  "playbook_version": 12,
   "quality": [
     {
       "story": "STORY-001",
@@ -680,23 +745,6 @@
       "protagonist": "octopus"
     },
     {
-      "story": "STORY-004",
-      "version": "v2",
-      "date": "2026-12-09",
-      "verdict": "REVISE",
-      "revise_issues": 12,
-      "notes": 0,
-      "by_role": {
-        "story_director": 0,
-        "visual_design": 0,
-        "editing_sound": 12
-      },
-      "key_sound_fail_rate": 1.0,
-      "duration_s": 32.0,
-      "lint": 85,
-      "protagonist": "octopus"
-    },
-    {
       "story": "STORY-006",
       "version": "v1",
       "date": "2026-12-09",
@@ -763,6 +811,23 @@
       "duration_s": 54.0,
       "lint": 85,
       "protagonist": null
+    },
+    {
+      "story": "STORY-004",
+      "version": "v2",
+      "date": "2026-12-13",
+      "verdict": "REVISE",
+      "revise_issues": 12,
+      "notes": 0,
+      "by_role": {
+        "story_director": 0,
+        "visual_design": 0,
+        "editing_sound": 12
+      },
+      "key_sound_fail_rate": 1.0,
+      "duration_s": 32.0,
+      "lint": 85,
+      "protagonist": "octopus"
     }
   ],
   "quality_note": "คะแนนมาจากไฟล์ผลรีวิวจริง (state/reviews) และ checklist show bible 13 ข้อที่ตรวจด้วยโค้ด ไม่มีคะแนนที่สร้างขึ้นเอง",
@@ -790,11 +855,10 @@
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
   "sources": {
-    "ok": 36,
-    "error": 3,
+    "ok": 37,
+    "error": 2,
     "errors": {
-      "openalex_suspense": "HTTPError: HTTP Error 429: Too Many Requests",
-      "cf_changelog": "ParseError: no element found: line 9481, column 247",
+      "cf_changelog": "ParseError: no element found: line 9612, column 276",
       "search_central": "HTTPError: HTTP Error 404: Not Found"
     }
   },

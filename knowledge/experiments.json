@@ -68,6 +68,10 @@
         {
           "date": "2026-12-12",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-13",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -194,6 +198,62 @@
       "baseline": "Current research process without tutorial",
       "variant": "Add 5‑minute tutorial on checking external sources",
       "metric": "% of searches that return primary peer‑reviewed sources",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-014",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a clear open‑loop question in the first 5 seconds will increase average watch time",
+      "factor": "presence of question overlay",
+      "baseline": "current hook without explicit question",
+      "variant": "hook with a short question text (max 3 words)",
+      "metric": "average watch time per viewer (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-015",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "status": "running",
+      "type": "offline_script_ab",
+      "proposal": "PROP-013",
+      "lesson_en": "Add ‘Include a curiosity question in opening 3‑5 s’ to the hook checklist",
+      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
+      "factor": "one prompt note",
+      "metric": "story_lint score (13 deterministic checks)",
+      "min_n": 5,
+      "pairs": []
+    },
+    {
+      "id": "EXP-016",
+      "role": "visual_design",
+      "created": "2026-12-13",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the main subject height to 30% of the vertical frame improves viewer recall on mobile",
+      "factor": "Subject height (30% vs 20%)",
+      "baseline": "Current subject height ~20% of frame",
+      "variant": "Subject height ~30% of frame",
+      "metric": "Recall score in post‑viewing questionnaire",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-017",
+      "role": "editing_sound",
+      "created": "2026-12-13",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Automated ducking via an audio scene graph will make key sounds clearer than manual gain adjustments",
+      "factor": "Ducking method (manual gain vs automated scene graph)",
+      "baseline": "Current manual gain increase of key cue",
+      "variant": "Automated ducking using SonicRender scene graph",
+      "metric": "Key sound loudness relative to background (dB) and reviewer rating",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

@@ -11,9 +11,11 @@
       "evidence": [
         "https://www.youtube.com/watch?v=okO9m1eRYTY"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 1,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-002",
@@ -26,9 +28,11 @@
       "evidence": [
         "https://doi.org/10.53765/20512201.29.3.104"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 2,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-003",
@@ -41,9 +45,11 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 3,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-004",
@@ -56,9 +62,11 @@
       "evidence": [
         "https://arxiv.org/pdf/2608.00674v1"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 4,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-005",
@@ -71,9 +79,11 @@
       "evidence": [
         "https://doi.org/10.5210/fm.v26i2.10547"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 5,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-006",
@@ -86,9 +96,11 @@
       "evidence": [
         "https://doi.org/10.69560/cujast.1843247"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 6,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-007",
@@ -101,9 +113,11 @@
       "evidence": [
         "https://support.google.com/youtube/answer/14328491?hl=en"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 7,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-008",
@@ -117,9 +131,11 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
         "https://www.youtube.com/watch?v=D-FBTLrVsTM"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 8,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-009",
@@ -132,9 +148,11 @@
       "evidence": [
         "https://doi.org/10.1145/3543873.3584654"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 9,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-010",
@@ -147,9 +165,11 @@
       "evidence": [
         "https://arxiv.org/pdf/2611.25588v1"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 10,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-011",
@@ -162,9 +182,11 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Content_strategy"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 11,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-012",
@@ -177,9 +199,51 @@
       "evidence": [
         "https://openalex.org/W3163064821"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 12,
+      "applied_at": "2026-12-13"
+    },
+    {
+      "id": "PROP-013",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "lesson_en": "Add ‘Include a curiosity question in opening 3‑5 s’ to the hook checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "คำถามเปิดลูปทำให้ผู้ชมต้องการดูต่อเพื่อหาคำตอบ เพิ่มการเก็บรักษาและคลิกผ่าน",
+      "evidence": [
+        "https://openalex.org/W7236532125"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-014",
+      "role": "visual_design",
+      "created": "2026-12-13",
+      "lesson_en": "Add size guideline to prompt checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้วัตถุสำคัญเห็นชัดบนหน้าจอมือถือ",
+      "evidence": [
+        "https://doi.org/10.47941/ijhss.3599"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-015",
+      "role": "editing_sound",
+      "created": "2026-12-13",
+      "lesson_en": "Add a checklist item to verify key sound is at least +3 dB above ambient",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ตรวจสอบมั่นใจว่าเสียงสำคัญได้ยินชัดเจนตามมาตรฐาน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/EBU_R_128",
+        "https://en.wikipedia.org/wiki/Foley_(sound_design)"
+      ],
+      "status": "pending"
     }
   ]
 }

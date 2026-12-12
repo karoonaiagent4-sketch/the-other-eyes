@@ -1,0 +1,828 @@
+{
+  "version": 12,
+  "lessons": {
+    "head_producer": [
+      {
+        "id": "PROP-001",
+        "text": "Add a clear anchor element to each episode script",
+        "target": "checklist",
+        "since": "2026-12-13"
+      },
+      {
+        "id": "PROP-011",
+        "text": "Add a sound‑level check to the post‑production checklist",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "research": [
+      {
+        "id": "PROP-002",
+        "text": "Add a DOI verification step to the pre‑publish workflow.",
+        "target": "workflow",
+        "since": "2026-12-13"
+      },
+      {
+        "id": "PROP-012",
+        "text": "Add a brief lateral reading checklist to the research workflow",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "story_director": [
+      {
+        "id": "PROP-003",
+        "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "visual_design": [
+      {
+        "id": "PROP-004",
+        "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+        "target": "prompt_note",
+        "since": "2026-12-13"
+      }
+    ],
+    "editing_sound": [
+      {
+        "id": "PROP-005",
+        "text": "Add a checklist item to place a cut within first 3 seconds",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "post_production_review": [
+      {
+        "id": "PROP-006",
+        "text": "Add a perceptual‑quality check to the post‑production checklist",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "final_qc": [
+      {
+        "id": "PROP-007",
+        "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "publishing": [
+      {
+        "id": "PROP-008",
+        "text": "Add thumbnail A/B test step to the production checklist",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ],
+    "analytics": [
+      {
+        "id": "PROP-009",
+        "text": "Add a brief visual cue at the start to signal the upcoming decision point.",
+        "target": "prompt_note",
+        "since": "2026-12-13"
+      }
+    ],
+    "learning": [
+      {
+        "id": "PROP-010",
+        "text": "Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background.",
+        "target": "checklist",
+        "since": "2026-12-13"
+      }
+    ]
+  },
+  "history": [
+    {
+      "version": 1,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-001 -> head_producer: Add a clear anchor element to each episode script"
+    },
+    {
+      "version": 2,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-002 -> research: Add a DOI verification step to the pre‑publish workflow."
+    },
+    {
+      "version": 3,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-003 -> story_director: Add a hook checklist item to include eye‑level view and a purposeful object."
+    },
+    {
+      "version": 4,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-004 -> visual_design: Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot."
+    },
+    {
+      "version": 5,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-005 -> editing_sound: Add a checklist item to place a cut within first 3 seconds"
+    },
+    {
+      "version": 6,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-006 -> post_production_review: Add a perceptual‑quality check to the post‑production checklist"
+    },
+    {
+      "version": 7,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-007 -> final_qc: Add a synthetic‑content disclosure step to the publishing checklist."
+    },
+    {
+      "version": 8,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-008 -> publishing: Add thumbnail A/B test step to the production checklist"
+    },
+    {
+      "version": 9,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-009 -> analytics: Add a brief visual cue at the start to signal the upcoming decision point."
+    },
+    {
+      "version": 10,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-010 -> learning: Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background."
+    },
+    {
+      "version": 11,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-011 -> head_producer: Add a sound‑level check to the post‑production checklist"
+    },
+    {
+      "version": 12,
+      "at": "2026-12-13 03:02",
+      "action": "apply",
+      "by": "owner-chat",
+      "detail": "PROP-012 -> research: Add a brief lateral reading checklist to the research workflow"
+    }
+  ],
+  "snapshots": {
+    "0": {},
+    "1": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "2": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "3": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "4": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "5": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "6": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "7": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "final_qc": [
+        {
+          "id": "PROP-007",
+          "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "8": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "final_qc": [
+        {
+          "id": "PROP-007",
+          "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "publishing": [
+        {
+          "id": "PROP-008",
+          "text": "Add thumbnail A/B test step to the production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "9": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "final_qc": [
+        {
+          "id": "PROP-007",
+          "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "publishing": [
+        {
+          "id": "PROP-008",
+          "text": "Add thumbnail A/B test step to the production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "analytics": [
+        {
+          "id": "PROP-009",
+          "text": "Add a brief visual cue at the start to signal the upcoming decision point.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "10": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "final_qc": [
+        {
+          "id": "PROP-007",
+          "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "publishing": [
+        {
+          "id": "PROP-008",
+          "text": "Add thumbnail A/B test step to the production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "analytics": [
+        {
+          "id": "PROP-009",
+          "text": "Add a brief visual cue at the start to signal the upcoming decision point.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "learning": [
+        {
+          "id": "PROP-010",
+          "text": "Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "11": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        },
+        {
+          "id": "PROP-011",
+          "text": "Add a sound‑level check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "final_qc": [
+        {
+          "id": "PROP-007",
+          "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "publishing": [
+        {
+          "id": "PROP-008",
+          "text": "Add thumbnail A/B test step to the production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "analytics": [
+        {
+          "id": "PROP-009",
+          "text": "Add a brief visual cue at the start to signal the upcoming decision point.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "learning": [
+        {
+          "id": "PROP-010",
+          "text": "Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    },
+    "12": {
+      "head_producer": [
+        {
+          "id": "PROP-001",
+          "text": "Add a clear anchor element to each episode script",
+          "target": "checklist",
+          "since": "2026-12-13"
+        },
+        {
+          "id": "PROP-011",
+          "text": "Add a sound‑level check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "research": [
+        {
+          "id": "PROP-002",
+          "text": "Add a DOI verification step to the pre‑publish workflow.",
+          "target": "workflow",
+          "since": "2026-12-13"
+        },
+        {
+          "id": "PROP-012",
+          "text": "Add a brief lateral reading checklist to the research workflow",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "story_director": [
+        {
+          "id": "PROP-003",
+          "text": "Add a hook checklist item to include eye‑level view and a purposeful object.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "visual_design": [
+        {
+          "id": "PROP-004",
+          "text": "Create a prompt checklist that records protagonist shape, size, lighting and reuse it for every shot.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "editing_sound": [
+        {
+          "id": "PROP-005",
+          "text": "Add a checklist item to place a cut within first 3 seconds",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "post_production_review": [
+        {
+          "id": "PROP-006",
+          "text": "Add a perceptual‑quality check to the post‑production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "final_qc": [
+        {
+          "id": "PROP-007",
+          "text": "Add a synthetic‑content disclosure step to the publishing checklist.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "publishing": [
+        {
+          "id": "PROP-008",
+          "text": "Add thumbnail A/B test step to the production checklist",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ],
+      "analytics": [
+        {
+          "id": "PROP-009",
+          "text": "Add a brief visual cue at the start to signal the upcoming decision point.",
+          "target": "prompt_note",
+          "since": "2026-12-13"
+        }
+      ],
+      "learning": [
+        {
+          "id": "PROP-010",
+          "text": "Add a pre‑publish checklist item to verify key sound is at least 3 dB louder than background.",
+          "target": "checklist",
+          "since": "2026-12-13"
+        }
+      ]
+    }
+  }
+}

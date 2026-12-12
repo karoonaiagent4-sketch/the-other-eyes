@@ -89,129 +89,129 @@
   },
   "openalex_narrative": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-13",
     "items": 15,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-13",
     "label": "narrative transportation short film audience engagement"
   },
   "openalex_suspense": {
-    "last_status": "error",
-    "last_ok": "2026-12-08",
+    "last_status": "ok",
+    "last_ok": "2026-12-13",
     "items": 15,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "checked": "2026-12-09",
+    "error": null,
+    "checked": "2026-12-13",
     "label": "suspense curiosity information gap viewers"
   },
   "wiki_evergreen_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
-    "items": 2,
+    "last_ok": "2026-12-13",
+    "items": 7,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-13",
     "label": "wiki_evergreen_story"
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 30,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-13",
     "items": 15,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-13",
     "label": "storytelling"
   },
   "arxiv_image_consistency": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "abs:\"subject consistency\" AND abs:diffusion"
   },
   "openalex_visual_attention": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "visual attention composition film viewers eye tracking"
   },
   "cf_changelog": {
     "last_status": "error",
     "items": 0,
-    "error": "ParseError: no element found: line 9481, column 247",
-    "checked": "2026-12-10",
+    "error": "ParseError: no element found: line 9612, column 276",
+    "checked": "2026-12-13",
     "label": "Cloudflare changelog (Workers AI models we use)"
   },
   "wiki_evergreen_visual": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 8,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "wiki_evergreen_visual"
   },
   "hn_imagegen": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
-    "items": 6,
+    "last_ok": "2026-12-13",
+    "items": 8,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "image generation consistency"
   },
   "openalex_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "film editing cuts attentional synchrony continuity perception"
   },
   "openalex_audiovisual": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "audiovisual congruence sound effects film perception"
   },
   "arxiv_audio_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "abs:\"sound effects\" AND abs:generation"
   },
   "arxiv_video_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "abs:\"image-to-video\" AND abs:motion"
   },
   "wiki_evergreen_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 9,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "wiki_evergreen_editing"
   },
   "hn_video": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "label": "video editing"
   },
   "arxiv_quality": {

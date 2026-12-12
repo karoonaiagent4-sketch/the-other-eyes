@@ -15,22 +15,17 @@
  ],
  "outro": "Follow for more daily reports",
  "lines": [
-  "Daily report. Agent Biscuit, reporting.",
-  "The human rolled out a mat.",
-  "She put her hands down. And her tail up.",
-  "That is a play bow.",
-  "She wants to play. Finally.",
-  "I bring the ball. I bring two balls.",
-  "She says: Biscuit, this is yoga.",
-  "I don't know what yoga is. But I won.",
-  "Real fact: dogs use the play bow to signal that what comes next is just play.",
-  "So next time, just ask."
+  "Every morning, my human bows to me.",
+  "I'm her dog. And I have questions.",
+  "Real fact at the end.",
+  "She puts her hands down. Bottom up.",
+  "In dog language, that means: let's play!",
+  "So I bring my ball. Then two balls.",
+  "She says: Biscuit, this is yoga. Not a game.",
+  "But she's laughing. So I won.",
+  "Real fact: dogs use a play bow to say: what comes next is just play.",
+  "So don't bow unless you mean it. Because"
  ],
- "pauses": {
-  "0": 0.45,
-  "3": 0.4,
-  "7": 0.45
- },
  "fact": {
   "rows": [
    "Dogs play-bow to say:",
@@ -41,29 +36,56 @@
  "sources": [
   "Bekoff, M. (1995). Play signals as punctuation: the structure of social play in canids. Behaviour 132(5-6), 419-429."
  ],
- "sfx": [
-  {
-   "kind": "ding",
-   "at": 3
-  },
-  {
-   "kind": "boop",
-   "at": 5,
-   "dt": 0.3,
-   "n": 2,
-   "gap": 0.6
-  }
- ],
  "scenes": [
   {
    "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "mat",
+     "x": 540,
+     "y": 1360
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 820,
+     "kw": {
+      "expr": "smile",
+      "look": "front",
+      "hold": "none",
+      "rot": 1.15
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 860,
+     "y": 1330,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "ears_up": true,
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
    "bg": "burst",
    "items": [
     {
      "kind": "dog",
      "x": 540,
-     "y": 920,
-     "s": 1.7,
+     "y": 980,
+     "s": 1.6,
      "kw": {
       "mouth": "open"
      },
@@ -72,34 +94,27 @@
       "wag",
       "breathe"
      ]
-    },
-    {
-     "kind": "text",
-     "s": "AGENT BISCUIT",
-     "x": 540,
-     "y": 1380,
-     "size": 64
     }
    ]
   },
   {
-   "at": 1,
+   "at": 3,
    "bg": "room",
    "sticker": {
     "text": "PLAY BOW?!",
-    "at": 3,
-    "y": 460
+    "at": 4,
+    "y": 600
    },
    "items": [
     {
      "kind": "mat",
      "x": 540,
-     "y": 1330
+     "y": 1360
     },
     {
      "kind": "woman",
      "x": 420,
-     "y": 760,
+     "y": 820,
      "kw": {
       "expr": "neutral",
       "look": "front",
@@ -107,8 +122,8 @@
      },
      "set": [
       {
-       "at": 2,
-       "dt": 0.3,
+       "at": 3,
+       "dt": 0.6,
        "kw": {
         "rot": 1.15,
         "expr": "smile"
@@ -119,7 +134,7 @@
     {
      "kind": "dog",
      "x": 860,
-     "y": 1300,
+     "y": 1330,
      "s": 0.6,
      "kw": {
       "look": [
@@ -129,7 +144,7 @@
      },
      "set": [
       {
-       "at": 3,
+       "at": 4,
        "kw": {
         "ears_up": true,
         "mouth": "open"
@@ -144,29 +159,37 @@
    ]
   },
   {
-   "at": 4,
+   "at": 5,
    "bg": "room",
    "items": [
     {
      "kind": "mat",
      "x": 540,
-     "y": 1330
+     "y": 1360
     },
     {
      "kind": "woman",
      "x": 420,
-     "y": 760,
+     "y": 820,
      "kw": {
       "expr": "smile",
       "look": "front",
       "hold": "none",
       "rot": 1.15
-     }
+     },
+     "set": [
+      {
+       "at": 6,
+       "kw": {
+        "rot": 0.0
+       }
+      }
+     ]
     },
     {
      "kind": "dog",
      "x": 860,
-     "y": 1300,
+     "y": 1330,
      "s": 0.6,
      "kw": {
       "look": [
@@ -184,25 +207,25 @@
     {
      "kind": "ball",
      "x": 700,
-     "y": 1380,
+     "y": 1410,
      "from": 5,
      "dt": 0.3
     },
     {
      "kind": "ball",
      "x": 600,
-     "y": 1400,
+     "y": 1430,
      "from": 5,
-     "dt": 0.9
+     "dt": 1.2
     },
     {
      "kind": "bubble",
      "s": "BISCUIT, THIS\nIS YOGA.",
-     "x": 560,
-     "y": 440,
+     "x": 600,
+     "y": 560,
      "tail": [
-      420,
-      560
+      440,
+      660
      ],
      "from": 6
     }
@@ -214,14 +237,14 @@
    "sticker": {
     "text": "I WON.",
     "at": 7,
-    "dt": 1.4,
-    "y": 1320
+    "dt": 0.9,
+    "y": 1380
    },
    "items": [
     {
      "kind": "dog",
      "x": 540,
-     "y": 860,
+     "y": 920,
      "s": 1.6,
      "kw": {
       "mouth": "open",
@@ -233,8 +256,8 @@
     },
     {
      "kind": "ball",
-     "x": 760,
-     "y": 1150,
+     "x": 780,
+     "y": 1200,
      "s": 1.4
     }
    ]
@@ -246,8 +269,8 @@
     {
      "kind": "dog",
      "x": 540,
-     "y": 1120,
-     "s": 1.2,
+     "y": 1150,
+     "s": 1.15,
      "kw": {
       "mouth": "open"
      },
@@ -258,10 +281,43 @@
     },
     {
      "kind": "fact",
-     "y": 640
+     "y": 700
     }
    ]
   }
  ],
- "topic": "yoga"
+ "topic": "yoga",
+ "premise": "A DOG'S REPORT: MY HUMAN'S YOGA",
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "4": 0.45,
+  "7": 0.5
+ },
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 4
+  },
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 0.3,
+   "n": 2,
+   "gap": 0.9
+  }
+ ],
+ "hook": "SHE ASKED\nME TO PLAY?!",
+ "loop": true
 }

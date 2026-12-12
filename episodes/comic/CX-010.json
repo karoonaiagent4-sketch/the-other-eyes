@@ -15,21 +15,17 @@
  ],
  "outro": "Follow for more field notes",
  "lines": [
-  "Field notes. Day four hundred and fifteen.",
-  "The human is making a cake.",
-  "Flour. Eggs. Butter. Sugar. So much sugar.",
-  "She keeps tasting it.",
-  "Mmm, she says. So sweet.",
-  "I lick the spoon. For science.",
-  "Nothing.",
-  "Real fact: cats can't taste sweet things. Their sweet-taste gene doesn't work.",
-  "So the cake is yours.",
-  "The butter, however, is mine."
+  "My human goes crazy for cake. I don't get it.",
+  "I'm her cat. So I investigated.",
+  "Real fact at the end.",
+  "She's baking. Flour, eggs, butter, and so much sugar.",
+  "She tastes it and says: Mmm, so sweet.",
+  "She looks so happy.",
+  "So I lick the spoon, to see what's so special.",
+  "Nothing. It tastes like nothing.",
+  "Real fact: cats can't taste sweet things. Our sweet-taste gene doesn't work.",
+  "So the cake is yours. The butter is mine. Honestly,"
  ],
- "pauses": {
-  "0": 0.45,
-  "6": 0.5
- },
  "fact": {
   "rows": [
    "Cats can't taste sweet.",
@@ -40,31 +36,55 @@
  "sources": [
   "Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522"
  ],
- "silence": [
-  [
-   6,
-   7
-  ]
- ],
- "sfx": [
-  {
-   "kind": "pop",
-   "at": 2,
-   "dt": 0.2,
-   "n": 4,
-   "gap": 0.45
-  }
- ],
  "scenes": [
   {
    "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 720,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "cake",
+     "x": 650,
+     "y": 1090,
+     "s": 0.9
+    },
+    {
+     "kind": "cat",
+     "x": 900,
+     "y": 1000,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
    "bg": "burst",
    "items": [
     {
      "kind": "cat",
      "x": 540,
-     "y": 900,
-     "s": 1.7,
+     "y": 960,
+     "s": 1.6,
      "anim": [
       "blink",
       "tail",
@@ -74,13 +94,13 @@
    ]
   },
   {
-   "at": 1,
+   "at": 3,
    "bg": "kitchen",
    "items": [
     {
      "kind": "woman",
      "x": 300,
-     "y": 640,
+     "y": 720,
      "s": 0.95,
      "kw": {
       "expr": "smile",
@@ -113,46 +133,46 @@
     {
      "kind": "tag",
      "s": "FLOUR",
-     "x": 600,
-     "y": 470,
-     "from": 2,
-     "dt": 0.1
+     "x": 640,
+     "y": 540,
+     "from": 3,
+     "dt": 1.4
     },
     {
      "kind": "tag",
      "s": "EGGS",
-     "x": 820,
-     "y": 540,
-     "from": 2,
-     "dt": 0.55
+     "x": 840,
+     "y": 620,
+     "from": 3,
+     "dt": 1.85
     },
     {
      "kind": "tag",
      "s": "BUTTER",
-     "x": 620,
-     "y": 620,
-     "from": 2,
-     "dt": 1.0
+     "x": 640,
+     "y": 700,
+     "from": 3,
+     "dt": 2.3
     },
     {
      "kind": "tag",
      "s": "SO MUCH SUGAR",
-     "x": 760,
-     "y": 720,
-     "from": 2,
-     "dt": 1.45,
+     "x": 780,
+     "y": 790,
+     "from": 3,
+     "dt": 2.75,
      "bg": "yel"
     }
    ]
   },
   {
-   "at": 3,
+   "at": 4,
    "bg": "kitchen",
    "items": [
     {
      "kind": "woman",
      "x": 300,
-     "y": 640,
+     "y": 720,
      "s": 0.95,
      "kw": {
       "expr": "smile",
@@ -185,28 +205,29 @@
      "kind": "bubble",
      "s": "MMM!\nSO SWEET!",
      "x": 640,
-     "y": 450,
+     "y": 540,
      "tail": [
       420,
-      560
+      640
      ],
-     "from": 4
+     "from": 4,
+     "dt": 0.8
     }
    ]
   },
   {
-   "at": 5,
+   "at": 6,
    "bg": "close",
    "sticker": {
     "text": "NOTHING.",
-    "at": 6,
-    "y": 1320
+    "at": 7,
+    "y": 1380
    },
    "items": [
     {
      "kind": "cat",
      "x": 540,
-     "y": 860,
+     "y": 920,
      "s": 1.6,
      "kw": {
       "look": [
@@ -216,7 +237,7 @@
      },
      "set": [
       {
-       "at": 6,
+       "at": 7,
        "kw": {
         "smug": true
        }
@@ -229,20 +250,20 @@
     {
      "kind": "dots",
      "x": 800,
-     "y": 500,
-     "from": 6
+     "y": 560,
+     "from": 7
     }
    ]
   },
   {
-   "at": 7,
+   "at": 8,
    "bg": "burst",
    "items": [
     {
      "kind": "cat",
      "x": 540,
-     "y": 1120,
-     "s": 1.2,
+     "y": 1150,
+     "s": 1.15,
      "kw": {
       "smug": true
      },
@@ -253,10 +274,45 @@
     },
     {
      "kind": "fact",
-     "y": 640
+     "y": 700
     }
    ]
   }
  ],
- "topic": "cooking"
+ "topic": "cooking",
+ "premise": "A CAT'S REPORT: WHY HUMANS LOVE CAKE",
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 6,
+  "twist": 7,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.45,
+  "7": 0.5
+ },
+ "silence": [
+  [
+   7,
+   8
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 3,
+   "dt": 1.4,
+   "n": 4,
+   "gap": 0.45
+  }
+ ],
+ "hook": "WHAT'S SO GREAT\nABOUT CAKE?!",
+ "loop": true
 }

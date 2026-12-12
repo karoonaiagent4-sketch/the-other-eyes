@@ -317,7 +317,7 @@ def _last(xs, t):
     return p[-1] if p else None
 
 
-def cam(ctx, t, cuts, hits, total):
+def cam(ctx, t, cuts, hits, total, punches=()):
     s = _last(cuts, t) or 0.0
     i = sum(1 for c in cuts if c <= t)
     nxt = min([c for c in cuts if c > t] + [total])
@@ -325,6 +325,9 @@ def cam(ctx, t, cuts, hits, total):
     z = 1.0 + 0.06 * ease((t - s) / max(0.5, nxt - s))
     k = (t - s) / 0.25
     if k < 1: ang *= ease(k); z += 0.10 * (1 - ease(k))   # snap-in at each cut
+    pp = [p for p in punches if s < p <= t]             # punch-in zooms inside a long panel (a new framing every ~2.5 s)
+    if pp:
+        z += 0.10 * (len(pp) % 2) * ease((t - pp[-1]) / 0.12) + 0.10 * (1 - len(pp) % 2) * (1 - ease((t - pp[-1]) / 0.12))
     h = _last(hits, t); dx = 0
     if h is not None and t - h < 0.5:
         z += 0.12 * math.exp(-(t - h) * 8)
@@ -351,7 +354,9 @@ def burst(ctx, s, t0, t, x=W / 2, y=520, fill=CYEL, txt=RED, size=104):
     sc = 1.0 + 1.0 * max(0.0, 1 - k / 0.12) ** 2
     ctx.save(); ctx.translate(x, y); ctx.rotate(-0.1); ctx.scale(sc, sc)
     ctx.select_font_face(FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
-    e = ctx.text_extents(s); rx = e.x_advance / 2 + 110; ry = 150
+    e = ctx.text_extents(s)
+    while e.x_advance + 220 > 940 and size > 60: size -= 4; ctx.set_font_size(size); e = ctx.text_extents(s)   # long words stay inside the frame
+    rx = e.x_advance / 2 + 110; ry = 150
     pts = []
     for i in range(28):
         a = i * 2 * math.pi / 28; r = 1.0 if i % 2 == 0 else 0.72 + 0.08 * math.sin(i * 7)
@@ -632,3 +637,62 @@ def fact_card(ctx, head, rows, cite, y=640):
 
 
 BACKGROUNDS = {"room": room, "park": park, "hall": hall, "kitchen": kitchen, "office": office, "street": street, "close": close}
+
+
+def premise(ctx, s, y=372):
+    """Always-on one-line banner under the title: who is talking and what this clip is about."""
+    ctx.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); size = 40
+    ctx.set_font_size(size)
+    while ctx.text_extents(s).x_advance > 880 and size > 26: size -= 1; ctx.set_font_size(size)
+    w = ctx.text_extents(s).x_advance + 44
+    ctx.rectangle(W / 2 - w / 2 + 8, y - 34 + 8, w, 68); ctx.set_source_rgb(*INK); ctx.fill()
+    ctx.rectangle(W / 2 - w / 2, y - 34, w, 68); ctx.set_source_rgb(1, 1, 1); ctx.fill_preserve()
+    ctx.set_source_rgb(*INK); ctx.set_line_width(5); ctx.stroke()
+    text(ctx, s, W / 2, y, size, INK, outline=0)
+
+
+def hook(ctx, t, s, until, y=1120):
+    """Cold-open hook (v3 format): huge question in the middle third from frame 0, readable with the sound off."""
+    if t > until: return
+    rows = s.split("\n"); size = 112
+    ctx.select_font_face(FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    while max(ctx.text_extents(r).x_advance for r in rows) > 860 and size > 60: size -= 4; ctx.set_font_size(size)
+    pop = 1.0 + 0.08 * math.sin(min(t, 0.6) / 0.6 * math.pi)   # frame 0 is already fully readable (it is also the thumbnail)
+    out = 1 - ease((t - (until - 0.15)) / 0.15)
+    ctx.save(); ctx.translate(W / 2, y); ctx.rotate(-0.05); ctx.scale(pop * out + 0.02, pop * out + 0.02)
+    lh = size * 1.12; y0 = -lh * (len(rows) - 1) / 2
+    for i, r in enumerate(rows):
+        e = ctx.text_extents(r); x = -e.x_advance / 2; yy = y0 + i * lh + size * 0.36
+        ctx.move_to(x + 10, yy + 10); ctx.text_path(r); ctx.set_source_rgb(*INK); ctx.fill()
+        ctx.move_to(x, yy); ctx.text_path(r); ctx.set_source_rgb(*INK); ctx.set_line_width(18); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke_preserve()
+        ctx.set_source_rgb(*(CYEL if i % 2 == 0 else (1, 1, 1))); ctx.fill()
+    ctx.restore()
+
+
+def captions(ctx, t, tim, y=1490, n=4):
+    """Phrase-by-phrase captions (v3 format): up to n words at a time, the word being spoken in red."""
+    for a, b, s in tim:
+        if not (a - 0.05 <= t <= b + 0.25): continue
+        words = s.upper().split(); w8 = [len(w) + 2 for w in words]; tot = sum(w8)
+        starts = [a + (b - a) * sum(w8[:i]) / tot for i in range(len(words))]
+        cur = max([i for i, st in enumerate(starts) if st <= t] or [0])
+        c0 = (cur // n) * n; chunk = words[c0:c0 + n]
+        ctx.select_font_face(FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_BOLD); size = 78; ctx.set_font_size(size)
+        sp = ctx.text_extents("M M").x_advance - 2 * ctx.text_extents("M").x_advance
+        while sum(ctx.text_extents(w).x_advance for w in chunk) + sp * (len(chunk) - 1) > 900 and size > 48:
+            size -= 3; ctx.set_font_size(size); sp = ctx.text_extents("M M").x_advance - 2 * ctx.text_extents("M").x_advance
+        widths = [ctx.text_extents(w).x_advance for w in chunk]; tw = sum(widths) + sp * (len(chunk) - 1)
+        bw, bh = tw + 70, size + 50; x0 = W / 2 - bw / 2; y0 = y - bh / 2
+        pop = min(1, (t - starts[c0] + 0.05) / 0.08)
+        ctx.save(); ctx.translate(W / 2, y); ctx.rotate(-0.015); ctx.scale(0.92 + 0.08 * pop, 0.92 + 0.08 * pop); ctx.translate(-W / 2, -y)
+        ctx.rectangle(x0 + 12, y0 + 12, bw, bh); ctx.set_source_rgb(*INK); ctx.fill()
+        ctx.rectangle(x0, y0, bw, bh); ctx.set_source_rgb(*CYEL); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(7); ctx.stroke()
+        x = W / 2 - tw / 2
+        for i, w in enumerate(chunk):
+            ctx.move_to(x, y + size * 0.36); ctx.text_path(w)
+            if c0 + i == cur:
+                ctx.set_source_rgb(*INK); ctx.set_line_width(10); ctx.stroke_preserve(); ctx.set_source_rgb(*RED)
+            else: ctx.set_source_rgb(*INK)
+            ctx.fill(); x += widths[i] + sp
+        ctx.restore()
+        return

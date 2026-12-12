@@ -15,23 +15,18 @@
  ],
  "outro": "Follow for more daily reports",
  "lines": [
-  "Daily report. Agent Biscuit, reporting.",
-  "Today: the walk.",
-  "The human walks. Fast. Straight ahead.",
-  "Like a robot.",
-  "But this lamppost? This is the news.",
-  "Who was here. What they ate. How they feel.",
+  "My human thinks our walks are boring.",
+  "I'm her dog. Let me explain.",
+  "Real fact at the end.",
+  "She walks fast. Like a robot.",
+  "But every lamppost is full of news.",
+  "Who was here. What they ate.",
+  "So I stop and read every one.",
   "She pulls. I read.",
-  "Breaking news: the poodle is back.",
-  "Real fact: a dog's nose has up to three hundred million scent receptors. Yours has about six million.",
-  "So no, we're not just sniffing.",
-  "We're catching up."
+  "Breaking news: the poodle from next door is back.",
+  "Real fact: dogs have up to three hundred million scent receptors. You have six million.",
+  "So we're not slow. We're reading. Even if"
  ],
- "pauses": {
-  "0": 0.45,
-  "3": 0.45,
-  "7": 0.45
- },
  "fact": {
   "rows": [
    "Dog nose: up to 300 million",
@@ -42,53 +37,15 @@
  "sources": [
   "NOVA (PBS). Dogs' Dazzling Sense of Smell. https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell"
  ],
- "sfx": [
-  {
-   "kind": "ding",
-   "at": 7
-  }
- ],
  "scenes": [
   {
    "at": 0,
-   "bg": "burst",
-   "items": [
-    {
-     "kind": "dog",
-     "x": 540,
-     "y": 920,
-     "s": 1.7,
-     "kw": {
-      "mouth": "open"
-     },
-     "anim": [
-      "blink",
-      "wag",
-      "breathe"
-     ]
-    },
-    {
-     "kind": "text",
-     "s": "AGENT BISCUIT",
-     "x": 540,
-     "y": 1380,
-     "size": 64
-    }
-   ]
-  },
-  {
-   "at": 1,
    "bg": "street",
-   "sticker": {
-    "text": "LIKE A ROBOT.",
-    "at": 3,
-    "y": 480
-   },
    "items": [
     {
      "kind": "woman",
      "x": 330,
-     "y": 860,
+     "y": 900,
      "s": 0.9,
      "kw": {
       "expr": "neutral",
@@ -103,18 +60,91 @@
      "kind": "leash",
      "from_xy": [
       400,
-      1180
+      1210
      ],
      "to_xy": [
       770,
-      1330
+      1350
      ],
      "slack": 60
     },
     {
      "kind": "dog",
      "x": 800,
-     "y": 1380,
+     "y": 1400,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 980,
+     "s": 1.6,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "street",
+   "sticker": {
+    "text": "LIKE A ROBOT.",
+    "at": 3,
+    "dt": 2.0,
+    "y": 600
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 900,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "front",
+      "hold": "none"
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "leash",
+     "from_xy": [
+      400,
+      1210
+     ],
+     "to_xy": [
+      770,
+      1350
+     ],
+     "slack": 60
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1400,
      "s": 0.55,
      "kw": {
       "look": [
@@ -135,12 +165,12 @@
     {
      "kind": "lamppost",
      "x": 760,
-     "y": 1560
+     "y": 1580
     },
     {
      "kind": "dog",
      "x": 480,
-     "y": 1330,
+     "y": 1350,
      "s": 0.7,
      "kw": {
       "look": [
@@ -157,7 +187,7 @@
      "kind": "tag",
      "s": "THE NEWS",
      "x": 760,
-     "y": 640,
+     "y": 700,
      "bg": "yel",
      "size": 46
     },
@@ -165,45 +195,40 @@
      "kind": "tag",
      "s": "WHO WAS HERE",
      "x": 300,
-     "y": 520,
+     "y": 560,
      "from": 5
     },
     {
      "kind": "tag",
      "s": "WHAT THEY ATE",
      "x": 330,
-     "y": 640,
+     "y": 680,
      "from": 5,
-     "dt": 1.0
+     "dt": 0.8
     },
     {
      "kind": "tag",
      "s": "HOW THEY FEEL",
      "x": 310,
-     "y": 760,
+     "y": 800,
      "from": 5,
-     "dt": 2.0
+     "dt": 1.6
     }
    ]
   },
   {
    "at": 6,
    "bg": "street",
-   "sticker": {
-    "text": "BREAKING NEWS!",
-    "at": 7,
-    "y": 480
-   },
    "items": [
     {
      "kind": "lamppost",
      "x": 860,
-     "y": 1560
+     "y": 1580
     },
     {
      "kind": "woman",
      "x": 250,
-     "y": 860,
+     "y": 900,
      "s": 0.9,
      "kw": {
       "expr": "annoyed",
@@ -215,18 +240,18 @@
      "kind": "leash",
      "from_xy": [
       320,
-      1180
+      1210
      ],
      "to_xy": [
       700,
-      1330
+      1350
      ],
      "slack": 10
     },
     {
      "kind": "dog",
      "x": 730,
-     "y": 1380,
+     "y": 1400,
      "s": 0.55,
      "kw": {
       "look": [
@@ -243,16 +268,39 @@
   },
   {
    "at": 8,
+   "bg": "close",
+   "sticker": {
+    "text": "BREAKING NEWS!",
+    "at": 8,
+    "y": 1380
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 920,
+     "s": 1.6,
+     "kw": {
+      "mouth": "open",
+      "ears_up": true
+     },
+     "anim": [
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9,
    "bg": "burst",
    "items": [
     {
      "kind": "dog",
      "x": 540,
-     "y": 1120,
-     "s": 1.2,
+     "y": 1150,
+     "s": 1.15,
      "kw": {
-      "mouth": "open",
-      "ears_up": true
+      "mouth": "open"
      },
      "anim": [
       "blink",
@@ -261,10 +309,36 @@
     },
     {
      "kind": "fact",
-     "y": 640
+     "y": 700
     }
    ]
   }
  ],
- "topic": "walks"
+ "topic": "walks",
+ "premise": "A DOG'S REPORT: WHY OUR WALKS TAKE SO LONG",
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 6,
+  "twist": 8,
+  "fact": 9,
+  "ending": 10
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.4,
+  "8": 0.45
+ },
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 8
+  }
+ ],
+ "hook": "WHY ARE OUR\nWALKS SO SLOW?!",
+ "loop": true
 }

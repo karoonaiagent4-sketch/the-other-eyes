@@ -15,21 +15,15 @@
  ],
  "outro": "Follow for more field notes",
  "lines": [
-  "Field notes. Day four hundred and fifteen.",
-  "The human is making a cake.",
-  "Flour. Eggs. Butter. Sugar. So much sugar.",
-  "She keeps tasting it.",
-  "Mmm, she says. So sweet.",
-  "I lick the spoon. For science.",
-  "Nothing.",
-  "Real fact: cats can't taste sweet things. Their sweet-taste gene doesn't work.",
-  "So the cake is yours.",
-  "The butter, however, is mine."
+  "I'm a cat. This is my report on why humans go crazy for cake.",
+  "My human is baking. Flour, eggs, butter, and so much sugar.",
+  "She tastes it and says: Mmm, so sweet.",
+  "She looks so happy.",
+  "So I lick the spoon, to see what's so special.",
+  "Nothing. It tastes like nothing.",
+  "Real fact: cats can't taste sweet things. Our sweet-taste gene doesn't work.",
+  "So the cake is yours. But the butter is mine."
  ],
- "pauses": {
-  "0": 0.45,
-  "6": 0.5
- },
  "fact": {
   "rows": [
    "Cats can't taste sweet.",
@@ -40,21 +34,6 @@
  "sources": [
   "Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522"
  ],
- "silence": [
-  [
-   6,
-   7
-  ]
- ],
- "sfx": [
-  {
-   "kind": "pop",
-   "at": 2,
-   "dt": 0.2,
-   "n": 4,
-   "gap": 0.45
-  }
- ],
  "scenes": [
   {
    "at": 0,
@@ -63,8 +42,8 @@
     {
      "kind": "cat",
      "x": 540,
-     "y": 900,
-     "s": 1.7,
+     "y": 960,
+     "s": 1.6,
      "anim": [
       "blink",
       "tail",
@@ -80,7 +59,7 @@
     {
      "kind": "woman",
      "x": 300,
-     "y": 640,
+     "y": 720,
      "s": 0.95,
      "kw": {
       "expr": "smile",
@@ -113,46 +92,46 @@
     {
      "kind": "tag",
      "s": "FLOUR",
-     "x": 600,
-     "y": 470,
-     "from": 2,
-     "dt": 0.1
+     "x": 640,
+     "y": 540,
+     "from": 1,
+     "dt": 1.4
     },
     {
      "kind": "tag",
      "s": "EGGS",
-     "x": 820,
-     "y": 540,
-     "from": 2,
-     "dt": 0.55
+     "x": 840,
+     "y": 620,
+     "from": 1,
+     "dt": 1.85
     },
     {
      "kind": "tag",
      "s": "BUTTER",
-     "x": 620,
-     "y": 620,
-     "from": 2,
-     "dt": 1.0
+     "x": 640,
+     "y": 700,
+     "from": 1,
+     "dt": 2.3
     },
     {
      "kind": "tag",
      "s": "SO MUCH SUGAR",
-     "x": 760,
-     "y": 720,
-     "from": 2,
-     "dt": 1.45,
+     "x": 780,
+     "y": 790,
+     "from": 1,
+     "dt": 2.75,
      "bg": "yel"
     }
    ]
   },
   {
-   "at": 3,
+   "at": 2,
    "bg": "kitchen",
    "items": [
     {
      "kind": "woman",
      "x": 300,
-     "y": 640,
+     "y": 720,
      "s": 0.95,
      "kw": {
       "expr": "smile",
@@ -185,28 +164,29 @@
      "kind": "bubble",
      "s": "MMM!\nSO SWEET!",
      "x": 640,
-     "y": 450,
+     "y": 540,
      "tail": [
       420,
-      560
+      640
      ],
-     "from": 4
+     "from": 2,
+     "dt": 0.8
     }
    ]
   },
   {
-   "at": 5,
+   "at": 4,
    "bg": "close",
    "sticker": {
     "text": "NOTHING.",
-    "at": 6,
-    "y": 1320
+    "at": 5,
+    "y": 1380
    },
    "items": [
     {
      "kind": "cat",
      "x": 540,
-     "y": 860,
+     "y": 920,
      "s": 1.6,
      "kw": {
       "look": [
@@ -216,7 +196,7 @@
      },
      "set": [
       {
-       "at": 6,
+       "at": 5,
        "kw": {
         "smug": true
        }
@@ -229,20 +209,20 @@
     {
      "kind": "dots",
      "x": 800,
-     "y": 500,
-     "from": 6
+     "y": 560,
+     "from": 5
     }
    ]
   },
   {
-   "at": 7,
+   "at": 6,
    "bg": "burst",
    "items": [
     {
      "kind": "cat",
      "x": 540,
-     "y": 1120,
-     "s": 1.2,
+     "y": 1150,
+     "s": 1.15,
      "kw": {
       "smug": true
      },
@@ -253,10 +233,39 @@
     },
     {
      "kind": "fact",
-     "y": 640
+     "y": 700
     }
    ]
   }
  ],
- "topic": "cooking"
+ "topic": "cooking",
+ "premise": "A CAT'S REPORT: WHY HUMANS LOVE CAKE",
+ "beats": {
+  "setup": 0,
+  "problem": 1,
+  "attempt": 4,
+  "twist": 5,
+  "fact": 6,
+  "ending": 7
+ },
+ "pauses": {
+  "0": 0.5,
+  "3": 0.45,
+  "5": 0.5
+ },
+ "silence": [
+  [
+   5,
+   6
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 1,
+   "dt": 1.4,
+   "n": 4,
+   "gap": 0.45
+  }
+ ]
 }

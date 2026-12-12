@@ -632,3 +632,15 @@ def fact_card(ctx, head, rows, cite, y=640):
 
 
 BACKGROUNDS = {"room": room, "park": park, "hall": hall, "kitchen": kitchen, "office": office, "street": street, "close": close}
+
+
+def premise(ctx, s, y=372):
+    """Always-on one-line banner under the title: who is talking and what this clip is about."""
+    ctx.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); size = 40
+    ctx.set_font_size(size)
+    while ctx.text_extents(s).x_advance > 880 and size > 26: size -= 1; ctx.set_font_size(size)
+    w = ctx.text_extents(s).x_advance + 44
+    ctx.rectangle(W / 2 - w / 2 + 8, y - 34 + 8, w, 68); ctx.set_source_rgb(*INK); ctx.fill()
+    ctx.rectangle(W / 2 - w / 2, y - 34, w, 68); ctx.set_source_rgb(1, 1, 1); ctx.fill_preserve()
+    ctx.set_source_rgb(*INK); ctx.set_line_width(5); ctx.stroke()
+    text(ctx, s, W / 2, y, size, INK, outline=0)

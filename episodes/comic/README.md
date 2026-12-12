@@ -8,6 +8,18 @@ and queues them for the usual 14:30 approval email. `worker/comic_engine.py` ren
 
 Series so far: BENCH REVIEWS (pigeon), FIELD NOTES (cat "Mochi"), DAILY REPORT (dog "Agent Biscuit").
 
+## Story rules: easy to follow for a global audience (owner, 2026-12-12)
+
+Viewers anywhere in the world should understand the clip on first watch, with or without sound.
+1. **Clear setup, line 0**: who is talking and what we are watching: "I'm a cat. This is my report on ...".
+   The `premise` banner under the title says the same thing for the whole clip ("A CAT'S REPORT: ...").
+2. **One idea, three beats**: the problem (what the human does), the attempt (what the animal tries),
+   the twist (how it turns out). No stacking extra jokes.
+3. **Clear ending**: "Real fact: ..." and then one last line that lands the punchline and links back to the fact.
+Plain words and short sentences (16 words at most a line, 24 for the fact line), 12 lines at most, about 30 s.
+`beats` names the line where each part starts: `{"setup": 0, "problem": n, "attempt": n, "twist": n, "fact": n, "ending": last}`.
+`comic_engine.py` refuses a new-style episode that breaks these rules.
+
 ## Topics: keep them varied
 
 Owner, 2026-12-10: stories must not be only about people on their phones. Give every episode a `topic` and pick
@@ -21,6 +33,8 @@ in the same run) was also `screens`, and uses it later.
 | key | what |
 |---|---|
 | `id`, `series`, `issue` | `CX-009`, header title, badge (`#4`) |
+| `premise` | banner under the title for the whole clip, e.g. `A CAT'S REPORT: WHY HUMANS LOVE CAKE` |
+| `beats` | line index where setup, problem, attempt, twist, fact and ending start (see story rules) |
 | `topic` | the human habit the story is about; `screens` for phone/laptop/TV stories (see above) |
 | `title`, `description`, `hashtags`, `synopsis_th` | post copy; Thai synopsis goes in the approval email |
 | `lines` | narration, one short sentence each (keep 30-45 s total, ~11-14 lines) |

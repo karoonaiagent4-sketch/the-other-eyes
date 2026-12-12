@@ -15,22 +15,15 @@
  ],
  "outro": "Follow for more bench reviews",
  "lines": [
-  "Bench review. Episode three.",
-  "Today's subject: a man. Running.",
-  "He runs past my bench.",
-  "Then he runs past again.",
-  "And again. Same bench. Same man.",
-  "He is not going anywhere. He just runs in circles.",
+  "I'm a pigeon. Today I'm reviewing a man who runs past my bench.",
+  "He runs past. Then he runs past again.",
+  "Same bench. Same man. Five times.",
+  "So I follow him, to see where he's going.",
+  "He's going nowhere. He runs in a circle. On purpose.",
   "No food. No destination.",
-  "Very confusing.",
   "Real fact: homing pigeons can find their way home from hundreds of kilometres away.",
-  "And this guy can't even leave the park.",
-  "Two stars. Would watch again."
+  "And this guy can't even leave the park. Two stars."
  ],
- "pauses": {
-  "0": 0.45,
-  "7": 0.45
- },
  "fact": {
   "rows": [
    "Homing pigeons find home from",
@@ -41,32 +34,6 @@
  "sources": [
   "Walcott, C. (1996). Pigeon homing: observations, experiments and confusions. Journal of Experimental Biology 199(1)."
  ],
- "silence": [
-  [
-   7,
-   8
-  ]
- ],
- "sfx": [
-  {
-   "kind": "boop",
-   "at": 2,
-   "n": 3,
-   "gap": 0.2
-  },
-  {
-   "kind": "boop",
-   "at": 3,
-   "n": 3,
-   "gap": 0.2
-  },
-  {
-   "kind": "boop",
-   "at": 4,
-   "n": 3,
-   "gap": 0.2
-  }
- ],
  "scenes": [
   {
    "at": 0,
@@ -75,18 +42,11 @@
     {
      "kind": "pigeon",
      "x": 500,
-     "y": 950,
+     "y": 1000,
      "s": 2.0,
      "anim": [
       "bob"
      ]
-    },
-    {
-     "kind": "text",
-     "s": "EPISODE 3",
-     "x": 540,
-     "y": 1320,
-     "size": 70
     }
    ]
   },
@@ -97,28 +57,28 @@
     {
      "kind": "man",
      "x": -300,
-     "y": 820,
+     "y": 880,
      "s": 0.95,
      "kw": {
       "look": "front",
       "phone": false
      },
      "from": 1,
-     "dt": 0.6,
-     "until_dt": 0.6,
-     "until": 2,
+     "dt": 0.0,
+     "until": 1,
+     "until_dt": 1.4,
      "move": {
       "at": 1,
-      "dt": 0.6,
+      "dt": 0.0,
       "from": [
        -300,
-       820
+       880
       ],
       "to": [
        1400,
-       820
+       880
       ],
-      "dur": 1.5
+      "dur": 1.3
      },
      "anim": [
       "breathe"
@@ -127,88 +87,58 @@
     {
      "kind": "man",
      "x": -300,
-     "y": 820,
+     "y": 880,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 1,
+     "dt": 1.4,
+     "until": 2,
+     "until_dt": 0.0,
+     "move": {
+      "at": 1,
+      "dt": 1.4,
+      "from": [
+       -300,
+       880
+      ],
+      "to": [
+       1400,
+       880
+      ],
+      "dur": 1.3
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 880,
      "s": 0.95,
      "kw": {
       "look": "front",
       "phone": false
      },
      "from": 2,
-     "dt": 0.2,
-     "until_dt": 0.0,
-     "until": 3,
+     "dt": 0.0,
+     "until": 2,
+     "until_dt": 1.2,
      "move": {
       "at": 2,
-      "dt": 0.2,
-      "from": [
-       -300,
-       820
-      ],
-      "to": [
-       1400,
-       820
-      ],
-      "dur": 1.5
-     },
-     "anim": [
-      "breathe"
-     ]
-    },
-    {
-     "kind": "man",
-     "x": -300,
-     "y": 820,
-     "s": 0.95,
-     "kw": {
-      "look": "front",
-      "phone": false
-     },
-     "from": 3,
-     "dt": 0.2,
-     "until_dt": 0.0,
-     "until": 4,
-     "move": {
-      "at": 3,
-      "dt": 0.2,
-      "from": [
-       -300,
-       820
-      ],
-      "to": [
-       1400,
-       820
-      ],
-      "dur": 1.5
-     },
-     "anim": [
-      "breathe"
-     ]
-    },
-    {
-     "kind": "man",
-     "x": -300,
-     "y": 820,
-     "s": 0.95,
-     "kw": {
-      "look": "front",
-      "phone": false
-     },
-     "from": 4,
-     "dt": 0.0,
-     "until_dt": 1.6,
-     "until": 4,
-     "move": {
-      "at": 4,
       "dt": 0.0,
       "from": [
        -300,
-       820
+       880
       ],
       "to": [
        1400,
-       820
+       880
       ],
-      "dur": 1.5
+      "dur": 1.3
      },
      "anim": [
       "breathe"
@@ -217,28 +147,28 @@
     {
      "kind": "man",
      "x": -300,
-     "y": 820,
+     "y": 880,
      "s": 0.95,
      "kw": {
       "look": "front",
       "phone": false
      },
-     "from": 4,
-     "dt": 1.6,
-     "until_dt": 1.0,
-     "until": 5,
+     "from": 2,
+     "dt": 1.2,
+     "until": 3,
+     "until_dt": 0.0,
      "move": {
-      "at": 4,
-      "dt": 1.6,
+      "at": 2,
+      "dt": 1.2,
       "from": [
        -300,
-       820
+       880
       ],
       "to": [
        1400,
-       820
+       880
       ],
-      "dur": 1.5
+      "dur": 1.3
      },
      "anim": [
       "breathe"
@@ -247,7 +177,7 @@
     {
      "kind": "pigeon",
      "x": 160,
-     "y": 1420,
+     "y": 1400,
      "s": 0.6,
      "anim": [
       "bob"
@@ -255,106 +185,131 @@
     },
     {
      "kind": "counter",
-     "x": 800,
-     "y": 520,
+     "x": 820,
+     "y": 600,
      "fmt": "LAP {}",
      "n0": 1,
      "n1": 5,
      "over": [
-      2,
-      5
-     ],
-     "from": 2
-    },
-    {
-     "kind": "tag",
-     "s": "THE SUBJECT",
-     "x": 300,
-     "y": 560,
-     "from": 1,
-     "until": 2
+      1,
+      3
+     ]
     }
    ]
   },
   {
-   "at": 5,
+   "at": 3,
    "bg": "park",
-   "sticker": {
-    "text": "CIRCLES.",
-    "at": 5,
-    "dt": 1.2,
-    "y": 500
-   },
    "items": [
     {
      "kind": "man",
-     "x": -300,
-     "y": 820,
+     "x": 700,
+     "y": 880,
      "s": 0.95,
      "kw": {
       "look": "front",
       "phone": false
      },
      "move": {
-      "at": 5,
+      "at": 3,
       "from": [
-       -300,
-       820
+       700,
+       880
       ],
       "to": [
        1400,
-       820
+       880
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 100,
+     "y": 1440,
+     "s": 0.6,
+     "move": {
+      "at": 3,
+      "dt": 0.3,
+      "from": [
+       100,
+       1400
+      ],
+      "to": [
+       900,
+       1400
+      ],
+      "dur": 2.0
+     },
+     "anim": [
+      "bobfast",
+      "walk"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "sticker": {
+    "text": "NOWHERE.",
+    "at": 4,
+    "dt": 0.9,
+    "y": 620
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": -300,
+     "y": 880,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "move": {
+      "at": 4,
+      "from": [
+       -300,
+       880
+      ],
+      "to": [
+       1400,
+       880
       ],
       "dur": 1.6
      }
     },
     {
      "kind": "pigeon",
-     "x": 160,
-     "y": 1420,
+     "x": 760,
+     "y": 1400,
      "s": 0.6,
-     "anim": [
-      "bob"
-     ]
+     "kw": {
+      "look": -1
+     }
     },
     {
      "kind": "text",
      "s": "?",
-     "x": 300,
-     "y": 1230,
+     "x": 880,
+     "y": 1240,
      "size": 120,
      "color": "yel",
-     "from": 6,
+     "from": 5,
      "pop": true
     }
    ]
   },
   {
-   "at": 7,
-   "bg": "close",
-   "sticker": {
-    "text": "VERY CONFUSING.",
-    "at": 7,
-    "y": 1320
-   },
-   "items": [
-    {
-     "kind": "pigeon",
-     "x": 480,
-     "y": 880,
-     "s": 2.0
-    }
-   ]
-  },
-  {
-   "at": 8,
+   "at": 6,
    "bg": "burst",
    "items": [
     {
      "kind": "pigeon",
      "x": 500,
-     "y": 1150,
-     "s": 1.5,
+     "y": 1180,
+     "s": 1.4,
      "kw": {},
      "anim": [
       "bob"
@@ -362,17 +317,46 @@
     },
     {
      "kind": "fact",
-     "y": 640
+     "y": 700
     },
     {
      "kind": "stars",
-     "from": 10,
-     "dt": -0.2,
+     "from": 7,
+     "dt": 0.2,
      "n": 2,
-     "y": 940
+     "y": 990
     }
    ]
   }
  ],
- "topic": "exercise"
+ "topic": "exercise",
+ "premise": "A PIGEON'S REVIEW: THE MAN WHO RUNS IN CIRCLES",
+ "beats": {
+  "setup": 0,
+  "problem": 1,
+  "attempt": 3,
+  "twist": 4,
+  "fact": 6,
+  "ending": 7
+ },
+ "pauses": {
+  "0": 0.5,
+  "2": 0.4,
+  "5": 0.5
+ },
+ "silence": [
+  [
+   5,
+   6
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 3,
+   "dt": 0.3,
+   "n": 6,
+   "gap": 0.25
+  }
+ ]
 }

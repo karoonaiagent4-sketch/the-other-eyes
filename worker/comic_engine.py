@@ -163,6 +163,20 @@ class Episode:
         for k in ("id", "series", "issue", "title", "description", "lines", "scenes", "fact", "sources"):
             if not ep.get(k): raise ValueError(f"{ep.get('id')}: missing {k}")
         n = len(ep["lines"])
+        # Story rules (owner, 2026-12-12: clips must be easy to follow for a global audience). Only new-style episodes
+        # (with "beats") are checked, so clips already made stay valid.
+        if "beats" in ep:
+            b = ep["beats"]; order = ["setup", "problem", "attempt", "twist", "fact", "ending"]
+            if any(k not in b for k in order): raise ValueError(f"{ep['id']}: beats needs {order}")
+            if b["setup"] != 0 or b["ending"] != n - 1: raise ValueError(f"{ep['id']}: setup must be line 0 and ending the last line")
+            if [b[k] for k in order] != sorted(b[k] for k in order) or len({b[k] for k in order}) != len(order):
+                raise ValueError(f"{ep['id']}: beats must be in order setup < problem < attempt < twist < fact < ending")
+            if not re.match(r"I'm an? ", ep["lines"][0]): raise ValueError(f"{ep['id']}: line 0 must say who is talking (\"I'm a ...\")")
+            if not ep["lines"][b["fact"]].startswith("Real fact:"): raise ValueError(f"{ep['id']}: the fact line must start with 'Real fact:'")
+            if not ep.get("premise"): raise ValueError(f"{ep['id']}: premise (the banner under the title) is required")
+            if n > 12: raise ValueError(f"{ep['id']}: {n} lines; keep it to 12 or fewer (one idea per clip)")
+            for i, l in enumerate(ep["lines"]):
+                if len(l.split()) > (24 if i == b["fact"] else 16): raise ValueError(f"{ep['id']}: line {i} is too long for one caption")
         for sc in ep["scenes"]:
             if not 0 <= sc["at"] < n: raise ValueError(f"scene at line {sc['at']} out of range")
             if sc.get("bg", "burst") not in list(A.BACKGROUNDS) + ["burst"]: raise ValueError(f"unknown background {sc['bg']}")
@@ -270,10 +284,12 @@ class Episode:
         else: A.BACKGROUNDS[bg](ctx)
         for it in sc.get("items", []): self.item(ctx, it, t, t0)
         st = sc.get("sticker")
-        if st: A.burst(ctx, st["text"], self.T(st["at"], st.get("dt", 0)), t, y=st.get("y", 560))
+        top = 560 if self.ep.get("premise") else 450          # keep stickers clear of the premise banner
+        if st: A.burst(ctx, st["text"], self.T(st["at"], st.get("dt", 0)), t, y=max(top, st.get("y", 560)))
         ctx.restore()
         A.border(ctx)
         A.title(ctx, t, self.ep["series"], self.ep["issue"])
+        if self.ep.get("premise"): A.premise(ctx, self.ep["premise"])
         A.narration(ctx, t, self.tim)
         if t > self.total - 2.6: A.text(ctx, self.ep.get("outro", "Follow for more"), W / 2, 1700, 46, (1, 1, 1), outline=10)
         a = np.frombuffer(surf.get_data(), np.uint8).reshape(H, W, 4)[:, :, [2, 1, 0]].astype(np.float32) * _dots()

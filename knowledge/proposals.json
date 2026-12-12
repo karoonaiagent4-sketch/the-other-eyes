@@ -11,7 +11,9 @@
       "evidence": [
         "https://www.youtube.com/watch?v=okO9m1eRYTY"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-002",
@@ -24,7 +26,9 @@
       "evidence": [
         "https://doi.org/10.53765/20512201.29.3.104"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-003",
@@ -37,7 +41,9 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-004",
@@ -50,7 +56,9 @@
       "evidence": [
         "https://arxiv.org/pdf/2608.00674v1"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-005",
@@ -63,7 +71,9 @@
       "evidence": [
         "https://doi.org/10.5210/fm.v26i2.10547"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-006",
@@ -76,7 +86,9 @@
       "evidence": [
         "https://doi.org/10.69560/cujast.1843247"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-007",
@@ -89,7 +101,9 @@
       "evidence": [
         "https://support.google.com/youtube/answer/14328491?hl=en"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-008",
@@ -103,7 +117,9 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
         "https://www.youtube.com/watch?v=D-FBTLrVsTM"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-009",
@@ -116,7 +132,9 @@
       "evidence": [
         "https://doi.org/10.1145/3543873.3584654"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-010",
@@ -129,7 +147,9 @@
       "evidence": [
         "https://arxiv.org/pdf/2611.25588v1"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-011",
@@ -142,7 +162,9 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Content_strategy"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-012",
@@ -155,7 +177,9 @@
       "evidence": [
         "https://openalex.org/W3163064821"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     }
   ]
 }

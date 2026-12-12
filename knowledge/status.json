@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 03:08 (Asia/Bangkok)",
+  "updated": "2026-12-12 08:01 (Asia/Bangkok)",
   "last_daily": "2026-12-12",
   "agents": {
     "head_producer": {
@@ -308,7 +308,9 @@
       "evidence": [
         "https://www.youtube.com/watch?v=okO9m1eRYTY"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-002",
@@ -321,7 +323,9 @@
       "evidence": [
         "https://doi.org/10.53765/20512201.29.3.104"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-003",
@@ -334,7 +338,9 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-004",
@@ -347,7 +353,9 @@
       "evidence": [
         "https://arxiv.org/pdf/2608.00674v1"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-005",
@@ -360,7 +368,9 @@
       "evidence": [
         "https://doi.org/10.5210/fm.v26i2.10547"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-006",
@@ -373,7 +383,9 @@
       "evidence": [
         "https://doi.org/10.69560/cujast.1843247"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-007",
@@ -386,7 +398,9 @@
       "evidence": [
         "https://support.google.com/youtube/answer/14328491?hl=en"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-008",
@@ -400,7 +414,9 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
         "https://www.youtube.com/watch?v=D-FBTLrVsTM"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-009",
@@ -413,7 +429,9 @@
       "evidence": [
         "https://doi.org/10.1145/3543873.3584654"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-010",
@@ -426,7 +444,9 @@
       "evidence": [
         "https://arxiv.org/pdf/2611.25588v1"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-011",
@@ -439,7 +459,9 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Content_strategy"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     },
     {
       "id": "PROP-012",
@@ -452,7 +474,9 @@
       "evidence": [
         "https://openalex.org/W3163064821"
       ],
-      "status": "pending"
+      "status": "approved",
+      "decided_by": "owner-chat",
+      "decided_at": "2026-12-12"
     }
   ],
   "applied": [],
@@ -656,6 +680,23 @@
       "protagonist": "octopus"
     },
     {
+      "story": "STORY-004",
+      "version": "v2",
+      "date": "2026-12-09",
+      "verdict": "REVISE",
+      "revise_issues": 12,
+      "notes": 0,
+      "by_role": {
+        "story_director": 0,
+        "visual_design": 0,
+        "editing_sound": 12
+      },
+      "key_sound_fail_rate": 1.0,
+      "duration_s": 32.0,
+      "lint": 85,
+      "protagonist": "octopus"
+    },
+    {
       "story": "STORY-006",
       "version": "v1",
       "date": "2026-12-09",
@@ -722,23 +763,6 @@
       "duration_s": 54.0,
       "lint": 85,
       "protagonist": null
-    },
-    {
-      "story": "STORY-004",
-      "version": "v2",
-      "date": "2026-12-12",
-      "verdict": "REVISE",
-      "revise_issues": 12,
-      "notes": 0,
-      "by_role": {
-        "story_director": 0,
-        "visual_design": 0,
-        "editing_sound": 12
-      },
-      "key_sound_fail_rate": 1.0,
-      "duration_s": 32.0,
-      "lint": 85,
-      "protagonist": "octopus"
     }
   ],
   "quality_note": "คะแนนมาจากไฟล์ผลรีวิวจริง (state/reviews) และ checklist show bible 13 ข้อที่ตรวจด้วยโค้ด ไม่มีคะแนนที่สร้างขึ้นเอง",
@@ -758,6 +782,10 @@
     {
       "collected_at": "2026-12-10T23:14:01.429Z",
       "videos_with_data": 6
+    },
+    {
+      "collected_at": "2026-12-11T23:14:01.596Z",
+      "videos_with_data": 10
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

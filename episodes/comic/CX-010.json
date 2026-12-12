@@ -15,14 +15,16 @@
  ],
  "outro": "Follow for more field notes",
  "lines": [
-  "I'm a cat. This is my report on why humans go crazy for cake.",
-  "My human is baking. Flour, eggs, butter, and so much sugar.",
+  "My human goes crazy for cake. I don't get it.",
+  "I'm her cat. So I investigated.",
+  "Real fact at the end.",
+  "She's baking. Flour, eggs, butter, and so much sugar.",
   "She tastes it and says: Mmm, so sweet.",
   "She looks so happy.",
   "So I lick the spoon, to see what's so special.",
   "Nothing. It tastes like nothing.",
   "Real fact: cats can't taste sweet things. Our sweet-taste gene doesn't work.",
-  "So the cake is yours. But the butter is mine."
+  "So the cake is yours. The butter is mine. Honestly,"
  ],
  "fact": {
   "rows": [
@@ -37,6 +39,45 @@
  "scenes": [
   {
    "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 720,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "cake",
+     "x": 650,
+     "y": 1090,
+     "s": 0.9
+    },
+    {
+     "kind": "cat",
+     "x": 900,
+     "y": 1000,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
    "bg": "burst",
    "items": [
     {
@@ -53,7 +94,7 @@
    ]
   },
   {
-   "at": 1,
+   "at": 3,
    "bg": "kitchen",
    "items": [
     {
@@ -94,7 +135,7 @@
      "s": "FLOUR",
      "x": 640,
      "y": 540,
-     "from": 1,
+     "from": 3,
      "dt": 1.4
     },
     {
@@ -102,7 +143,7 @@
      "s": "EGGS",
      "x": 840,
      "y": 620,
-     "from": 1,
+     "from": 3,
      "dt": 1.85
     },
     {
@@ -110,7 +151,7 @@
      "s": "BUTTER",
      "x": 640,
      "y": 700,
-     "from": 1,
+     "from": 3,
      "dt": 2.3
     },
     {
@@ -118,14 +159,14 @@
      "s": "SO MUCH SUGAR",
      "x": 780,
      "y": 790,
-     "from": 1,
+     "from": 3,
      "dt": 2.75,
      "bg": "yel"
     }
    ]
   },
   {
-   "at": 2,
+   "at": 4,
    "bg": "kitchen",
    "items": [
     {
@@ -169,17 +210,17 @@
       420,
       640
      ],
-     "from": 2,
+     "from": 4,
      "dt": 0.8
     }
    ]
   },
   {
-   "at": 4,
+   "at": 6,
    "bg": "close",
    "sticker": {
     "text": "NOTHING.",
-    "at": 5,
+    "at": 7,
     "y": 1380
    },
    "items": [
@@ -196,7 +237,7 @@
      },
      "set": [
       {
-       "at": 5,
+       "at": 7,
        "kw": {
         "smug": true
        }
@@ -210,12 +251,12 @@
      "kind": "dots",
      "x": 800,
      "y": 560,
-     "from": 5
+     "from": 7
     }
    ]
   },
   {
-   "at": 6,
+   "at": 8,
    "bg": "burst",
    "items": [
     {
@@ -241,31 +282,37 @@
  "topic": "cooking",
  "premise": "A CAT'S REPORT: WHY HUMANS LOVE CAKE",
  "beats": {
-  "setup": 0,
-  "problem": 1,
-  "attempt": 4,
-  "twist": 5,
-  "fact": 6,
-  "ending": 7
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 6,
+  "twist": 7,
+  "fact": 8,
+  "ending": 9
  },
  "pauses": {
-  "0": 0.5,
-  "3": 0.45,
-  "5": 0.5
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.45,
+  "7": 0.5
  },
  "silence": [
   [
-   5,
-   6
+   7,
+   8
   ]
  ],
  "sfx": [
   {
    "kind": "pop",
-   "at": 1,
+   "at": 3,
    "dt": 1.4,
    "n": 4,
    "gap": 0.45
   }
- ]
+ ],
+ "hook": "WHAT'S SO GREAT\nABOUT CAKE?!",
+ "loop": true
 }

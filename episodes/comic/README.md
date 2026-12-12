@@ -20,6 +20,20 @@ Plain words and short sentences (16 words at most a line, 24 for the fact line),
 `beats` names the line where each part starts: `{"setup": 0, "problem": n, "attempt": n, "twist": n, "fact": n, "ending": last}`.
 `comic_engine.py` refuses a new-style episode that breaks these rules.
 
+## Retention rules, v3 format (owner, 2026-12-12: "make clips people don't swipe away")
+
+Every new episode has a `hook` and follows these on top of the story rules (they replace "setup is line 0"):
+1. **Hook from frame 0** (`hook`, 2 short rows split with `\n`): a big question over the picture of the human doing
+   the thing, e.g. `SHE LOVES IT\nMORE THAN ME?!`. Frame 0 has no title banner; line 0 says the hook out loud.
+2. **Who is talking by line 1** ("I'm her cat. ...") and **a tease by line 2** ("Real fact at the end.").
+3. **Captions** come up 4 words at a time, the spoken word in red, so the clip works with the sound off.
+4. **A new framing every ~2.5 s**: the engine adds punch-in zooms inside long panels.
+5. **Short**: 80 words at most (about 25-30 s), 14 words a line (24 for the fact line).
+6. **Loop**: with `"loop": true` the last line runs straight back into line 0
+   ("...Put the phone down, because" -> "My human loves a glowing rectangle more than me.").
+`beats`: `{"hook": 0, "setup": 1, "tease": 2, "problem": n, "attempt": n, "twist": n, "fact": n, "ending": last}`.
+Sources: YouTube Studio's "viewed vs swiped away"; most drop-off is in the first 3 s; replays count as views.
+
 ## Topics: keep them varied
 
 Owner, 2026-12-10: stories must not be only about people on their phones. Give every episode a `topic` and pick
@@ -34,7 +48,8 @@ in the same run) was also `screens`, and uses it later.
 |---|---|
 | `id`, `series`, `issue` | `CX-009`, header title, badge (`#4`) |
 | `premise` | banner under the title for the whole clip, e.g. `A CAT'S REPORT: WHY HUMANS LOVE CAKE` |
-| `beats` | line index where setup, problem, attempt, twist, fact and ending start (see story rules) |
+| `hook`, `loop` | v3 format: the frame-0 question and whether the ending runs back into line 0 (see retention rules) |
+| `beats` | line index where each part starts (see story rules and retention rules) |
 | `topic` | the human habit the story is about; `screens` for phone/laptop/TV stories (see above) |
 | `title`, `description`, `hashtags`, `synopsis_th` | post copy; Thai synopsis goes in the approval email |
 | `lines` | narration, one short sentence each (keep 30-45 s total, ~11-14 lines) |

@@ -309,7 +309,10 @@ class Episode:
         for it in sc.get("items", []): self.item(ctx, it, t, t0)
         st = sc.get("sticker")
         top = 560 if self.ep.get("premise") else 450          # keep stickers clear of the premise banner
-        if st: A.burst(ctx, st["text"], self.T(st["at"], st.get("dt", 0)), t, y=max(top, st.get("y", 560)))
+        if st:
+            sy = max(top, st.get("y", 560))
+            if self.v3: sy = min(sy, 1260)                               # stay above the captions
+            A.burst(ctx, st["text"], self.T(st["at"], st.get("dt", 0)), t, y=sy)
         ctx.restore()
         A.border(ctx)
         if self.v3:

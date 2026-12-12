@@ -15,15 +15,17 @@
  ],
  "outro": "Follow for more daily reports",
  "lines": [
-  "I'm a dog. This is my report on the special voice my human uses for me.",
+  "When my human sees me, her voice goes weird.",
+  "I'm her dog. I've been studying it.",
+  "Real fact at the end.",
   "With other humans, she talks normally.",
   "With me, her voice goes way up.",
   "Who's a good boy? Who's a good boy?",
-  "I really want to answer. So I tilt my head and listen.",
+  "So I tilt my head and listen.",
   "She never says who.",
-  "So she asks again. Louder. And I still don't know.",
-  "Real fact: dogs prefer to spend time with people who use that high, sing-song dog voice.",
-  "So keep asking. One day I'll find out who the good boy is."
+  "She asks louder.",
+  "Real fact: dogs prefer people who use that high, sing-song dog voice.",
+  "I still don't know who. Because when my human sees me,"
  ],
  "fact": {
   "rows": [
@@ -38,6 +40,42 @@
  "scenes": [
   {
    "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 720,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1300,
+     "s": 0.8,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "ears_up": true
+     },
+     "anim": [
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
    "bg": "burst",
    "items": [
     {
@@ -57,7 +95,7 @@
    ]
   },
   {
-   "at": 1,
+   "at": 3,
    "bg": "room",
    "items": [
     {
@@ -83,7 +121,7 @@
       520,
       640
      ],
-     "from": 1,
+     "from": 3,
      "dt": 0.3
     },
     {
@@ -104,7 +142,7 @@
    ]
   },
   {
-   "at": 2,
+   "at": 4,
    "bg": "room",
    "items": [
     {
@@ -147,12 +185,12 @@
       650
      ],
      "size": 60,
-     "from": 3
+     "from": 5
     }
    ]
   },
   {
-   "at": 4,
+   "at": 6,
    "bg": "close",
    "items": [
     {
@@ -168,7 +206,7 @@
      },
      "set": [
       {
-       "at": 4,
+       "at": 6,
        "dt": 1.0,
        "kw": {
         "tilt": 0.3
@@ -179,11 +217,11 @@
    ]
   },
   {
-   "at": 5,
+   "at": 7,
    "bg": "close",
    "sticker": {
     "text": "WHO?!",
-    "at": 5,
+    "at": 7,
     "dt": 0.5,
     "y": 1350
    },
@@ -205,11 +243,11 @@
    ]
   },
   {
-   "at": 6,
+   "at": 8,
    "bg": "room",
    "sticker": {
     "text": "LOUDER.",
-    "at": 6,
+    "at": 8,
     "dt": 0.6,
     "y": 1150
    },
@@ -258,7 +296,7 @@
    ]
   },
   {
-   "at": 7,
+   "at": 9,
    "bg": "burst",
    "items": [
     {
@@ -285,22 +323,28 @@
  "topic": "talking to pets",
  "premise": "A DOG'S REPORT: MY HUMAN'S 'DOG VOICE'",
  "beats": {
-  "setup": 0,
-  "problem": 2,
-  "attempt": 4,
-  "twist": 6,
-  "fact": 7,
-  "ending": 8
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 4,
+  "attempt": 6,
+  "twist": 8,
+  "fact": 9,
+  "ending": 10
  },
  "pauses": {
-  "0": 0.45,
-  "3": 0.4,
-  "6": 0.45
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "8": 0.45
  },
  "sfx": [
   {
    "kind": "ding",
-   "at": 3
+   "at": 5
   }
- ]
+ ],
+ "hook": "WHY DOES HER\nVOICE DO THAT?!",
+ "loop": true
 }

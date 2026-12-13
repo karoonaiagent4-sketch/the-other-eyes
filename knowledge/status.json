@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13 03:02 (Asia/Bangkok)",
-  "last_daily": "2026-12-13",
+  "updated": "2026-12-14 03:00 (Asia/Bangkok)",
+  "last_daily": "2026-12-14",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -89,42 +89,42 @@
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "detecting visual artefacts in AI images",
-      "last": "2026-12-10",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "last": "2026-12-14",
       "mode": "learned",
       "why": null,
-      "entries": 2,
+      "entries": 5,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
-        "high": 2
+        "medium": 2,
+        "high": 3
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 5,
       "proposals": 1,
       "applied": 1
     },
     "final_qc": {
       "name": "Final Quality Control Agent",
-      "topic": "YouTube altered or synthetic content disclosure",
-      "last": "2026-12-11",
+      "topic": "Meta AI-generated content labels",
+      "last": "2026-12-14",
       "mode": "learned",
       "why": null,
-      "entries": 3,
+      "entries": 4,
       "by_reliability": {
         "low": 0,
         "medium": 3,
-        "high": 0
+        "high": 1
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 6,
       "proposals": 1,
       "applied": 1
     },
     "publishing": {
       "name": "Publishing Agent",
-      "topic": "how YouTube says recommendations work (official sources only)",
-      "last": "2026-12-11",
+      "topic": "Facebook Reels distribution (official sources only)",
+      "last": "2026-12-14",
       "mode": "learned",
       "why": null,
       "entries": 3,
@@ -173,8 +173,48 @@
       "applied": 1
     }
   },
-  "kb_total": 43,
+  "kb_total": 47,
   "kb_recent": [
+    {
+      "date": "2026-12-14",
+      "agent": "final_qc",
+      "topic": "Meta AI-generated content labels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Instagram ทำวิดีโอพอดแคสต์เพื่ออธิบายอัลกอริธึม",
+      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms"
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "post_production_review",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "เมตริกแบบ PSNR ไม่จับการบังเสียงที่สำคัญ",
+      "url": "https://doi.org/10.1109/mmsp.2006.285322",
+      "title": "Objective Human Visual System Based Video Quality Assessment Metric for Low Bit-Rate Video Communication Systems"
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "post_production_review",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การบิดเสียงพื้นหลังทำให้เสียงสำคัญชัดเจนขึ้น",
+      "url": "https://en.wikipedia.org/wiki/Clipping_(audio)",
+      "title": "Clipping (audio)"
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "post_production_review",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การคลิปเสียงเกิดเมื่อระดับสัญญาณเกินขีดจำกัดของเครื่องขยาย",
+      "url": "https://en.wikipedia.org/wiki/Clipping_(audio)",
+      "title": "Clipping (audio)"
+    },
     {
       "date": "2026-12-13",
       "agent": "editing_sound",
@@ -254,46 +294,6 @@
       "key_point_th": "เปิดช่องว่างความสงสัยในตอนเริ่มช่วยเพิ่มการมีส่วนร่วมและการพาตัวผู้ชมเข้าสู่เรื่องราว",
       "url": "https://openalex.org/W7236532125",
       "title": "Effect of Select Interpretive Story-Telling Techniques on Narrative Transportation and Engagement Among Youth Educational Travelers"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "research",
-      "topic": "finding primary sources for animal behaviour",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "หลักสูตรลาตีราดิ่งเพิ่มความสามารถแยกข่าวเท็จ",
-      "url": "https://doi.org/10.17605/osf.io/dvmjg",
-      "title": "Evaluating the effectiveness of digital literacy curriculum: An RCT in Catalan high schools"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "research",
-      "topic": "finding primary sources for animal behaviour",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การสอนทำให้ผู้เรียนใช้ลาตีราดิ่งบ่อย",
-      "url": "https://doi.org/10.1177/23328584231192106",
-      "title": "Instruction Increases Canadian Students’ Preference for and Use of Lateral Reading Strategies to Fact-Check Online Information"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "research",
-      "topic": "finding primary sources for animal behaviour",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ลาตีราดิ่งช่วยให้ค้นแหล่งข้อมูลต้นฉบับได้เร็ว",
-      "url": "https://openalex.org/W3163064821",
-      "title": "Unpacking Lateral Reading through Practice and Reflection: Metacognitive Strategies of Critical Source Evaluation"
-    },
-    {
-      "date": "2026-12-12",
-      "agent": "head_producer",
-      "topic": "content strategy for short fiction channels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้เมตริกความคล้ายเนื้อหาและความใกล้ชิดผู้ชมเพื่อหาผู้สนับสนุนที่เหมาะ",
-      "url": "https://doi.org/10.1287/mnsc.2023.01192",
-      "title": "Social Media Sponsorship: Metrics and Strategies for Finding the Right Content Creator-Sponsor Matches"
     }
   ],
   "pending": [
@@ -547,28 +547,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-008",
-      "role": "final_qc",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a visual overlay disclosure on synthetic videos will increase viewer trust scores.",
-      "metric": "Average viewer trust rating (1‑5) in post‑view survey",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-009",
-      "role": "publishing",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Dynamic thumbnails that achieve higher CTR will receive more recommendation impressions",
-      "metric": "Number of recommendation impressions per video",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-010",
       "role": "analytics",
       "status": "designed",
@@ -652,6 +630,28 @@
       "type": "design_only",
       "hypothesis": "Automated ducking via an audio scene graph will make key sounds clearer than manual gain adjustments",
       "metric": "Key sound loudness relative to background (dB) and reviewer rating",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-018",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับ cue อย่างน้อย 3 dB ทำให้ผู้ตรวจสอบได้ยินเสียงสำคัญชัดขึ้นโดยไม่เกิดคลิป",
+      "metric": "audibility score (1‑5) from reviewers",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-019",
+      "role": "final_qc",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มช่องทำเครื่องหมายเปิดเผยเนื้อหา AI จะเพิ่มอัตราการเปิดเผยให้ตรงตามนโยบาย",
+      "metric": "เปอร์เซ็นต์วิดีโอที่มีการเปิดเผย AI อย่างถูกต้อง",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -815,7 +815,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -851,6 +851,10 @@
     {
       "collected_at": "2026-12-11T23:14:01.596Z",
       "videos_with_data": 10
+    },
+    {
+      "collected_at": "2026-12-12T23:14:01.309Z",
+      "videos_with_data": 12
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

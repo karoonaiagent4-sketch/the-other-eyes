@@ -72,6 +72,10 @@
         {
           "date": "2026-12-13",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-14",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -227,7 +231,13 @@
       "factor": "one prompt note",
       "metric": "story_lint score (13 deterministic checks)",
       "min_n": 5,
-      "pairs": []
+      "pairs": [],
+      "skipped": [
+        {
+          "date": "2026-12-14",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        }
+      ]
     },
     {
       "id": "EXP-016",
@@ -254,6 +264,34 @@
       "baseline": "Current manual gain increase of key cue",
       "variant": "Automated ducking using SonicRender scene graph",
       "metric": "Key sound loudness relative to background (dB) and reviewer rating",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-018",
+      "role": "post_production_review",
+      "created": "2026-12-14",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับ cue อย่างน้อย 3 dB ทำให้ผู้ตรวจสอบได้ยินเสียงสำคัญชัดขึ้นโดยไม่เกิดคลิป",
+      "factor": "gain increase",
+      "baseline": "current level (−1.5 dB relative to ambient)",
+      "variant": "+3 dB above ambient",
+      "metric": "audibility score (1‑5) from reviewers",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-019",
+      "role": "final_qc",
+      "created": "2026-12-14",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มช่องทำเครื่องหมายเปิดเผยเนื้อหา AI จะเพิ่มอัตราการเปิดเผยให้ตรงตามนโยบาย",
+      "factor": "เช็คลิสต์มีขั้นตอนเปิดเผย AI หรือไม่มี",
+      "baseline": "กระบวนการปัจจุบันไม่มีขั้นตอนนี้",
+      "variant": "เพิ่มขั้นตอนเปิดเผย AI ในเช็คลิสต์",
+      "metric": "เปอร์เซ็นต์วิดีโอที่มีการเปิดเผย AI อย่างถูกต้อง",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

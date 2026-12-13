@@ -6,7 +6,7 @@ const vm = require('vm'), fs = require('fs'), path = require('path'), crypto = r
 
 const OWNER = 'owner@example.com';
 function makeWorld(startIso) {
-  const W = { now: Date.parse(startIso), files: {}, sent: [], threads: {}, uploads: { yt: [], fb: [] }, dispatches: [], drive: {} };
+  const W = { now: Date.parse(startIso), files: {}, sent: [], threads: {}, uploads: { yt: [], fb: [] }, dispatches: [], drive: {}, rawMime: [] };
   const put = (p, obj) => { W.files[p] = { content: Buffer.from(JSON.stringify(obj)).toString('base64'), sha: crypto.randomUUID() }; };
   const get = p => W.files[p] && JSON.parse(Buffer.from(W.files[p].content, 'base64').toString());
   W.put = put; W.get = get;
@@ -34,7 +34,8 @@ function makeWorld(startIso) {
       Charset: { UTF_8: 'utf8' },
       base64Encode: (s) => Buffer.from(typeof s === 'string' ? s : Buffer.from(s)).toString('base64'),
       base64Decode: (s) => [...Buffer.from(s, 'base64')],
-      newBlob: (bytes) => ({ getDataAsString: () => Buffer.from(bytes).toString('utf8') }),
+      newBlob: (bytes) => ({ getDataAsString: () => Buffer.from(bytes).toString('utf8'), getBytes: () => [...Buffer.from(bytes)] }),
+      base64EncodeWebSafe: (s) => Buffer.from(s, 'utf8').toString('base64').replace(/\+/g, '-').replace(/\//g, '_'),
       computeHmacSha256Signature: (msg, key) => [...crypto.createHmac('sha256', key).update(msg).digest()],
       formatDate: (d, tz, f) => { const b = new Date(d.getTime() + 7 * 3600e3).toISOString(); return f === 'yyyyMMdd' ? b.slice(0, 10).replace(/-/g, '') : b.slice(0, 10); },
       unzip: blob => [{ getName: () => blob.name, setName(n) { this.n = n; return this; } }],
@@ -75,9 +76,22 @@ function makeWorld(startIso) {
     } },
     GmailApp: {
       createDraft: (to, subject, body, opts) => ({ send: () => { const t = newThread(); const m = mkMsg(OWNER, body, subject, { thread: t.id, labels: ['SENT'] }); t.msgs.push(m); W.sent.push({ to, subject, html: opts.htmlBody }); return m; } }),
-      getThreadById: id => W.threads[id], sendEmail: (to, subject, body) => W.sent.push({ to, subject, body })
+      getThreadById: id => W.threads[id], getMessageById: id => Object.values(W.threads).flatMap(t => t.msgs).find(m => m.id === id), sendEmail: (to, subject, body) => W.sent.push({ to, subject, body })
     },
-    Gmail: { Users: { Messages: { get: (u, id) => ({ labelIds: Object.values(W.threads).flatMap(t => t.msgs).find(m => m.id === id).labels }) } } },
+    Gmail: { Users: { Messages: {
+      get: (u, id) => ({ labelIds: Object.values(W.threads).flatMap(t => t.msgs).find(m => m.id === id).labels }),
+      send: (res, u) => {   // parse the raw MIME like a mail client would
+        const raw = Buffer.from(res.raw.replace(/-/g, '+').replace(/_/g, '/'), 'base64').toString('utf8');
+        W.rawMime.push(raw);
+        const [head, body] = [raw.slice(0, raw.indexOf('\r\n\r\n')), raw.slice(raw.indexOf('\r\n\r\n') + 4)];
+        const H = {}; head.replace(/\r\n /g, ' ').split('\r\n').forEach(l => { const i = l.indexOf(':'); H[l.slice(0, i)] = l.slice(i + 2); });
+        const dec = v => v.replace(/=\?UTF-8\?B\?([^?]*)\?=\s*/g, (m, b) => Buffer.from(b, 'base64').toString('utf8'));
+        const b = H['Content-Type'].match(/boundary="([^"]+)"/)[1];
+        const parts = body.split('--' + b).slice(1, -1).map(p => { const i = p.indexOf('\r\n\r\n'); return { h: p.slice(0, i), text: Buffer.from(p.slice(i + 4).replace(/\s+/g, ''), 'base64').toString('utf8') }; });
+        const html = parts.find(p => /text\/html/.test(p.h)).text, plain = parts.find(p => /text\/plain/.test(p.h)).text;
+        const t = newThread(); const m = mkMsg(OWNER, plain, dec(H.Subject), { thread: t.id, labels: ['SENT'] }); t.msgs.push(m);
+        W.sent.push({ to: H.To, subject: dec(H.Subject), html }); return { id: m.id, threadId: t.id };
+      } } } },
     HtmlService: { createTemplateFromFile: () => ({ evaluate() { return { getContent: () => '<html>approval</html>' }; } }) },
     DriveApp: { getFolderById: () => ({ createFile: b => { const id = 'D' + Object.keys(W.drive).length; W.drive[id] = b; return { getId: () => id, addViewer() {} }; } }), getFileById: id => ({ getBlob: () => ({ getBytes: () => [1, 2, 3] }) }) },
     ScriptApp: { getScriptId: () => 'SID' },
@@ -205,4 +219,21 @@ test('YouTube not connected: held, never falls back to the script owner account'
   assert.strictEqual(W.uploads.yt.length, 0);
   assert.strictEqual(st.publish['STORY-001:youtube'].status, 'HOLD');
   assert.match(st.publish['STORY-001:youtube'].why, /not connected/);
+});
+
+test('approval email is well-formed MIME: ASCII headers, declared boundary, folded encoded-word subject', () => {
+  const W = makeWorld('2026-12-06T10:05:00Z');
+  W.ctx.tick();
+  assert.strictEqual(W.rawMime.length, 1);
+  const raw = W.rawMime[0];
+  assert.ok(/^[\x00-\x7f]*$/.test(raw), 'raw message is pure ASCII');
+  assert.ok(raw.split('\r\n').every(l => l.length <= 78), 'no line over 78 chars');
+  assert.ok(!/\r(?!\n)|(?<!\r)\n/.test(raw), 'CRLF line endings only');
+  const head = raw.slice(0, raw.indexOf('\r\n\r\n'));
+  assert.match(head, /^Content-Type: multipart\/alternative; boundary="toe-[0-9a-f]+"$/m);
+  assert.match(head, /^MIME-Version: 1\.0$/m);
+  const sent = W.sent.find(s => s.html);
+  assert.match(sent.subject, /^\[APR-20261206-1\] ขออนุมัติคลิป STORY-001, STORY-002 — The Other Eyes$/);
+  assert.match(sent.html, /^<!DOCTYPE html><html><head><meta charset="UTF-8">/);
+  assert.match(sent.html, /<body><html>approval<\/html><\/body>/, 'rendered template is the HTML part');
 });

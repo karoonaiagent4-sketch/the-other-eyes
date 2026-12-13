@@ -363,6 +363,108 @@
         "9x16": 16594601995
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-002",
+      "title": "My cat's field notes on my phone habit #Shorts",
+      "synopsis_th": "แมวจดบันทึกว่าคนของมันจ้องสี่เหลี่ยมเรืองแสงทั้งวัน จนมันต้องไปนอนทับแล็ปท็อป เกร็ด: แมวโตแทบไม่ร้องเหมียวใส่กันเอง",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "19003744a9b241856f7d8b0143de41f5e6c4cacb50545d09df12472f920e766f",
+      "copy_hash": "a8051859963f1b4ab4e0dc3fe653955cb03b4f06e7f9cd45fdc505974808e685",
+      "copy": {
+        "youtube": {
+          "title": "My cat's field notes on my phone habit #Shorts",
+          "description": "Field notes, day 412: my cat has been studying my phone habit. The findings are not flattering.\n\nReal fact: Adult cats hardly ever meow at each other.\nSources:\n• The Conversation (2024). Why cats meow at humans more than each other. https://theconversation.com/why-cats-meow-at-humans-more-than-each-other-232865\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat's field notes on my phone habit #Shorts\n\nField notes, day 412: my cat has been studying my phone habit. The findings are not flattering.\n\nReal fact: Adult cats hardly ever meow at each other.\nSources:\n• The Conversation (2024). Why cats meow at humans more than each other. https://theconversation.com/why-cats-meow-at-humans-more-than-each-other-232865\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.83 s, -15.6 LUFS, 11.7 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-002_16x9_v1.mp4",
+        "9x16": "CX-002_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "f46d88b11aa9cd569eec9a7853380cf80db2a04c3655212b57fce06da9d53287",
+        "9x16": "f46d88b11aa9cd569eec9a7853380cf80db2a04c3655212b57fce06da9d53287"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16646647706,
+        "9x16": 16647281054
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-006",
+      "title": "My dog's report on my 'dog voice' #Shorts",
+      "synopsis_th": "หมารายงานว่าคนมีสองเสียง เสียงหนึ่งไว้คุยกับคน อีกเสียงไว้ถาม 'ใครเป็นเด็กดี' แต่ไม่เคยบอกคำตอบ เกร็ด: หมาชอบอยู่กับคนที่พูดเสียงสูงแบบคุยกับหมา",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "6dbba3ee31b04331e11ad0e83d68e7d7a473dbbd46ed8ce634bc164c65c59da7",
+      "copy_hash": "77b1dfc7ada8443774a25323d029d50b9270426d29eea0ce765c942b08afb460",
+      "copy": {
+        "youtube": {
+          "title": "My dog's report on my 'dog voice' #Shorts",
+          "description": "Daily report from Agent Biscuit: the human has a second voice, used only for one question. She never gives the answer.\n\nReal fact: Dogs prefer people who use that high, sing-song dog voice.\nSources:\n• Benjamin, A. & Slocombe, K. (2018). 'Who's a good boy?!' Dogs prefer naturalistic dog-directed speech. Animal Cognition. https://doi.org/10.1007/s10071-018-1172-4\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog's report on my 'dog voice' #Shorts\n\nDaily report from Agent Biscuit: the human has a second voice, used only for one question. She never gives the answer.\n\nReal fact: Dogs prefer people who use that high, sing-song dog voice.\nSources:\n• Benjamin, A. & Slocombe, K. (2018). 'Who's a good boy?!' Dogs prefer naturalistic dog-directed speech. Animal Cognition. https://doi.org/10.1007/s10071-018-1172-4\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.8 s, -15.1 LUFS, 12.0 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-006_16x9_v1.mp4",
+        "9x16": "CX-006_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "ef75ca56ce7788f73fe6cfd032e5958cf1d4cab614fa14dae4106c2190a6264e",
+        "9x16": "ef75ca56ce7788f73fe6cfd032e5958cf1d4cab614fa14dae4106c2190a6264e"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16646484240,
+        "9x16": 16646469424
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

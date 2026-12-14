@@ -47,5 +47,14 @@
     "groq_tokens": 20855,
     "learn_neurons": 0,
     "learn_calls": 5
+  },
+  "2026-12-14": {
+    "fallback_groq": 1,
+    "cf_neurons": 210.1,
+    "cf_llm_requests": 1,
+    "learn_neurons": 210.1,
+    "learn_calls": 5,
+    "groq_requests": 4,
+    "groq_tokens": 17041
   }
 }

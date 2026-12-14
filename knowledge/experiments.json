@@ -76,6 +76,10 @@
         {
           "date": "2026-12-14",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-15",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -236,6 +240,10 @@
         {
           "date": "2026-12-14",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-15",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -293,6 +301,48 @@
       "variant": "เพิ่มขั้นตอนเปิดเผย AI ในเช็คลิสต์",
       "metric": "เปอร์เซ็นต์วิดีโอที่มีการเปิดเผย AI อย่างถูกต้อง",
       "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-020",
+      "role": "analytics",
+      "created": "2026-12-15",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Applying a minimum sample size of 30 before making performance decisions reduces later reversals of those decisions",
+      "factor": "minimum sample size rule",
+      "baseline": "no minimum sample size requirement",
+      "variant": "require at least 30 views before concluding",
+      "metric": "percentage of decisions later reversed after additional data",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-021",
+      "role": "head_producer",
+      "created": "2026-12-15",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Manually boosting diver bubble sound in multi‑track editing improves audibility compared to automatic ducking",
+      "factor": "Sound level adjustment method",
+      "baseline": "Automatic ducking as currently applied",
+      "variant": "Manual boost of bubble cue",
+      "metric": "Audibility rating from post‑production reviewers (scale 1‑5)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-022",
+      "role": "research",
+      "created": "2026-12-15",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a lateral‑reading checklist will increase correct identification of factual statements from 60% to 80% in internal reviews",
+      "factor": "Presence of checklist",
+      "baseline": "Current workflow without checklist",
+      "variant": "Workflow with a brief lateral‑reading checklist",
+      "metric": "Percentage of statements correctly classified as fact, opinion, or unverified",
+      "min_n": 10,
       "note": "Needs production change to run; waits for owner approval."
     }
   ]

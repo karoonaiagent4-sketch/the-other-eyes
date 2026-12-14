@@ -244,6 +244,35 @@
         "https://en.wikipedia.org/wiki/Foley_(sound_design)"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-016",
+      "role": "analytics",
+      "created": "2026-12-15",
+      "lesson_en": "Add a minimum sample size check to the review checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยหลีกเลี่ยงการสรุปจากข้อมูลตัวอย่างเล็ก",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Simpson's_paradox",
+        "https://doi.org/10.1145/3097983.3098024",
+        "https://en.wikipedia.org/wiki/Survivorship_bias"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-017",
+      "role": "research",
+      "created": "2026-12-15",
+      "lesson_en": "Add a prompt note to label each claim as fact, opinion, or unverified in research templates",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมแยกแยะประเภทข้ออ้างได้ชัดเจน ลดความสับสนในขั้นตอนการตรวจสอบ",
+      "evidence": [
+        "https://doi.org/10.34190/icair.7.1.5684",
+        "https://en.wikipedia.org/wiki/Primary_source"
+      ],
+      "status": "pending"
     }
   ]
 }

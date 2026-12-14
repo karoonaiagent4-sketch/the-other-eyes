@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-14 03:42 (Asia/Bangkok)",
-  "last_daily": "2026-12-14",
+  "updated": "2026-12-15 03:03 (Asia/Bangkok)",
+  "last_daily": "2026-12-15",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "content strategy for short fiction channels",
-      "last": "2026-12-12",
+      "topic": "AI agent orchestration and evaluation",
+      "last": "2026-12-15",
       "mode": "learned",
       "why": null,
-      "entries": 6,
+      "entries": 9,
       "by_reliability": {
         "low": 0,
         "medium": 0,
-        "high": 6
+        "high": 9
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 8,
       "proposals": 2,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "finding primary sources for animal behaviour",
-      "last": "2026-12-12",
+      "topic": "fact vs opinion vs unverified claims",
+      "last": "2026-12-15",
       "mode": "learned",
       "why": null,
-      "entries": 6,
+      "entries": 9,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
-        "high": 6
+        "medium": 1,
+        "high": 8
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 7,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 2
     },
     "story_director": {
@@ -140,19 +140,19 @@
     },
     "analytics": {
       "name": "Analytics Agent",
-      "topic": "retention curve analysis",
-      "last": "2026-12-11",
+      "topic": "small-sample statistics and when not to conclude",
+      "last": "2026-12-15",
       "mode": "learned",
       "why": null,
-      "entries": 3,
+      "entries": 6,
       "by_reliability": {
         "low": 0,
-        "medium": 2,
-        "high": 1
+        "medium": 4,
+        "high": 2
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 6,
-      "proposals": 1,
+      "proposals": 2,
       "applied": 1
     },
     "learning": {
@@ -173,8 +173,98 @@
       "applied": 1
     }
   },
-  "kb_total": 47,
+  "kb_total": 56,
   "kb_recent": [
+    {
+      "date": "2026-12-15",
+      "agent": "research",
+      "topic": "fact vs opinion vs unverified claims",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "แหล่งข้อมูลหลักเป็นหลักฐานตรงเวลาที่สร้างขึ้นในช่วงเหตุการณ์",
+      "url": "https://en.wikipedia.org/wiki/Primary_source",
+      "title": "Primary source"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "research",
+      "topic": "fact vs opinion vs unverified claims",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "นักศึกษาไม่มีทักษะการตรวจสอบข้อเท็จจริงและมักเชื่อข้อมูลโดยไม่ตรวจสอบ",
+      "url": "https://doi.org/10.1186/s41235-021-00291-4",
+      "title": "Improving college students’ fact-checking strategies through lateral reading instruction in a general education civics course"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "research",
+      "topic": "fact vs opinion vs unverified claims",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Lateral reading เป็นวิธีที่พิสูจน์ว่ามีประสิทธิภาพสูงในการประเมินความน่าเชื่อถือของข่าว",
+      "url": "https://doi.org/10.34190/icair.7.1.5684",
+      "title": "Discourse-Guided Lateral Reading for Automated News Trustworthiness Assessment"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "head_producer",
+      "topic": "AI agent orchestration and evaluation",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "Effect Maker ให้เครื่องมือปรับสีและเอฟเฟ็กต์ที่สามารถเพิ่มความคอนทราสต์ของสี",
+      "url": "https://www.youtube.com/watch?v=ByrpGU5_6Qc",
+      "title": "Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "head_producer",
+      "topic": "AI agent orchestration and evaluation",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube Create มีเครื่องมือคีย์เฟรมที่ช่วยปรับกรอบภาพให้รายละเอียดสำคัญอยู่ในอัตราส่วน 9x16",
+      "url": "https://www.youtube.com/shorts/clAPItNGkYk",
+      "title": "Keyframes in YouTube Create, clips & Shorts & more #shortsroundup"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "head_producer",
+      "topic": "AI agent orchestration and evaluation",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube Create มีฟีเจอร์การแก้ไขหลายแทร็กที่ช่วยปรับระดับเสียงแยกกัน",
+      "url": "https://www.youtube.com/watch?v=x8SiNtOEunc",
+      "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more | Creator Roundup"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "analytics",
+      "topic": "small-sample statistics and when not to conclude",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เมตริกจากตัวอย่างเล็กอาจบิดเบือนผลลัพธ์",
+      "url": "https://doi.org/10.1145/3097983.3098024",
+      "title": "A Dirty Dozen: Twelve Common Metric Interpretation Pitfalls in Online Controlled Experiments"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "analytics",
+      "topic": "small-sample statistics and when not to conclude",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "อย่าเพียงพิจารณาเฉพาะข้อมูลที่ผ่านการคัดเลือก",
+      "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+      "title": "Survivorship bias"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "analytics",
+      "topic": "small-sample statistics and when not to conclude",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "แนวโน้มในกลุ่มย่อยอาจหายไปหรือกลับทิศเมื่อรวมข้อมูล",
+      "url": "https://en.wikipedia.org/wiki/Simpson's_paradox",
+      "title": "Simpson's paradox"
+    },
     {
       "date": "2026-12-14",
       "agent": "final_qc",
@@ -204,96 +294,6 @@
       "key_point_th": "การบิดเสียงพื้นหลังทำให้เสียงสำคัญชัดเจนขึ้น",
       "url": "https://en.wikipedia.org/wiki/Clipping_(audio)",
       "title": "Clipping (audio)"
-    },
-    {
-      "date": "2026-12-14",
-      "agent": "post_production_review",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การคลิปเสียงเกิดเมื่อระดับสัญญาณเกินขีดจำกัดของเครื่องขยาย",
-      "url": "https://en.wikipedia.org/wiki/Clipping_(audio)",
-      "title": "Clipping (audio)"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "editing_sound",
-      "topic": "making key sounds audible over ambience (mixing and ducking)",
-      "reliability": "medium",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ใช้ SonicRender สร้าง Audio Scene Graph เพื่อกำหนดการ ducking อัตโนมัติ",
-      "url": "https://arxiv.org/pdf/2611.30241v1",
-      "title": "SonicRender: Structured and Time-Grounded Rendering of Multi-Event Audio Scene Generation"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "editing_sound",
-      "topic": "making key sounds audible over ambience (mixing and ducking)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ตั้งค่า loudness ที่ -14 LUFS และให้เสียงสำคัญสูงกว่า ambient อย่างน้อย 3 dB",
-      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
-      "title": "EBU R 128"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "editing_sound",
-      "topic": "making key sounds audible over ambience (mixing and ducking)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้ Foley บันทึกเสียงสำคัญแยกจากพื้นหลัง",
-      "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
-      "title": "Foley (sound design)"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "visual_design",
-      "topic": "subject size and readability on phone screens",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "วางองค์ประกอบสำคัญบนจุดตัดของกฎสามส่วนเพื่อเพิ่มการมองเห็น",
-      "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
-      "title": "Rule of thirds"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "visual_design",
-      "topic": "subject size and readability on phone screens",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "วัตถุหลักควรครอบคลุมประมาณ 30% ของความสูงเฟรมในวิดีโอแนวตั้ง",
-      "url": "https://doi.org/10.47941/ijhss.3599",
-      "title": "The Thumb-Object Rule: Neuroscience Strategies for Enhancing Viewer Attention in Vertical Short Videos"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "story_director",
-      "topic": "curiosity gap and open loops",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การแสดงแทนการบรรยายทำให้ผู้ชมต้องสังเกตและเติมเต็มเรื่องราวเอง ช่วยให้รายละเอียดสำคัญอยู่ในกรอบ 9x16",
-      "url": "https://en.wikipedia.org/wiki/Show%2C_don't_tell",
-      "title": "Show, don't tell"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "story_director",
-      "topic": "curiosity gap and open loops",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความตึงเครียดจากการค้างคาเปิดลูปทำให้ผู้ชมมีอารมณ์ตอบสนองสูง",
-      "url": "https://doi.org/10.1080/09540091.2017.1345856",
-      "title": "A computational model of the cognitive impact of decorative elements on the perception of suspense"
-    },
-    {
-      "date": "2026-12-13",
-      "agent": "story_director",
-      "topic": "curiosity gap and open loops",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เปิดช่องว่างความสงสัยในตอนเริ่มช่วยเพิ่มการมีส่วนร่วมและการพาตัวผู้ชมเข้าสู่เรื่องราว",
-      "url": "https://openalex.org/W7236532125",
-      "title": "Effect of Select Interpretive Story-Telling Techniques on Narrative Transportation and Engagement Among Youth Educational Travelers"
     }
   ],
   "pending": [
@@ -334,6 +334,35 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/EBU_R_128",
         "https://en.wikipedia.org/wiki/Foley_(sound_design)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-016",
+      "role": "analytics",
+      "created": "2026-12-15",
+      "lesson_en": "Add a minimum sample size check to the review checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยหลีกเลี่ยงการสรุปจากข้อมูลตัวอย่างเล็ก",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Simpson's_paradox",
+        "https://doi.org/10.1145/3097983.3098024",
+        "https://en.wikipedia.org/wiki/Survivorship_bias"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-017",
+      "role": "research",
+      "created": "2026-12-15",
+      "lesson_en": "Add a prompt note to label each claim as fact, opinion, or unverified in research templates",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมแยกแยะประเภทข้ออ้างได้ชัดเจน ลดความสับสนในขั้นตอนการตรวจสอบ",
+      "evidence": [
+        "https://doi.org/10.34190/icair.7.1.5684",
+        "https://en.wikipedia.org/wiki/Primary_source"
       ],
       "status": "pending"
     }
@@ -547,39 +576,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-010",
-      "role": "analytics",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "เปลี่ยน thumbnail ให้แสดงภาพจากระดับสายตาของตัวละครจะเพิ่ม retention ใน 10 วินาทีแรก",
-      "metric": "average view duration first 10 seconds",
-      "min_n": 30,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-011",
-      "role": "learning",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Raising the key sound level by 3 dB will increase 5‑second viewer retention.",
-      "metric": "average retention at 5 s (%)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-012",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Posting a short teaser on Discord 24 hours before a YouTube short increases first‑24‑hour view count",
-      "metric": "views in first 24 h",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-013",
       "role": "research",
       "status": "designed",
@@ -653,6 +649,39 @@
       "hypothesis": "การเพิ่มช่องทำเครื่องหมายเปิดเผยเนื้อหา AI จะเพิ่มอัตราการเปิดเผยให้ตรงตามนโยบาย",
       "metric": "เปอร์เซ็นต์วิดีโอที่มีการเปิดเผย AI อย่างถูกต้อง",
       "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-020",
+      "role": "analytics",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Applying a minimum sample size of 30 before making performance decisions reduces later reversals of those decisions",
+      "metric": "percentage of decisions later reversed after additional data",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-021",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Manually boosting diver bubble sound in multi‑track editing improves audibility compared to automatic ducking",
+      "metric": "Audibility rating from post‑production reviewers (scale 1‑5)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-022",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a lateral‑reading checklist will increase correct identification of factual statements from 60% to 80% in internal reviews",
+      "metric": "Percentage of statements correctly classified as fact, opinion, or unverified",
+      "min_n": 10,
       "result": null,
       "n": 0
     }
@@ -815,7 +844,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -855,6 +884,10 @@
     {
       "collected_at": "2026-12-12T23:14:01.309Z",
       "videos_with_data": 12
+    },
+    {
+      "collected_at": "2026-12-13T23:14:02.046Z",
+      "videos_with_data": 16
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

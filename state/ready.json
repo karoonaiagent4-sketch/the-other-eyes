@@ -465,6 +465,108 @@
         "9x16": 16651812423
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-007",
+      "title": "My cat has decided it is not called Mochi #Shorts",
+      "synopsis_th": "แมวได้ยินคนเรียก 'โมจิ' ทั้งวันแล้วตัดสินใจว่าโมจิไม่ใช่มัน จนได้ยินเสียงเขย่าถุงขนม เกร็ด: แมวแยกชื่อตัวเองออกจากคำอื่นได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "6d4e59b925f3188bf3cb609279788ec7c1eb0488f031dfdecf93831fc273d3fa",
+      "copy_hash": "92aa28c772096728bbf5e55ba2b299b57179c1da5a671a2a3ee914dc5be2dda5",
+      "copy": {
+        "youtube": {
+          "title": "My cat has decided it is not called Mochi #Shorts",
+          "description": "Field notes, day 414: the human keeps saying one word. My cat has investigated and concluded it is not about him. Until the treats come out.\n\nReal fact: Cats can tell their own name apart from other words.\nSources:\n• Saito, A. et al. (2019). Domestic cats (Felis catus) discriminate their names from other words. Scientific Reports 9, 5394. https://pmc.ncbi.nlm.nih.gov/articles/PMC6449508\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat has decided it is not called Mochi #Shorts\n\nField notes, day 414: the human keeps saying one word. My cat has investigated and concluded it is not about him. Until the treats come out.\n\nReal fact: Cats can tell their own name apart from other words.\nSources:\n• Saito, A. et al. (2019). Domestic cats (Felis catus) discriminate their names from other words. Scientific Reports 9, 5394. https://pmc.ncbi.nlm.nih.gov/articles/PMC6449508\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.34 s, -15.5 LUFS, 12.1 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-007_16x9_v1.mp4",
+        "9x16": "CX-007_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "92ce198fda461d56e714ac9f75aafc07925c437770c2593b2bc073013e28a080",
+        "9x16": "92ce198fda461d56e714ac9f75aafc07925c437770c2593b2bc073013e28a080"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16713910137,
+        "9x16": 16713910133
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-008",
+      "title": "My dog explains why every lamppost matters #Shorts",
+      "synopsis_th": "หมาอธิบายว่าการเดินเล่นคือการอ่านข่าว เสาไฟแต่ละต้นมีข่าวว่าใครมา กินอะไร รู้สึกยังไง เกร็ด: จมูกหมามีตัวรับกลิ่นได้ถึง 300 ล้าน คนมีราว 6 ล้าน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "57724070c69b7620b4ab708791fd63eb85d0db48d9dbda056680c0f9f3b3ecfe",
+      "copy_hash": "52f1593dfe6b06a37e19c3c2e6048a6469ac7e525bf56209c5c231d90c5072a9",
+      "copy": {
+        "youtube": {
+          "title": "My dog explains why every lamppost matters #Shorts",
+          "description": "Daily report from Agent Biscuit: the human thinks a walk is exercise. It is actually the news.\n\nReal fact: Dog nose: up to 300 million scent receptors. You: about 6M.\nSources:\n• NOVA (PBS). Dogs' Dazzling Sense of Smell. https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog explains why every lamppost matters #Shorts\n\nDaily report from Agent Biscuit: the human thinks a walk is exercise. It is actually the news.\n\nReal fact: Dog nose: up to 300 million scent receptors. You: about 6M.\nSources:\n• NOVA (PBS). Dogs' Dazzling Sense of Smell. https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.46 s, -15.1 LUFS, 14.1 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-008_16x9_v1.mp4",
+        "9x16": "CX-008_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "27f94362f3a7597db634fb0836ab5389d0b14f412687a06f6487e79499385759",
+        "9x16": "27f94362f3a7597db634fb0836ab5389d0b14f412687a06f6487e79499385759"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16713008313,
+        "9x16": 16713681719
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

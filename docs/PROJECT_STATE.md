@@ -57,7 +57,9 @@ Show rules: `agents/show_bible.md`.
 - `state/ready.json`: what is waiting for approval. `state/approvals.json`: requests, approvals, publish log.
 - `state/reviews/`: saved review + story per version.
 - `tests/`: `node --test tests/*.test.js`, `python3 tests/test_sound_cues.py`, `python3 tests/test_final_qc.py`, `python3 tests/test_neuron_budget.py`,
-  `python3 tests/test_cloudflare_path.py` (needs a local `work/STORY-001` render).
+  `python3 tests/test_cloudflare_path.py` (needs a local `work/STORY-001` render), `python3 tests/test_prune_work.py`.
+- Storage after posting (owner, 2026-12-15): `cleanupPublished` in `apps_script/Code.js` trashes a clip's Drive previews
+  24 h after it is PUBLISHED on both YouTube and Facebook (marks `previews.<ID>.cleaned`); `worker/prune_work.py` drops its `work/<ID>/` from the Actions cache.
 - `/mnt/project-files/the-other-eyes/code/` is an older copy of this repo. Use the repo.
 
 ## Known issues (2026-12-08)

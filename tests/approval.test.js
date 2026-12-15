@@ -163,3 +163,16 @@ test('new request for a story supersedes the old pending item', () => {
   const r = decide(s, C.parseReply('APPROVE STORY-002'));
   assert.strictEqual(r.outcomes['STORY-002'], 'SUPERSEDED_NEEDS_NEW_REQUEST');
 });
+
+test('cleanupCandidates: only stories posted on both platforms past the grace period, not cleaned, same file', () => {
+  const now = Date.parse('2026-12-15T12:00:00Z');
+  const P = (slot, ah = 'h') => ({ status: 'PUBLISHED', slot, platformId: 'x', assetHash: ah });
+  const s = { previews: { A: { assetHash: 'h' }, B: { assetHash: 'h', cleaned: { at: 'x' } }, C: { assetHash: 'h' }, D: { assetHash: 'other' }, E: { assetHash: 'h' } },
+    publish: { 'A:youtube': P('2026-12-13T05:00:00Z'), 'A:facebook': P('2026-12-13T05:30:00Z'),
+      'B:youtube': P('2026-12-13T05:00:00Z'), 'B:facebook': P('2026-12-13T05:30:00Z'),
+      'C:youtube': P('2026-12-13T05:00:00Z'),
+      'D:youtube': P('2026-12-13T05:00:00Z'), 'D:facebook': P('2026-12-13T05:30:00Z'),
+      'E:youtube': P('2026-12-13T05:00:00Z'), 'E:facebook': { status: 'PUBLISHED', slot: '2026-12-13T05:30:00Z' } } };
+  assert.deepStrictEqual(C.cleanupCandidates(s, now, 24 * H), ['A']);
+  assert.deepStrictEqual(C.cleanupCandidates({}, now, 24 * H), []);
+});

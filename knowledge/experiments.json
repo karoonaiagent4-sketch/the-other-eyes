@@ -80,6 +80,10 @@
         {
           "date": "2026-12-15",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-16",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -244,6 +248,10 @@
         {
           "date": "2026-12-15",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-16",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -343,6 +351,48 @@
       "variant": "Workflow with a brief lateral‑reading checklist",
       "metric": "Percentage of statements correctly classified as fact, opinion, or unverified",
       "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-023",
+      "role": "learning",
+      "created": "2026-12-16",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a prompt note that requires key sound to be at least 3 dB louder than background will increase average view duration by at least 5 %",
+      "factor": "prompt note about key‑sound level",
+      "baseline": "Current prompt without explicit sound‑level instruction",
+      "variant": "Prompt includes explicit instruction to raise key sound ≥3 dB over background",
+      "metric": "Average view duration (seconds) on YouTube",
+      "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-024",
+      "role": "story_director",
+      "created": "2026-12-16",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a clear sound made by the protagonist in every shot will increase average watch time",
+      "factor": "Presence of protagonist sound cues",
+      "baseline": "Current videos without consistent protagonist sounds",
+      "variant": "Videos with protagonist sound cues in each shot",
+      "metric": "Average watch time (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-025",
+      "role": "visual_design",
+      "created": "2026-12-16",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the contrast of the octopus's color change will improve viewer detection of the communication cue.",
+      "factor": "Contrast level of octopus color change",
+      "baseline": "Current contrast level used in story",
+      "variant": "Contrast increased by 30%",
+      "metric": "Percentage of viewers who notice the color change (eye‑tracking fixation count)",
+      "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }
   ]

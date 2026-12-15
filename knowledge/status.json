@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 03:03 (Asia/Bangkok)",
-  "last_daily": "2026-12-15",
+  "updated": "2026-12-16 03:05 (Asia/Bangkok)",
+  "last_daily": "2026-12-16",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -38,36 +38,36 @@
     },
     "story_director": {
       "name": "Story Director",
-      "topic": "curiosity gap and open loops",
-      "last": "2026-12-13",
+      "topic": "story structure for 60-90 s fiction",
+      "last": "2026-12-16",
       "mode": "learned",
       "why": null,
-      "entries": 6,
+      "entries": 9,
       "by_reliability": {
         "low": 0,
         "medium": 2,
-        "high": 4
+        "high": 7
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 8,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     },
     "visual_design": {
       "name": "Visual Design Agent",
-      "topic": "subject size and readability on phone screens",
-      "last": "2026-12-13",
+      "topic": "composition and visual hierarchy",
+      "last": "2026-12-16",
       "mode": "learned",
       "why": null,
-      "entries": 5,
+      "entries": 8,
       "by_reliability": {
         "low": 0,
-        "medium": 4,
-        "high": 1
+        "medium": 5,
+        "high": 3
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 8,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     },
     "editing_sound": {
@@ -157,24 +157,114 @@
     },
     "learning": {
       "name": "Learning & Experimentation Agent",
-      "topic": "evaluating LLM output against a rubric",
-      "last": "2026-12-12",
+      "topic": "prompt changes that measurably help",
+      "last": "2026-12-16",
       "mode": "learned",
       "why": null,
-      "entries": 3,
+      "entries": 6,
       "by_reliability": {
         "low": 0,
-        "medium": 3,
+        "medium": 6,
         "high": 0
       },
-      "topics_covered": 1,
+      "topics_covered": 2,
       "topics_total": 4,
       "proposals": 1,
       "applied": 1
     }
   },
-  "kb_total": 56,
+  "kb_total": 65,
   "kb_recent": [
+    {
+      "date": "2026-12-16",
+      "agent": "visual_design",
+      "topic": "composition and visual hierarchy",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "คำบรรยายที่อยู่ในจุดศูนย์ของภาพทำให้สายตาเคลื่อนย้ายและเสียสมาธิ",
+      "url": "https://doi.org/10.17169/refubium-25126",
+      "title": "Can Integrated Titles Improve The Viewing Experience? Investigating The Impact Of Subtitling On The Reception And Enjoyment Of Film Using Eye Tracking And Questionnaire Data"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "visual_design",
+      "topic": "composition and visual hierarchy",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความสว่างและการลดเบลอเคลื่อนไหวช่วยให้ผู้ชมระบุวัตถุได้ง่าย",
+      "url": "https://openalex.org/W2613372553",
+      "title": "An Investigation Of The Relationship Between Visual Effects And Object Identification Using Eye-tracking"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "visual_design",
+      "topic": "composition and visual hierarchy",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "ความคอนทราสต์สูงทำให้วัตถุเด่นขึ้นในภาพ",
+      "url": "https://en.wikipedia.org/wiki/Visual_hierarchy",
+      "title": "Visual hierarchy"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "story_director",
+      "topic": "story structure for 60-90 s fiction",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "มุมมองระดับดวงตาช่วยให้ผู้ชมรู้สึกสมจริง",
+      "url": "https://doi.org/10.1515/comm.2011.002",
+      "title": "Enjoyment of films as a function of narrative experience, perceived realism and transportability"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "story_director",
+      "topic": "story structure for 60-90 s fiction",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความตึงเครียดทำให้ผู้ชมหลงใหล",
+      "url": "https://doi.org/10.3389/fpsyg.2016.01913",
+      "title": "Thrilling News Revisited: The Role of Suspense for the Enjoyment of News Stories"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "story_director",
+      "topic": "story structure for 60-90 s fiction",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เสียงของตัวละครหลักกระตุ้นการเชื่อมต่อของผู้ชม",
+      "url": "https://doi.org/10.1038/s41598-024-73066-8",
+      "title": "Narrative predicts cardiac synchrony in audiences"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "learning",
+      "topic": "prompt changes that measurably help",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "เมื่อทำให้ระดับเสียงเป็นเป้าหมาย เสียงอื่นอาจถูกละเลย",
+      "url": "https://en.wikipedia.org/wiki/Goodhart's_law",
+      "title": "Goodhart's law"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "learning",
+      "topic": "prompt changes that measurably help",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การทดสอบในสภาพแวดล้อมแบบโต้ตอบให้ข้อมูลที่แม่นยำกว่าการประเมินแบบสถิติเพียงอย่างเดียว",
+      "url": "https://arxiv.org/pdf/2611.34994v2",
+      "title": "Diagnosing Before the Answer: A Gated Environment for Evaluating LLM Agents on Real Emergency Chest-Pain Encounters"
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "learning",
+      "topic": "prompt changes that measurably help",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "PromptOps แสดงว่าการปรับปรุงพรอมต์อย่างต่อเนื่องช่วยให้ผลลัพธ์สอดคล้องกับนโยบายการประเมิน",
+      "url": "https://arxiv.org/pdf/2611.07123v1",
+      "title": "PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems"
+    },
     {
       "date": "2026-12-15",
       "agent": "research",
@@ -204,96 +294,6 @@
       "key_point_th": "Lateral reading เป็นวิธีที่พิสูจน์ว่ามีประสิทธิภาพสูงในการประเมินความน่าเชื่อถือของข่าว",
       "url": "https://doi.org/10.34190/icair.7.1.5684",
       "title": "Discourse-Guided Lateral Reading for Automated News Trustworthiness Assessment"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "head_producer",
-      "topic": "AI agent orchestration and evaluation",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "Effect Maker ให้เครื่องมือปรับสีและเอฟเฟ็กต์ที่สามารถเพิ่มความคอนทราสต์ของสี",
-      "url": "https://www.youtube.com/watch?v=ByrpGU5_6Qc",
-      "title": "Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "head_producer",
-      "topic": "AI agent orchestration and evaluation",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube Create มีเครื่องมือคีย์เฟรมที่ช่วยปรับกรอบภาพให้รายละเอียดสำคัญอยู่ในอัตราส่วน 9x16",
-      "url": "https://www.youtube.com/shorts/clAPItNGkYk",
-      "title": "Keyframes in YouTube Create, clips & Shorts & more #shortsroundup"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "head_producer",
-      "topic": "AI agent orchestration and evaluation",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube Create มีฟีเจอร์การแก้ไขหลายแทร็กที่ช่วยปรับระดับเสียงแยกกัน",
-      "url": "https://www.youtube.com/watch?v=x8SiNtOEunc",
-      "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more | Creator Roundup"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "analytics",
-      "topic": "small-sample statistics and when not to conclude",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เมตริกจากตัวอย่างเล็กอาจบิดเบือนผลลัพธ์",
-      "url": "https://doi.org/10.1145/3097983.3098024",
-      "title": "A Dirty Dozen: Twelve Common Metric Interpretation Pitfalls in Online Controlled Experiments"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "analytics",
-      "topic": "small-sample statistics and when not to conclude",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "อย่าเพียงพิจารณาเฉพาะข้อมูลที่ผ่านการคัดเลือก",
-      "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
-      "title": "Survivorship bias"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "analytics",
-      "topic": "small-sample statistics and when not to conclude",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "แนวโน้มในกลุ่มย่อยอาจหายไปหรือกลับทิศเมื่อรวมข้อมูล",
-      "url": "https://en.wikipedia.org/wiki/Simpson's_paradox",
-      "title": "Simpson's paradox"
-    },
-    {
-      "date": "2026-12-14",
-      "agent": "final_qc",
-      "topic": "Meta AI-generated content labels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Instagram ทำวิดีโอพอดแคสต์เพื่ออธิบายอัลกอริธึม",
-      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
-      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms"
-    },
-    {
-      "date": "2026-12-14",
-      "agent": "post_production_review",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "เมตริกแบบ PSNR ไม่จับการบังเสียงที่สำคัญ",
-      "url": "https://doi.org/10.1109/mmsp.2006.285322",
-      "title": "Objective Human Visual System Based Video Quality Assessment Metric for Low Bit-Rate Video Communication Systems"
-    },
-    {
-      "date": "2026-12-14",
-      "agent": "post_production_review",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การบิดเสียงพื้นหลังทำให้เสียงสำคัญชัดเจนขึ้น",
-      "url": "https://en.wikipedia.org/wiki/Clipping_(audio)",
-      "title": "Clipping (audio)"
     }
   ],
   "pending": [
@@ -363,6 +363,32 @@
       "evidence": [
         "https://doi.org/10.34190/icair.7.1.5684",
         "https://en.wikipedia.org/wiki/Primary_source"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-018",
+      "role": "story_director",
+      "created": "2026-12-16",
+      "lesson_en": "Add a checklist item to verify at least one protagonist sound cue per shot",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อแก้ปัญหาเสียงจากตัวละครที่ขาดหาย",
+      "evidence": [
+        "https://doi.org/10.1038/s41598-024-73066-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-019",
+      "role": "visual_design",
+      "created": "2026-12-16",
+      "lesson_en": "Add contrast guidelines to the prompt checklist for each key visual element.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้สีของวัตถุสำคัญโดดเด่นตามหลักการของ visual hierarchy",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Visual_hierarchy"
       ],
       "status": "pending"
     }
@@ -576,39 +602,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-013",
-      "role": "research",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "A short lateral‑reading tutorial before research increases the number of peer‑reviewed animal‑behaviour papers found",
-      "metric": "% of searches that return primary peer‑reviewed sources",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-014",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a clear open‑loop question in the first 5 seconds will increase average watch time",
-      "metric": "average watch time per viewer (seconds)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-015",
-      "role": "story_director",
-      "status": "running",
-      "type": "offline_script_ab",
-      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
-      "metric": "story_lint score (13 deterministic checks)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-016",
       "role": "visual_design",
       "status": "designed",
@@ -682,6 +675,39 @@
       "hypothesis": "Adding a lateral‑reading checklist will increase correct identification of factual statements from 60% to 80% in internal reviews",
       "metric": "Percentage of statements correctly classified as fact, opinion, or unverified",
       "min_n": 10,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-023",
+      "role": "learning",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a prompt note that requires key sound to be at least 3 dB louder than background will increase average view duration by at least 5 %",
+      "metric": "Average view duration (seconds) on YouTube",
+      "min_n": 10,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-024",
+      "role": "story_director",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a clear sound made by the protagonist in every shot will increase average watch time",
+      "metric": "Average watch time (seconds)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-025",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the contrast of the octopus's color change will improve viewer detection of the communication cue.",
+      "metric": "Percentage of viewers who notice the color change (eye‑tracking fixation count)",
+      "min_n": 5,
       "result": null,
       "n": 0
     }
@@ -844,7 +870,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -888,6 +914,10 @@
     {
       "collected_at": "2026-12-13T23:14:02.046Z",
       "videos_with_data": 16
+    },
+    {
+      "collected_at": "2026-12-14T23:14:01.645Z",
+      "videos_with_data": 20
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
@@ -895,7 +925,7 @@
     "ok": 37,
     "error": 2,
     "errors": {
-      "cf_changelog": "ParseError: no element found: line 9612, column 276",
+      "cf_changelog": "ParseError: unclosed token: line 9646, column 7303",
       "search_central": "HTTPError: HTTP Error 404: Not Found"
     }
   },

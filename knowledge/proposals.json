@@ -273,6 +273,32 @@
         "https://en.wikipedia.org/wiki/Primary_source"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-018",
+      "role": "story_director",
+      "created": "2026-12-16",
+      "lesson_en": "Add a checklist item to verify at least one protagonist sound cue per shot",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อแก้ปัญหาเสียงจากตัวละครที่ขาดหาย",
+      "evidence": [
+        "https://doi.org/10.1038/s41598-024-73066-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-019",
+      "role": "visual_design",
+      "created": "2026-12-16",
+      "lesson_en": "Add contrast guidelines to the prompt checklist for each key visual element.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้สีของวัตถุสำคัญโดดเด่นตามหลักการของ visual hierarchy",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Visual_hierarchy"
+      ],
+      "status": "pending"
     }
   ]
 }

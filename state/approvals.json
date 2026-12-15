@@ -1756,6 +1756,106 @@
       "event": "QUEUED",
       "key": "CX-010:facebook",
       "slot": "2026-12-15T12:00:00.000Z"
+    },
+    {
+      "at": "2026-12-15T10:00:16.235Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "STORY-006",
+      "trashed": [
+        "1NI8-UrL5Tp2Yus0dBpWMmW5ywqbVpswu",
+        "1WcUXsZN9KJ-sWnRQKHFVwtoAAMT5TnLY"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:17.168Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "STORY-007",
+      "trashed": [
+        "1-eQRmz9ZuYCP5OPT2-PpHdqoJbXpgCLz",
+        "1_rlVD1BFyQFV_Ldi_xCm2cr4YmWlF8Tm"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:18.181Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "AV-001",
+      "trashed": [
+        "1EnJveRIolg8t7PFP9zzrWVHFphul3aiB",
+        "1zaHL1cvnpfL-_SQmC_6yo_dvjUy1Wy1i"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:19.183Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "AV-002",
+      "trashed": [
+        "190xKRaltOxBF6U9SOWAfQs55mbvu6r0E",
+        "1f1fRi_bvVPg-V1Fn2RVdGB2M6ec6pFvK"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:20.051Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-001",
+      "trashed": [
+        "1Us3CO0RS7L1BuEa1f4NoVWYnhUY8JY7-",
+        "1chrnEoiYJsrRUohClhaGSDSSEglxg0kr"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:20.906Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-003",
+      "trashed": [
+        "1HjBu-Xk-X4iH573rwcrs8wO9c-efsZ0D",
+        "1z28Ldrwt2FQadQ5-GWHtmSCmF-3HYwFS"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:21.950Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-004",
+      "trashed": [
+        "1uyE6IXt8M5wnA7NnCtAOxIX0yW-oBZOO",
+        "1LPhWaMbW-OrR8yjztxWKmY__b_5Re5DS"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:22.860Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-005",
+      "trashed": [
+        "1WhZk7GGWUJkQO0xBaFX6o8XWpErlq_iB",
+        "1Ym-RcnvFdPmSFAaLHJF4-TnPuyzouqlF"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:23.850Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-002",
+      "trashed": [
+        "1mp7cz9xAcdpRWy_RvCUMqJD4SgkmMJbL",
+        "1YJJ940GjI4zFYavhOXJcHXK38gFPwDiD"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-15T10:00:24.750Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-006",
+      "trashed": [
+        "1RW00kpJgkV5l2sgGn-5uTMp98rhDOSLx",
+        "1IcKM7if3-qDECj0E8h2QJgF783DAq0_E"
+      ],
+      "missing": []
     }
   ],
   "paused": false,
@@ -1796,6 +1896,14 @@
           "url": "https://drive.google.com/file/d/1WcUXsZN9KJ-sWnRQKHFVwtoAAMT5TnLY/view",
           "driveId": "1WcUXsZN9KJ-sWnRQKHFVwtoAAMT5TnLY"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:16.235Z",
+        "trashed": [
+          "1NI8-UrL5Tp2Yus0dBpWMmW5ywqbVpswu",
+          "1WcUXsZN9KJ-sWnRQKHFVwtoAAMT5TnLY"
+        ],
+        "missing": []
       }
     },
     "STORY-007": {
@@ -1810,6 +1918,14 @@
           "url": "https://drive.google.com/file/d/1_rlVD1BFyQFV_Ldi_xCm2cr4YmWlF8Tm/view",
           "driveId": "1_rlVD1BFyQFV_Ldi_xCm2cr4YmWlF8Tm"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:17.168Z",
+        "trashed": [
+          "1-eQRmz9ZuYCP5OPT2-PpHdqoJbXpgCLz",
+          "1_rlVD1BFyQFV_Ldi_xCm2cr4YmWlF8Tm"
+        ],
+        "missing": []
       }
     },
     "AV-001": {
@@ -1824,6 +1940,14 @@
           "url": "https://drive.google.com/file/d/1zaHL1cvnpfL-_SQmC_6yo_dvjUy1Wy1i/view",
           "driveId": "1zaHL1cvnpfL-_SQmC_6yo_dvjUy1Wy1i"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:18.181Z",
+        "trashed": [
+          "1EnJveRIolg8t7PFP9zzrWVHFphul3aiB",
+          "1zaHL1cvnpfL-_SQmC_6yo_dvjUy1Wy1i"
+        ],
+        "missing": []
       }
     },
     "AV-002": {
@@ -1838,6 +1962,14 @@
           "url": "https://drive.google.com/file/d/1f1fRi_bvVPg-V1Fn2RVdGB2M6ec6pFvK/view",
           "driveId": "1f1fRi_bvVPg-V1Fn2RVdGB2M6ec6pFvK"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:19.183Z",
+        "trashed": [
+          "190xKRaltOxBF6U9SOWAfQs55mbvu6r0E",
+          "1f1fRi_bvVPg-V1Fn2RVdGB2M6ec6pFvK"
+        ],
+        "missing": []
       }
     },
     "CX-001": {
@@ -1852,6 +1984,14 @@
           "url": "https://drive.google.com/file/d/1chrnEoiYJsrRUohClhaGSDSSEglxg0kr/view",
           "driveId": "1chrnEoiYJsrRUohClhaGSDSSEglxg0kr"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:20.051Z",
+        "trashed": [
+          "1Us3CO0RS7L1BuEa1f4NoVWYnhUY8JY7-",
+          "1chrnEoiYJsrRUohClhaGSDSSEglxg0kr"
+        ],
+        "missing": []
       }
     },
     "CX-003": {
@@ -1866,6 +2006,14 @@
           "url": "https://drive.google.com/file/d/1z28Ldrwt2FQadQ5-GWHtmSCmF-3HYwFS/view",
           "driveId": "1z28Ldrwt2FQadQ5-GWHtmSCmF-3HYwFS"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:20.906Z",
+        "trashed": [
+          "1HjBu-Xk-X4iH573rwcrs8wO9c-efsZ0D",
+          "1z28Ldrwt2FQadQ5-GWHtmSCmF-3HYwFS"
+        ],
+        "missing": []
       }
     },
     "CX-004": {
@@ -1880,6 +2028,14 @@
           "url": "https://drive.google.com/file/d/1LPhWaMbW-OrR8yjztxWKmY__b_5Re5DS/view",
           "driveId": "1LPhWaMbW-OrR8yjztxWKmY__b_5Re5DS"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:21.950Z",
+        "trashed": [
+          "1uyE6IXt8M5wnA7NnCtAOxIX0yW-oBZOO",
+          "1LPhWaMbW-OrR8yjztxWKmY__b_5Re5DS"
+        ],
+        "missing": []
       }
     },
     "CX-005": {
@@ -1894,6 +2050,14 @@
           "url": "https://drive.google.com/file/d/1Ym-RcnvFdPmSFAaLHJF4-TnPuyzouqlF/view",
           "driveId": "1Ym-RcnvFdPmSFAaLHJF4-TnPuyzouqlF"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:22.860Z",
+        "trashed": [
+          "1WhZk7GGWUJkQO0xBaFX6o8XWpErlq_iB",
+          "1Ym-RcnvFdPmSFAaLHJF4-TnPuyzouqlF"
+        ],
+        "missing": []
       }
     },
     "CX-002": {
@@ -1908,6 +2072,14 @@
           "url": "https://drive.google.com/file/d/1YJJ940GjI4zFYavhOXJcHXK38gFPwDiD/view",
           "driveId": "1YJJ940GjI4zFYavhOXJcHXK38gFPwDiD"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:23.850Z",
+        "trashed": [
+          "1mp7cz9xAcdpRWy_RvCUMqJD4SgkmMJbL",
+          "1YJJ940GjI4zFYavhOXJcHXK38gFPwDiD"
+        ],
+        "missing": []
       }
     },
     "CX-006": {
@@ -1922,6 +2094,14 @@
           "url": "https://drive.google.com/file/d/1IcKM7if3-qDECj0E8h2QJgF783DAq0_E/view",
           "driveId": "1IcKM7if3-qDECj0E8h2QJgF783DAq0_E"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-15T10:00:24.750Z",
+        "trashed": [
+          "1RW00kpJgkV5l2sgGn-5uTMp98rhDOSLx",
+          "1IcKM7if3-qDECj0E8h2QJgF783DAq0_E"
+        ],
+        "missing": []
       }
     },
     "CX-007": {

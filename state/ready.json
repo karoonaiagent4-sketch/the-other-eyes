@@ -567,6 +567,108 @@
         "9x16": 16713681719
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-009",
+      "title": "A pigeon reviews a man jogging in circles #Shorts",
+      "synopsis_th": "นกพิราบงงกับผู้ชายที่วิ่งผ่านม้านั่งรอบแล้วรอบเล่า ไม่ได้ไปไหนสักที เกร็ด: นกพิราบหาทางกลับบ้านได้จากระยะหลายร้อยกิโลเมตร",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "410313f3cdf1d28f7acf5d8a4129669b7b7b6d9860127cc8efd426abcc4c360b",
+      "copy_hash": "df69b92e9f47da3380a39d58da747d71cbafacac810a2f2e2b75541be5ce83ba",
+      "copy": {
+        "youtube": {
+          "title": "A pigeon reviews a man jogging in circles #Shorts",
+          "description": "Bench Reviews, episode three: a man runs past the same bench again and again. He has no food and no destination. Our critic has questions.\n\nReal fact: Homing pigeons find home from hundreds of kilometres away.\nSources:\n• Walcott, C. (1996). Pigeon homing: observations, experiments and confusions. Journal of Experimental Biology 199(1).\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A pigeon reviews a man jogging in circles #Shorts\n\nBench Reviews, episode three: a man runs past the same bench again and again. He has no food and no destination. Our critic has questions.\n\nReal fact: Homing pigeons find home from hundreds of kilometres away.\nSources:\n• Walcott, C. (1996). Pigeon homing: observations, experiments and confusions. Journal of Experimental Biology 199(1).\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.5 s, -15.1 LUFS, 11.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-009_16x9_v1.mp4",
+        "9x16": "CX-009_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "1545b62aabfadf0309bad25075a8599fa6dcadc8d9727e816fb8f70021172b30",
+        "9x16": "1545b62aabfadf0309bad25075a8599fa6dcadc8d9727e816fb8f70021172b30"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16837153382,
+        "9x16": 16837158508
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-010",
+      "title": "My cat's field notes on my baking #Shorts",
+      "synopsis_th": "แมวดูคนทำเค้กที่หวานมาก ลองเลียช้อนแล้วไม่รู้สึกอะไรเลย เกร็ด: แมวรับรสหวานไม่ได้ เพราะยีนรับรสหวานของมันเสีย",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "580aac6e1c5bf262b0a149487d259435adca342224515d557dc250b3aa6e81cf",
+      "copy_hash": "8fec6656322866f65c925cb0145361b7aaf81e8721b8884d726512d915285245",
+      "copy": {
+        "youtube": {
+          "title": "My cat's field notes on my baking #Shorts",
+          "description": "Field notes, day 415: the human is baking. There is a lot of sugar involved. My cat tries it, for science.\n\nReal fact: Cats can't taste sweet. Their sweet-taste gene is broken.\nSources:\n• Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat's field notes on my baking #Shorts\n\nField notes, day 415: the human is baking. There is a lot of sugar involved. My cat tries it, for science.\n\nReal fact: Cats can't taste sweet. Their sweet-taste gene is broken.\nSources:\n• Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 35.28 s, -15.4 LUFS, 13.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-010_16x9_v1.mp4",
+        "9x16": "CX-010_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "e6d009384f3393405bbd963f7a1b41595a168dc00e7cdb648c7ddb5c5e13df2d",
+        "9x16": "e6d009384f3393405bbd963f7a1b41595a168dc00e7cdb648c7ddb5c5e13df2d"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16836249111,
+        "9x16": 16836213958
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

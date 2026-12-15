@@ -77,7 +77,7 @@ function tick() {
   var miss = missingSetup();
   if (miss.length) { console.log('Not configured yet, skipping: ' + miss.join(', ')); return; }   // no emails, no API calls until setup is complete
   var errors = [];
-  [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, summaryIfQueueDone].forEach(function (step) {
+  [expireStep, sendApprovalEmailIfDue, pollReplies, enqueueApproved, publishDue, cleanupPublished, summaryIfQueueDone].forEach(function (step) {
     try { step(); } catch (e) { errors.push(step.name + ': ' + e.message); console.error(step.name, e); }
   });
   if (errors.length) {
@@ -308,6 +308,28 @@ function publishDue() {
         q.evidence = r.evidence;
       } catch (e) { q.status = 'RETRY'; q.error = String(e.message).slice(0, 300); }
       s.log.push({ at: new Date().toISOString(), event: 'PUBLISH_ATTEMPT', key: key, status: q.status, id: q.platformId || null });
+    });
+  });
+}
+
+// Owner, 2026-12-15: once a clip is posted, its preview files in Drive go, to save storage.
+// Only after every platform reports PUBLISHED with a post id, and 24 h after the post (room to repost if a platform
+// drops it in processing). Files go to Drive's trash, which Drive empties by itself after 30 days.
+var CLEANUP_GRACE_MS = 24 * 3600e3;
+function cleanupPublished() {
+  withState('trash posted previews', function (s) {
+    ApprovalCore.cleanupCandidates(s, now(), CLEANUP_GRACE_MS).forEach(function (sid) {
+      var pv = s.previews[sid], trashed = [], gone = [];
+      Object.keys(pv.links || {}).forEach(function (a) {
+        var id = pv.links[a] && pv.links[a].driveId;
+        if (!id) return;
+        var f;
+        try { f = DriveApp.getFileById(id); } catch (e) { gone.push(id); return; }   // already removed by hand
+        if (!f.isTrashed()) f.setTrashed(true);
+        trashed.push(id);
+      });
+      pv.cleaned = { at: new Date().toISOString(), trashed: trashed, missing: gone };
+      s.log.push({ at: pv.cleaned.at, event: 'PREVIEW_TRASHED', storyId: sid, trashed: trashed, missing: gone });
     });
   });
 }

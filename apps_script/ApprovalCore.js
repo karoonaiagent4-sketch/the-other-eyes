@@ -316,6 +316,28 @@ var ApprovalCore = (function () {
     return { ok: true, key: key, slot: slot, moved: state.publish[key].movedFromProposed };
   }
 
+  /** Stories whose preview files in Drive can go: posted (PUBLISHED with a platform id) on every platform it was
+   *  queued for, the last post at least graceMs ago, and not cleaned yet. A story still queued, retrying, held,
+   *  uncertain or only uploaded privately (test mode) is never returned. */
+  var CLEANUP_PLATFORMS = ['youtube', 'facebook'];
+  function cleanupCandidates(state, now, graceMs) {
+    var out = [];
+    Object.keys(state.previews || {}).forEach(function (sid) {
+      var pv = state.previews[sid];
+      if (!pv || pv.cleaned) return;
+      var last = 0;
+      var allPosted = CLEANUP_PLATFORMS.every(function (p) {
+        var q = (state.publish || {})[sid + ':' + p];
+        if (!q || q.status !== 'PUBLISHED' || !q.platformId) return false;
+        if (pv.assetHash && q.assetHash && q.assetHash !== pv.assetHash) return false;   // preview is not the posted file
+        last = Math.max(last, Date.parse(q.slot) || 0);
+        return true;
+      });
+      if (allPosted && last && now - last >= graceMs) out.push(sid);
+    });
+    return out;
+  }
+
   function bkkString(ms) {
     var d = new Date(ms + BKK_OFFSET_MIN * 60e3);
     function p(n) { return (n < 10 ? '0' : '') + n; }
@@ -326,7 +348,7 @@ var ApprovalCore = (function () {
     signToken: signToken, verifyToken: verifyToken, createRequest: createRequest, expireRequests: expireRequests,
     onAssetChanged: onAssetChanged, newReplyText: newReplyText, parseReply: parseReply, isAutoReply: isAutoReply,
     verifySender: verifySender, canonAddr: canonAddr, approverList: approverList, matchRequest: matchRequest, applyDecision: applyDecision, nextSlot: nextSlot,
-    enqueuePublish: enqueuePublish, bkkString: bkkString, addrOf: addrOf
+    enqueuePublish: enqueuePublish, cleanupCandidates: cleanupCandidates, bkkString: bkkString, addrOf: addrOf
   };
 })();
 

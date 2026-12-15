@@ -79,7 +79,7 @@ function makeWorld(startIso) {
     },
     Gmail: { Users: { Messages: { get: (u, id) => ({ labelIds: Object.values(W.threads).flatMap(t => t.msgs).find(m => m.id === id).labels }) } } },
     HtmlService: { createTemplateFromFile: () => ({ evaluate() { return { getContent: () => '<html>approval</html>' }; } }) },
-    DriveApp: { getFolderById: () => ({ createFile: b => { const id = 'D' + Object.keys(W.drive).length; W.drive[id] = b; return { getId: () => id, addViewer() {} }; } }), getFileById: id => ({ getBlob: () => ({ getBytes: () => [1, 2, 3] }) }) },
+    DriveApp: { getFolderById: () => ({ createFile: b => { const id = 'D' + Object.keys(W.drive).length; W.drive[id] = b; return { getId: () => id, addViewer() {} }; } }), getFileById: id => { if (W.missing && W.missing.includes(id)) throw new Error('not found'); return { getBlob: () => ({ getBytes: () => [1, 2, 3] }), isTrashed: () => !!(W.trashed && W.trashed.includes(id)), setTrashed: v => { if (v) (W.trashed = W.trashed || []).push(id); } }; } },
     ScriptApp: { getScriptId: () => 'SID' },
   };
   vm.createContext(ctx);
@@ -205,4 +205,32 @@ test('YouTube not connected: held, never falls back to the script owner account'
   assert.strictEqual(W.uploads.yt.length, 0);
   assert.strictEqual(st.publish['STORY-001:youtube'].status, 'HOLD');
   assert.match(st.publish['STORY-001:youtube'].why, /not connected/);
+});
+
+test('posted clips: Drive previews trashed only after both platforms are PUBLISHED and 24 h have passed', () => {
+  const W = makeWorld('2026-12-15T12:00:00Z');
+  const pv = (n) => ({ assetHash: 'h' + n, version: 'v1', links: { '16x9': { url: 'u', driveId: 'A' + n }, '9x16': { url: 'u', driveId: 'B' + n } } });
+  const q = (status, slot, extra = {}) => ({ status, slot, attempts: 1, platformId: status === 'PUBLISHED' || status === 'UPLOADED_PRIVATE' ? 'P' : undefined, ...extra });
+  W.put('state/approvals.json', { requests: {}, approvals: {}, log: [], paused: false,
+    previews: { 'CX-001': pv(1), 'CX-002': pv(2), 'CX-003': pv(3), 'CX-004': pv(4), 'CX-005': pv(5) },
+    publish: {
+      'CX-001:youtube': q('PUBLISHED', '2026-12-13T05:00:00Z'), 'CX-001:facebook': q('PUBLISHED', '2026-12-13T05:30:00Z'),   // posted 2 days ago: trash
+      'CX-002:youtube': q('PUBLISHED', '2026-12-15T05:00:00Z'), 'CX-002:facebook': q('PUBLISHED', '2026-12-15T05:30:00Z'),   // posted today: keep (grace)
+      'CX-003:youtube': q('PUBLISHED', '2026-12-13T05:00:00Z'), 'CX-003:facebook': q('RETRY', '2026-12-13T05:30:00Z'),       // Facebook not posted: keep
+      'CX-004:youtube': q('UPLOADED_PRIVATE', '2026-12-13T05:00:00Z'), 'CX-004:facebook': q('UPLOADED_PRIVATE', '2026-12-13T05:30:00Z'),   // test mode: keep
+      'CX-005:youtube': q('PUBLISHED', '2026-12-13T05:00:00Z'), 'CX-005:facebook': q('PUBLISHED', '2026-12-13T05:30:00Z'),   // file already gone by hand
+    } });
+  W.missing = ['B5'];
+  W.ctx.cleanupPublished();
+  assert.deepStrictEqual((W.trashed || []).sort(), ['A1', 'A5', 'B1']);
+  let st = W.get('state/approvals.json');
+  assert.ok(st.previews['CX-001'].cleaned && st.previews['CX-005'].cleaned);
+  assert.deepStrictEqual(st.previews['CX-005'].cleaned.missing, ['B5']);
+  assert.ok(!st.previews['CX-002'].cleaned && !st.previews['CX-003'].cleaned && !st.previews['CX-004'].cleaned);
+  assert.strictEqual(st.log.filter(e => e.event === 'PREVIEW_TRASHED').length, 2);
+  W.ctx.cleanupPublished();                                  // second run: nothing new, no repeat
+  assert.strictEqual(W.trashed.length, 3);
+  W.now = Date.parse('2026-12-16T06:00:00Z');                // a day later CX-002 goes too
+  W.ctx.cleanupPublished();
+  assert.deepStrictEqual(W.trashed.slice(3).sort(), ['A2', 'B2']);
 });

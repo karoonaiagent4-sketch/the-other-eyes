@@ -716,8 +716,59 @@
       },
       "credits": {},
       "artifacts": {
-        "16x9": 16954295496,
-        "9x16": 16953718486
+        "16x9": 17007387308,
+        "9x16": 17006568430
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-012",
+      "title": "A pigeon reviews the painter in the park #Shorts",
+      "synopsis_th": "นกพิราบน้อยใจที่คนวาดรูปในสวนวาดทุกอย่างยกเว้นมัน เลยไปยืนโพสหน้าขาตั้งรูป สุดท้ายได้อยู่ในภาพจนได้ เกร็ด: นกพิราบฝึกแยกภาพวาดของโมเนต์กับปิกัสโซได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "acb18d008ab8189816aa2269659c241565eed734732e72aa34dc88e42edeff5c",
+      "copy_hash": "338f753a6a05c95ab3da46ccbd4ccabfc7d500e87a71196030e291db40c15dc8",
+      "copy": {
+        "youtube": {
+          "title": "A pigeon reviews the painter in the park #Shorts",
+          "description": "Bench Reviews, episode four: a man paints the whole park, every day. Trees, pond, even the ducks. Our critic is not in a single one.\n\nReal fact: Pigeons can learn to tell a Monet from a Picasso.\nSources:\n• Watanabe, S., Sakamoto, J. & Wakita, M. (1995). Pigeons' discrimination of paintings by Monet and Picasso. Journal of the Experimental Analysis of Behavior 63(2): 165-174. https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A pigeon reviews the painter in the park #Shorts\n\nBench Reviews, episode four: a man paints the whole park, every day. Trees, pond, even the ducks. Our critic is not in a single one.\n\nReal fact: Pigeons can learn to tell a Monet from a Picasso.\nSources:\n• Watanabe, S., Sakamoto, J. & Wakita, M. (1995). Pigeons' discrimination of paintings by Monet and Picasso. Journal of the Experimental Analysis of Behavior 63(2): 165-174. https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 27.28 s, -15.2 LUFS, 10.3 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-012_16x9_v1.mp4",
+        "9x16": "CX-012_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "724d0c1e19cdb3a19f355a4bcb45f9beb69ed9f2a79f192a310fce6392051391",
+        "9x16": "724d0c1e19cdb3a19f355a4bcb45f9beb69ed9f2a79f192a310fce6392051391"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17007522067,
+        "9x16": 17007467128
       },
       "status": "READY_FOR_APPROVAL"
     }

@@ -1,10 +1,10 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-17",
     "items": 20,
     "error": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
@@ -25,10 +25,10 @@
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-17",
     "items": 10,
     "error": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
@@ -113,10 +113,10 @@
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "items": 30,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
@@ -168,106 +168,106 @@
   },
   "openalex_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-17",
     "items": 15,
     "error": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "label": "film editing cuts attentional synchrony continuity perception"
   },
   "openalex_audiovisual": {
     "last_status": "ok",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-17",
     "items": 15,
     "error": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "label": "audiovisual congruence sound effects film perception"
   },
   "arxiv_audio_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-17",
     "items": 10,
     "error": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "label": "abs:\"sound effects\" AND abs:generation"
   },
   "arxiv_video_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-17",
     "items": 10,
     "error": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "label": "abs:\"image-to-video\" AND abs:motion"
   },
   "wiki_evergreen_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-17",
     "items": 9,
     "error": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "label": "wiki_evergreen_editing"
   },
   "hn_video": {
     "last_status": "ok",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-17",
     "items": 15,
     "error": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "label": "video editing"
   },
   "arxiv_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-17",
     "items": 10,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "abs:\"AI-generated video\" AND abs:quality"
   },
   "openalex_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-17",
     "items": 15,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "video quality assessment perceptual artifacts"
   },
   "wiki_evergreen_qa": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
-    "items": 6,
+    "last_ok": "2026-12-17",
+    "items": 5,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "wiki_evergreen_qa"
   },
   "watch_yt_altered": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-17",
     "items": 1,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "YouTube: disclosing altered or synthetic content"
   },
   "watch_yt_inauthentic": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-17",
     "items": 1,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "YouTube channel monetization policies (reused / inauthentic content)"
   },
   "watch_meta_ai_label": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
-    "items": 0,
+    "last_ok": "2026-12-17",
+    "items": 1,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "Meta: labeling AI-generated content"
   },
   "wiki_evergreen_compliance": {
     "last_status": "ok",
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-17",
     "items": 5,
     "error": null,
-    "checked": "2026-12-14",
+    "checked": "2026-12-17",
     "label": "wiki_evergreen_compliance"
   },
   "search_central": {

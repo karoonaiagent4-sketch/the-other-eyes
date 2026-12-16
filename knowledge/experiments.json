@@ -84,6 +84,10 @@
         {
           "date": "2026-12-16",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-17",
+          "why": "JSONDecodeError: Expecting ',' delimiter: line 347 column 6 (char 8635)"
         }
       ]
     },
@@ -252,6 +256,10 @@
         {
           "date": "2026-12-16",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-17",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -393,6 +401,48 @@
       "variant": "Contrast increased by 30%",
       "metric": "Percentage of viewers who notice the color change (eye‑tracking fixation count)",
       "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-026",
+      "role": "editing_sound",
+      "created": "2026-12-17",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Eased pan/zoom (Ken Burns) on still images increases early viewer retention compared to static shots.",
+      "factor": "Use of eased pan/zoom vs static image",
+      "baseline": "Static image for first 5 seconds",
+      "variant": "Eased pan/zoom applied for first 5 seconds",
+      "metric": "Average watch time in first 5 seconds",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-027",
+      "role": "post_production_review",
+      "created": "2026-12-17",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มการตรวจสอบอัตโนมัติด้วย PBDM จะลดจำนวนการแก้ไขหลังการผลิตที่เกี่ยวกับข้อบกพร่องภาพลง 30%",
+      "factor": "การใช้เมตริก PBDM ก่อนการตรวจสอบคน",
+      "baseline": "กระบวนการตรวจสอบแบบเดิมโดยไม่มีเมตริก",
+      "variant": "กระบวนการตรวจสอบที่รวมการแจ้งเตือนจาก PBDM",
+      "metric": "จำนวนการแก้ไขต่อเรื่อง",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-028",
+      "role": "final_qc",
+      "created": "2026-12-17",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a license‑verification checklist will reduce copyright flags on AI‑generated sound",
+      "factor": "Checklist presence",
+      "baseline": "Current workflow without checklist",
+      "variant": "Workflow with checklist step",
+      "metric": "Copyright claims per 100 videos",
+      "min_n": 10,
       "note": "Needs production change to run; waits for owner approval."
     }
   ]

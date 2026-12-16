@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 03:05 (Asia/Bangkok)",
-  "last_daily": "2026-12-16",
+  "updated": "2026-12-17 02:26 (Asia/Bangkok)",
+  "last_daily": "2026-12-17",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -72,53 +72,53 @@
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
-      "topic": "making key sounds audible over ambience (mixing and ducking)",
-      "last": "2026-12-13",
+      "topic": "motion on still images that feels physical",
+      "last": "2026-12-17",
       "mode": "learned",
       "why": null,
-      "entries": 6,
+      "entries": 9,
       "by_reliability": {
         "low": 0,
-        "medium": 5,
+        "medium": 8,
         "high": 1
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 8,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "last": "2026-12-14",
+      "topic": "video quality metrics usable without a human",
+      "last": "2026-12-17",
       "mode": "learned",
       "why": null,
-      "entries": 5,
+      "entries": 8,
       "by_reliability": {
         "low": 0,
         "medium": 2,
-        "high": 3
+        "high": 6
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 5,
       "proposals": 1,
       "applied": 1
     },
     "final_qc": {
       "name": "Final Quality Control Agent",
-      "topic": "Meta AI-generated content labels",
-      "last": "2026-12-14",
+      "topic": "copyright and licences of AI models and sound",
+      "last": "2026-12-17",
       "mode": "learned",
       "why": null,
-      "entries": 4,
+      "entries": 7,
       "by_reliability": {
         "low": 0,
-        "medium": 3,
-        "high": 1
+        "medium": 4,
+        "high": 3
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 6,
-      "proposals": 1,
+      "proposals": 2,
       "applied": 1
     },
     "publishing": {
@@ -173,8 +173,98 @@
       "applied": 1
     }
   },
-  "kb_total": 65,
+  "kb_total": 74,
   "kb_recent": [
+    {
+      "date": "2026-12-17",
+      "agent": "final_qc",
+      "topic": "copyright and licences of AI models and sound",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Meta ต้องการป้ายกำกับเนื้อหา AI",
+      "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+      "title": "Meta: labeling AI-generated content (page changed)"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "final_qc",
+      "topic": "copyright and licences of AI models and sound",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube มีนโยบายคุ้มครองศิลปินเมื่อใช้เสียง AI",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "title": "How we're protecting and rewarding artists as AI changes music"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "final_qc",
+      "topic": "copyright and licences of AI models and sound",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Creative Commons ให้สิทธิ์ใช้เสียง AI อย่างปลอดภัย",
+      "url": "https://en.wikipedia.org/wiki/Creative_Commons_license",
+      "title": "Creative Commons license"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "post_production_review",
+      "topic": "video quality metrics usable without a human",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "โมเดลจัดการจัดเดอร์ให้คะแนนคุณภาพการเคลื่อนไหวใน HDR",
+      "url": "https://doi.org/10.1109/vcip63160.2024.10849796",
+      "title": "Judder Modelling Framework with Perceptual Quality Score Prediction for HDR Videos"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "post_production_review",
+      "topic": "video quality metrics usable without a human",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การประเมินคุณภาพแบบไม่มีอ้างอิงช่วยประเมินเฟรมที่สร้างใหม่โดยอัตโนมัติ",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3540104",
+      "title": "Full-Reference and No-Reference Quality Assessment for Video Frame Interpolation"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "post_production_review",
+      "topic": "video quality metrics usable without a human",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เมตริกบล็อกการบิดเบือน (PBDM) ตรวจจับอาการบล็อกของวิดีโอได้โดยอัตโนมัติ",
+      "url": "https://doi.org/10.1109/5.982412",
+      "title": "Vision-model-based impairment metric to evaluate blocking artifacts in digital video"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "editing_sound",
+      "topic": "motion on still images that feels physical",
+      "reliability": "medium",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การผสานการเคลื่อนที่ของกล้องกับการสร้างของเหลวทำให้ความรู้สึกเป็นจริงยิ่งขึ้น",
+      "url": "https://arxiv.org/pdf/2612.24213v1",
+      "title": "Controllable Fluid Motion Synthesis with Video Diffusion Model"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "editing_sound",
+      "topic": "motion on still images that feels physical",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "SketchFluid สร้างการเคลื่อนที่ของของเหลวที่เป็นธรรมชาติจากภาพนิ่ง",
+      "url": "https://arxiv.org/pdf/2612.24213v1",
+      "title": "Controllable Fluid Motion Synthesis with Video Diffusion Model"
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "editing_sound",
+      "topic": "motion on still images that feels physical",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Ken Burns effect ทำให้การเคลื่อนกล้องบนภาพนิ่งรู้สึกเป็นธรรมชาติ",
+      "url": "https://en.wikipedia.org/wiki/Ken_Burns_effect",
+      "title": "Ken Burns effect"
+    },
     {
       "date": "2026-12-16",
       "agent": "visual_design",
@@ -204,96 +294,6 @@
       "key_point_th": "ความคอนทราสต์สูงทำให้วัตถุเด่นขึ้นในภาพ",
       "url": "https://en.wikipedia.org/wiki/Visual_hierarchy",
       "title": "Visual hierarchy"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "story_director",
-      "topic": "story structure for 60-90 s fiction",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "มุมมองระดับดวงตาช่วยให้ผู้ชมรู้สึกสมจริง",
-      "url": "https://doi.org/10.1515/comm.2011.002",
-      "title": "Enjoyment of films as a function of narrative experience, perceived realism and transportability"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "story_director",
-      "topic": "story structure for 60-90 s fiction",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความตึงเครียดทำให้ผู้ชมหลงใหล",
-      "url": "https://doi.org/10.3389/fpsyg.2016.01913",
-      "title": "Thrilling News Revisited: The Role of Suspense for the Enjoyment of News Stories"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "story_director",
-      "topic": "story structure for 60-90 s fiction",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เสียงของตัวละครหลักกระตุ้นการเชื่อมต่อของผู้ชม",
-      "url": "https://doi.org/10.1038/s41598-024-73066-8",
-      "title": "Narrative predicts cardiac synchrony in audiences"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "learning",
-      "topic": "prompt changes that measurably help",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "เมื่อทำให้ระดับเสียงเป็นเป้าหมาย เสียงอื่นอาจถูกละเลย",
-      "url": "https://en.wikipedia.org/wiki/Goodhart's_law",
-      "title": "Goodhart's law"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "learning",
-      "topic": "prompt changes that measurably help",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การทดสอบในสภาพแวดล้อมแบบโต้ตอบให้ข้อมูลที่แม่นยำกว่าการประเมินแบบสถิติเพียงอย่างเดียว",
-      "url": "https://arxiv.org/pdf/2611.34994v2",
-      "title": "Diagnosing Before the Answer: A Gated Environment for Evaluating LLM Agents on Real Emergency Chest-Pain Encounters"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "learning",
-      "topic": "prompt changes that measurably help",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "PromptOps แสดงว่าการปรับปรุงพรอมต์อย่างต่อเนื่องช่วยให้ผลลัพธ์สอดคล้องกับนโยบายการประเมิน",
-      "url": "https://arxiv.org/pdf/2611.07123v1",
-      "title": "PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "research",
-      "topic": "fact vs opinion vs unverified claims",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "แหล่งข้อมูลหลักเป็นหลักฐานตรงเวลาที่สร้างขึ้นในช่วงเหตุการณ์",
-      "url": "https://en.wikipedia.org/wiki/Primary_source",
-      "title": "Primary source"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "research",
-      "topic": "fact vs opinion vs unverified claims",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "นักศึกษาไม่มีทักษะการตรวจสอบข้อเท็จจริงและมักเชื่อข้อมูลโดยไม่ตรวจสอบ",
-      "url": "https://doi.org/10.1186/s41235-021-00291-4",
-      "title": "Improving college students’ fact-checking strategies through lateral reading instruction in a general education civics course"
-    },
-    {
-      "date": "2026-12-15",
-      "agent": "research",
-      "topic": "fact vs opinion vs unverified claims",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Lateral reading เป็นวิธีที่พิสูจน์ว่ามีประสิทธิภาพสูงในการประเมินความน่าเชื่อถือของข่าว",
-      "url": "https://doi.org/10.34190/icair.7.1.5684",
-      "title": "Discourse-Guided Lateral Reading for Automated News Trustworthiness Assessment"
     }
   ],
   "pending": [
@@ -389,6 +389,33 @@
       "why_th": "เพื่อให้สีของวัตถุสำคัญโดดเด่นตามหลักการของ visual hierarchy",
       "evidence": [
         "https://en.wikipedia.org/wiki/Visual_hierarchy"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-020",
+      "role": "editing_sound",
+      "created": "2026-12-17",
+      "lesson_en": "Add a checklist item to verify that any pan or zoom on still images uses eased motion and consistent direction.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้การเคลื่อนที่ของภาพนิ่งรู้สึกเป็นฟิสิกส์และสอดคล้องกับมุมมองระดับดวงตา",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Ken_Burns_effect"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-021",
+      "role": "final_qc",
+      "created": "2026-12-17",
+      "lesson_en": "Add a license‑verification checklist for AI sounds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อหลีกเลี่ยงการละเมิดลิขสิทธิ์",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Creative_Commons_license",
+        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
       ],
       "status": "pending"
     }
@@ -602,39 +629,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-016",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Increasing the main subject height to 30% of the vertical frame improves viewer recall on mobile",
-      "metric": "Recall score in post‑viewing questionnaire",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-017",
-      "role": "editing_sound",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Automated ducking via an audio scene graph will make key sounds clearer than manual gain adjustments",
-      "metric": "Key sound loudness relative to background (dB) and reviewer rating",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-018",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "เพิ่มระดับ cue อย่างน้อย 3 dB ทำให้ผู้ตรวจสอบได้ยินเสียงสำคัญชัดขึ้นโดยไม่เกิดคลิป",
-      "metric": "audibility score (1‑5) from reviewers",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-019",
       "role": "final_qc",
       "status": "designed",
@@ -708,6 +702,39 @@
       "hypothesis": "Increasing the contrast of the octopus's color change will improve viewer detection of the communication cue.",
       "metric": "Percentage of viewers who notice the color change (eye‑tracking fixation count)",
       "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-026",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Eased pan/zoom (Ken Burns) on still images increases early viewer retention compared to static shots.",
+      "metric": "Average watch time in first 5 seconds",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-027",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มการตรวจสอบอัตโนมัติด้วย PBDM จะลดจำนวนการแก้ไขหลังการผลิตที่เกี่ยวกับข้อบกพร่องภาพลง 30%",
+      "metric": "จำนวนการแก้ไขต่อเรื่อง",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-028",
+      "role": "final_qc",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a license‑verification checklist will reduce copyright flags on AI‑generated sound",
+      "metric": "Copyright claims per 100 videos",
+      "min_n": 10,
       "result": null,
       "n": 0
     }
@@ -870,7 +897,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -918,6 +945,10 @@
     {
       "collected_at": "2026-12-14T23:14:01.645Z",
       "videos_with_data": 20
+    },
+    {
+      "collected_at": "2026-12-15T23:14:01.545Z",
+      "videos_with_data": 24
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

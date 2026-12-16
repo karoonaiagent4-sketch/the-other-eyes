@@ -299,6 +299,33 @@
         "https://en.wikipedia.org/wiki/Visual_hierarchy"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-020",
+      "role": "editing_sound",
+      "created": "2026-12-17",
+      "lesson_en": "Add a checklist item to verify that any pan or zoom on still images uses eased motion and consistent direction.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้การเคลื่อนที่ของภาพนิ่งรู้สึกเป็นฟิสิกส์และสอดคล้องกับมุมมองระดับดวงตา",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Ken_Burns_effect"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-021",
+      "role": "final_qc",
+      "created": "2026-12-17",
+      "lesson_en": "Add a license‑verification checklist for AI sounds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อหลีกเลี่ยงการละเมิดลิขสิทธิ์",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Creative_Commons_license",
+        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      ],
+      "status": "pending"
     }
   ]
 }

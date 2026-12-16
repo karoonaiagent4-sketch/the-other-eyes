@@ -150,7 +150,7 @@ def _dots():
 # ------------------------------------------------------------------ episode
 CHAR = {"cat": A.cat, "dog": A.dog, "pigeon": A.pigeon, "woman": A.woman, "man": A.man}
 PROP = {"cake": A.cake, "ball": A.ball, "mat": A.mat, "treats": A.treats, "sandwich": A.sandwich, "laptop": A.laptop, "sofa": A.sofa, "shoes": A.shoes, "keys": A.keys, "book": A.book,
-        "bowl": A.bowl, "lamppost": A.lamppost, "desk": A.desk}
+        "bowl": A.bowl, "lamppost": A.lamppost, "desk": A.desk, "box": A.box, "catbed": A.catbed, "pillow": A.pillow, "easel": A.easel}
 
 
 class Episode:
@@ -266,6 +266,7 @@ class Episode:
             if k in ("lamppost",): fn(ctx, x, y)
             elif k == "desk": fn(ctx, y)
             elif k == "sofa": fn(ctx, y)
+            elif k == "pillow": A.shadow(ctx, fn, x, y, s, t=t, **kw)
             else: A.shadow(ctx, fn, x, y, s, **kw)
         elif k == "text":
             if it.get("pop"):

@@ -239,6 +239,28 @@
       },
       "messageId": "<CAOhhn9D3qKw6dsqVy5xCRwywd0XkYSmv_E=dEjj6KNvktzC=+Q@mail.gmail.com>",
       "threadId": "1a2789c0b134a14e"
+    },
+    "APR-20261216-1": {
+      "requestId": "APR-20261216-1",
+      "batchId": "B-20261216",
+      "createdAt": "2026-12-16T07:30:18.063Z",
+      "expiresAt": "2026-12-17T19:30:18.063Z",
+      "approver": "karoonaiagent4@gmail.com",
+      "approverAliases": [
+        "karoontar@gmail.com",
+        "karoontarvariety@gmail.com"
+      ],
+      "status": "ACTIVE",
+      "items": {
+        "CX-011": {
+          "assetVersion": "v1",
+          "assetHash": "ee01e93510c1ebadcb1d3fa552653c59953a61a619558b2d40ba78a77c80988c",
+          "copyHash": "6fd7cd506c52bac10c53316d5a88eb706d391b7cd328600c5c7ce105e94ac58c",
+          "status": "PENDING"
+        }
+      },
+      "messageId": "<CAOhhn9Atpo3nqfztXDUv8DFDxSWLBDZbddOKry9eUGjuqjwpBA@mail.gmail.com>",
+      "threadId": "1a27dc2587280546"
     }
   },
   "approvals": {
@@ -1968,6 +1990,21 @@
         "1gyzl0dESU9xF26Av5CrosFThIec7Z7VT"
       ],
       "missing": []
+    },
+    {
+      "at": "2026-12-16T07:30:18.063Z",
+      "event": "REQUEST_CREATED",
+      "requestId": "APR-20261216-1",
+      "stories": [
+        "CX-011"
+      ]
+    },
+    {
+      "at": "2026-12-16T07:30:19.300Z",
+      "event": "EMAIL_SENT",
+      "requestId": "APR-20261216-1",
+      "gmailMessageId": "1a27dc25bfe31a22",
+      "threadId": "1a27dc2587280546"
     }
   ],
   "paused": false,
@@ -2285,6 +2322,20 @@
         "9x16": {
           "url": "https://drive.google.com/file/d/1dKilHGmyZUBBgoZzywRIas9b62YO-c-X/view",
           "driveId": "1dKilHGmyZUBBgoZzywRIas9b62YO-c-X"
+        }
+      }
+    },
+    "CX-011": {
+      "assetHash": "ee01e93510c1ebadcb1d3fa552653c59953a61a619558b2d40ba78a77c80988c",
+      "version": "v1",
+      "links": {
+        "16x9": {
+          "url": "https://drive.google.com/file/d/151feBebasXCGP8Sx8K_BSZs4sJpU9Mfv/view",
+          "driveId": "151feBebasXCGP8Sx8K_BSZs4sJpU9Mfv"
+        },
+        "9x16": {
+          "url": "https://drive.google.com/file/d/1eGMHJGbULzgFqIoaxdTBXg6v-KR5h_QX/view",
+          "driveId": "1eGMHJGbULzgFqIoaxdTBXg6v-KR5h_QX"
         }
       }
     }

@@ -2155,6 +2155,13 @@
       "requestId": "APR-20261216-2",
       "gmailMessageId": "1a27f27989c767ca",
       "threadId": "1a27f27971ca4f52"
+    },
+    {
+      "at": "2026-12-16T15:41:06.680Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "enqueueApproved: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/config/settings.json"
+      ]
     }
   ],
   "paused": false,

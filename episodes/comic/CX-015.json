@@ -1,0 +1,424 @@
+{
+ "series": "DAILY REPORT",
+ "animal": "dog",
+ "hashtags": [
+  "#DailyReport",
+  "#dog",
+  "#dogsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily reports",
+ "id": "CX-015",
+ "issue": "#6",
+ "topic": "sleep",
+ "premise": "A DOG'S REPORT: THE YAWNING CONTEST",
+ "title": "My dog started a yawning contest with me #Shorts",
+ "description": "Daily report from Agent Biscuit: the human is working late and yawning. Agent Biscuit yawns back. It escalates.",
+ "synopsis_th": "คนทำงานดึกแล้วหาว หมาหาวตาม กลายเป็นการแข่งหาวจนคนต้องปิดคอมไปนอน เกร็ด: หมาติดการหาวจากคนได้เหมือนที่คนติดกันเอง",
+ "hook": "WHO YAWNS\nFIRST?!",
+ "lines": [
+  "My human yawns at me. So I yawn back.",
+  "I'm her dog. This is a yawning contest now.",
+  "Real fact at the end.",
+  "She works late. She yawns.",
+  "I yawn. She yawns again.",
+  "So I yawn bigger. Huge. With a squeak.",
+  "She yawns so hard, she closes the laptop.",
+  "Bedtime. I win.",
+  "Real fact: dogs can catch yawns from humans, just like people do.",
+  "That's the rule now. Every time"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.4
+ },
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 1.7
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Dogs can catch yawns",
+   "from humans."
+  ],
+  "cite": "Joly-Mascheroni et al. (2008), Biology Letters 4(5): 446-448"
+ },
+ "sources": [
+  "Joly-Mascheroni, R. M., Senju, A. & Shepherd, A. J. (2008). Dogs catch human yawns. Biology Letters 4(5): 446-448. https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "blink",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.05
+    },
+    {
+     "kind": "dog",
+     "x": 880,
+     "y": 1290,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1050,
+     "s": 1.5,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.05
+    },
+    {
+     "kind": "dog",
+     "x": 880,
+     "y": 1290,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "smile"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "YAAAWN",
+     "x": 540,
+     "y": 520,
+     "size": 80,
+     "color": "yel",
+     "from": 3,
+     "dt": 0.9,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "blink",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.05
+    },
+    {
+     "kind": "dog",
+     "x": 880,
+     "y": 1290,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "ROUND 2",
+     "x": 540,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "HUGE.",
+    "at": 5,
+    "dt": 0.8,
+    "y": 1260
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 900,
+     "s": 1.6,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "shake"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "office",
+   "sticker": {
+    "text": "LAPTOP CLOSED.",
+    "at": 6,
+    "dt": 1.2,
+    "y": 900
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "blink",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.05
+    },
+    {
+     "kind": "dog",
+     "x": 880,
+     "y": 1290,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "smile"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "room",
+   "sticker": {
+    "text": "I WIN.",
+    "at": 7,
+    "dt": 0.3,
+    "y": 900
+   },
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 420,
+     "y": 700,
+     "kw": {
+      "expr": "blink",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1300,
+     "s": 0.6,
+     "kw": {
+      "mouth": "smile"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1150,
+     "s": 1.15,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "mouth": "open"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "blink",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.05
+    },
+    {
+     "kind": "dog",
+     "x": 880,
+     "y": 1290,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

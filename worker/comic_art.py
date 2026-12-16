@@ -696,3 +696,63 @@ def captions(ctx, t, tim, y=1490, n=4):
             ctx.fill(); x += widths[i] + sp
         ctx.restore()
         return
+
+# ---- props added 2026-12-16 (CX-012..015)
+CARD = (0.80, 0.62, 0.40)
+
+
+def box(ctx, x, y, s=1.0, label=""):
+    """Open cardboard box; y is the bottom edge."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.move_to(-170, -230); ctx.line_to(-230, -300); ctx.line_to(-150, -300); ctx.line_to(-110, -230); ctx.close_path(); stroke_fill(ctx, CARD)
+    ctx.move_to(170, -230); ctx.line_to(230, -300); ctx.line_to(150, -300); ctx.line_to(110, -230); ctx.close_path(); stroke_fill(ctx, CARD)
+    ctx.rectangle(-170, -230, 340, 230); stroke_fill(ctx, CARD)
+    ctx.move_to(-170, -230); ctx.line_to(170, -230); ctx.set_source_rgb(*INK); ctx.set_line_width(LW); ctx.stroke()
+    if label: text(ctx, label, 0, -110, 40, INK, outline=0)
+    ctx.restore()
+
+
+def catbed(ctx, x, y, s=1.0, price=""):
+    """Fancy round pet bed; y is the bottom edge."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ellipse(ctx, 0, -70, 220, 80); stroke_fill(ctx, (0.62, 0.45, 0.80))
+    ellipse(ctx, 0, -90, 160, 45); stroke_fill(ctx, (0.95, 0.88, 0.95), 5)
+    if price:
+        ctx.move_to(180, -110); ctx.line_to(240, -190); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
+        tag(ctx, price, 250, -215, 36, (1, 1, 1))
+    ctx.restore()
+
+
+def pillow(ctx, x, y, s=1.0, torn=False, t=0.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.move_to(-150, -60); ctx.curve_to(-60, -90, 60, -90, 150, -60); ctx.curve_to(170, 0, 170, 0, 150, 60)
+    ctx.curve_to(60, 90, -60, 90, -150, 60); ctx.curve_to(-170, 0, -170, 0, -150, -60); ctx.close_path(); stroke_fill(ctx, (0.98, 0.98, 1.0))
+    if torn:
+        ctx.move_to(-40, -30); ctx.line_to(-10, 10); ctx.line_to(20, -20); ctx.line_to(50, 25); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
+        rng = np.random.default_rng(7)
+        for i in range(14):
+            fx = rng.uniform(-320, 320); fy = rng.uniform(-420, -40) + math.sin(t * 2 + i) * 18
+            ctx.save(); ctx.translate(fx, fy); ctx.rotate(rng.uniform(-1, 1) + math.sin(t + i) * 0.3)
+            ellipse(ctx, 0, 0, 26, 10); stroke_fill(ctx, (1, 1, 1), 4); ctx.restore()
+    ctx.restore()
+
+
+def easel(ctx, x, y, s=1.0, art="dots"):
+    """Easel with a canvas; y is the floor. art: blank | dots (soft, Monet-like) | blocks (sharp, Picasso-like) | pigeon."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    for dx in (-120, 120):
+        ctx.move_to(dx * 0.4, -620); ctx.line_to(dx, 0); ctx.set_source_rgb(0.45, 0.30, 0.18); ctx.set_line_width(16); ctx.stroke()
+    ctx.rectangle(-200, -640, 400, 300); stroke_fill(ctx, (1, 1, 1))
+    if art == "dots":
+        rng = np.random.default_rng(2)
+        for i in range(60):
+            ctx.arc(rng.uniform(-180, 180), rng.uniform(-620, -360), rng.uniform(10, 22), 0, 2 * math.pi)
+            c = [(0.55, 0.75, 0.90), (0.70, 0.85, 0.55), (0.95, 0.80, 0.85), (0.85, 0.80, 0.95)][i % 4]; ctx.set_source_rgb(*c); ctx.fill()
+    elif art == "blocks":
+        for (a, b, c, d, col) in ((-180, -620, 160, 120, RED), (0, -600, 170, 150, CYEL), (-150, -490, 140, 130, GLOW), (20, -440, 150, 90, ORANGE)):
+            ctx.rectangle(a, b, c, d); stroke_fill(ctx, col, 5)
+    elif art == "pigeon":
+        pigeon(ctx, 0, -500, 0.38)
+    ctx.rectangle(-200, -640, 400, 300); ctx.set_source_rgb(*INK); ctx.set_line_width(LW); ctx.stroke()
+    ctx.restore()
+

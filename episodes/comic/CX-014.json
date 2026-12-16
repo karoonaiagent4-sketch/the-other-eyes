@@ -1,0 +1,393 @@
+{
+ "series": "DAILY REPORT",
+ "animal": "dog",
+ "hashtags": [
+  "#DailyReport",
+  "#dog",
+  "#dogsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily reports",
+ "id": "CX-014",
+ "issue": "#5",
+ "topic": "home",
+ "premise": "A DOG'S REPORT: THE PILLOW INCIDENT",
+ "title": "My dog's report on the pillow incident #Shorts",
+ "description": "Daily report from Agent Biscuit: the human came home, there were feathers everywhere, and nobody knows how.",
+ "synopsis_th": "คนกลับบ้านมาเจอขนหมอนเต็มบ้าน หมาทำหน้ารู้สึกผิดจนคนหัวเราะ เกร็ด: หน้ารู้สึกผิดของหมาส่วนใหญ่เป็นปฏิกิริยาต่อการถูกดุ ไม่ใช่ความรู้สึกผิด",
+ "hook": "WHAT DID\nI DO?!",
+ "lines": [
+  "My human came home and gasped. I don't know why.",
+  "I'm her dog. And I'm innocent.",
+  "Real fact at the end.",
+  "There are feathers everywhere. Nobody knows how.",
+  "She says: Biscuit, what did you do?",
+  "So I give her my best face. Ears down. Big eyes.",
+  "She can't stay mad. She laughs.",
+  "Pillow forgotten.",
+  "Real fact: the guilty look is mostly a reaction to being scolded, not guilt.",
+  "So it wasn't me. It was the pillow. Anyway,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.45,
+  "6": 0.3
+ },
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 1.6
+  }
+ ],
+ "fact": {
+  "rows": [
+   "The 'guilty look' is mostly",
+   "a reaction to being scolded."
+  ],
+  "cite": "Horowitz (2009), Behavioural Processes 81(3): 447-452"
+ },
+ "sources": [
+  "Horowitz, A. (2009). Disambiguating the \"guilty look\": salient prompts to a familiar dog behaviour. Behavioural Processes 81(3): 447-452. https://pubmed.ncbi.nlm.nih.gov/19520245/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "hall",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "pillow",
+     "x": 720,
+     "y": 1470,
+     "s": 0.9,
+     "kw": {
+      "torn": true
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1130,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1050,
+     "s": 1.5,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "pillow",
+     "x": 480,
+     "y": 1400,
+     "s": 1.0,
+     "kw": {
+      "torn": true
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1150,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "NOBODY KNOWS HOW",
+     "x": 540,
+     "y": 600,
+     "from": 3,
+     "dt": 1.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "hall",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1130,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "flat"
+     },
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "BISCUIT!\nWHAT DID\nYOU DO?",
+     "x": 730,
+     "y": 640,
+     "tail": [
+      480,
+      760
+     ],
+     "size": 48,
+     "from": 4,
+     "dt": 0.2
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "BIG EYES.",
+    "at": 5,
+    "dt": 1.6,
+    "y": 1260
+   },
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 900,
+     "s": 1.6,
+     "kw": {
+      "look": [
+       0,
+       -1
+      ],
+      "mouth": "flat"
+     },
+     "anim": [
+      "blink"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "hall",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "keys"
+     },
+     "anim": [
+      "shake"
+     ]
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1130,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ],
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "HA HA!",
+     "x": 640,
+     "y": 540,
+     "size": 90,
+     "color": "yel",
+     "from": 6,
+     "dt": 0.9,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "room",
+   "sticker": {
+    "text": "FORGOTTEN.",
+    "at": 7,
+    "dt": 0.2,
+    "y": 800
+   },
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "dog",
+     "x": 560,
+     "y": 1120,
+     "s": 0.8,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1150,
+     "s": 1.15,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "mouth": "open"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "hall",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "pillow",
+     "x": 720,
+     "y": 1470,
+     "s": 0.9,
+     "kw": {
+      "torn": true
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 800,
+     "y": 1130,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "wag"
+     ]
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

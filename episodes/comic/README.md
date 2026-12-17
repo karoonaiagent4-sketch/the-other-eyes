@@ -13,8 +13,10 @@ BOWL VIEW (goldfish), TANK NOTES (octopus), ZOO REPORT (penguin), FARM FILES (go
 
 "Not only cat, dog and pigeon: at least 15-20 species, rotating." The cast (`worker/comic_art.py` + `worker/comic_zoo.py`):
 cat, dog, pigeon, owl, parrot, penguin, chicken, crow, duck, seagull, hamster, rabbit, squirrel, cow, goat, horse,
-goldfish (in its bowl), tortoise, octopus, frog. Set `animal` to the narrator's kind. The daily run holds back an episode
-whose animal narrated one of the last 2 clips (or one already picked that run), so write new batches with many animals.
+goldfish (in its bowl), tortoise, octopus, frog. Set `animal` to the narrator's kind. The daily run goes through the animals
+in a loop: every animal narrates once before any animal repeats, then the round starts again. An episode whose animal
+the current round has already used waits, so keep at least one unmade episode for every animal not yet used this round
+(the run prints which animals are missing, and makes the next episode anyway rather than miss a day).
 Extra backgrounds: `aquarium`, `snow`. Extra prop: `jar`.
 
 ## Story rules: easy to follow for a global audience (owner, 2026-12-12)

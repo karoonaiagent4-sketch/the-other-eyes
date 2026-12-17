@@ -1,0 +1,393 @@
+{
+ "series": "BOWL VIEW",
+ "issue": "#1",
+ "animal": "goldfish",
+ "hashtags": [
+  "#BowlView",
+  "#goldfish",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more from the bowl",
+ "id": "CX-017",
+ "topic": "home",
+ "premise": "A GOLDFISH'S REPORT: WHY DID SHE COME IN HERE?",
+ "title": "My goldfish remembers more than I do #Shorts",
+ "description": "Bowl View, episode one: the human walks into the kitchen and forgets why. The goldfish, famous for forgetting, does not.",
+ "synopsis_th": "คนเดินเข้าครัวแล้วลืมว่าเข้ามาทำอะไร ปลาทองเลยว่ายไปมุมให้อาหารเป็นใบ้ เกร็ด: ปลาทองไม่ได้ความจำสามวินาที มันจำเรื่องต่างๆ ได้เป็นเดือน",
+ "hook": "WHY DID SHE\nCOME IN HERE?!",
+ "lines": [
+  "My human walked into the kitchen and forgot why. Again.",
+  "I'm her goldfish. People say I'm the forgetful one.",
+  "Real fact at the end.",
+  "She opens the fridge. She closes the fridge.",
+  "She stares at the wall.",
+  "So I swim to the food corner. Hint, hint.",
+  "She remembers! She came in to feed me.",
+  "You're welcome.",
+  "Real fact: goldfish don't have a three-second memory. They can remember things for months.",
+  "I remember everything. Like how, every single day,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "4": 0.5,
+  "6": 0.3
+ },
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 6,
+   "dt": 0.2
+  }
+ ],
+ "fact": {
+  "rows": [
+   "No three-second memory:",
+   "fish remember for months."
+  ],
+  "cite": "Brown (2015), Animal Cognition 18: 1-17"
+ },
+ "sources": [
+  "Brown, C. (2015). Fish intelligence, sentience and ethics. Animal Cognition 18: 1-17. https://link.springer.com/content/pdf/10.1007%2Fs10071-014-0761-0.pdf"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "bob"
+     ]
+    },
+    {
+     "kind": "dots",
+     "x": 330,
+     "y": 470
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 1000,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "bob"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "FRIDGE: OPEN",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.4,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "FRIDGE: CLOSED",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.5,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "bob"
+     ]
+    },
+    {
+     "kind": "dots",
+     "x": 330,
+     "y": 470
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "HINT, HINT.",
+    "at": 5,
+    "dt": 1.2,
+    "y": 1260
+   },
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 900,
+     "s": 1.3,
+     "kw": {
+      "look": [
+       1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "bob"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "bob"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "FISH FOOD!",
+     "x": 600,
+     "y": 560,
+     "from": 6,
+     "dt": 0.4,
+     "bg": "yel"
+    },
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     },
+     "from": 6,
+     "dt": 1.2
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "sticker": {
+    "text": "YOU'RE WELCOME.",
+    "at": 7,
+    "y": 640
+   },
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 950,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail",
+      "bob"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 1150,
+     "s": 1.0,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "bob"
+     ]
+    },
+    {
+     "kind": "dots",
+     "x": 330,
+     "y": 470
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

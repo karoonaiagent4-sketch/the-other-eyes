@@ -1,0 +1,426 @@
+{
+ "series": "TANK NOTES",
+ "issue": "#1",
+ "animal": "octopus",
+ "hashtags": [
+  "#TankNotes",
+  "#octopus",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more tank notes",
+ "id": "CX-018",
+ "topic": "food",
+ "premise": "AN OCTOPUS'S REPORT: THE JAR THAT BEAT A HUMAN",
+ "title": "An octopus watches a man lose to a pickle jar #Shorts",
+ "description": "Tank Notes, entry one: the aquarium guy cannot open his pickle jar. The octopus in tank four has eight arms and an idea.",
+ "synopsis_th": "พนักงานพิพิธภัณฑ์สัตว์น้ำเปิดขวดแตงกวาดองไม่ออก ปลาหมึกยักษ์เลยขอลองเปิดขวดใส่ปูเอง เกร็ด: ปลาหมึกยักษ์เรียนรู้วิธีเปิดขวดที่ปิดอยู่เพื่อเอาอาหารข้างในได้",
+ "hook": "HE CAN'T\nOPEN A JAR?!",
+ "lines": [
+  "The aquarium guy can't open his pickle jar.",
+  "I'm the octopus in tank four.",
+  "Real fact at the end.",
+  "He twists. He grunts. His face goes red.",
+  "He hits the lid with a spoon.",
+  "So I wave. Give it here, buddy.",
+  "He drops a crab jar into my tank.",
+  "Lid off in one minute. Crab: mine.",
+  "Real fact: octopuses can learn to open a closed jar to get the food inside.",
+  "Pickles are still his problem. Today,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.4
+ },
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 4,
+   "dt": 0.5,
+   "n": 3,
+   "gap": 0.3
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Octopuses can learn to open",
+   "a closed jar to get food."
+  ],
+  "cite": "Fiorito et al. (1990), Behav. Neural Biol. 53(2): 217-230"
+ },
+ "sources": [
+  "Fiorito, G., von Planta, C. & Scotto, P. (1990). Problem solving ability of Octopus vulgaris Lamarck (Mollusca, Cephalopoda). Behavioral and Neural Biology 53(2): 217-230. https://pubmed.ncbi.nlm.nih.gov/2331233/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 360,
+     "y": 1300,
+     "s": 0.8,
+     "kw": {
+      "label": "PICKLES"
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 360,
+     "y": 1300,
+     "s": 0.8,
+     "kw": {
+      "label": "PICKLES"
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "TWIST!",
+     "x": 700,
+     "y": 560,
+     "size": 90,
+     "color": "yel",
+     "from": 3,
+     "dt": 0.2,
+     "pop": true
+    },
+    {
+     "kind": "text",
+     "s": "GRR!",
+     "x": 700,
+     "y": 680,
+     "size": 90,
+     "color": "red",
+     "from": 3,
+     "dt": 1.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "aquarium",
+   "sticker": {
+    "text": "BONK!",
+    "at": 4,
+    "dt": 0.6,
+    "y": 900
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 360,
+     "y": 1300,
+     "s": 0.8,
+     "kw": {
+      "label": "PICKLES"
+     }
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 950,
+     "s": 1.3,
+     "kw": {
+      "look": [
+       0,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "bubble",
+     "s": "GIVE IT\nHERE!",
+     "x": 760,
+     "y": 560,
+     "tail": [
+      640,
+      700
+     ],
+     "from": 5,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "jar",
+     "x": 600,
+     "y": 1500,
+     "s": 0.8,
+     "kw": {
+      "label": "CRAB"
+     },
+     "move": {
+      "at": 6,
+      "from": [
+       600,
+       500
+      ],
+      "to": [
+       600,
+       1500
+      ],
+      "dur": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "aquarium",
+   "sticker": {
+    "text": "CRAB: MINE.",
+    "at": 7,
+    "dt": 1.2,
+    "y": 700
+   },
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 400,
+     "y": 1150,
+     "s": 0.8,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "jar",
+     "x": 780,
+     "y": 1500,
+     "s": 0.8,
+     "kw": {
+      "label": "CRAB",
+      "open": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 1150,
+     "s": 0.95,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 360,
+     "y": 1300,
+     "s": 0.8,
+     "kw": {
+      "label": "PICKLES"
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

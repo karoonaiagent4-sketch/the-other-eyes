@@ -6,7 +6,18 @@ Chatterbox with "voice 2" (`assets/voice/ref_heart.wav`, a synthetic reference v
 `python worker/pipeline.py comic` makes the next `stories_per_day` unproduced files here, in name order,
 and queues them for the usual 14:30 approval email. `worker/comic_engine.py` renders one file.
 
-Series so far: BENCH REVIEWS (pigeon), FIELD NOTES (cat "Mochi"), DAILY REPORT (dog "Agent Biscuit").
+Series so far: BENCH REVIEWS (pigeon), FIELD NOTES (cat "Mochi"), DAILY REPORT (dog "Agent Biscuit"), NIGHT SHIFT (owl),
+BOWL VIEW (goldfish), TANK NOTES (octopus), ZOO REPORT (penguin), FARM FILES (goat), REPEAT AFTER ME (parrot).
+
+## Animals: rotate through the whole cast (owner, 2026-12-17)
+
+"Not only cat, dog and pigeon: at least 15-20 species, rotating." The cast (`worker/comic_art.py` + `worker/comic_zoo.py`):
+cat, dog, pigeon, owl, parrot, penguin, chicken, crow, duck, seagull, hamster, rabbit, squirrel, cow, goat, horse,
+goldfish (in its bowl), tortoise, octopus, frog. Set `animal` to the narrator's kind. The daily run goes through the animals
+in a loop: every animal narrates once before any animal repeats, then the round starts again. An episode whose animal
+the current round has already used waits, so keep at least one unmade episode for every animal not yet used this round
+(the run prints which animals are missing, and makes the next episode anyway rather than miss a day).
+Extra backgrounds: `aquarium`, `snow`. Extra prop: `jar`.
 
 ## Story rules: easy to follow for a global audience (owner, 2026-12-12)
 

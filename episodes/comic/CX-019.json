@@ -1,0 +1,456 @@
+{
+ "series": "ZOO REPORT",
+ "issue": "#1",
+ "animal": "penguin",
+ "hashtags": [
+  "#ZooReport",
+  "#penguin",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more zoo reports",
+ "id": "CX-019",
+ "topic": "winter",
+ "premise": "A PENGUIN'S REPORT: HUMANS ON ICE",
+ "title": "A penguin teaches a man to walk on ice #Shorts",
+ "description": "Zoo Report, day one: a man walks on the icy path like he has never seen ice. The expert lives right next to the path.",
+ "synopsis_th": "ผู้ชายเดินบนทางน้ำแข็งแบบเกร็งจนลื่น นกเพนกวินในสวนสัตว์เลยสาธิตการเดินเตาะแตะให้ดู เกร็ด: การเดินเตาะแตะของเพนกวินไม่ได้เปลืองแรง มันช่วยประหยัดพลังงาน",
+ "hook": "HAS HE NEVER\nSEEN ICE?!",
+ "lines": [
+  "A man walks on the icy path like he's never seen ice.",
+  "I'm a penguin. I live at the zoo. I'm judging him.",
+  "Real fact at the end.",
+  "He takes tiny steps. Arms out. Very serious.",
+  "He slips. He hugs a lamppost.",
+  "So I show him how. Waddle, waddle.",
+  "He copies me. And it works.",
+  "No more slipping.",
+  "Real fact: waddling isn't clumsy. It helps penguins save energy when they walk.",
+  "So waddle with pride. Every winter,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "4": 0.4,
+  "6": 0.3
+ },
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 1.0,
+   "n": 2,
+   "gap": 0.4
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Waddling isn't clumsy.",
+   "It saves penguins energy."
+  ],
+  "cite": "Griffin & Kram (2000), Nature 408: 929"
+ },
+ "sources": [
+  "Griffin, T. M. & Kram, R. (2000). Penguin waddling is not wasteful. Nature 408: 929. https://www.nature.com/articles/35050167"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "snow",
+   "items": [
+    {
+     "kind": "man",
+     "x": 420,
+     "y": 820,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "penguin",
+     "x": 860,
+     "y": 1300,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "ICE",
+     "x": 420,
+     "y": 1600,
+     "from": 0,
+     "dt": 0.0,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "penguin",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "snow",
+   "items": [
+    {
+     "kind": "man",
+     "x": 420,
+     "y": 820,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "shake"
+     ],
+     "move": {
+      "at": 3,
+      "from": [
+       300,
+       820
+      ],
+      "to": [
+       460,
+       820
+      ],
+      "dur": 2.5
+     }
+    },
+    {
+     "kind": "penguin",
+     "x": 860,
+     "y": 1300,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "TINY STEPS",
+     "x": 540,
+     "y": 560,
+     "from": 3,
+     "dt": 0.5,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "ARMS OUT",
+     "x": 540,
+     "y": 660,
+     "from": 3,
+     "dt": 1.3,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "snow",
+   "sticker": {
+    "text": "WHOOPS!",
+    "at": 4,
+    "dt": 0.2,
+    "y": 1000
+   },
+   "items": [
+    {
+     "kind": "lamppost",
+     "x": 420,
+     "y": 1500
+    },
+    {
+     "kind": "man",
+     "x": 420,
+     "y": 820,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "rot": -0.25,
+     "anim": [
+      "shake"
+     ]
+    },
+    {
+     "kind": "penguin",
+     "x": 860,
+     "y": 1300,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "snow",
+   "items": [
+    {
+     "kind": "penguin",
+     "x": 540,
+     "y": 1100,
+     "s": 1.0,
+     "kw": {
+      "look": [
+       0,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ],
+     "move": {
+      "at": 5,
+      "dt": 0.8,
+      "from": [
+       380,
+       1100
+      ],
+      "to": [
+       700,
+       1100
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "text",
+     "s": "WADDLE",
+     "x": 540,
+     "y": 560,
+     "size": 90,
+     "color": "yel",
+     "from": 5,
+     "dt": 1.0,
+     "pop": true
+    },
+    {
+     "kind": "text",
+     "s": "WADDLE",
+     "x": 540,
+     "y": 680,
+     "size": 90,
+     "color": "white",
+     "from": 5,
+     "dt": 1.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "snow",
+   "items": [
+    {
+     "kind": "man",
+     "x": 420,
+     "y": 820,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "jiggle"
+     ],
+     "move": {
+      "at": 6,
+      "from": [
+       260,
+       820
+      ],
+      "to": [
+       520,
+       820
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "penguin",
+     "x": 860,
+     "y": 1300,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "snow",
+   "sticker": {
+    "text": "NO MORE SLIPPING.",
+    "at": 7,
+    "y": 1000
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": 420,
+     "y": 820,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "penguin",
+     "x": 860,
+     "y": 1300,
+     "s": 0.5,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "penguin",
+     "x": 540,
+     "y": 1140,
+     "s": 1.0,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "snow",
+   "items": [
+    {
+     "kind": "man",
+     "x": 420,
+     "y": 820,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "penguin",
+     "x": 860,
+     "y": 1300,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "ICE",
+     "x": 420,
+     "y": 1600,
+     "from": 9,
+     "dt": 0.0,
+     "bg": "cyan"
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

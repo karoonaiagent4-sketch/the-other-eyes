@@ -1,0 +1,411 @@
+{
+ "series": "REPEAT AFTER ME",
+ "issue": "#1",
+ "animal": "parrot",
+ "hashtags": [
+  "#RepeatAfterMe",
+  "#parrot",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more from the parrot",
+ "id": "CX-021",
+ "topic": "music",
+ "premise": "A PARROT'S REPORT: THE MORNING SONG",
+ "title": "My parrot learned my terrible morning song #Shorts",
+ "description": "Repeat After Me, episode one: the human sings the same song every morning. The parrot has been taking notes.",
+ "synopsis_th": "คนร้องเพลงเดิมเพี้ยนๆ ทุกเช้า นกแก้วจำได้ทุกคำ วันหนึ่งเลยร้องก่อนตอนตีห้า เกร็ด: นกแก้วแอฟริกันเกรย์ชื่ออเล็กซ์เรียนรู้คำได้มากกว่า 100 คำ",
+ "hook": "SAME SONG\nEVERY MORNING?!",
+ "lines": [
+  "My human sings the same song every morning. Badly.",
+  "I'm her parrot. I've learned every word.",
+  "Real fact at the end.",
+  "She sings in the kitchen. She misses every high note.",
+  "Every morning. Same song.",
+  "So one morning, I sing it first. At five in the morning.",
+  "Perfect pitch. She is not happy.",
+  "Now we sing it together.",
+  "Real fact: one African grey parrot, Alex, learned more than one hundred words.",
+  "And I learned this song. Because"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "4": 0.4,
+  "6": 0.3
+ },
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 5,
+   "dt": 1.2
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Alex the grey parrot learned",
+   "more than 100 words."
+  ],
+  "cite": "Pepperberg (1999), The Alex Studies, Harvard University Press"
+ },
+ "sources": [
+  "Pepperberg, I. M. (1999). The Alex Studies: Cognitive and Communicative Abilities of Grey Parrots. Harvard University Press."
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "parrot",
+     "x": 820,
+     "y": 900,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "LA LA LAAA",
+     "x": 380,
+     "y": 470,
+     "size": 70,
+     "color": "yel",
+     "from": 0,
+     "dt": 0.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "parrot",
+     "x": 540,
+     "y": 1000,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "parrot",
+     "x": 820,
+     "y": 900,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "LA LA LAAA",
+     "x": 380,
+     "y": 470,
+     "size": 70,
+     "color": "yel",
+     "from": 3,
+     "dt": 0.2,
+     "pop": true
+    },
+    {
+     "kind": "tag",
+     "s": "WRONG NOTE",
+     "x": 720,
+     "y": 640,
+     "from": 3,
+     "dt": 1.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "parrot",
+     "x": 820,
+     "y": 900,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "EVERY. MORNING.",
+     "x": 540,
+     "y": 560,
+     "from": 4,
+     "dt": 0.3,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "5:00 AM",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   },
+   "items": [
+    {
+     "kind": "parrot",
+     "x": 540,
+     "y": 950,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "LA LA LAAA!",
+     "x": 540,
+     "y": 560,
+     "size": 90,
+     "color": "yel",
+     "from": 5,
+     "dt": 0.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "parrot",
+     "x": 820,
+     "y": 900,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "parrot",
+     "x": 820,
+     "y": 900,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "LA LA LAAA",
+     "x": 540,
+     "y": 470,
+     "size": 70,
+     "color": "yel",
+     "from": 7,
+     "dt": 0.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "parrot",
+     "x": 540,
+     "y": 1150,
+     "s": 1.0,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "parrot",
+     "x": 820,
+     "y": 900,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "LA LA LAAA",
+     "x": 380,
+     "y": 470,
+     "size": 70,
+     "color": "yel",
+     "from": 9,
+     "dt": 0.6,
+     "pop": true
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

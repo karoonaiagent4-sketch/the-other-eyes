@@ -1249,6 +1249,22 @@
           "status": "in_progress"
         }
       }
+    },
+    "CX-012:youtube": {
+      "status": "QUEUED",
+      "slot": "2026-12-17T05:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "acb18d008ab8189816aa2269659c241565eed734732e72aa34dc88e42edeff5c",
+      "requestId": "APR-20261216-2",
+      "movedFromProposed": false
+    },
+    "CX-012:facebook": {
+      "status": "QUEUED",
+      "slot": "2026-12-17T05:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "acb18d008ab8189816aa2269659c241565eed734732e72aa34dc88e42edeff5c",
+      "requestId": "APR-20261216-2",
+      "movedFromProposed": false
     }
   },
   "log": [
@@ -2195,6 +2211,18 @@
       "storyId": "CX-012",
       "method": "reply",
       "assetVersion": "v1"
+    },
+    {
+      "at": "2026-12-17T02:10:22.377Z",
+      "event": "QUEUED",
+      "key": "CX-012:youtube",
+      "slot": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "at": "2026-12-17T02:10:22.378Z",
+      "event": "QUEUED",
+      "key": "CX-012:facebook",
+      "slot": "2026-12-17T05:00:00.000Z"
     }
   ],
   "paused": false,

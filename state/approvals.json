@@ -272,13 +272,13 @@
         "karoontar@gmail.com",
         "karoontarvariety@gmail.com"
       ],
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "items": {
         "CX-012": {
           "assetVersion": "v1",
           "assetHash": "acb18d008ab8189816aa2269659c241565eed734732e72aa34dc88e42edeff5c",
           "copyHash": "338f753a6a05c95ab3da46ccbd4ccabfc7d500e87a71196030e291db40c15dc8",
-          "status": "PENDING"
+          "status": "APPROVED"
         }
       },
       "messageId": "<CAOhhn9C0KmFKew9+LBeRys17xKryE0dJu=7LzLbTCVNt5FN1nQ@mail.gmail.com>",
@@ -460,6 +460,17 @@
       "approver": "karoonaiagent4@gmail.com",
       "sentFrom": "karoonaiagent4@gmail.com",
       "at": "2026-12-16T08:00:09.554Z",
+      "method": "reply"
+    },
+    "CX-012": {
+      "status": "APPROVED",
+      "requestId": "APR-20261216-2",
+      "assetVersion": "v1",
+      "assetHash": "acb18d008ab8189816aa2269659c241565eed734732e72aa34dc88e42edeff5c",
+      "copyHash": "338f753a6a05c95ab3da46ccbd4ccabfc7d500e87a71196030e291db40c15dc8",
+      "approver": "karoonaiagent4@gmail.com",
+      "sentFrom": "karoonaiagent4@gmail.com",
+      "at": "2026-12-17T02:10:16.508Z",
       "method": "reply"
     }
   },
@@ -2176,6 +2187,14 @@
       "errors": [
         "expireStep: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json"
       ]
+    },
+    {
+      "at": "2026-12-17T02:10:16.508Z",
+      "event": "APPROVED",
+      "requestId": "APR-20261216-2",
+      "storyId": "CX-012",
+      "method": "reply",
+      "assetVersion": "v1"
     }
   ],
   "paused": false,
@@ -2188,7 +2207,8 @@
     "1a26e70a0342d317": true,
     "1a273975685ef0df": true,
     "1a278b1884b13741": true,
-    "1a27ddcfb81f9004": true
+    "1a27ddcfb81f9004": true,
+    "1a281bf54b0e25ad": true
   },
   "previews": {
     "ANT-TEST-001": {

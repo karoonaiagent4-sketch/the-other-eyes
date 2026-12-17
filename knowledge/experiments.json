@@ -88,6 +88,10 @@
         {
           "date": "2026-12-17",
           "why": "JSONDecodeError: Expecting ',' delimiter: line 347 column 6 (char 8635)"
+        },
+        {
+          "date": "2026-12-18",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -259,6 +263,10 @@
         },
         {
           "date": "2026-12-17",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-18",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -443,6 +451,34 @@
       "variant": "Workflow with checklist step",
       "metric": "Copyright claims per 100 videos",
       "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-029",
+      "role": "head_producer",
+      "created": "2026-12-18",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "AI‑assisted framing suggestions will increase the first‑pass pass rate of 9x16 key‑detail framing",
+      "factor": "AI framing suggestion tool",
+      "baseline": "Current manual framing process",
+      "variant": "Add AI suggestion step before final crop",
+      "metric": "% of shots meeting frame requirement on first review",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-030",
+      "role": "research",
+      "created": "2026-12-18",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A brief lateral‑reading checklist will raise the accuracy of claim classification.",
+      "factor": "Presence of checklist",
+      "baseline": "Current research workflow without checklist",
+      "variant": "Workflow with a 3‑step checklist",
+      "metric": "Percentage of claims correctly labeled as fact, opinion, or unverified",
+      "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }
   ]

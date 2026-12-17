@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-17 02:26 (Asia/Bangkok)",
-  "last_daily": "2026-12-17",
+  "updated": "2026-12-18 02:28 (Asia/Bangkok)",
+  "last_daily": "2026-12-18",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "AI agent orchestration and evaluation",
-      "last": "2026-12-15",
+      "topic": "workflow bottlenecks and cycle time",
+      "last": "2026-12-18",
       "mode": "learned",
       "why": null,
-      "entries": 9,
+      "entries": 12,
       "by_reliability": {
         "low": 0,
-        "medium": 0,
-        "high": 9
+        "medium": 1,
+        "high": 11
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 8,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "fact vs opinion vs unverified claims",
-      "last": "2026-12-15",
+      "topic": "cross-checking facts across references",
+      "last": "2026-12-18",
       "mode": "learned",
       "why": null,
-      "entries": 9,
+      "entries": 12,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 8
+        "high": 11
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 7,
       "proposals": 3,
       "applied": 2
@@ -124,7 +124,7 @@
     "publishing": {
       "name": "Publishing Agent",
       "topic": "Facebook Reels distribution (official sources only)",
-      "last": "2026-12-14",
+      "last": "2026-12-18",
       "mode": "learned",
       "why": null,
       "entries": 3,
@@ -173,8 +173,68 @@
       "applied": 1
     }
   },
-  "kb_total": 74,
+  "kb_total": 80,
   "kb_recent": [
+    {
+      "date": "2026-12-18",
+      "agent": "research",
+      "topic": "cross-checking facts across references",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "โมดูลออนไลน์แบบอะซิงโครนัสเพิ่มทักษะตรวจสอบข้อเท็จจริง",
+      "url": "https://doi.org/10.37016/mr-2020-56",
+      "title": "Lateral reading: College students learn to critically evaluate internet sources in an online course"
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "research",
+      "topic": "cross-checking facts across references",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "นักเรียนประเมินการใช้การอ่านแนวนอนสูงเกินจริง",
+      "url": "https://doi.org/10.3102/1569619",
+      "title": "Dissociations Between College Students' Media Literacy Knowledge and Fact-Checking Skills"
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "research",
+      "topic": "cross-checking facts across references",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เกม Memearazzi ช่วยฝึกการตรวจสอบแหล่งข้อมูล",
+      "url": "https://doi.org/10.5281/zenodo.17629306",
+      "title": "Unfake Social Media - Lateral Reading Games - Game 4 - Memearazzi"
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "head_producer",
+      "topic": "workflow bottlenecks and cycle time",
+      "reliability": "medium",
+      "evidence_type": "opinion",
+      "key_point_th": "กลยุทธ์เนื้อหาช่วยกำหนดแผนและจัดการงานอย่างเป็นระบบ",
+      "url": "https://en.wikipedia.org/wiki/Content_strategy",
+      "title": "Content strategy"
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "head_producer",
+      "topic": "workflow bottlenecks and cycle time",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Ask Studio จะรีเฟรชภาพย่อเก่าแบบอัตโนมัติ ช่วยลดงานซ้ำ",
+      "url": "https://www.youtube.com/shorts/G-1-sriRBMU",
+      "title": "Ask Studio can soon refresh old thumbnails to help you reach a new audience 🔥 #MadeOnYouTube"
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "head_producer",
+      "topic": "workflow bottlenecks and cycle time",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ฟีเจอร์ “Make With AI” ของ Effect Maker สร้างเอฟเฟกต์อัตโนมัติ ลดเวลาการทำมือ",
+      "url": "https://www.youtube.com/watch?v=y556dhUHnM8",
+      "title": "How to Use “Make With AI”in Effect Maker with @varunraikar​"
+    },
     {
       "date": "2026-12-17",
       "agent": "final_qc",
@@ -234,66 +294,6 @@
       "key_point_th": "เมตริกบล็อกการบิดเบือน (PBDM) ตรวจจับอาการบล็อกของวิดีโอได้โดยอัตโนมัติ",
       "url": "https://doi.org/10.1109/5.982412",
       "title": "Vision-model-based impairment metric to evaluate blocking artifacts in digital video"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "editing_sound",
-      "topic": "motion on still images that feels physical",
-      "reliability": "medium",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การผสานการเคลื่อนที่ของกล้องกับการสร้างของเหลวทำให้ความรู้สึกเป็นจริงยิ่งขึ้น",
-      "url": "https://arxiv.org/pdf/2612.24213v1",
-      "title": "Controllable Fluid Motion Synthesis with Video Diffusion Model"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "editing_sound",
-      "topic": "motion on still images that feels physical",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "SketchFluid สร้างการเคลื่อนที่ของของเหลวที่เป็นธรรมชาติจากภาพนิ่ง",
-      "url": "https://arxiv.org/pdf/2612.24213v1",
-      "title": "Controllable Fluid Motion Synthesis with Video Diffusion Model"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "editing_sound",
-      "topic": "motion on still images that feels physical",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "Ken Burns effect ทำให้การเคลื่อนกล้องบนภาพนิ่งรู้สึกเป็นธรรมชาติ",
-      "url": "https://en.wikipedia.org/wiki/Ken_Burns_effect",
-      "title": "Ken Burns effect"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "visual_design",
-      "topic": "composition and visual hierarchy",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "คำบรรยายที่อยู่ในจุดศูนย์ของภาพทำให้สายตาเคลื่อนย้ายและเสียสมาธิ",
-      "url": "https://doi.org/10.17169/refubium-25126",
-      "title": "Can Integrated Titles Improve The Viewing Experience? Investigating The Impact Of Subtitling On The Reception And Enjoyment Of Film Using Eye Tracking And Questionnaire Data"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "visual_design",
-      "topic": "composition and visual hierarchy",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความสว่างและการลดเบลอเคลื่อนไหวช่วยให้ผู้ชมระบุวัตถุได้ง่าย",
-      "url": "https://openalex.org/W2613372553",
-      "title": "An Investigation Of The Relationship Between Visual Effects And Object Identification Using Eye-tracking"
-    },
-    {
-      "date": "2026-12-16",
-      "agent": "visual_design",
-      "topic": "composition and visual hierarchy",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ความคอนทราสต์สูงทำให้วัตถุเด่นขึ้นในภาพ",
-      "url": "https://en.wikipedia.org/wiki/Visual_hierarchy",
-      "title": "Visual hierarchy"
     }
   ],
   "pending": [
@@ -416,6 +416,19 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Creative_Commons_license",
         "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-022",
+      "role": "head_producer",
+      "created": "2026-12-18",
+      "lesson_en": "Add an automated visual contrast check for color‑change cues",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ตรวจจับความแตกต่างของสีอัตโนมัติจะช่วยให้สีเปลี่ยนของปลาหมึกชัดเจนขึ้นและลดการแก้ไขในขั้นตอนหลัง",
+      "evidence": [
+        "https://www.youtube.com/watch?v=y556dhUHnM8"
       ],
       "status": "pending"
     }
@@ -629,28 +642,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-019",
-      "role": "final_qc",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "การเพิ่มช่องทำเครื่องหมายเปิดเผยเนื้อหา AI จะเพิ่มอัตราการเปิดเผยให้ตรงตามนโยบาย",
-      "metric": "เปอร์เซ็นต์วิดีโอที่มีการเปิดเผย AI อย่างถูกต้อง",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-020",
-      "role": "analytics",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Applying a minimum sample size of 30 before making performance decisions reduces later reversals of those decisions",
-      "metric": "percentage of decisions later reversed after additional data",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-021",
       "role": "head_producer",
       "status": "designed",
@@ -735,6 +726,28 @@
       "hypothesis": "Adding a license‑verification checklist will reduce copyright flags on AI‑generated sound",
       "metric": "Copyright claims per 100 videos",
       "min_n": 10,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-029",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "AI‑assisted framing suggestions will increase the first‑pass pass rate of 9x16 key‑detail framing",
+      "metric": "% of shots meeting frame requirement on first review",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-030",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A brief lateral‑reading checklist will raise the accuracy of claim classification.",
+      "metric": "Percentage of claims correctly labeled as fact, opinion, or unverified",
+      "min_n": 5,
       "result": null,
       "n": 0
     }
@@ -897,7 +910,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -949,6 +962,10 @@
     {
       "collected_at": "2026-12-15T23:14:01.545Z",
       "videos_with_data": 24
+    },
+    {
+      "collected_at": "2026-12-16T23:14:01.286Z",
+      "videos_with_data": 26
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

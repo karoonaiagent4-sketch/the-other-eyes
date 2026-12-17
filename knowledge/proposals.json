@@ -326,6 +326,19 @@
         "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-022",
+      "role": "head_producer",
+      "created": "2026-12-18",
+      "lesson_en": "Add an automated visual contrast check for color‑change cues",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ตรวจจับความแตกต่างของสีอัตโนมัติจะช่วยให้สีเปลี่ยนของปลาหมึกชัดเจนขึ้นและลดการแก้ไขในขั้นตอนหลัง",
+      "evidence": [
+        "https://www.youtube.com/watch?v=y556dhUHnM8"
+      ],
+      "status": "pending"
     }
   ]
 }

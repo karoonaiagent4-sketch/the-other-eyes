@@ -12,6 +12,8 @@ import numpy as np, cairo, soundfile as sf
 
 sys.path.insert(0, os.path.dirname(__file__))
 import comic_art as A
+import comic_zoo as Z
+A.BACKGROUNDS.update(Z.BACKGROUNDS)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = A.W, A.H, A.FPS
@@ -148,9 +150,9 @@ def _dots():
 
 
 # ------------------------------------------------------------------ episode
-CHAR = {"cat": A.cat, "dog": A.dog, "pigeon": A.pigeon, "woman": A.woman, "man": A.man}
+CHAR = {"cat": A.cat, "dog": A.dog, "pigeon": A.pigeon, "woman": A.woman, "man": A.man, **Z.ZOO}
 PROP = {"cake": A.cake, "ball": A.ball, "mat": A.mat, "treats": A.treats, "sandwich": A.sandwich, "laptop": A.laptop, "sofa": A.sofa, "shoes": A.shoes, "keys": A.keys, "book": A.book,
-        "bowl": A.bowl, "lamppost": A.lamppost, "desk": A.desk, "box": A.box, "catbed": A.catbed, "pillow": A.pillow, "easel": A.easel}
+        "bowl": A.bowl, "lamppost": A.lamppost, "desk": A.desk, "box": A.box, "catbed": A.catbed, "pillow": A.pillow, "easel": A.easel, **Z.PROPS}
 
 
 class Episode:

@@ -608,10 +608,15 @@ if __name__ == "__main__":
             made = sorted((max(h["at"] for h in v["history"] if h["stage"] == "READY_FOR_APPROVAL"), k) for k, v in pl.p["stories"].items()
                           if k.startswith("CX-") and any(h["stage"] == "READY_FOR_APPROVAL" for h in v.get("history", [])))
             recent = [topic(k) for _, k in made[-3:] if os.path.exists(os.path.join(edir, k + ".json"))]
+            # Animal rotation (owner, 2026-12-17: "at least 15-20 species, and rotate"): an episode waits while its animal
+            # narrated one of the last 2 made clips (or one picked this run); it still runs if nothing else is left.
+            animal = lambda e: json.load(open(os.path.join(edir, e + ".json"))).get("animal", "")
+            recent_a = [animal(k) for _, k in made[-2:] if os.path.exists(os.path.join(edir, k + ".json"))]
             ids = []
             for e in ready:
                 if len(ids) >= left: break
                 if topic(e) == "screens" and "screens" in recent + [topic(i) for i in ids]: continue
+                if animal(e) in recent_a + [animal(i) for i in ids]: continue
                 ids.append(e)
             for e in ready:
                 if len(ids) < left and e not in ids: ids.append(e)

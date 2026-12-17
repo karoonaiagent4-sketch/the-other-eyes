@@ -1,0 +1,381 @@
+{
+ "id": "CX-025",
+ "series": "BEACH BEAT",
+ "issue": "#1",
+ "animal": "seagull",
+ "topic": "food",
+ "premise": "A SEAGULL'S REPORT: THE MAN WITH THE CHIPS",
+ "title": "A seagull waits for one second of eye contact #Shorts",
+ "description": "Beach Beat, report one: a man buys chips at the beach and will not stop staring at the seagull. The seagull can wait.",
+ "synopsis_th": "ผู้ชายซื้อเฟรนช์ฟรายส์ที่ชายหาดแล้วจ้องนกนางนวลไม่วางตา จนหมาเห่าทำให้เขาหันไป ฟรายส์ก็หายทันที เกร็ด: นกนางนวลเข้าหาอาหารช้าลงเมื่อคนจ้องมัน",
+ "hashtags": [
+  "#Beachbeat",
+  "#seagull",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more beach beat",
+ "hook": "WHY IS HE\nSTARING AT ME?!",
+ "lines": [
+  "A man buys chips at the beach. He keeps staring at me.",
+  "I'm a seagull. Those chips are my business.",
+  "Real fact at the end.",
+  "He eats one chip. He watches me.",
+  "I step closer. He stares harder.",
+  "So I wait. Very patient. Very casual.",
+  "A dog barks. He looks away.",
+  "Chips: gone.",
+  "Real fact: gulls take longer to approach your food when you stare at them.",
+  "So keep staring. Because every day,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 6,
+   "dt": 1.4
+  }
+ ],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Gulls take longer to approach",
+   "food when a human stares."
+  ],
+  "cite": "Goumas et al. (2019), Biology Letters 15: 20190405"
+ },
+ "sources": [
+  "Goumas, M. et al. (2019). Herring gulls respond to human gaze direction. Biology Letters 15: 20190405. Summary: https://www.exeter.ac.uk/research/centres/ics/research/environment/herring_gulls/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 330,
+     "y": 1230,
+     "s": 0.8
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 330,
+     "y": 1230,
+     "s": 0.8
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 330,
+     "y": 1230,
+     "s": 0.8
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "STARE.",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "dots",
+     "x": 800,
+     "y": 600,
+     "from": 5
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "text",
+     "s": "WOOF!",
+     "x": 820,
+     "y": 560,
+     "size": 90,
+     "color": "red",
+     "from": 6,
+     "dt": 0.2,
+     "pop": true
+    },
+    {
+     "kind": "chips",
+     "x": 330,
+     "y": 1230,
+     "s": 0.8,
+     "until": 6,
+     "until_dt": 1.4
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "chips",
+     "x": 800,
+     "y": 1500,
+     "s": 0.7
+    }
+   ],
+   "sticker": {
+    "text": "CHIPS: GONE.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 330,
+     "y": 1230,
+     "s": 0.8
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

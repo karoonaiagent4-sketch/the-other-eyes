@@ -1,0 +1,422 @@
+{
+ "id": "CX-027",
+ "series": "BUNNY BRIEF",
+ "issue": "#1",
+ "animal": "rabbit",
+ "topic": "office",
+ "premise": "A RABBIT'S REPORT: THE PEN CHEWER",
+ "title": "My rabbit fixed my pen-chewing habit #Shorts",
+ "description": "Bunny Brief, issue one: the human chews her pen all day. The rabbit chews everything all day, but for a reason.",
+ "synopsis_th": "คนกัดปากกาทั้งวันเวลาคิดงานหรือเครียด กระต่ายเลยเอาแครอทมาให้แทน เกร็ด: ฟันกระต่ายไม่หยุดยาว การแทะช่วยให้ฟันสั้นพอดี",
+ "hashtags": [
+  "#Bunnybrief",
+  "#rabbit",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bunny brief",
+ "hook": "WHY IS SHE\nEATING A PEN?!",
+ "lines": [
+  "My human chews her pen all day. I chew everything all day.",
+  "I'm her rabbit. We have the same hobby.",
+  "Real fact at the end.",
+  "She chews when she's thinking. She chews when she's stressed.",
+  "Her pen looks terrible.",
+  "So I bring her a carrot. Try this instead.",
+  "She takes it. She chews it. Pen: saved.",
+  "We crunch together.",
+  "Real fact: a rabbit's teeth never stop growing. Chewing keeps them short.",
+  "So I have to chew. But somehow,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "A rabbit's teeth never stop growing.",
+   "Chewing keeps them short."
+  ],
+  "cite": "Encyclopaedia Britannica, 'Lagomorph'"
+ },
+ "sources": [
+  "Encyclopaedia Britannica. Lagomorph: ever-growing incisors. https://www.britannica.com/animal/lagomorph"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.0
+    },
+    {
+     "kind": "rabbit",
+     "x": 880,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "rabbit",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.0
+    },
+    {
+     "kind": "rabbit",
+     "x": 880,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "THINKING",
+     "x": 260,
+     "y": 560,
+     "from": 3,
+     "dt": 0.3,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "STRESSED",
+     "x": 820,
+     "y": 560,
+     "from": 3,
+     "dt": 1.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.0
+    },
+    {
+     "kind": "rabbit",
+     "x": 880,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "POOR PEN",
+     "x": 540,
+     "y": 560,
+     "from": 4,
+     "dt": 0.3,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "rabbit",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "carrot",
+     "x": 800,
+     "y": 1100,
+     "s": 1.2
+    }
+   ],
+   "sticker": {
+    "text": "TRY THIS.",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.0
+    },
+    {
+     "kind": "carrot",
+     "x": 400,
+     "y": 950,
+     "s": 0.8
+    },
+    {
+     "kind": "text",
+     "s": "CRUNCH!",
+     "x": 540,
+     "y": 520,
+     "size": 80,
+     "color": "yel",
+     "from": 6,
+     "dt": 1.0,
+     "pop": true
+    },
+    {
+     "kind": "rabbit",
+     "x": 880,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "rabbit",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "CRUNCH.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "rabbit",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "office",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 600,
+     "s": 0.85,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "desk",
+     "y": 1200
+    },
+    {
+     "kind": "laptop",
+     "x": 540,
+     "y": 1080,
+     "s": 1.0
+    },
+    {
+     "kind": "rabbit",
+     "x": 880,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

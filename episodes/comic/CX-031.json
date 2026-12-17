@@ -1,0 +1,363 @@
+{
+ "id": "CX-031",
+ "series": "SLOW NEWS",
+ "issue": "#1",
+ "animal": "tortoise",
+ "topic": "rushing",
+ "premise": "A TORTOISE'S REPORT: MY HUMAN IN A HURRY",
+ "title": "My tortoise taught me to slow down #Shorts",
+ "description": "Slow News, issue one: the human is in a hurry from morning to night. The tortoise has never been in a hurry in its life.",
+ "synopsis_th": "คนรีบทุกอย่างทั้งวันจนลืมกุญแจ เต่าเดินช้าๆ ให้ดูจนเธอนั่งลงหายใจ เกร็ด: โจนาธาน เต่ายักษ์ อายุมากกว่า 190 ปี",
+ "hashtags": [
+  "#Slownews",
+  "#tortoise",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more slow news",
+ "hook": "WHY IS SHE\nALWAYS RUSHING?!",
+ "lines": [
+  "My human stood at the microwave and said: hurry up.",
+  "I'm her tortoise. I've never said hurry up.",
+  "Real fact at the end.",
+  "She runs to the bus. Then the shop.",
+  "She runs back because she forgot her keys.",
+  "So I take one slow step. Then another.",
+  "She sits down and watches me. She breathes.",
+  "First calm moment all week.",
+  "Real fact: Jonathan, a giant tortoise, is over 190 years old. No rush.",
+  "So slow down. Like this morning, when"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.6,
+  "6": 0.45
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Jonathan the giant tortoise",
+   "is over 190 years old."
+  ],
+  "cite": "Guinness World Records, 'Oldest land animal (living)'"
+ },
+ "sources": [
+  "Guinness World Records. Oldest land animal (living): Jonathan the tortoise. https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "MICROWAVE 0:42",
+     "x": 330,
+     "y": 520,
+     "bg": "cyan"
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1040,
+     "s": 0.8,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "BUS!",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.3,
+     "bg": "yel"
+    },
+    {
+     "kind": "tag",
+     "s": "SHOP!",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.2,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "KEYS!",
+     "x": 700,
+     "y": 560,
+     "from": 4,
+     "dt": 0.8,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1000,
+     "s": 0.8,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "STEP.",
+    "at": 5,
+    "dt": 1.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1000,
+     "s": 0.8,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "CALM.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1250,
+     "s": 0.68,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "MICROWAVE 0:42",
+     "x": 330,
+     "y": 520,
+     "bg": "cyan"
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

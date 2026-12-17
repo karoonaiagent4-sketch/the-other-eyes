@@ -1,0 +1,391 @@
+{
+ "id": "CX-026",
+ "series": "CHEEK REPORT",
+ "issue": "#1",
+ "animal": "hamster",
+ "topic": "travel",
+ "premise": "A HAMSTER'S REPORT: THE THREE-BAG WEEKEND",
+ "title": "My hamster packs lighter than I do #Shorts",
+ "description": "Cheek Report, issue one: the human packs three bags for two days. The hamster packs everything in its face.",
+ "synopsis_th": "คนจัดกระเป๋าไปเที่ยวสุดสัปดาห์ต้องใช้สามใบและปิดไม่ลง แฮมสเตอร์เลยโชว์การเก็บของในแก้ม เกร็ด: กระพุ้งแก้มแฮมสเตอร์ยืดได้ยาวไปถึงไหล่",
+ "hashtags": [
+  "#Cheekreport",
+  "#hamster",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more cheek report",
+ "hook": "WHO NEEDS\nTHREE BAGS?!",
+ "lines": [
+  "My human packed for a weekend trip. She needed three bags.",
+  "I'm her hamster. I pack everything in my face.",
+  "Real fact at the end.",
+  "Shoes. More shoes. A pillow, just in case.",
+  "She sits on the suitcase. It won't close.",
+  "So I show her how it's done. Watch the cheeks.",
+  "One sunflower seed. Ten. Twenty. Zero bags.",
+  "She is jealous.",
+  "Real fact: a hamster's cheek pouches can stretch back to its shoulders.",
+  "So pack like a hamster. Last weekend,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Hamster cheek pouches can stretch",
+   "back to the shoulders."
+  ],
+  "cite": "Encyclopaedia Britannica, 'Hamster'"
+ },
+ "sources": [
+  "Encyclopaedia Britannica. Hamster (rodent): cheek pouches. https://www.britannica.com/animal/hamster"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "box",
+     "x": 560,
+     "y": 1480,
+     "s": 0.8,
+     "kw": {
+      "label": "BAG 1"
+     }
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "box",
+     "x": 600,
+     "y": 1480,
+     "s": 0.8,
+     "kw": {
+      "label": "BAG 1"
+     }
+    },
+    {
+     "kind": "shoes",
+     "x": 600,
+     "y": 1150,
+     "s": 0.8,
+     "from": 3,
+     "dt": 0.3
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "A PILLOW?!",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 1.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "box",
+     "x": 560,
+     "y": 1480,
+     "s": 0.8,
+     "kw": {
+      "label": "BAG 3"
+     },
+     "anim": [
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "WATCH THIS.",
+    "at": 5,
+    "dt": 0.6,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "counter",
+     "fmt": "SEEDS: {}",
+     "n0": 1,
+     "n1": 20,
+     "over": [
+      6,
+      7
+     ],
+     "x": 540,
+     "y": 560
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "cheeks": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "JEALOUS.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "box",
+     "x": 560,
+     "y": 1480,
+     "s": 0.8,
+     "kw": {
+      "label": "BAG 1"
+     }
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

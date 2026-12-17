@@ -2516,6 +2516,14 @@
       "errors": [
         "pollReplies: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json"
       ]
+    },
+    {
+      "at": "2026-12-17T15:32:16.485Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "sendApprovalEmailIfDue: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/ready.json",
+        "enqueueApproved: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/config/settings.json"
+      ]
     }
   ],
   "paused": false,

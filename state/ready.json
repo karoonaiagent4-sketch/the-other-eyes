@@ -771,6 +771,108 @@
         "9x16": 17007467128
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-013",
+      "title": "My cat's field notes on the fancy bed I bought #Shorts",
+      "synopsis_th": "คนซื้อที่นอนแมวราคา 80 ดอลลาร์ แต่แมวเลือกนอนในกล่องที่ใส่มา เกร็ด: ในการทดลองที่ศูนย์พักพิง แมวที่มีกล่องให้ซ่อนหายเครียดเร็วกว่า",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "5833226963346591198a27e4907f91e58029625da04305225e1ae0559ae1c14c",
+      "copy_hash": "c83beec51adc17de118f24662078bfdffb6111a293350fe2b5959555b64badea",
+      "copy": {
+        "youtube": {
+          "title": "My cat's field notes on the fancy bed I bought #Shorts",
+          "description": "Field notes, day 418: the human bought a soft purple bed. It cost eighty dollars. It came in a box.\n\nReal fact: Shelter cats with a hiding box got less stressed, faster.\nSources:\n• Vinke, C. M., Godijn, L. M. & van der Leij, W. J. R. (2014). Will a hiding box provide stress reduction for shelter cats? Applied Animal Behaviour Science 160: 86-93. https://research-portal.uu.nl/en/publications/will-a-hiding-box-provide-stress-reduction-for-shelter-cats/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat's field notes on the fancy bed I bought #Shorts\n\nField notes, day 418: the human bought a soft purple bed. It cost eighty dollars. It came in a box.\n\nReal fact: Shelter cats with a hiding box got less stressed, faster.\nSources:\n• Vinke, C. M., Godijn, L. M. & van der Leij, W. J. R. (2014). Will a hiding box provide stress reduction for shelter cats? Applied Animal Behaviour Science 160: 86-93. https://research-portal.uu.nl/en/publications/will-a-hiding-box-provide-stress-reduction-for-shelter-cats/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.1 s, -15.6 LUFS, 10.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-013_16x9_v1.mp4",
+        "9x16": "CX-013_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "c69006b76437a296e9f8e33f1df8497bc25a76956eb5c394636e56af7f773f45",
+        "9x16": "c69006b76437a296e9f8e33f1df8497bc25a76956eb5c394636e56af7f773f45"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17071451717,
+        "9x16": 17072190503
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-014",
+      "title": "My dog's report on the pillow incident #Shorts",
+      "synopsis_th": "คนกลับบ้านมาเจอขนหมอนเต็มบ้าน หมาทำหน้ารู้สึกผิดจนคนหัวเราะ เกร็ด: หน้ารู้สึกผิดของหมาส่วนใหญ่เป็นปฏิกิริยาต่อการถูกดุ ไม่ใช่ความรู้สึกผิด",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "678fa215faa1a8db24a98e1a68dfaf1e17cb41f4e288f67dcb35f56023a8082c",
+      "copy_hash": "239b5aaa69ac2139e3498b810a6ea0f64e230f03c53214814113e41e0ebea052",
+      "copy": {
+        "youtube": {
+          "title": "My dog's report on the pillow incident #Shorts",
+          "description": "Daily report from Agent Biscuit: the human came home, there were feathers everywhere, and nobody knows how.\n\nReal fact: The 'guilty look' is mostly a reaction to being scolded.\nSources:\n• Horowitz, A. (2009). Disambiguating the \"guilty look\": salient prompts to a familiar dog behaviour. Behavioural Processes 81(3): 447-452. https://pubmed.ncbi.nlm.nih.gov/19520245/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog's report on the pillow incident #Shorts\n\nDaily report from Agent Biscuit: the human came home, there were feathers everywhere, and nobody knows how.\n\nReal fact: The 'guilty look' is mostly a reaction to being scolded.\nSources:\n• Horowitz, A. (2009). Disambiguating the \"guilty look\": salient prompts to a familiar dog behaviour. Behavioural Processes 81(3): 447-452. https://pubmed.ncbi.nlm.nih.gov/19520245/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.22 s, -15.3 LUFS, 12.3 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-014_16x9_v1.mp4",
+        "9x16": "CX-014_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "0b123eb8a888d39bd4e3e58a26ed0236fc1fb0d8374c2e75ff35cbfcc735485d",
+        "9x16": "0b123eb8a888d39bd4e3e58a26ed0236fc1fb0d8374c2e75ff35cbfcc735485d"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17072020909,
+        "9x16": 17071846427
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

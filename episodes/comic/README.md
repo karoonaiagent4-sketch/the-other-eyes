@@ -7,7 +7,9 @@ Chatterbox with "voice 2" (`assets/voice/ref_heart.wav`, a synthetic reference v
 and queues them for the usual 14:30 approval email. `worker/comic_engine.py` renders one file.
 
 Series so far: BENCH REVIEWS (pigeon), FIELD NOTES (cat "Mochi"), DAILY REPORT (dog "Agent Biscuit"), NIGHT SHIFT (owl),
-BOWL VIEW (goldfish), TANK NOTES (octopus), ZOO REPORT (penguin), FARM FILES (goat), REPEAT AFTER ME (parrot).
+BOWL VIEW (goldfish), TANK NOTES (octopus), ZOO REPORT (penguin), FARM FILES (goat), REPEAT AFTER ME (parrot),
+COOP NEWS (chicken), SKY WATCH (crow), POND POST (duck), BEACH BEAT (seagull), CHEEK REPORT (hamster), BUNNY BRIEF (rabbit),
+NUT NEWS (squirrel), MOO MINUTES (cow), STABLE TALK (horse), SLOW NEWS (tortoise), LILY PAD LOG (frog).
 
 ## Animals: rotate through the whole cast (owner, 2026-12-17)
 
@@ -17,7 +19,7 @@ goldfish (in its bowl), tortoise, octopus, frog. Set `animal` to the narrator's 
 in a loop: every animal narrates once before any animal repeats, then the round starts again. An episode whose animal
 the current round has already used waits, so keep at least one unmade episode for every animal not yet used this round
 (the run prints which animals are missing, and makes the next episode anyway rather than miss a day).
-Extra backgrounds: `aquarium`, `snow`. Extra prop: `jar`.
+Extra backgrounds: `aquarium`, `snow`, `beach`. Extra props: `jar`, `chips`, `carrot`.
 
 ## Story rules: easy to follow for a global audience (owner, 2026-12-12)
 

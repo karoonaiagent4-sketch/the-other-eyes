@@ -378,3 +378,34 @@ def snow(ctx):
 
 PROPS = {"jar": jar}
 BACKGROUNDS = {"aquarium": aquarium, "snow": snow}
+
+
+def chips(ctx, x, y, s=1.0):
+    _start(ctx, x, y, s)
+    for i in range(7):
+        rrect(ctx, -70 + i * 20, -150 - (i % 3) * 25, 18, 110, 5); stroke_fill(ctx, CYEL, 4)
+    ctx.move_to(-90, -80); ctx.line_to(90, -80); ctx.line_to(55, 80); ctx.line_to(-55, 80); ctx.close_path(); stroke_fill(ctx, RED)
+    ctx.restore()
+
+
+def carrot(ctx, x, y, s=1.0):
+    _start(ctx, x, y, s)
+    for a in (-0.4, 0, 0.4):
+        ctx.save(); ctx.translate(0, -110); ctx.rotate(a); ellipse(ctx, 0, -40, 16, 45); stroke_fill(ctx, (0.35, 0.70, 0.30), 4); ctx.restore()
+    ctx.move_to(-40, -110); ctx.curve_to(-35, -40, -10, 60, 0, 120); ctx.curve_to(10, 60, 35, -40, 40, -110); ctx.close_path(); stroke_fill(ctx, ORANGE)
+    ctx.restore()
+
+
+def beach(ctx):
+    from comic_art import W, H
+    ctx.set_source_rgb(0.70, 0.86, 0.95); ctx.paint()
+    ctx.rectangle(0, 1050, W, 250); ctx.set_source_rgb(0.25, 0.55, 0.80); ctx.fill()
+    for i in range(6):
+        ctx.move_to(i * 200 + 20, 1120 + (i % 2) * 60); ctx.curve_to(i * 200 + 60, 1100 + (i % 2) * 60, i * 200 + 100, 1100 + (i % 2) * 60, i * 200 + 140, 1120 + (i % 2) * 60)
+        ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(6); ctx.stroke()
+    ctx.rectangle(0, 1300, W, H - 1300); ctx.set_source_rgb(0.96, 0.88, 0.66); ctx.fill()
+    ctx.arc(860, 300, 90, 0, 2 * math.pi); ctx.set_source_rgb(1.0, 0.85, 0.3); ctx.fill()
+
+
+PROPS.update({"chips": chips, "carrot": carrot})
+BACKGROUNDS["beach"] = beach

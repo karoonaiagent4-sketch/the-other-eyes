@@ -1,0 +1,362 @@
+{
+ "id": "CX-029",
+ "series": "MOO MINUTES",
+ "issue": "#1",
+ "animal": "cow",
+ "topic": "cleaning",
+ "premise": "A COW'S REPORT: THE FARMER'S TRASH",
+ "title": "My cow is tidier than my farmer #Shorts",
+ "description": "Moo Minutes, item one: the farmer drops his wrappers everywhere. The cow, meanwhile, has her own toilet.",
+ "synopsis_th": "ชาวนาทิ้งขยะเรี่ยราดทั่วฟาร์ม วัวเลยเดินไปเข้าห้องน้ำวัวของตัวเองให้ดู จนเขาอายแล้วเก็บขยะ เกร็ด: ในงานวิจัย ลูกวัวเรียนรู้การใช้คอกห้องน้ำที่ชื่อ MooLoo ได้",
+ "hashtags": [
+  "#Moominutes",
+  "#cow",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more moo minutes",
+ "hook": "A COW WITH\nA TOILET?!",
+ "lines": [
+  "My farmer drops trash everywhere. Meanwhile, I use a toilet.",
+  "I'm a cow. Yes, a toilet.",
+  "Real fact at the end.",
+  "Snack wrapper: on the grass. Can: on the grass.",
+  "He says: I'll get it later.",
+  "So I walk to my little toilet stall. Very proudly.",
+  "He watches me. Then he picks up every wrapper.",
+  "Shamed by a cow.",
+  "Real fact: in a study, calves learned to use a toilet stall called the MooLoo.",
+  "Clean farm, happy cow. Honestly,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Calves learned to use",
+   "a toilet stall: the MooLoo."
+  ],
+  "cite": "Dirksen et al. (2021), Current Biology 31: R1033-R1034"
+ },
+ "sources": [
+  "Dirksen, N. et al. (2021). Learned control of urinary reflexes in cattle to help reduce greenhouse gas emissions. Current Biology 31(18): R1033-R1034. Summary: https://www.eurekalert.org/news-releases/927878"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1040,
+     "s": 1.2,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "WRAPPER",
+     "x": 300,
+     "y": 1220,
+     "from": 3,
+     "dt": 0.3,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "CAN",
+     "x": 560,
+     "y": 1290,
+     "from": 3,
+     "dt": 1.6,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "LATER...",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "box",
+     "x": 870,
+     "y": 1420,
+     "s": 0.55,
+     "kw": {
+      "label": "MOOLOO"
+     }
+    }
+   ],
+   "sticker": {
+    "text": "PROUDLY.",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "box",
+     "x": 600,
+     "y": 1500,
+     "s": 0.6,
+     "kw": {
+      "label": "TRASH"
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "SHAMED.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1170,
+     "s": 1.02,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

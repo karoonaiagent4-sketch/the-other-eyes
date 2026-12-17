@@ -1,0 +1,685 @@
+{
+ "id": "CX-024",
+ "series": "POND POST",
+ "issue": "#1",
+ "animal": "duck",
+ "topic": "walks",
+ "premise": "A DUCK'S REPORT: THE MAN MY DUCKLINGS FOLLOWED",
+ "title": "My ducklings followed a stranger to the bakery #Shorts",
+ "description": "Pond Post, issue one: a man walks past the pond and five ducklings decide he is their new mum. Their real mum has notes.",
+ "synopsis_th": "ลูกเป็ดห้าตัวเดินตามผู้ชายเสื้อน้ำเงินไปถึงร้านขนม แม่เป็ดต้องร้องเรียก เขาเลยพาลูกเป็ดกลับมาส่ง เกร็ด: ลูกเป็ดมักเดินตามสิ่งเคลื่อนไหวแรกที่เห็นหลังฟักออกจากไข่",
+ "hashtags": [
+  "#Pondpost",
+  "#duck",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more pond post",
+ "hook": "WHY ARE THEY\nFOLLOWING HIM?!",
+ "lines": [
+  "A man in a blue coat walked by. My ducklings followed him.",
+  "I'm their mother duck. I'm not impressed.",
+  "Real fact at the end.",
+  "He walks to the bakery. My five ducklings follow.",
+  "He stops. They stop.",
+  "So I quack. Very loudly. Come back here.",
+  "He turns around and walks them home to me.",
+  "Nice man. Very blue coat.",
+  "Real fact: ducklings tend to follow the first moving thing they see after hatching.",
+  "So keep your coat plain. Yesterday,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 0.4,
+   "n": 3,
+   "gap": 0.35
+  }
+ ],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Ducklings tend to follow the first",
+   "moving thing they see after hatching."
+  ],
+  "cite": "Lorenz (1935), Journal fur Ornithologie 83: 137-213"
+ },
+ "sources": [
+  "Lorenz, K. (1935). Der Kumpan in der Umwelt des Vogels. Journal fur Ornithologie 83: 137-213 (the first description of imprinting)."
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 560,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 630,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 700,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 770,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 840,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 860,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 300,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 3,
+      "from": [
+       560,
+       1400
+      ],
+      "to": [
+       300,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 370,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 3,
+      "from": [
+       630,
+       1400
+      ],
+      "to": [
+       370,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 440,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 3,
+      "from": [
+       700,
+       1400
+      ],
+      "to": [
+       440,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 510,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 3,
+      "from": [
+       770,
+       1400
+      ],
+      "to": [
+       510,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 580,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 3,
+      "from": [
+       840,
+       1400
+      ],
+      "to": [
+       580,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 860,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "BAKERY",
+     "x": 760,
+     "y": 560,
+     "from": 3,
+     "dt": 0.4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 300,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 370,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 440,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 510,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 580,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 860,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "STOP.",
+    "at": 4,
+    "dt": 0.3,
+    "y": 900
+   }
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "QUACK!",
+    "at": 5,
+    "dt": 0.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 560,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 6,
+      "from": [
+       300,
+       1400
+      ],
+      "to": [
+       560,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 630,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 6,
+      "from": [
+       370,
+       1400
+      ],
+      "to": [
+       630,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 700,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 6,
+      "from": [
+       440,
+       1400
+      ],
+      "to": [
+       700,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 770,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 6,
+      "from": [
+       510,
+       1400
+      ],
+      "to": [
+       770,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 840,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ],
+     "move": {
+      "at": 6,
+      "from": [
+       580,
+       1400
+      ],
+      "to": [
+       840,
+       1400
+      ],
+      "dur": 2.0
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 860,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "VERY BLUE.",
+    "at": 7,
+    "dt": 0.5,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 560,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 630,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 700,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 770,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 840,
+     "y": 1400,
+     "s": 0.18,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "kind": "duck",
+     "x": 860,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "id": "CX-023",
+ "series": "SKY WATCH",
+ "issue": "#1",
+ "animal": "crow",
+ "topic": "neighbours",
+ "premise": "A CROW'S REPORT: THE NEIGHBOUR'S NAME",
+ "title": "A crow helps my human remember a name #Shorts",
+ "description": "Sky Watch, report one: two neighbours have waved at each other for years. Neither knows the other's name. The crow on the roof does.",
+ "synopsis_th": "คนกับเพื่อนบ้านโบกมือทักกันทุกเช้าแต่จำชื่อกันไม่ได้ อีกาเลยบินไปเคาะป้ายชื่อที่ตู้จดหมายให้ เกร็ด: อีกาจำหน้าคนได้นานหลายปี",
+ "hashtags": [
+  "#Skywatch",
+  "#crow",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more sky watch",
+ "hook": "WHAT'S HIS\nNAME AGAIN?!",
+ "lines": [
+  "My human forgot her neighbour's name. Again.",
+  "I'm the crow on her roof. I never forget a face.",
+  "Real fact at the end.",
+  "She waves at him every morning. Hi, um... you!",
+  "He waves back. Hi, um... you!",
+  "So I fly to his mailbox and tap the name.",
+  "She reads it. Hi, Dave!",
+  "Dave is thrilled.",
+  "Real fact: crows can remember a human face for years.",
+  "I know every face here. But somehow,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 5,
+   "dt": 1.0,
+   "n": 2,
+   "gap": 0.2
+  }
+ ],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Crows can remember",
+   "a human face for years."
+  ],
+  "cite": "Marzluff et al. (2010), Animal Behaviour 79: 699-707"
+ },
+ "sources": [
+  "Marzluff, J. M. et al. (2010). Lasting recognition of threatening people by wild American crows. Animal Behaviour 79(3): 699-707. Summary: https://www.washington.edu/news/2012/09/10/crows-react-to-threats-in-human-like-way/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 280,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 560,
+     "y": 1350,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 280,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 560,
+     "y": 1350,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "HI, UM... YOU!",
+     "x": 300,
+     "y": 560,
+     "from": 3,
+     "dt": 0.8,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 280,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 560,
+     "y": 1350,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "HI, UM... YOU!",
+     "x": 780,
+     "y": 560,
+     "from": 4,
+     "dt": 0.4,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "DAVE",
+     "x": 540,
+     "y": 600,
+     "size": 70,
+     "bg": "yel",
+     "from": 5,
+     "dt": 1.2
+    }
+   ],
+   "sticker": {
+    "text": "TAP TAP!",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 280,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "bubble",
+     "s": "HI, DAVE!",
+     "x": 420,
+     "y": 560,
+     "tail": [
+      300,
+      680
+     ],
+     "from": 6,
+     "dt": 0.5
+    },
+    {
+     "kind": "crow",
+     "x": 560,
+     "y": 1350,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "THRILLED.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 280,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 560,
+     "y": 1350,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

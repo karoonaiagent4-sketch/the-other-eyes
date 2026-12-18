@@ -873,6 +873,108 @@
         "9x16": 17105330118
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-016",
+      "title": "An owl watches my late-night key hunt #Shorts",
+      "synopsis_th": "นกฮูกนอกหน้าต่างดูคนหากุญแจทั่วบ้าน หมุนตัวหาจนเวียนหัว สุดท้ายกุญแจอยู่ในมือตัวเองตลอด เกร็ด: นกฮูกหันหัวได้ราว 270 องศา",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "fcf6efd242b53236f72bf7ad772105739890fa85f503d50e10b7f9d9bb701cff",
+      "copy_hash": "575ecbd68e151644365310118dd157a2cb95f93a2da08c22512c948f60eaa674",
+      "copy": {
+        "youtube": {
+          "title": "An owl watches my late-night key hunt #Shorts",
+          "description": "Night Shift, report one: the owl outside the window watches a human look everywhere for her keys. Everywhere except one place.\n\nReal fact: Owls can turn their heads about 270 degrees.\nSources:\n• de Kok-Mercado, F. et al. (2013). Adaptations of the owl's cervical and cephalic arteries in relation to extreme neck rotation. Science 339(6119): 514. Summary: https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#NightShift #owl #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "An owl watches my late-night key hunt #Shorts\n\nNight Shift, report one: the owl outside the window watches a human look everywhere for her keys. Everywhere except one place.\n\nReal fact: Owls can turn their heads about 270 degrees.\nSources:\n• de Kok-Mercado, F. et al. (2013). Adaptations of the owl's cervical and cephalic arteries in relation to extreme neck rotation. Science 339(6119): 514. Summary: https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#NightShift #owl #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.41 s, -15.4 LUFS, 11.1 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-016_16x9_v1.mp4",
+        "9x16": "CX-016_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "59574c1aae934825838a0da49a86553c291237c68350592e2544a079aa81bf53",
+        "9x16": "59574c1aae934825838a0da49a86553c291237c68350592e2544a079aa81bf53"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17187040046,
+        "9x16": 17185479358
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-017",
+      "title": "My goldfish remembers more than I do #Shorts",
+      "synopsis_th": "คนเดินเข้าครัวแล้วลืมว่าเข้ามาทำอะไร ปลาทองเลยว่ายไปมุมให้อาหารเป็นใบ้ เกร็ด: ปลาทองไม่ได้ความจำสามวินาที มันจำเรื่องต่างๆ ได้เป็นเดือน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "8ca179bfb4841bb965b50b51e6453dad0031221138f6b1ffc15a9c5cbd3402bc",
+      "copy_hash": "e95e427b8b5e66f053a937bd6fc9cf15de3970e35bca25ad3e6ab49aed794f3e",
+      "copy": {
+        "youtube": {
+          "title": "My goldfish remembers more than I do #Shorts",
+          "description": "Bowl View, episode one: the human walks into the kitchen and forgets why. The goldfish, famous for forgetting, does not.\n\nReal fact: No three-second memory: fish remember for months.\nSources:\n• Brown, C. (2015). Fish intelligence, sentience and ethics. Animal Cognition 18: 1-17. https://link.springer.com/content/pdf/10.1007%2Fs10071-014-0761-0.pdf\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BowlView #goldfish #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My goldfish remembers more than I do #Shorts\n\nBowl View, episode one: the human walks into the kitchen and forgets why. The goldfish, famous for forgetting, does not.\n\nReal fact: No three-second memory: fish remember for months.\nSources:\n• Brown, C. (2015). Fish intelligence, sentience and ethics. Animal Cognition 18: 1-17. https://link.springer.com/content/pdf/10.1007%2Fs10071-014-0761-0.pdf\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BowlView #goldfish #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.6 s, -15.2 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-017_16x9_v1.mp4",
+        "9x16": "CX-017_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "bce349b45043ee28d0669ea09937b1dee06560655eff0e6f9a5e32d6513e8f77",
+        "9x16": "bce349b45043ee28d0669ea09937b1dee06560655eff0e6f9a5e32d6513e8f77"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17187045048,
+        "9x16": 17185829914
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

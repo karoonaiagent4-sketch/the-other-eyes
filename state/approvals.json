@@ -2541,6 +2541,16 @@
         "pollReplies: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json",
         "enqueueApproved: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/config/settings.json"
       ]
+    },
+    {
+      "at": "2026-12-18T05:00:17.022Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-012",
+      "trashed": [
+        "1HwtZOU9PZhS_gh3u9j-zq1oNUeCAGgja",
+        "1GsQA0lNmit1Mba1S0pXumqNHY46Uc_my"
+      ],
+      "missing": []
     }
   ],
   "paused": false,
@@ -2914,6 +2924,14 @@
           "url": "https://drive.google.com/file/d/1GsQA0lNmit1Mba1S0pXumqNHY46Uc_my/view",
           "driveId": "1GsQA0lNmit1Mba1S0pXumqNHY46Uc_my"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-18T05:00:17.022Z",
+        "trashed": [
+          "1HwtZOU9PZhS_gh3u9j-zq1oNUeCAGgja",
+          "1GsQA0lNmit1Mba1S0pXumqNHY46Uc_my"
+        ],
+        "missing": []
       }
     },
     "CX-013": {

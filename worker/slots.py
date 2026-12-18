@@ -28,8 +28,9 @@ def assign(ready, publish, slots, now):
     free = (t for t in slot_times(slots, now.astimezone(BKK).date()) if t > now and iso(t) not in taken)
     out = {}
     for st in ready["stories"]:
-        if st["story_id"] in queued:
-            continue
+        qc = st.get("qc") or {}
+        if st["story_id"] in queued or st.get("review") != "PASS" or qc.get("youtube") != "PASS" or qc.get("facebook") != "PASS":
+            continue   # same readiness rule as the approval email; held stories don't take a slot
         t = next(free, None)
         if t is None:
             break

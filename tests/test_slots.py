@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "worker"))
 import slots as S
 
 now = dt.datetime(2026, 12, 19, 1, 0, tzinfo=dt.timezone.utc)   # 08:00 Bangkok
-ready = lambda *ids: {"stories": [{"story_id": i} for i in ids]}
+ready = lambda *ids: {"stories": [{"story_id": i, "review": "PASS", "qc": {"youtube": "PASS", "facebook": "PASS"}} for i in ids]}
 
 r = ready("CX-010", "CX-011"); out = S.assign(r, {}, ["18:50", "19:00"], now)
 assert out == {"CX-010": "2026-12-19T11:50:00.000Z", "CX-011": "2026-12-19T12:00:00.000Z"}, out
@@ -18,4 +18,7 @@ assert out == {"CX-010": "2026-12-19T12:00:00.000Z", "CX-011": "2026-12-20T11:50
 late = dt.datetime(2026, 12, 19, 12, 30, tzinfo=dt.timezone.utc)
 out = S.assign(ready("A", "B"), {}, ["18:50", "19:00"], late)
 assert out == {"A": "2026-12-20T11:50:00.000Z", "B": "2026-12-20T12:00:00.000Z"}, out
-print("slot tests: 3 checks passed")
+# a story that is not ready for approval does not take a slot
+r = ready("H", "OK"); r["stories"][0]["review"] = "REVISE"
+assert S.assign(r, {}, ["18:50", "19:00"], now) == {"OK": "2026-12-19T11:50:00.000Z"}
+print("slot tests: 4 checks passed")

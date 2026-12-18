@@ -176,3 +176,15 @@ test('cleanupCandidates: only stories posted on both platforms past the grace pe
   assert.deepStrictEqual(C.cleanupCandidates(s, now, 24 * H), ['A']);
   assert.deepStrictEqual(C.cleanupCandidates({}, now, 24 * H), []);
 });
+
+test('one clip per slot: the second approved story takes the next free slot on each platform', () => {
+  const s = fresh();
+  decide(s, C.parseReply('APPROVE'));
+  const o2 = (sid, h) => ({ now: T0 + H, slots: ['18:50', '19:00'], assetHash: h, copyHash: 'c' + sid.slice(-1) });
+  const a = C.enqueuePublish(s, 'STORY-001', 'youtube', o2('STORY-001', 'a1'));
+  const b = C.enqueuePublish(s, 'STORY-002', 'youtube', o2('STORY-002', 'a2'));
+  const c = C.enqueuePublish(s, 'STORY-001', 'facebook', o2('STORY-001', 'a1'));
+  assert.ok(a.ok && b.ok && c.ok);
+  assert.strictEqual(b.slot - a.slot, 10 * 60e3, 'STORY-002 at 19:00, ten minutes after STORY-001 at 18:50');
+  assert.strictEqual(c.slot, a.slot, 'the other platform has its own slots');
+});

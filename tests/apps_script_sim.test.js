@@ -132,7 +132,7 @@ test('simulated day: email, reply approval, forged reply, click approval, duplic
   st = W.get('state/approvals.json');
   assert.deepStrictEqual(Object.keys(st.publish).sort(), ['STORY-001:facebook', 'STORY-001:youtube', 'STORY-002:facebook', 'STORY-002:youtube']);
   assert.strictEqual(W.uploads.yt.length, 0, 'nothing uploads before the slot');
-  W.now = Date.parse('2026-12-06T12:01:00Z');               // 19:01 Bangkok
+  W.now = Date.parse('2026-12-06T13:31:00Z');               // 20:31 Bangkok, after both slots (one clip per slot)
   W.ctx.tick();
   st = W.get('state/approvals.json');
   assert.strictEqual(W.uploads.yt.length, 2); assert.strictEqual(W.uploads.fb.length, 2);
@@ -151,7 +151,7 @@ test('asset changed after approval: queued item cancelled, pause stops publishin
   W.reply(st.requests[rid].threadId, OWNER, 'APPROVE', { labels: ['SENT'] });
   W.ctx.tick();
   W.ctx.setPaused(true);
-  W.now = Date.parse('2026-12-06T12:01:00Z');
+  W.now = Date.parse('2026-12-06T13:31:00Z');
   W.ctx.tick();
   assert.strictEqual(W.uploads.yt.length + W.uploads.fb.length, 0, 'paused queue uploads nothing');
   // file re-rendered after approval: publishing refuses the stale approval
@@ -183,7 +183,7 @@ test('wrong YouTube channel: upload held, nothing posted, owner alerted', () => 
   let st = W.get('state/approvals.json'); const rid = Object.keys(st.requests)[0];
   W.reply(st.requests[rid].threadId, OWNER, 'APPROVE', { labels: ['SENT'] });
   W.ctx.tick();
-  W.now = Date.parse('2026-12-06T12:01:00Z');
+  W.now = Date.parse('2026-12-06T13:31:00Z');
   W.ctx.tick();
   st = W.get('state/approvals.json');
   assert.strictEqual(W.uploads.yt.length, 0, 'no upload to the wrong channel');
@@ -199,7 +199,7 @@ test('YouTube not connected: held, never falls back to the script owner account'
   let st = W.get('state/approvals.json'); const rid = Object.keys(st.requests)[0];
   W.reply(st.requests[rid].threadId, OWNER, 'APPROVE', { labels: ['SENT'] });
   W.ctx.tick();
-  W.now = Date.parse('2026-12-06T12:01:00Z');
+  W.now = Date.parse('2026-12-06T13:31:00Z');
   W.ctx.tick();
   st = W.get('state/approvals.json');
   assert.strictEqual(W.uploads.yt.length, 0);

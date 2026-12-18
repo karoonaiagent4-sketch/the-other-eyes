@@ -339,6 +339,45 @@
         "https://www.youtube.com/watch?v=y556dhUHnM8"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-023",
+      "role": "analytics",
+      "created": "2026-12-19",
+      "lesson_en": "Add single‑variable rule to experiment checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "หลีกเลี่ยงการเปลี่ยนหลายตัวแปรพร้อมกันเพื่อให้ผลการทดลองชัดเจน",
+      "evidence": [
+        "https://doi.org/10.1111/j.1420-9101.2004.00792.x"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-024",
+      "role": "story_director",
+      "created": "2026-12-19",
+      "lesson_en": "Match climax sound cue to visual peak",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ทำให้จุดพีคอารมณ์ชัดเจนและเพิ่มการมีส่วนร่วม",
+      "evidence": [
+        "https://openalex.org/W2614466724"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-025",
+      "role": "visual_design",
+      "created": "2026-12-19",
+      "lesson_en": "Add a low‑key lighting entry to the prompt checklist specifying key‑only or optional weak fill",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้แสง low‑key สม่ำเสมอและคอนทราสต์ของสีปลาหมึกชัดเจนขึ้น",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Low-key_lighting"
+      ],
+      "status": "pending"
     }
   ]
 }

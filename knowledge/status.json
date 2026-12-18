@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 02:28 (Asia/Bangkok)",
-  "last_daily": "2026-12-18",
+  "updated": "2026-12-19 02:29 (Asia/Bangkok)",
+  "last_daily": "2026-12-19",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -38,36 +38,36 @@
     },
     "story_director": {
       "name": "Story Director",
-      "topic": "story structure for 60-90 s fiction",
-      "last": "2026-12-16",
+      "topic": "emotional peaks and payoff",
+      "last": "2026-12-19",
       "mode": "learned",
       "why": null,
-      "entries": 9,
+      "entries": 12,
       "by_reliability": {
         "low": 0,
         "medium": 2,
-        "high": 7
+        "high": 10
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 8,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 1
     },
     "visual_design": {
       "name": "Visual Design Agent",
-      "topic": "composition and visual hierarchy",
-      "last": "2026-12-16",
+      "topic": "cinematic lighting in low light scenes",
+      "last": "2026-12-19",
       "mode": "learned",
       "why": null,
-      "entries": 8,
+      "entries": 10,
       "by_reliability": {
         "low": 0,
-        "medium": 5,
-        "high": 3
+        "medium": 6,
+        "high": 4
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 8,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 1
     },
     "editing_sound": {
@@ -140,19 +140,19 @@
     },
     "analytics": {
       "name": "Analytics Agent",
-      "topic": "small-sample statistics and when not to conclude",
-      "last": "2026-12-15",
+      "topic": "experiment design with one variable",
+      "last": "2026-12-19",
       "mode": "learned",
       "why": null,
-      "entries": 6,
+      "entries": 9,
       "by_reliability": {
         "low": 0,
         "medium": 4,
-        "high": 2
+        "high": 5
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 6,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     },
     "learning": {
@@ -173,8 +173,88 @@
       "applied": 1
     }
   },
-  "kb_total": 80,
+  "kb_total": 88,
   "kb_recent": [
+    {
+      "date": "2026-12-19",
+      "agent": "visual_design",
+      "topic": "cinematic lighting in low light scenes",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ดนตรีที่เล่นในฉากอาจทำให้ผู้ชมรับรู้แสงมืดได้ต่างกัน",
+      "url": "https://doi.org/10.3389/fpsyg.2020.02242",
+      "title": "How Soundtracks Shape What We See: Analyzing the Influence of Music on Visual Scenes Through Self-Assessment, Eye Tracking, and Pupillometry"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "visual_design",
+      "topic": "cinematic lighting in low light scenes",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การใช้ low-key lighting จะใช้ไฟหลักเพียงไฟเดียว หรือเพิ่มไฟเติมอ่อน ๆ เท่านั้น",
+      "url": "https://en.wikipedia.org/wiki/Low-key_lighting",
+      "title": "Low-key lighting"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "story_director",
+      "topic": "emotional peaks and payoff",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การสร้างความไม่สมดุลของข้อมูลทำให้การเปิดเผยตอนจบให้ความรู้สึกพอใจ",
+      "url": "https://doi.org/10.1080/25785273.2026.2714690",
+      "title": "Viewer–character information asymmetry as a cultural-creative strategy in global cinema"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "story_director",
+      "topic": "emotional peaks and payoff",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความตึงเครียดเพิ่มการพาตัวเข้าสู่เรื่องและทำให้ผู้ชมจดจำได้ดี",
+      "url": "https://openalex.org/W2614466724",
+      "title": "Suspenseful Narratives and Transportation; Explorations of Individual Difference Factors and Transportation as Predictors of Story-Consistent Attitudes"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "story_director",
+      "topic": "emotional peaks and payoff",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความใส่ใจระหว่างชมช่วยลดความเสียใจหลังจบ",
+      "url": "https://doi.org/10.3390/socsci8030099",
+      "title": "Transportation or Narrative Completion? Attentiveness during Binge-Watching Moderates Regret"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "analytics",
+      "topic": "experiment design with one variable",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube มีฟีเจอร์ Dynamic Thumbnails ที่แสดงหลายภาพพร้อมกัน",
+      "url": "https://www.youtube.com/shorts/cWjLnTM0upU",
+      "title": "New! Dynamic Thumbnails on YouTube"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "analytics",
+      "topic": "experiment design with one variable",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การคำนวณเมตริกขนาดใหญ่ต้องใช้ระบบประมวลผลที่มีประสิทธิภาพ",
+      "url": "https://doi.org/10.14778/3685800.3685823",
+      "title": "Large-Scale Metric Computation in Online Controlled Experiment Platform"
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "analytics",
+      "topic": "experiment design with one variable",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การคำนวณ ROI ในการทดลองออนไลน์มีความซับซ้อนและต้องระมัดระวัง",
+      "url": "https://openalex.org/W2982019379",
+      "title": "ROI Calculation on Online Controlled Experiment"
+    },
     {
       "date": "2026-12-18",
       "agent": "research",
@@ -214,86 +294,6 @@
       "key_point_th": "กลยุทธ์เนื้อหาช่วยกำหนดแผนและจัดการงานอย่างเป็นระบบ",
       "url": "https://en.wikipedia.org/wiki/Content_strategy",
       "title": "Content strategy"
-    },
-    {
-      "date": "2026-12-18",
-      "agent": "head_producer",
-      "topic": "workflow bottlenecks and cycle time",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Ask Studio จะรีเฟรชภาพย่อเก่าแบบอัตโนมัติ ช่วยลดงานซ้ำ",
-      "url": "https://www.youtube.com/shorts/G-1-sriRBMU",
-      "title": "Ask Studio can soon refresh old thumbnails to help you reach a new audience 🔥 #MadeOnYouTube"
-    },
-    {
-      "date": "2026-12-18",
-      "agent": "head_producer",
-      "topic": "workflow bottlenecks and cycle time",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ฟีเจอร์ “Make With AI” ของ Effect Maker สร้างเอฟเฟกต์อัตโนมัติ ลดเวลาการทำมือ",
-      "url": "https://www.youtube.com/watch?v=y556dhUHnM8",
-      "title": "How to Use “Make With AI”in Effect Maker with @varunraikar​"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "final_qc",
-      "topic": "copyright and licences of AI models and sound",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Meta ต้องการป้ายกำกับเนื้อหา AI",
-      "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
-      "title": "Meta: labeling AI-generated content (page changed)"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "final_qc",
-      "topic": "copyright and licences of AI models and sound",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube มีนโยบายคุ้มครองศิลปินเมื่อใช้เสียง AI",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-      "title": "How we're protecting and rewarding artists as AI changes music"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "final_qc",
-      "topic": "copyright and licences of AI models and sound",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "Creative Commons ให้สิทธิ์ใช้เสียง AI อย่างปลอดภัย",
-      "url": "https://en.wikipedia.org/wiki/Creative_Commons_license",
-      "title": "Creative Commons license"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "post_production_review",
-      "topic": "video quality metrics usable without a human",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "โมเดลจัดการจัดเดอร์ให้คะแนนคุณภาพการเคลื่อนไหวใน HDR",
-      "url": "https://doi.org/10.1109/vcip63160.2024.10849796",
-      "title": "Judder Modelling Framework with Perceptual Quality Score Prediction for HDR Videos"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "post_production_review",
-      "topic": "video quality metrics usable without a human",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การประเมินคุณภาพแบบไม่มีอ้างอิงช่วยประเมินเฟรมที่สร้างใหม่โดยอัตโนมัติ",
-      "url": "https://doi.org/10.1109/tcsvt.2025.3540104",
-      "title": "Full-Reference and No-Reference Quality Assessment for Video Frame Interpolation"
-    },
-    {
-      "date": "2026-12-17",
-      "agent": "post_production_review",
-      "topic": "video quality metrics usable without a human",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เมตริกบล็อกการบิดเบือน (PBDM) ตรวจจับอาการบล็อกของวิดีโอได้โดยอัตโนมัติ",
-      "url": "https://doi.org/10.1109/5.982412",
-      "title": "Vision-model-based impairment metric to evaluate blocking artifacts in digital video"
     }
   ],
   "pending": [
@@ -429,6 +429,45 @@
       "why_th": "ตรวจจับความแตกต่างของสีอัตโนมัติจะช่วยให้สีเปลี่ยนของปลาหมึกชัดเจนขึ้นและลดการแก้ไขในขั้นตอนหลัง",
       "evidence": [
         "https://www.youtube.com/watch?v=y556dhUHnM8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-023",
+      "role": "analytics",
+      "created": "2026-12-19",
+      "lesson_en": "Add single‑variable rule to experiment checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "หลีกเลี่ยงการเปลี่ยนหลายตัวแปรพร้อมกันเพื่อให้ผลการทดลองชัดเจน",
+      "evidence": [
+        "https://doi.org/10.1111/j.1420-9101.2004.00792.x"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-024",
+      "role": "story_director",
+      "created": "2026-12-19",
+      "lesson_en": "Match climax sound cue to visual peak",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ทำให้จุดพีคอารมณ์ชัดเจนและเพิ่มการมีส่วนร่วม",
+      "evidence": [
+        "https://openalex.org/W2614466724"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-025",
+      "role": "visual_design",
+      "created": "2026-12-19",
+      "lesson_en": "Add a low‑key lighting entry to the prompt checklist specifying key‑only or optional weak fill",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้แสง low‑key สม่ำเสมอและคอนทราสต์ของสีปลาหมึกชัดเจนขึ้น",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Low-key_lighting"
       ],
       "status": "pending"
     }
@@ -642,39 +681,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-021",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Manually boosting diver bubble sound in multi‑track editing improves audibility compared to automatic ducking",
-      "metric": "Audibility rating from post‑production reviewers (scale 1‑5)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-022",
-      "role": "research",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a lateral‑reading checklist will increase correct identification of factual statements from 60% to 80% in internal reviews",
-      "metric": "Percentage of statements correctly classified as fact, opinion, or unverified",
-      "min_n": 10,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-023",
-      "role": "learning",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a prompt note that requires key sound to be at least 3 dB louder than background will increase average view duration by at least 5 %",
-      "metric": "Average view duration (seconds) on YouTube",
-      "min_n": 10,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-024",
       "role": "story_director",
       "status": "designed",
@@ -747,6 +753,39 @@
       "type": "design_only",
       "hypothesis": "A brief lateral‑reading checklist will raise the accuracy of claim classification.",
       "metric": "Percentage of claims correctly labeled as fact, opinion, or unverified",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-031",
+      "role": "analytics",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Dynamic thumbnails increase video click‑through rate compared to a single static thumbnail",
+      "metric": "Click‑through rate (CTR)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-032",
+      "role": "story_director",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a distinct protagonist sound cue at the emotional peak will increase average watch time by at least 5%",
+      "metric": "average watch time (seconds)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-033",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a very weak fill reflector to a key‑only low‑key setup improves visibility of subtle colour changes without reducing overall contrast",
+      "metric": "Viewer rating of colour‑change clarity (1‑5)",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -910,7 +949,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -966,6 +1005,10 @@
     {
       "collected_at": "2026-12-16T23:14:01.286Z",
       "videos_with_data": 26
+    },
+    {
+      "collected_at": "2026-12-17T23:14:01.413Z",
+      "videos_with_data": 32
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
@@ -973,7 +1016,7 @@
     "ok": 37,
     "error": 2,
     "errors": {
-      "cf_changelog": "ParseError: unclosed token: line 9646, column 7303",
+      "cf_changelog": "ParseError: no element found: line 9562, column 946",
       "search_central": "HTTPError: HTTP Error 404: Not Found"
     }
   },

@@ -92,6 +92,10 @@
         {
           "date": "2026-12-18",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-19",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -267,6 +271,10 @@
         },
         {
           "date": "2026-12-18",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-19",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -478,6 +486,48 @@
       "baseline": "Current research workflow without checklist",
       "variant": "Workflow with a 3‑step checklist",
       "metric": "Percentage of claims correctly labeled as fact, opinion, or unverified",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-031",
+      "role": "analytics",
+      "created": "2026-12-19",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Dynamic thumbnails increase video click‑through rate compared to a single static thumbnail",
+      "factor": "Thumbnail type (dynamic vs static)",
+      "baseline": "Current static thumbnail",
+      "variant": "Dynamic thumbnail set",
+      "metric": "Click‑through rate (CTR)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-032",
+      "role": "story_director",
+      "created": "2026-12-19",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a distinct protagonist sound cue at the emotional peak will increase average watch time by at least 5%",
+      "factor": "presence of climax sound cue",
+      "baseline": "current edit without dedicated sound cue",
+      "variant": "edit with a clear protagonist sound at climax",
+      "metric": "average watch time (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-033",
+      "role": "visual_design",
+      "created": "2026-12-19",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a very weak fill reflector to a key‑only low‑key setup improves visibility of subtle colour changes without reducing overall contrast",
+      "factor": "Presence of a weak fill reflector (yes/no)",
+      "baseline": "Key light only",
+      "variant": "Key light + weak fill reflector",
+      "metric": "Viewer rating of colour‑change clarity (1‑5)",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

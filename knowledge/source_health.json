@@ -17,10 +17,10 @@
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-19",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
@@ -89,81 +89,81 @@
   },
   "openalex_narrative": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "narrative transportation short film audience engagement"
   },
   "openalex_suspense": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "suspense curiosity information gap viewers"
   },
   "wiki_evergreen_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 7,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "wiki_evergreen_story"
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-19",
     "items": 30,
     "error": null,
-    "checked": "2026-12-17",
+    "checked": "2026-12-19",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "storytelling"
   },
   "arxiv_image_consistency": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 10,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "abs:\"subject consistency\" AND abs:diffusion"
   },
   "openalex_visual_attention": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "visual attention composition film viewers eye tracking"
   },
   "cf_changelog": {
     "last_status": "error",
     "items": 0,
-    "error": "ParseError: unclosed token: line 9646, column 7303",
-    "checked": "2026-12-16",
+    "error": "ParseError: no element found: line 9562, column 946",
+    "checked": "2026-12-19",
     "label": "Cloudflare changelog (Workers AI models we use)"
   },
   "wiki_evergreen_visual": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 8,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "wiki_evergreen_visual"
   },
   "hn_imagegen": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 8,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "image generation consistency"
   },
   "openalex_editing": {
@@ -279,26 +279,26 @@
   },
   "openalex_experiments": {
     "last_status": "ok",
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-19",
     "label": "online controlled experiments A/B testing pitfalls"
   },
   "wiki_evergreen_stats": {
     "last_status": "ok",
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-19",
     "items": 5,
     "error": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-19",
     "label": "wiki_evergreen_stats"
   },
   "hn_analytics": {
     "last_status": "ok",
-    "last_ok": "2026-12-15",
-    "items": 4,
+    "last_ok": "2026-12-19",
+    "items": 15,
     "error": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-19",
     "label": "A/B testing"
   },
   "arxiv_llm_eval": {

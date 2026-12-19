@@ -3063,6 +3063,13 @@
       "key": "CX-019:facebook",
       "status": "PUBLISHED",
       "id": "1698057165388858"
+    },
+    {
+      "at": "2026-12-19T23:31:36.531Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "enqueueApproved: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/ready.json"
+      ]
     }
   ],
   "paused": false,

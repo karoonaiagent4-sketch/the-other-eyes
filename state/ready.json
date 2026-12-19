@@ -975,6 +975,108 @@
         "9x16": 17185829914
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-018",
+      "title": "An octopus watches a man lose to a pickle jar #Shorts",
+      "synopsis_th": "พนักงานพิพิธภัณฑ์สัตว์น้ำเปิดขวดแตงกวาดองไม่ออก ปลาหมึกยักษ์เลยขอลองเปิดขวดใส่ปูเอง เกร็ด: ปลาหมึกยักษ์เรียนรู้วิธีเปิดขวดที่ปิดอยู่เพื่อเอาอาหารข้างในได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "adc9927e58fd81ca4bfa512627c18479362571bd617229a8855a9da73ccb8f81",
+      "copy_hash": "6522d6f5d64031e7042e6f071bf43d42351f06f4ebd08cb03bd9c77efd83dd9c",
+      "copy": {
+        "youtube": {
+          "title": "An octopus watches a man lose to a pickle jar #Shorts",
+          "description": "Tank Notes, entry one: the aquarium guy cannot open his pickle jar. The octopus in tank four has eight arms and an idea.\n\nReal fact: Octopuses can learn to open a closed jar to get food.\nSources:\n• Fiorito, G., von Planta, C. & Scotto, P. (1990). Problem solving ability of Octopus vulgaris Lamarck (Mollusca, Cephalopoda). Behavioral and Neural Biology 53(2): 217-230. https://pubmed.ncbi.nlm.nih.gov/2331233/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#TankNotes #octopus #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "An octopus watches a man lose to a pickle jar #Shorts\n\nTank Notes, entry one: the aquarium guy cannot open his pickle jar. The octopus in tank four has eight arms and an idea.\n\nReal fact: Octopuses can learn to open a closed jar to get food.\nSources:\n• Fiorito, G., von Planta, C. & Scotto, P. (1990). Problem solving ability of Octopus vulgaris Lamarck (Mollusca, Cephalopoda). Behavioral and Neural Biology 53(2): 217-230. https://pubmed.ncbi.nlm.nih.gov/2331233/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#TankNotes #octopus #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 27.44 s, -15.4 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-018_16x9_v1.mp4",
+        "9x16": "CX-018_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "54df10486ce7d353ae6b6ad45b199a682775cb6d32416bafc4c76dd2f4e4c47a",
+        "9x16": "54df10486ce7d353ae6b6ad45b199a682775cb6d32416bafc4c76dd2f4e4c47a"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17283964695,
+        "9x16": 17285560286
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-019",
+      "title": "A penguin teaches a man to walk on ice #Shorts",
+      "synopsis_th": "ผู้ชายเดินบนทางน้ำแข็งแบบเกร็งจนลื่น นกเพนกวินในสวนสัตว์เลยสาธิตการเดินเตาะแตะให้ดู เกร็ด: การเดินเตาะแตะของเพนกวินไม่ได้เปลืองแรง มันช่วยประหยัดพลังงาน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "a5c5a555195f49535e8ce09594d113723aec37ad7542bd260020956cb91b1f8a",
+      "copy_hash": "7c8731f5b962df8fc227f5975d5b54ab99c851dd07e3bf880c8a2a5373791b26",
+      "copy": {
+        "youtube": {
+          "title": "A penguin teaches a man to walk on ice #Shorts",
+          "description": "Zoo Report, day one: a man walks on the icy path like he has never seen ice. The expert lives right next to the path.\n\nReal fact: Waddling isn't clumsy. It saves penguins energy.\nSources:\n• Griffin, T. M. & Kram, R. (2000). Penguin waddling is not wasteful. Nature 408: 929. https://www.nature.com/articles/35050167\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#ZooReport #penguin #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A penguin teaches a man to walk on ice #Shorts\n\nZoo Report, day one: a man walks on the icy path like he has never seen ice. The expert lives right next to the path.\n\nReal fact: Waddling isn't clumsy. It saves penguins energy.\nSources:\n• Griffin, T. M. & Kram, R. (2000). Penguin waddling is not wasteful. Nature 408: 929. https://www.nature.com/articles/35050167\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#ZooReport #penguin #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 30.45 s, -15.3 LUFS, 13.3 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-019_16x9_v1.mp4",
+        "9x16": "CX-019_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "242d81a4a25fb8edb641ce9b503db78219ca5f4ede010c0691a8dda375958cad",
+        "9x16": "242d81a4a25fb8edb641ce9b503db78219ca5f4ede010c0691a8dda375958cad"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17285340616,
+        "9x16": 17285575665
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

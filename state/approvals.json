@@ -2845,6 +2845,26 @@
       "requestId": "APR-20261219-1",
       "gmailMessageId": "1a28d359592e1f35",
       "threadId": "1a28d35929f84a11"
+    },
+    {
+      "at": "2026-12-19T12:00:12.332Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-016",
+      "trashed": [
+        "1MKfRnzirbWHsuQLnc1gRSplkt1eOSmOi",
+        "19taajFZMk3vrjegkNk3bseCZjPF16Es7"
+      ],
+      "missing": []
+    },
+    {
+      "at": "2026-12-19T12:00:13.214Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-017",
+      "trashed": [
+        "1yuQNsFo34v4WhjVvGrQd4wvshpEyZGzY",
+        "147UnB07hFiM-8VaSYAqKmp9XdP9hjVgV"
+      ],
+      "missing": []
     }
   ],
   "paused": false,
@@ -3285,6 +3305,14 @@
           "url": "https://drive.google.com/file/d/19taajFZMk3vrjegkNk3bseCZjPF16Es7/view",
           "driveId": "19taajFZMk3vrjegkNk3bseCZjPF16Es7"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-19T12:00:12.332Z",
+        "trashed": [
+          "1MKfRnzirbWHsuQLnc1gRSplkt1eOSmOi",
+          "19taajFZMk3vrjegkNk3bseCZjPF16Es7"
+        ],
+        "missing": []
       }
     },
     "CX-017": {
@@ -3299,6 +3327,14 @@
           "url": "https://drive.google.com/file/d/147UnB07hFiM-8VaSYAqKmp9XdP9hjVgV/view",
           "driveId": "147UnB07hFiM-8VaSYAqKmp9XdP9hjVgV"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-19T12:00:13.214Z",
+        "trashed": [
+          "1yuQNsFo34v4WhjVvGrQd4wvshpEyZGzY",
+          "147UnB07hFiM-8VaSYAqKmp9XdP9hjVgV"
+        ],
+        "missing": []
       }
     },
     "CX-018": {

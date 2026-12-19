@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 02:29 (Asia/Bangkok)",
-  "last_daily": "2026-12-19",
+  "updated": "2026-12-20 02:22 (Asia/Bangkok)",
+  "last_daily": "2026-12-20",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -72,36 +72,36 @@
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
-      "topic": "motion on still images that feels physical",
-      "last": "2026-12-17",
+      "topic": "foley and contact sound for small creatures and objects",
+      "last": "2026-12-20",
       "mode": "learned",
       "why": null,
-      "entries": 9,
+      "entries": 12,
       "by_reliability": {
         "low": 0,
-        "medium": 8,
-        "high": 1
+        "medium": 10,
+        "high": 2
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 8,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "video quality metrics usable without a human",
-      "last": "2026-12-17",
+      "topic": "root cause analysis of repeated review failures",
+      "last": "2026-12-20",
       "mode": "learned",
       "why": null,
-      "entries": 8,
+      "entries": 11,
       "by_reliability": {
         "low": 0,
         "medium": 2,
-        "high": 6
+        "high": 9
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 5,
-      "proposals": 1,
+      "proposals": 2,
       "applied": 1
     },
     "final_qc": {
@@ -157,24 +157,114 @@
     },
     "learning": {
       "name": "Learning & Experimentation Agent",
-      "topic": "prompt changes that measurably help",
-      "last": "2026-12-16",
+      "topic": "learning from failed experiments",
+      "last": "2026-12-20",
       "mode": "learned",
       "why": null,
-      "entries": 6,
+      "entries": 9,
       "by_reliability": {
-        "low": 0,
-        "medium": 6,
+        "low": 1,
+        "medium": 8,
         "high": 0
       },
-      "topics_covered": 2,
+      "topics_covered": 3,
       "topics_total": 4,
-      "proposals": 1,
+      "proposals": 2,
       "applied": 1
     }
   },
-  "kb_total": 88,
+  "kb_total": 97,
   "kb_recent": [
+    {
+      "date": "2026-12-20",
+      "agent": "post_production_review",
+      "topic": "root cause analysis of repeated review failures",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การเปลี่ยนสีของปลาหมึกต้องมีคอนทราสต์ที่มองเห็นได้ชัด (ΔE > 20) เพื่อสื่อสารได้",
+      "url": "https://doi.org/10.1111/cgf.15036",
+      "title": "Perceptual Quality Assessment of NeRF and Neural View Synthesis Methods for Front‐Facing Views"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "post_production_review",
+      "topic": "root cause analysis of repeated review failures",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "รายละเอียดสำคัญต้องอยู่ในกรอบ 9×16 อย่างน้อย 70 % ของพื้นที่ภาพ",
+      "url": "https://doi.org/10.20948/prepr-2022-81",
+      "title": "Compressed Video Quality Assessment for Super-Resolution: A Benchmark and a Quality Metric"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "post_production_review",
+      "topic": "root cause analysis of repeated review failures",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ระดับเสียงของสัญญาณสำคัญต้องอยู่เหนือระดับพื้นหลังอย่างน้อย 3 dB เพื่อให้ผู้ตรวจจับได้ชัดเจน",
+      "url": "https://openalex.org/W2568776356",
+      "title": "Perceptual Video Quality Assessment and Enhancement"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "editing_sound",
+      "topic": "foley and contact sound for small creatures and objects",
+      "reliability": "high",
+      "evidence_type": "opinion",
+      "key_point_th": "เสียงเอฟเฟกต์ที่ชัดเจนช่วยเพิ่มความตึงเครียดและการจดจำของผู้ชม",
+      "url": "https://doi.org/10.21834/e-bpj.v10isi36.7559",
+      "title": "Role of Sound Effects and Music in Creating Mood in Radio Dramas"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "editing_sound",
+      "topic": "foley and contact sound for small creatures and objects",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "SkyAudio‑V1 สามารถแยกและขยายเสียงในฉากซับซ้อนได้",
+      "url": "https://arxiv.org/pdf/2612.11830v1",
+      "title": "SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "editing_sound",
+      "topic": "foley and contact sound for small creatures and objects",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "FoleyForge สามารถเพิ่มระดับเสียงเอฟเฟกต์เฉพาะโดยไม่กระทบเสียงพื้นหลัง",
+      "url": "https://arxiv.org/pdf/2611.08695v1",
+      "title": "FoleyForge: Free-form, Controllable, Rectified-flow Editing of Sound Effects"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "learning",
+      "topic": "learning from failed experiments",
+      "reliability": "low",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การเรียนรู้เชิงวนลูปจากข้อมูลการตรวจสอบช่วยปรับปรุงผลลัพธ์ได้",
+      "url": "https://news.ycombinator.com/item?id=50471281",
+      "title": "Show HN: Kapso – Iterative learning from enterprise data"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "learning",
+      "topic": "learning from failed experiments",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "โมเดลรางวัลยังประเมินความละเอียดสูงในบริบทยาวได้ไม่แม่น",
+      "url": "https://arxiv.org/pdf/2611.10156v1",
+      "title": "DeepResearch RewardBench: Evaluating Reward Models for Deep Research Report"
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "learning",
+      "topic": "learning from failed experiments",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การประเมินโครงการทั้งหมดทำให้พบส่วนที่อ่อนแอได้ง่ายขึ้น",
+      "url": "https://arxiv.org/pdf/2611.03412v3",
+      "title": "DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects"
+    },
     {
       "date": "2026-12-19",
       "agent": "visual_design",
@@ -204,96 +294,6 @@
       "key_point_th": "การสร้างความไม่สมดุลของข้อมูลทำให้การเปิดเผยตอนจบให้ความรู้สึกพอใจ",
       "url": "https://doi.org/10.1080/25785273.2026.2714690",
       "title": "Viewer–character information asymmetry as a cultural-creative strategy in global cinema"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "story_director",
-      "topic": "emotional peaks and payoff",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความตึงเครียดเพิ่มการพาตัวเข้าสู่เรื่องและทำให้ผู้ชมจดจำได้ดี",
-      "url": "https://openalex.org/W2614466724",
-      "title": "Suspenseful Narratives and Transportation; Explorations of Individual Difference Factors and Transportation as Predictors of Story-Consistent Attitudes"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "story_director",
-      "topic": "emotional peaks and payoff",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความใส่ใจระหว่างชมช่วยลดความเสียใจหลังจบ",
-      "url": "https://doi.org/10.3390/socsci8030099",
-      "title": "Transportation or Narrative Completion? Attentiveness during Binge-Watching Moderates Regret"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "analytics",
-      "topic": "experiment design with one variable",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube มีฟีเจอร์ Dynamic Thumbnails ที่แสดงหลายภาพพร้อมกัน",
-      "url": "https://www.youtube.com/shorts/cWjLnTM0upU",
-      "title": "New! Dynamic Thumbnails on YouTube"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "analytics",
-      "topic": "experiment design with one variable",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การคำนวณเมตริกขนาดใหญ่ต้องใช้ระบบประมวลผลที่มีประสิทธิภาพ",
-      "url": "https://doi.org/10.14778/3685800.3685823",
-      "title": "Large-Scale Metric Computation in Online Controlled Experiment Platform"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "analytics",
-      "topic": "experiment design with one variable",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การคำนวณ ROI ในการทดลองออนไลน์มีความซับซ้อนและต้องระมัดระวัง",
-      "url": "https://openalex.org/W2982019379",
-      "title": "ROI Calculation on Online Controlled Experiment"
-    },
-    {
-      "date": "2026-12-18",
-      "agent": "research",
-      "topic": "cross-checking facts across references",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "โมดูลออนไลน์แบบอะซิงโครนัสเพิ่มทักษะตรวจสอบข้อเท็จจริง",
-      "url": "https://doi.org/10.37016/mr-2020-56",
-      "title": "Lateral reading: College students learn to critically evaluate internet sources in an online course"
-    },
-    {
-      "date": "2026-12-18",
-      "agent": "research",
-      "topic": "cross-checking facts across references",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "นักเรียนประเมินการใช้การอ่านแนวนอนสูงเกินจริง",
-      "url": "https://doi.org/10.3102/1569619",
-      "title": "Dissociations Between College Students' Media Literacy Knowledge and Fact-Checking Skills"
-    },
-    {
-      "date": "2026-12-18",
-      "agent": "research",
-      "topic": "cross-checking facts across references",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เกม Memearazzi ช่วยฝึกการตรวจสอบแหล่งข้อมูล",
-      "url": "https://doi.org/10.5281/zenodo.17629306",
-      "title": "Unfake Social Media - Lateral Reading Games - Game 4 - Memearazzi"
-    },
-    {
-      "date": "2026-12-18",
-      "agent": "head_producer",
-      "topic": "workflow bottlenecks and cycle time",
-      "reliability": "medium",
-      "evidence_type": "opinion",
-      "key_point_th": "กลยุทธ์เนื้อหาช่วยกำหนดแผนและจัดการงานอย่างเป็นระบบ",
-      "url": "https://en.wikipedia.org/wiki/Content_strategy",
-      "title": "Content strategy"
     }
   ],
   "pending": [
@@ -468,6 +468,45 @@
       "why_th": "ช่วยให้แสง low‑key สม่ำเสมอและคอนทราสต์ของสีปลาหมึกชัดเจนขึ้น",
       "evidence": [
         "https://en.wikipedia.org/wiki/Low-key_lighting"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-026",
+      "role": "learning",
+      "created": "2026-12-20",
+      "lesson_en": "Add checklist item to confirm key visual detail fills ≥80% of 9x16 frame",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้รายละเอียดสำคัญไม่หลุดกรอบและลดการแก้ไขในขั้นตอนหลัง",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.03412v3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-027",
+      "role": "editing_sound",
+      "created": "2026-12-20",
+      "lesson_en": "Add checklist item to confirm AI‑assisted foley boost applied to key sounds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าเสียงฟองที่สำคัญไม่ถูกบดบังในฉาก",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.08695v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-028",
+      "role": "post_production_review",
+      "created": "2026-12-20",
+      "lesson_en": "Add a visual contrast check for key color changes to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้สีที่เปลี่ยนแปลงของปลาหมึกสังเกตได้ง่ายขึ้นและลดการแก้ไขในขั้นตอนต่อไป",
+      "evidence": [
+        "https://doi.org/10.1111/cgf.15036"
       ],
       "status": "pending"
     }
@@ -681,39 +720,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-024",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a clear sound made by the protagonist in every shot will increase average watch time",
-      "metric": "Average watch time (seconds)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-025",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Increasing the contrast of the octopus's color change will improve viewer detection of the communication cue.",
-      "metric": "Percentage of viewers who notice the color change (eye‑tracking fixation count)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-026",
-      "role": "editing_sound",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Eased pan/zoom (Ken Burns) on still images increases early viewer retention compared to static shots.",
-      "metric": "Average watch time in first 5 seconds",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-027",
       "role": "post_production_review",
       "status": "designed",
@@ -786,6 +792,39 @@
       "type": "design_only",
       "hypothesis": "Adding a very weak fill reflector to a key‑only low‑key setup improves visibility of subtle colour changes without reducing overall contrast",
       "metric": "Viewer rating of colour‑change clarity (1‑5)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-034",
+      "role": "learning",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับเสียงสำคัญ 3 dB จะลดจำนวนการแก้ไขเสียงจากผู้ตรวจสอบลงครึ่งหนึ่ง",
+      "metric": "average reviewer fix count per story (sound issues)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-035",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "AI‑assisted boost of the 'diver bubbles' cue using FoleyForge will raise audibility scores without increasing overall mix level",
+      "metric": "Reviewer audibility rating (1‑5) and overall loudness compliance (LUFS)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-036",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับเสียง cue 'diver bubbles' ขึ้น 3 dB จะทำให้ผู้ตรวจสอบพบเสียงได้มากขึ้น",
+      "metric": "เปอร์เซ็นต์การผ่านการตรวจสอบเสียง",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -949,7 +988,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -1009,6 +1048,10 @@
     {
       "collected_at": "2026-12-17T23:14:01.413Z",
       "videos_with_data": 32
+    },
+    {
+      "collected_at": "2026-12-18T23:14:01.681Z",
+      "videos_with_data": 36
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

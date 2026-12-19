@@ -96,6 +96,10 @@
         {
           "date": "2026-12-19",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-20",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -275,6 +279,10 @@
         },
         {
           "date": "2026-12-19",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-20",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -528,6 +536,48 @@
       "baseline": "Key light only",
       "variant": "Key light + weak fill reflector",
       "metric": "Viewer rating of colour‑change clarity (1‑5)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-034",
+      "role": "learning",
+      "created": "2026-12-20",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับเสียงสำคัญ 3 dB จะลดจำนวนการแก้ไขเสียงจากผู้ตรวจสอบลงครึ่งหนึ่ง",
+      "factor": "sound_level",
+      "baseline": "current level (≤1.5 dB above background)",
+      "variant": "raise key sound ≥3 dB above background",
+      "metric": "average reviewer fix count per story (sound issues)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-035",
+      "role": "editing_sound",
+      "created": "2026-12-20",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "AI‑assisted boost of the 'diver bubbles' cue using FoleyForge will raise audibility scores without increasing overall mix level",
+      "factor": "Audio editing method (manual gain vs FoleyForge AI boost)",
+      "baseline": "Manual gain increase of +3 dB on bubble track",
+      "variant": "FoleyForge contextual boost targeting bubble frequencies",
+      "metric": "Reviewer audibility rating (1‑5) and overall loudness compliance (LUFS)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-036",
+      "role": "post_production_review",
+      "created": "2026-12-20",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับเสียง cue 'diver bubbles' ขึ้น 3 dB จะทำให้ผู้ตรวจสอบพบเสียงได้มากขึ้น",
+      "factor": "Audio cue level (+3 dB)",
+      "baseline": "Current cue level (baseline)",
+      "variant": "Cue level raised by 3 dB",
+      "metric": "เปอร์เซ็นต์การผ่านการตรวจสอบเสียง",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

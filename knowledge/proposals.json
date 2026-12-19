@@ -378,6 +378,45 @@
         "https://en.wikipedia.org/wiki/Low-key_lighting"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-026",
+      "role": "learning",
+      "created": "2026-12-20",
+      "lesson_en": "Add checklist item to confirm key visual detail fills ≥80% of 9x16 frame",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้รายละเอียดสำคัญไม่หลุดกรอบและลดการแก้ไขในขั้นตอนหลัง",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.03412v3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-027",
+      "role": "editing_sound",
+      "created": "2026-12-20",
+      "lesson_en": "Add checklist item to confirm AI‑assisted foley boost applied to key sounds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าเสียงฟองที่สำคัญไม่ถูกบดบังในฉาก",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.08695v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-028",
+      "role": "post_production_review",
+      "created": "2026-12-20",
+      "lesson_en": "Add a visual contrast check for key color changes to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้สีที่เปลี่ยนแปลงของปลาหมึกสังเกตได้ง่ายขึ้นและลดการแก้ไขในขั้นตอนต่อไป",
+      "evidence": [
+        "https://doi.org/10.1111/cgf.15036"
+      ],
+      "status": "pending"
     }
   ]
 }

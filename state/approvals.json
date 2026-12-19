@@ -1642,7 +1642,7 @@
     },
     "CX-018:youtube": {
       "status": "QUEUED",
-      "slot": "2026-12-20T05:00:00.000Z",
+      "slot": "2026-12-19T12:40:00.000Z",
       "attempts": 0,
       "assetHash": "adc9927e58fd81ca4bfa512627c18479362571bd617229a8855a9da73ccb8f81",
       "requestId": "APR-20261219-1",
@@ -1650,7 +1650,7 @@
     },
     "CX-018:facebook": {
       "status": "QUEUED",
-      "slot": "2026-12-20T05:00:00.000Z",
+      "slot": "2026-12-19T12:40:00.000Z",
       "attempts": 0,
       "assetHash": "adc9927e58fd81ca4bfa512627c18479362571bd617229a8855a9da73ccb8f81",
       "requestId": "APR-20261219-1",
@@ -1658,7 +1658,7 @@
     },
     "CX-019:youtube": {
       "status": "QUEUED",
-      "slot": "2026-12-20T05:00:00.000Z",
+      "slot": "2026-12-19T12:50:00.000Z",
       "attempts": 0,
       "assetHash": "a5c5a555195f49535e8ce09594d113723aec37ad7542bd260020956cb91b1f8a",
       "requestId": "APR-20261219-1",
@@ -1666,7 +1666,7 @@
     },
     "CX-019:facebook": {
       "status": "QUEUED",
-      "slot": "2026-12-20T05:00:00.000Z",
+      "slot": "2026-12-19T12:50:00.000Z",
       "attempts": 0,
       "assetHash": "a5c5a555195f49535e8ce09594d113723aec37ad7542bd260020956cb91b1f8a",
       "requestId": "APR-20261219-1",
@@ -2959,6 +2959,18 @@
       "event": "QUEUED",
       "key": "CX-019:facebook",
       "slot": "2026-12-20T05:00:00.000Z"
+    },
+    {
+      "at": "2026-12-19T12:40:00Z",
+      "event": "SLOT_MOVED",
+      "by": "operator (owner chose to post tonight after a late approval)",
+      "keys": [
+        "CX-018:youtube",
+        "CX-018:facebook",
+        "CX-019:youtube",
+        "CX-019:facebook"
+      ],
+      "slot": "2026-12-19T12:40:00.000Z"
     }
   ],
   "paused": false,

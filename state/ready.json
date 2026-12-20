@@ -1077,6 +1077,110 @@
         "9x16": 17285575665
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-020",
+      "title": "My goat only likes happy visitors #Shorts",
+      "synopsis_th": "แพะไม่ยอมเข้าใกล้คนมาเที่ยวฟาร์มที่หน้าบึ้ง จนแดดออกแล้วเธอยิ้ม ทั้งคู่เลยได้เป็นเพื่อนกัน เกร็ด: แพะชอบมองและเข้าหาคนหน้ายิ้มมากกว่า",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "2aa60b2558d40b99bcc023de00a1b97b4e9903543f8e0e087baebd673c68fd20",
+      "copy_hash": "c6b49fed1374f0a03525c66ca347d300bae457b36121f0de5c6e11daddb02f48",
+      "copy": {
+        "youtube": {
+          "title": "My goat only likes happy visitors #Shorts",
+          "description": "Farm Files, case one: a grumpy visitor arrives at the farm. The goat has rules about grumpy faces.\n\nReal fact: Goats prefer to approach happy human faces.\nSources:\n• Nawroth, C. et al. (2018). Goats prefer positive human emotional facial expressions. Royal Society Open Science 5: 180491. https://pmc.ncbi.nlm.nih.gov/articles/PMC6124102\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FarmFiles #goat #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My goat only likes happy visitors #Shorts\n\nFarm Files, case one: a grumpy visitor arrives at the farm. The goat has rules about grumpy faces.\n\nReal fact: Goats prefer to approach happy human faces.\nSources:\n• Nawroth, C. et al. (2018). Goats prefer positive human emotional facial expressions. Royal Society Open Science 5: 180491. https://pmc.ncbi.nlm.nih.gov/articles/PMC6124102\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FarmFiles #goat #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 28.85 s, -15.2 LUFS, 10.7 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-020_16x9_v1.mp4",
+        "9x16": "CX-020_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "cf351cec03407103fd3e580cf4f2ad39451508e919c426536e1aeb602f011206",
+        "9x16": "cf351cec03407103fd3e580cf4f2ad39451508e919c426536e1aeb602f011206"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17340899849,
+        "9x16": 17341068993
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-20T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-021",
+      "title": "My parrot learned my terrible morning song #Shorts",
+      "synopsis_th": "คนร้องเพลงเดิมเพี้ยนๆ ทุกเช้า นกแก้วจำได้ทุกคำ วันหนึ่งเลยร้องก่อนตอนตีห้า เกร็ด: นกแก้วแอฟริกันเกรย์ชื่ออเล็กซ์เรียนรู้คำได้มากกว่า 100 คำ",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "bdf88b390b361c7173dad12816a0c0948d7ea11d4b444000dba621081b3bedfc",
+      "copy_hash": "4429f6548517d923359ea38bbb5cb7768b31919cba3a068efce6c323f0df4cf8",
+      "copy": {
+        "youtube": {
+          "title": "My parrot learned my terrible morning song #Shorts",
+          "description": "Repeat After Me, episode one: the human sings the same song every morning. The parrot has been taking notes.\n\nReal fact: Alex the grey parrot learned more than 100 words.\nSources:\n• Pepperberg, I. M. (1999). The Alex Studies: Cognitive and Communicative Abilities of Grey Parrots. Harvard University Press.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#RepeatAfterMe #parrot #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My parrot learned my terrible morning song #Shorts\n\nRepeat After Me, episode one: the human sings the same song every morning. The parrot has been taking notes.\n\nReal fact: Alex the grey parrot learned more than 100 words.\nSources:\n• Pepperberg, I. M. (1999). The Alex Studies: Cognitive and Communicative Abilities of Grey Parrots. Harvard University Press.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#RepeatAfterMe #parrot #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.07 s, -15.3 LUFS, 11.8 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-021_16x9_v1.mp4",
+        "9x16": "CX-021_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "b792bf63d1cd62090501d8274d522cda99ca0fc509e980832468b25a2e62a230",
+        "9x16": "b792bf63d1cd62090501d8274d522cda99ca0fc509e980832468b25a2e62a230"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17340864992,
+        "9x16": 17341452485
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-20T12:00:00.000Z"
     }
   ]
 }

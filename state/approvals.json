@@ -3222,6 +3222,13 @@
       "event": "QUEUED",
       "key": "CX-021:facebook",
       "slot": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "at": "2026-12-20T11:20:28.161Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "expireStep: Cannot read properties of null (reading 'content')"
+      ]
     }
   ],
   "paused": false,

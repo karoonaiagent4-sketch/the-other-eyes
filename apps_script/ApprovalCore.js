@@ -309,7 +309,15 @@ var ApprovalCore = (function () {
     if (o.assetHash !== ap.assetHash || o.copyHash !== ap.copyHash) return { ok: false, reason: 'HASH_MISMATCH' };
     var q = state.publish[key];
     if (q && ['QUEUED', 'UPLOADING', 'PUBLISHED', 'UNCERTAIN'].indexOf(q.status) >= 0) return { ok: false, reason: 'ALREADY_' + q.status, key: key };
+    // One clip per slot per platform: skip a slot another story already holds on this platform.
+    var taken = {};
+    Object.keys(state.publish).forEach(function (k) {
+      var p = state.publish[k], parts = k.split(':');
+      if (parts[1] === platform && parts[0] !== storyId && ['QUEUED', 'UPLOADING', 'RETRY', 'UNCERTAIN', 'PUBLISHED'].indexOf(p.status) >= 0)
+        taken[Date.parse(p.slot)] = true;
+    });
     var slot = nextSlot(o.now, o.slots, o.proposed);
+    for (var guard = 0; slot !== null && taken[slot] && guard < 50; guard++) slot = nextSlot(slot + 60e3, o.slots, 0);
     state.publish[key] = { status: 'QUEUED', slot: nowIso(slot), attempts: 0, assetHash: ap.assetHash, requestId: ap.requestId,
       movedFromProposed: !!(o.proposed && slot > o.proposed) };
     log(state, o.now, 'QUEUED', { key: key, slot: nowIso(slot) });

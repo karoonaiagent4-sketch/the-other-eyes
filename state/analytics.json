@@ -13635,6 +13635,2679 @@
           ]
         }
       }
+    },
+    {
+      "collected_at": "2026-12-20T23:14:01.399Z",
+      "youtube": {
+        "STORY-006:youtube": [],
+        "STORY-007:youtube": [],
+        "AV-001:youtube": [],
+        "AV-002:youtube": [],
+        "CX-001:youtube": [
+          [
+            3,
+            6,
+            16.6
+          ]
+        ],
+        "CX-003:youtube": [
+          [
+            1,
+            32,
+            87.14
+          ]
+        ],
+        "CX-004:youtube": [
+          [
+            3,
+            22,
+            63.79
+          ]
+        ],
+        "CX-005:youtube": [
+          [
+            6,
+            38,
+            119.67000000000002
+          ]
+        ],
+        "CX-002:youtube": [
+          [
+            602,
+            21,
+            67.79
+          ]
+        ],
+        "CX-006:youtube": [
+          [
+            1169,
+            19,
+            64.71
+          ]
+        ],
+        "CX-007:youtube": [
+          [
+            230,
+            12,
+            37.42
+          ]
+        ],
+        "CX-008:youtube": [
+          [
+            1256,
+            17,
+            53.900000000000006
+          ]
+        ],
+        "CX-009:youtube": [
+          [
+            712,
+            16,
+            49.4
+          ]
+        ],
+        "CX-010:youtube": [
+          [
+            1269,
+            21,
+            61.01
+          ]
+        ],
+        "CX-011:youtube": [
+          [
+            1119,
+            15,
+            49.7
+          ]
+        ],
+        "CX-012:youtube": [
+          [
+            1103,
+            15,
+            55.730000000000004
+          ]
+        ],
+        "CX-013:youtube": [
+          [
+            3,
+            30,
+            100.4
+          ]
+        ],
+        "CX-014:youtube": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "CX-016:youtube": [
+          [
+            895,
+            16,
+            50.92
+          ]
+        ],
+        "CX-017:youtube": [
+          [
+            945,
+            18,
+            61.5
+          ]
+        ],
+        "CX-018:youtube": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "CX-019:youtube": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "CX-020:youtube": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "CX-021:youtube": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "facebook": {
+        "STORY-006:facebook": {
+          "error": {
+            "message": "(#100) Tried accessing nonexisting field (video_insights)",
+            "type": "OAuthException",
+            "code": 100,
+            "fbtrace_id": "Alc-T4gzoZ4a-99alvv4FM8"
+          }
+        },
+        "STORY-007:facebook": {
+          "error": {
+            "message": "(#100) Tried accessing nonexisting field (video_insights)",
+            "type": "OAuthException",
+            "code": 100,
+            "fbtrace_id": "AVkr6zisCmWfNNLULBT3pCe"
+          }
+        },
+        "AV-001:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1493915806276961/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1493915806276961/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1493915806276961/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1493915806276961/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1493915806276961/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1493915806276961/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1493915806276961/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1493915806276961/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1493915806276961/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "AV-002:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1901406611719542/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 23412
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1901406611719542/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1901406611719542/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 23412
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1901406611719542/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1901406611719542/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1901406611719542/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1901406611719542/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0,
+                    "6": 0,
+                    "7": 0,
+                    "8": 0,
+                    "9": 0,
+                    "10": 0,
+                    "11": 0,
+                    "12": 0,
+                    "13": 0,
+                    "14": 0,
+                    "15": 0,
+                    "16": 0,
+                    "17": 0,
+                    "18": 0,
+                    "19": 0,
+                    "20": 0,
+                    "21": 1,
+                    "22": 0,
+                    "23": 0,
+                    "24": 0,
+                    "25": 0,
+                    "26": 0,
+                    "27": 0,
+                    "28": 0,
+                    "29": 0,
+                    "30": 0,
+                    "31": 0,
+                    "32": 0,
+                    "33": 0,
+                    "34": 0,
+                    "35": 0,
+                    "36": 0,
+                    "37": 0,
+                    "38": 0,
+                    "39": 0,
+                    "40": 0
+                  }
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1901406611719542/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1901406611719542/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-001:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1537844921791904/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1537844921791904/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1537844921791904/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1537844921791904/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1537844921791904/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1537844921791904/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1537844921791904/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1537844921791904/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1537844921791904/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-003:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1665063394995654/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1194
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1665063394995654/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1665063394995654/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1194
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1665063394995654/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1665063394995654/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 1
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1665063394995654/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1665063394995654/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1665063394995654/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1665063394995654/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-004:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "2088732645178838/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "2088732645178838/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "2088732645178838/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "2088732645178838/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "2088732645178838/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2088732645178838/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2088732645178838/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "2088732645178838/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "2088732645178838/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-005:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1634089564631097/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1634089564631097/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1634089564631097/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1634089564631097/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1634089564631097/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1634089564631097/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1634089564631097/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1634089564631097/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1634089564631097/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-002:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1548559963986194/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1548559963986194/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1548559963986194/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1548559963986194/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1548559963986194/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1548559963986194/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1548559963986194/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1548559963986194/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1548559963986194/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-006:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1787120969022175/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1787120969022175/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1787120969022175/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1787120969022175/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1787120969022175/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1787120969022175/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1787120969022175/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1787120969022175/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1787120969022175/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-007:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "4727938230799317/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "4727938230799317/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "4727938230799317/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "4727938230799317/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "4727938230799317/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "4727938230799317/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "4727938230799317/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "4727938230799317/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "4727938230799317/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-008:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "2441582086246744/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "2441582086246744/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "2441582086246744/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "2441582086246744/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "2441582086246744/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2441582086246744/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2441582086246744/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "2441582086246744/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "2441582086246744/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-009:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1787229712380449/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1787229712380449/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1787229712380449/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1787229712380449/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1787229712380449/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1787229712380449/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1787229712380449/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1787229712380449/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1787229712380449/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-010:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1871958577378140/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1871958577378140/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1871958577378140/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1871958577378140/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1871958577378140/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1871958577378140/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1871958577378140/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1871958577378140/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1871958577378140/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-011:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "2712351265838032/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "2712351265838032/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "2712351265838032/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "2712351265838032/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "2712351265838032/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2712351265838032/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2712351265838032/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "2712351265838032/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "2712351265838032/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-012:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "2407446220068912/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "2407446220068912/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "2407446220068912/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "2407446220068912/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "2407446220068912/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2407446220068912/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2407446220068912/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "2407446220068912/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "2407446220068912/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-013:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "3166357067035495/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "3166357067035495/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "3166357067035495/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "3166357067035495/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "3166357067035495/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "3166357067035495/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "3166357067035495/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "3166357067035495/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "3166357067035495/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-014:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1189680520416107/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1189680520416107/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1189680520416107/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1189680520416107/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1189680520416107/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1189680520416107/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1189680520416107/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1189680520416107/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1189680520416107/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-016:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "4821213614869471/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "4821213614869471/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "4821213614869471/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "4821213614869471/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "4821213614869471/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "4821213614869471/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "4821213614869471/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "4821213614869471/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "4821213614869471/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-017:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1866671401208831/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1866671401208831/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1866671401208831/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1866671401208831/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1866671401208831/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1866671401208831/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1866671401208831/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1866671401208831/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1866671401208831/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-018:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "2400126357059336/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "2400126357059336/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "2400126357059336/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "2400126357059336/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "2400126357059336/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2400126357059336/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2400126357059336/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "2400126357059336/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "2400126357059336/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-019:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1698057165388858/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1698057165388858/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1698057165388858/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1698057165388858/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1698057165388858/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1698057165388858/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1698057165388858/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1698057165388858/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1698057165388858/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-020:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "2724720964633087/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "2724720964633087/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "2724720964633087/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "2724720964633087/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "2724720964633087/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2724720964633087/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "2724720964633087/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "2724720964633087/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "2724720964633087/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        },
+        "CX-021:facebook": {
+          "data": [
+            {
+              "name": "post_video_likes_by_reaction_type",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความรู้สึกตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความรู้สึกที่แสดงต่อคลิป Reels ของคุณ ปุ่มความรู้สึกบนคลิป Reels ช่วยให้ผู้คนแชร์ความรู้สึกต่างๆ ที่มีต่อเนื้อหาของคลิปได้ ได้แก่ ถูกใจ, รักเลย, ฮ่าๆ, ว้าว, เศร้า หรือโกรธ",
+              "id": "1472213994981041/video_insights/post_video_likes_by_reaction_type/lifetime"
+            },
+            {
+              "name": "post_video_avg_time_watched",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาในการรับชมคลิป Reels โดยเฉลี่ยนตลอดอายุการใช้งาน",
+              "description": "ระยะเวลาการเล่นคลิป Reels ของคุณโดยเฉลี่ย (มิลลิวินาที) รวมถึงระยะเวลาทั้งหมดที่ใช้เล่นคลิป Reels ซ้ำในระหว่างที่คลิปนั้นกำลังเล่นในรอบเดียว ตัวเลขนี้อาจมากกว่าความยาวรวมของคลิป Reels เนื่องจากเกณฑ์ชี้วัดนี้นับรวมการเล่นซ้ำด้วย",
+              "id": "1472213994981041/video_insights/post_video_avg_time_watched/lifetime"
+            },
+            {
+              "name": "post_video_social_actions",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "ความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนความคิดเห็น การแชร์ และความรู้สึกที่คลิป Reels ของคุณได้รับ",
+              "id": "1472213994981041/video_insights/post_video_social_actions/lifetime"
+            },
+            {
+              "name": "post_video_view_time",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "ระยะเวลาทั้งหมดในการรับชมคลิป Reels ตลอดอายุการใช้งาน (มิลลิวินาที)",
+              "description": "ตลอดอายุการใช้งาน: เวลาทั้งหมด (มิลลิวินาที) ที่มีการเล่นคลิป Reels ของคุณ รวมเวลาที่ใช้ไปกับการเล่นคลิป Reels ซ้ำ",
+              "id": "1472213994981041/video_insights/post_video_view_time/lifetime"
+            },
+            {
+              "name": "blue_reels_play_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "จำนวนการเล่นคลิป Reels ตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากมีการนับอิมเพรสชั่นแล้ว ซึ่งได้รับการนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่น 1 มิลลิวินาทีขึ้นไปและไม่รวมการเล่นซ้ำ",
+              "id": "1472213994981041/video_insights/blue_reels_play_count/lifetime"
+            },
+            {
+              "name": "fb_reels_total_plays",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นหลังจากระบบนับอิมเพรสชั่นแล้ว ซึ่งนิยามว่าเป็นเซสชั่นคลิป Reels ที่มีการเล่นตั้งแต่ 1 มิลลิวินาทีขึ้นไปซึ่งจะรวมถึงการเล่นซ้ำด้วย โดยจะนับการเล่นซ้ำหลังจากการเล่นครั้งแรกในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1472213994981041/video_insights/fb_reels_total_plays/lifetime"
+            },
+            {
+              "name": "fb_reels_replay_count",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การเล่นซ้ำตลอดระยะเวลาการใช้งาน",
+              "description": "จำนวนครั้งที่คลิป Reels ของคุณเริ่มเล่นอีกครั้งหลังจากการเล่นคลิป Reels ครั้งแรก ซึ่งนิยามว่าเป็นการเล่นซ้ำตั้งแต่ 1 มิลลิวินาทีขึ้นไปในการรับชมคลิป Reels ในเซสชั่นเดียวกัน",
+              "id": "1472213994981041/video_insights/fb_reels_replay_count/lifetime"
+            },
+            {
+              "name": "post_video_retention_graph",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": {}
+                }
+              ],
+              "title": "อัตราการใช้งานต่อเนื่องของผู้ชมตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: เปอร์เซ็นต์ของจำนวนครั้งที่มีการเล่นคลิป Reels ของคุณที่ส่วนประทับเวลาต่างๆ จากจำนวนการเล่นทั้งหมด คลิป Reels ส่วนใหญ่จะเริ่มที่อัตราการใช้งานต่อเนื่อง 100% แล้วค่อยๆ ลดลงเมื่อจำนวนการเล่นเริ่มลดลง หากมีคนข้ามจุดเริ่มต้นของคลิป Reels เส้นโค้งจะเริ่มที่ประทับเวลาที่คลิปเริ่มเล่น",
+              "id": "1472213994981041/video_insights/post_video_retention_graph/lifetime"
+            },
+            {
+              "name": "post_video_followers",
+              "period": "lifetime",
+              "values": [
+                {
+                  "value": 0
+                }
+              ],
+              "title": "การติดตามหลังรับชมวิดีโอตลอดอายุการใช้งาน",
+              "description": "ตลอดอายุการใช้งาน: จำนวนคนที่ติดตามเพจหรือโปรไฟล์ของคุณภายใน 24 ชั่วโมงหลังรับชมคลิป Reels นี้ เกณฑ์ชี้วัดนี้เป็นค่าประมาณ",
+              "id": "1472213994981041/video_insights/post_video_followers/lifetime"
+            }
+          ]
+        }
+      }
     }
   ]
 }

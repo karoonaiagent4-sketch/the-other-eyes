@@ -3070,6 +3070,13 @@
       "errors": [
         "enqueueApproved: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/ready.json"
       ]
+    },
+    {
+      "at": "2026-12-20T00:41:36.346Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "publishDue: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/ready.json"
+      ]
     }
   ],
   "paused": false,

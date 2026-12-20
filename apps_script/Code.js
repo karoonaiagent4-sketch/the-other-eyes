@@ -134,12 +134,60 @@ function sendApprovalEmailIfDue(force) {   // force=true: send now regardless of
     var held = ready.stories.filter(function (st) { return todo.indexOf(st) < 0 && !(s.approvals[st.story_id] && s.approvals[st.story_id].status === 'APPROVED'); });
     var html = renderApprovalEmail(req, todo, held, slots);
     var subject = '[' + rid + '] ขออนุมัติคลิป ' + todo.map(function (t) { return t.story_id; }).join(', ') + ' — The Other Eyes';
-    var draft = GmailApp.createDraft(prop('APPROVER_EMAIL'), subject, 'โปรดเปิดอีเมลนี้ในโหมด HTML', { htmlBody: html, name: 'The Other Eyes' });
-    var msg = draft.send();
+    var plain = 'คำขออนุมัติ ' + rid + ': ' + todo.map(function (t) { return t.story_id + ' ' + t.title; }).join(' / ') +
+      '\nตอบกลับอีเมลนี้ว่า "อนุมัติ" เพื่ออนุมัติทั้งชุด หรือ "แก้ <รหัสเรื่อง> หมายเหตุ" เพื่อส่งกลับไปแก้\nรายละเอียดและลิงก์พรีวิวอยู่ในเนื้อหา HTML ของอีเมลนี้';
+    var msg = sendMimeMail(prop('APPROVER_EMAIL'), subject, html, plain);
     req.threadId = msg.getThread().getId();
     req.messageId = msg.getHeader('Message-ID');
     s.log.push({ at: new Date().toISOString(), event: 'EMAIL_SENT', requestId: rid, gmailMessageId: msg.getId(), threadId: req.threadId });
   });
+}
+
+// Approval emails are built as explicit MIME and sent with the Gmail API, instead of GmailApp.createDraft().send().
+// Two approval emails (Dec 10 and Dec 12) reached the approver as raw MIME text: boundary, headers and base64 parts
+// shown as the body. Here every header is plain ASCII (RFC 2047 encoded-words, folded under 78 chars), the
+// boundary is declared in one top-level Content-Type, and both parts are base64 in 76-char lines.
+function mimeWord_(text) {
+  var chunks = [], cur = '';
+  Array.from(String(text)).forEach(function (ch) {   // whole code points, never split a character
+    if (Utilities.newBlob(cur + ch).getBytes().length > 42) { chunks.push(cur); cur = ''; }
+    cur += ch;
+  });
+  if (cur) chunks.push(cur);
+  return chunks.map(function (c) { return '=?UTF-8?B?' + Utilities.base64Encode(c, Utilities.Charset.UTF_8) + '?='; }).join('\r\n ');
+}
+function mimeBody_(text) { return Utilities.base64Encode(text, Utilities.Charset.UTF_8).replace(/.{1,76}/g, '$&\r\n'); }
+
+function buildMime_(from, to, subject, html, plain) {
+  var b = 'toe-' + Utilities.getUuid().replace(/-/g, '').slice(0, 24);
+  var doc = '<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>' + html + '</body></html>';
+  return [
+    'From: ' + mimeWord_('The Other Eyes') + ' <' + from + '>',
+    'To: ' + to,
+    'Subject: ' + mimeWord_(subject),
+    'MIME-Version: 1.0',
+    'Content-Type: multipart/alternative; boundary="' + b + '"',
+    '',
+    '--' + b,
+    'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+    '',
+    mimeBody_(plain),
+    '--' + b,
+    'Content-Type: text/html; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+    '',
+    mimeBody_(doc),
+    '--' + b + '--',
+    ''
+  ].join('\r\n');
+}
+
+/** Send one HTML email and return the sent GmailMessage (for thread id and Message-ID). */
+function sendMimeMail(to, subject, html, plain) {
+  var raw = buildMime_(Session.getEffectiveUser().getEmail(), to, subject, html, plain);
+  var sent = Gmail.Users.Messages.send({ raw: Utilities.base64EncodeWebSafe(raw, Utilities.Charset.UTF_8) }, 'me');
+  return GmailApp.getMessageById(sent.id);
 }
 
 /** Copy the worker's rendered files (GitHub Actions artifact) into a private Drive folder; return view links. */

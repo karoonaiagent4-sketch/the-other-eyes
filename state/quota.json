@@ -35,5 +35,62 @@
     "groq_tokens": 15885,
     "learn_neurons": 0,
     "learn_calls": 4
+  },
+  "2026-12-12": {
+    "groq_requests": 4,
+    "groq_tokens": 16418,
+    "learn_neurons": 0,
+    "learn_calls": 4
+  },
+  "2026-12-13": {
+    "groq_requests": 5,
+    "groq_tokens": 20855,
+    "learn_neurons": 0,
+    "learn_calls": 5
+  },
+  "2026-12-14": {
+    "fallback_groq": 1,
+    "cf_neurons": 210.1,
+    "cf_llm_requests": 1,
+    "learn_neurons": 210.1,
+    "learn_calls": 5,
+    "groq_requests": 4,
+    "groq_tokens": 17041
+  },
+  "2026-12-15": {
+    "groq_requests": 5,
+    "groq_tokens": 23139,
+    "fallback_groq": 1,
+    "cf_neurons": 219.9,
+    "cf_llm_requests": 1,
+    "learn_neurons": 219.9,
+    "learn_calls": 5
+  },
+  "2026-12-16": {
+    "fallback_groq": 1,
+    "cf_neurons": 255.0,
+    "cf_llm_requests": 1,
+    "groq_requests": 4,
+    "groq_tokens": 15717,
+    "learn_neurons": 0.0,
+    "learn_calls": 4
+  },
+  "2026-12-17": {
+    "groq_requests": 5,
+    "groq_tokens": 21976,
+    "learn_neurons": 0,
+    "learn_calls": 5
+  },
+  "2026-12-18": {
+    "groq_requests": 5,
+    "groq_tokens": 21955,
+    "learn_neurons": 0,
+    "learn_calls": 5
+  },
+  "2026-12-19": {
+    "groq_requests": 5,
+    "groq_tokens": 21882,
+    "learn_neurons": 0,
+    "learn_calls": 5
   }
 }

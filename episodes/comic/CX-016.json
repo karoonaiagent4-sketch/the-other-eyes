@@ -1,0 +1,349 @@
+{
+ "series": "NIGHT SHIFT",
+ "issue": "#1",
+ "animal": "owl",
+ "hashtags": [
+  "#NightShift",
+  "#owl",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more night shift reports",
+ "id": "CX-016",
+ "topic": "home",
+ "premise": "AN OWL'S REPORT: MY NEIGHBOUR LOST HER KEYS",
+ "title": "An owl watches my late-night key hunt #Shorts",
+ "description": "Night Shift, report one: the owl outside the window watches a human look everywhere for her keys. Everywhere except one place.",
+ "synopsis_th": "นกฮูกนอกหน้าต่างดูคนหากุญแจทั่วบ้าน หมุนตัวหาจนเวียนหัว สุดท้ายกุญแจอยู่ในมือตัวเองตลอด เกร็ด: นกฮูกหันหัวได้ราว 270 องศา",
+ "hook": "WHERE ARE\nHER KEYS?!",
+ "lines": [
+  "My human lost her keys. She spun around three times.",
+  "I'm the owl outside her window. I see everything.",
+  "Real fact at the end.",
+  "She checks the table. She checks the sofa.",
+  "She turns her whole body to look behind her.",
+  "So I hoot. Twice. Look down, human.",
+  "They were in her hand the whole time.",
+  "Classic.",
+  "Real fact: owls can turn their heads about 270 degrees. No spinning needed.",
+  "Me? I just turn my head. Meanwhile,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.4
+ },
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 0.5,
+   "n": 2,
+   "gap": 0.35
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Owls can turn their heads",
+   "about 270 degrees."
+  ],
+  "cite": "de Kok-Mercado et al. (2013), Science 339: 514"
+ },
+ "sources": [
+  "de Kok-Mercado, F. et al. (2013). Adaptations of the owl's cervical and cephalic arteries in relation to extreme neck rotation. Science 339(6119): 514. Summary: https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "left",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "owl",
+     "x": 860,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 1050,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
+     "x": 400,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "TABLE?",
+     "x": 780,
+     "y": 900,
+     "from": 3,
+     "dt": 0.3,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "SOFA?",
+     "x": 780,
+     "y": 1010,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "left",
+      "hold": "keys"
+     },
+     "anim": [
+      "jiggle"
+     ],
+     "set": [
+      {
+       "at": 4,
+       "dt": 0.8,
+       "kw": {
+        "look": "right"
+       }
+      },
+      {
+       "at": 4,
+       "dt": 1.6,
+       "kw": {
+        "look": "left"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "s": "SPIN!",
+     "x": 540,
+     "y": 520,
+     "size": 90,
+     "color": "yel",
+     "from": 4,
+     "dt": 0.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "sticker": {
+    "text": "HOOT HOOT!",
+    "at": 5,
+    "dt": 0.5,
+    "y": 1260
+   },
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 950,
+     "s": 1.35,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "down",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "IN HER HAND",
+     "x": 780,
+     "y": 1150,
+     "from": 6,
+     "dt": 0.8,
+     "bg": "yel",
+     "arrow": [
+      720,
+      1110,
+      560,
+      960
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "sticker": {
+    "text": "CLASSIC.",
+    "at": 7,
+    "y": 640
+   },
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 1000,
+     "s": 1.35,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ],
+     "kw": {
+      "smug": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 1170,
+     "s": 1.1,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "y": 640,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "left",
+      "hold": "keys"
+     }
+    },
+    {
+     "kind": "owl",
+     "x": 860,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

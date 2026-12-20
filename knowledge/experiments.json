@@ -68,6 +68,38 @@
         {
           "date": "2026-12-12",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-13",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-14",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-15",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-16",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-17",
+          "why": "JSONDecodeError: Expecting ',' delimiter: line 347 column 6 (char 8635)"
+        },
+        {
+          "date": "2026-12-18",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-19",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-20",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -194,6 +226,358 @@
       "baseline": "Current research process without tutorial",
       "variant": "Add 5‑minute tutorial on checking external sources",
       "metric": "% of searches that return primary peer‑reviewed sources",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-014",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a clear open‑loop question in the first 5 seconds will increase average watch time",
+      "factor": "presence of question overlay",
+      "baseline": "current hook without explicit question",
+      "variant": "hook with a short question text (max 3 words)",
+      "metric": "average watch time per viewer (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-015",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "status": "running",
+      "type": "offline_script_ab",
+      "proposal": "PROP-013",
+      "lesson_en": "Add ‘Include a curiosity question in opening 3‑5 s’ to the hook checklist",
+      "hypothesis": "The lesson raises the show-bible checklist score of generated scripts",
+      "factor": "one prompt note",
+      "metric": "story_lint score (13 deterministic checks)",
+      "min_n": 5,
+      "pairs": [],
+      "skipped": [
+        {
+          "date": "2026-12-14",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-15",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-16",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-17",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-18",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-19",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-20",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        }
+      ]
+    },
+    {
+      "id": "EXP-016",
+      "role": "visual_design",
+      "created": "2026-12-13",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the main subject height to 30% of the vertical frame improves viewer recall on mobile",
+      "factor": "Subject height (30% vs 20%)",
+      "baseline": "Current subject height ~20% of frame",
+      "variant": "Subject height ~30% of frame",
+      "metric": "Recall score in post‑viewing questionnaire",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-017",
+      "role": "editing_sound",
+      "created": "2026-12-13",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Automated ducking via an audio scene graph will make key sounds clearer than manual gain adjustments",
+      "factor": "Ducking method (manual gain vs automated scene graph)",
+      "baseline": "Current manual gain increase of key cue",
+      "variant": "Automated ducking using SonicRender scene graph",
+      "metric": "Key sound loudness relative to background (dB) and reviewer rating",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-018",
+      "role": "post_production_review",
+      "created": "2026-12-14",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับ cue อย่างน้อย 3 dB ทำให้ผู้ตรวจสอบได้ยินเสียงสำคัญชัดขึ้นโดยไม่เกิดคลิป",
+      "factor": "gain increase",
+      "baseline": "current level (−1.5 dB relative to ambient)",
+      "variant": "+3 dB above ambient",
+      "metric": "audibility score (1‑5) from reviewers",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-019",
+      "role": "final_qc",
+      "created": "2026-12-14",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มช่องทำเครื่องหมายเปิดเผยเนื้อหา AI จะเพิ่มอัตราการเปิดเผยให้ตรงตามนโยบาย",
+      "factor": "เช็คลิสต์มีขั้นตอนเปิดเผย AI หรือไม่มี",
+      "baseline": "กระบวนการปัจจุบันไม่มีขั้นตอนนี้",
+      "variant": "เพิ่มขั้นตอนเปิดเผย AI ในเช็คลิสต์",
+      "metric": "เปอร์เซ็นต์วิดีโอที่มีการเปิดเผย AI อย่างถูกต้อง",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-020",
+      "role": "analytics",
+      "created": "2026-12-15",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Applying a minimum sample size of 30 before making performance decisions reduces later reversals of those decisions",
+      "factor": "minimum sample size rule",
+      "baseline": "no minimum sample size requirement",
+      "variant": "require at least 30 views before concluding",
+      "metric": "percentage of decisions later reversed after additional data",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-021",
+      "role": "head_producer",
+      "created": "2026-12-15",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Manually boosting diver bubble sound in multi‑track editing improves audibility compared to automatic ducking",
+      "factor": "Sound level adjustment method",
+      "baseline": "Automatic ducking as currently applied",
+      "variant": "Manual boost of bubble cue",
+      "metric": "Audibility rating from post‑production reviewers (scale 1‑5)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-022",
+      "role": "research",
+      "created": "2026-12-15",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a lateral‑reading checklist will increase correct identification of factual statements from 60% to 80% in internal reviews",
+      "factor": "Presence of checklist",
+      "baseline": "Current workflow without checklist",
+      "variant": "Workflow with a brief lateral‑reading checklist",
+      "metric": "Percentage of statements correctly classified as fact, opinion, or unverified",
+      "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-023",
+      "role": "learning",
+      "created": "2026-12-16",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a prompt note that requires key sound to be at least 3 dB louder than background will increase average view duration by at least 5 %",
+      "factor": "prompt note about key‑sound level",
+      "baseline": "Current prompt without explicit sound‑level instruction",
+      "variant": "Prompt includes explicit instruction to raise key sound ≥3 dB over background",
+      "metric": "Average view duration (seconds) on YouTube",
+      "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-024",
+      "role": "story_director",
+      "created": "2026-12-16",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a clear sound made by the protagonist in every shot will increase average watch time",
+      "factor": "Presence of protagonist sound cues",
+      "baseline": "Current videos without consistent protagonist sounds",
+      "variant": "Videos with protagonist sound cues in each shot",
+      "metric": "Average watch time (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-025",
+      "role": "visual_design",
+      "created": "2026-12-16",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the contrast of the octopus's color change will improve viewer detection of the communication cue.",
+      "factor": "Contrast level of octopus color change",
+      "baseline": "Current contrast level used in story",
+      "variant": "Contrast increased by 30%",
+      "metric": "Percentage of viewers who notice the color change (eye‑tracking fixation count)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-026",
+      "role": "editing_sound",
+      "created": "2026-12-17",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Eased pan/zoom (Ken Burns) on still images increases early viewer retention compared to static shots.",
+      "factor": "Use of eased pan/zoom vs static image",
+      "baseline": "Static image for first 5 seconds",
+      "variant": "Eased pan/zoom applied for first 5 seconds",
+      "metric": "Average watch time in first 5 seconds",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-027",
+      "role": "post_production_review",
+      "created": "2026-12-17",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มการตรวจสอบอัตโนมัติด้วย PBDM จะลดจำนวนการแก้ไขหลังการผลิตที่เกี่ยวกับข้อบกพร่องภาพลง 30%",
+      "factor": "การใช้เมตริก PBDM ก่อนการตรวจสอบคน",
+      "baseline": "กระบวนการตรวจสอบแบบเดิมโดยไม่มีเมตริก",
+      "variant": "กระบวนการตรวจสอบที่รวมการแจ้งเตือนจาก PBDM",
+      "metric": "จำนวนการแก้ไขต่อเรื่อง",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-028",
+      "role": "final_qc",
+      "created": "2026-12-17",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a license‑verification checklist will reduce copyright flags on AI‑generated sound",
+      "factor": "Checklist presence",
+      "baseline": "Current workflow without checklist",
+      "variant": "Workflow with checklist step",
+      "metric": "Copyright claims per 100 videos",
+      "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-029",
+      "role": "head_producer",
+      "created": "2026-12-18",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "AI‑assisted framing suggestions will increase the first‑pass pass rate of 9x16 key‑detail framing",
+      "factor": "AI framing suggestion tool",
+      "baseline": "Current manual framing process",
+      "variant": "Add AI suggestion step before final crop",
+      "metric": "% of shots meeting frame requirement on first review",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-030",
+      "role": "research",
+      "created": "2026-12-18",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A brief lateral‑reading checklist will raise the accuracy of claim classification.",
+      "factor": "Presence of checklist",
+      "baseline": "Current research workflow without checklist",
+      "variant": "Workflow with a 3‑step checklist",
+      "metric": "Percentage of claims correctly labeled as fact, opinion, or unverified",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-031",
+      "role": "analytics",
+      "created": "2026-12-19",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Dynamic thumbnails increase video click‑through rate compared to a single static thumbnail",
+      "factor": "Thumbnail type (dynamic vs static)",
+      "baseline": "Current static thumbnail",
+      "variant": "Dynamic thumbnail set",
+      "metric": "Click‑through rate (CTR)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-032",
+      "role": "story_director",
+      "created": "2026-12-19",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a distinct protagonist sound cue at the emotional peak will increase average watch time by at least 5%",
+      "factor": "presence of climax sound cue",
+      "baseline": "current edit without dedicated sound cue",
+      "variant": "edit with a clear protagonist sound at climax",
+      "metric": "average watch time (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-033",
+      "role": "visual_design",
+      "created": "2026-12-19",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a very weak fill reflector to a key‑only low‑key setup improves visibility of subtle colour changes without reducing overall contrast",
+      "factor": "Presence of a weak fill reflector (yes/no)",
+      "baseline": "Key light only",
+      "variant": "Key light + weak fill reflector",
+      "metric": "Viewer rating of colour‑change clarity (1‑5)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-034",
+      "role": "learning",
+      "created": "2026-12-20",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับเสียงสำคัญ 3 dB จะลดจำนวนการแก้ไขเสียงจากผู้ตรวจสอบลงครึ่งหนึ่ง",
+      "factor": "sound_level",
+      "baseline": "current level (≤1.5 dB above background)",
+      "variant": "raise key sound ≥3 dB above background",
+      "metric": "average reviewer fix count per story (sound issues)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-035",
+      "role": "editing_sound",
+      "created": "2026-12-20",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "AI‑assisted boost of the 'diver bubbles' cue using FoleyForge will raise audibility scores without increasing overall mix level",
+      "factor": "Audio editing method (manual gain vs FoleyForge AI boost)",
+      "baseline": "Manual gain increase of +3 dB on bubble track",
+      "variant": "FoleyForge contextual boost targeting bubble frequencies",
+      "metric": "Reviewer audibility rating (1‑5) and overall loudness compliance (LUFS)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-036",
+      "role": "post_production_review",
+      "created": "2026-12-20",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มระดับเสียง cue 'diver bubbles' ขึ้น 3 dB จะทำให้ผู้ตรวจสอบพบเสียงได้มากขึ้น",
+      "factor": "Audio cue level (+3 dB)",
+      "baseline": "Current cue level (baseline)",
+      "variant": "Cue level raised by 3 dB",
+      "metric": "เปอร์เซ็นต์การผ่านการตรวจสอบเสียง",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

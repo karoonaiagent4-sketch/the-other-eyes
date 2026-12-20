@@ -12,15 +12,15 @@
   "production_start_bkk": "08:00",
   "email_time": "14:30",
   "approval_ttl_hours": 36,
-  "post_slots": "12:00,19:00",
+  "post_slots": "18:50,19:00",
   "post_slots_by_platform": {
     "youtube": [
-      "12:00",
+      "18:50",
       "19:00"
     ],
     "facebook": [
-      "12:30",
-      "19:30"
+      "18:50",
+      "19:00"
     ]
   },
   "mode": "test",

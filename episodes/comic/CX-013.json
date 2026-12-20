@@ -1,0 +1,354 @@
+{
+ "series": "FIELD NOTES",
+ "animal": "cat",
+ "hashtags": [
+  "#FieldNotes",
+  "#cat",
+  "#catsofyoutube",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more field notes",
+ "id": "CX-013",
+ "issue": "#5",
+ "topic": "shopping",
+ "premise": "A CAT'S REPORT: THE $80 BED VS THE BOX",
+ "title": "My cat's field notes on the fancy bed I bought #Shorts",
+ "description": "Field notes, day 418: the human bought a soft purple bed. It cost eighty dollars. It came in a box.",
+ "synopsis_th": "คนซื้อที่นอนแมวราคา 80 ดอลลาร์ แต่แมวเลือกนอนในกล่องที่ใส่มา เกร็ด: ในการทดลองที่ศูนย์พักพิง แมวที่มีกล่องให้ซ่อนหายเครียดเร็วกว่า",
+ "hook": "SHE PAID $80\nFOR THIS?!",
+ "lines": [
+  "My human bought me a fancy bed. I chose the box.",
+  "I'm her cat. Let me explain.",
+  "Real fact at the end.",
+  "The bed is soft. The bed is purple.",
+  "The bed cost eighty dollars.",
+  "She puts me in it. I step out.",
+  "Then I see the box it came in.",
+  "Perfect. I fit. Mostly.",
+  "Real fact: in one shelter study, cats with a hiding box got less stressed, faster.",
+  "So keep the bed. Keep the box too. Because"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.45
+ },
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 6,
+   "dt": 0.9
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Shelter cats with a hiding box",
+   "got less stressed, faster."
+  ],
+  "cite": "Vinke et al. (2014), Appl. Anim. Behav. Sci. 160: 86-93"
+ },
+ "sources": [
+  "Vinke, C. M., Godijn, L. M. & van der Leij, W. J. R. (2014). Will a hiding box provide stress reduction for shelter cats? Applied Animal Behaviour Science 160: 86-93. https://research-portal.uu.nl/en/publications/will-a-hiding-box-provide-stress-reduction-for-shelter-cats/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "catbed",
+     "x": 330,
+     "y": 1430,
+     "kw": {
+      "price": "$80"
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 760,
+     "y": 1170,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "box",
+     "x": 760,
+     "y": 1450,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1050,
+     "s": 1.5,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "sticker": {
+    "text": "$80!",
+    "at": 4,
+    "dt": 0.3,
+    "y": 900
+   },
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 640,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "catbed",
+     "x": 540,
+     "y": 1480,
+     "s": 1.1
+    },
+    {
+     "kind": "tag",
+     "s": "SOFT",
+     "x": 260,
+     "y": 1120,
+     "from": 3,
+     "dt": 0.5
+    },
+    {
+     "kind": "tag",
+     "s": "PURPLE",
+     "x": 820,
+     "y": 1120,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "y": 640,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     },
+     "set": [
+      {
+       "at": 5,
+       "dt": 1.3,
+       "kw": {
+        "expr": "annoyed",
+        "look": "right"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "catbed",
+     "x": 560,
+     "y": 1480,
+     "s": 1.0
+    },
+    {
+     "kind": "cat",
+     "x": 560,
+     "y": 1190,
+     "s": 0.6,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "move": {
+      "at": 5,
+      "dt": 1.2,
+      "from": [
+       560,
+       1190
+      ],
+      "to": [
+       880,
+       1250
+      ],
+      "dur": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "sticker": {
+    "text": "THE BOX.",
+    "at": 6,
+    "dt": 0.9,
+    "y": 800
+   },
+   "items": [
+    {
+     "kind": "spotlight",
+     "x": 540,
+     "y": 1300,
+     "r": 460
+    },
+    {
+     "kind": "box",
+     "x": 540,
+     "y": 1480,
+     "s": 1.1
+    },
+    {
+     "kind": "cat",
+     "x": 880,
+     "y": 1250,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "sticker": {
+    "text": "I FIT.",
+    "at": 7,
+    "dt": 0.3,
+    "y": 640
+   },
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1000,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "box",
+     "x": 540,
+     "y": 1560,
+     "s": 1.7
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1150,
+     "s": 1.15,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "catbed",
+     "x": 330,
+     "y": 1430,
+     "kw": {
+      "price": "$80"
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 760,
+     "y": 1170,
+     "s": 0.6,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "box",
+     "x": 760,
+     "y": 1450,
+     "s": 0.85
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

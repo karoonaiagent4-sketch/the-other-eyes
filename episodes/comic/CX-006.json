@@ -15,23 +15,18 @@
  ],
  "outro": "Follow for more daily reports",
  "lines": [
-  "Daily report. Agent Biscuit, reporting.",
-  "The human has two voices.",
-  "One for other humans.",
-  "And one just for me.",
+  "When my human sees me, her voice goes weird.",
+  "I'm her dog. I've been studying it.",
+  "Real fact at the end.",
+  "With other humans, she talks normally.",
+  "With me, her voice goes way up.",
   "Who's a good boy? Who's a good boy?",
-  "I don't know. She never says.",
-  "I have asked. Many times.",
-  "She just says it again. Louder.",
-  "Real fact: dogs prefer to spend time with people who use that high, sing-song dog voice.",
-  "So keep talking.",
-  "One day she'll tell me who."
+  "So I tilt my head and listen.",
+  "She never says who.",
+  "She asks louder.",
+  "Real fact: dogs prefer people who use that high, sing-song dog voice.",
+  "I still don't know who. Because when my human sees me,"
  ],
- "pauses": {
-  "0": 0.45,
-  "5": 0.45,
-  "7": 0.45
- },
  "fact": {
   "rows": [
    "Dogs prefer people who use",
@@ -42,42 +37,9 @@
  "sources": [
   "Benjamin, A. & Slocombe, K. (2018). 'Who's a good boy?!' Dogs prefer naturalistic dog-directed speech. Animal Cognition. https://doi.org/10.1007/s10071-018-1172-4"
  ],
- "sfx": [
-  {
-   "kind": "ding",
-   "at": 4
-  }
- ],
  "scenes": [
   {
    "at": 0,
-   "bg": "burst",
-   "items": [
-    {
-     "kind": "dog",
-     "x": 540,
-     "y": 920,
-     "s": 1.7,
-     "kw": {
-      "mouth": "open"
-     },
-     "anim": [
-      "blink",
-      "wag",
-      "breathe"
-     ]
-    },
-    {
-     "kind": "text",
-     "s": "AGENT BISCUIT",
-     "x": 540,
-     "y": 1380,
-     "size": 64
-    }
-   ]
-  },
-  {
-   "at": 1,
    "bg": "room",
    "items": [
     {
@@ -86,38 +48,48 @@
     },
     {
      "kind": "woman",
-     "x": 540,
-     "y": 620,
+     "x": 420,
+     "y": 720,
      "kw": {
-      "expr": "neutral",
-      "look": "front",
+      "expr": "smile",
+      "look": "right",
       "hold": "none"
      }
     },
     {
-     "kind": "bubble",
-     "s": "GOOD MORNING,\nDAVID.",
-     "x": 560,
-     "y": 450,
-     "tail": [
-      520,
-      560
-     ],
-     "from": 2
-    },
-    {
      "kind": "dog",
-     "x": 860,
-     "y": 1330,
-     "s": 0.55,
+     "x": 800,
+     "y": 1300,
+     "s": 0.8,
      "kw": {
       "look": [
        -1,
        -1
-      ]
+      ],
+      "ears_up": true
      },
      "anim": [
-      "blink"
+      "wag"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 980,
+     "s": 1.6,
+     "kw": {
+      "mouth": "open"
+     },
+     "anim": [
+      "blink",
+      "wag",
+      "breathe"
      ]
     }
    ]
@@ -132,8 +104,55 @@
     },
     {
      "kind": "woman",
+     "x": 540,
+     "y": 720,
+     "kw": {
+      "expr": "neutral",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bubble",
+     "s": "GOOD MORNING,\nDAVID.",
+     "x": 560,
+     "y": 540,
+     "tail": [
+      520,
+      640
+     ],
+     "from": 3,
+     "dt": 0.3
+    },
+    {
+     "kind": "dog",
+     "x": 860,
+     "y": 1360,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       -1
+      ]
+     },
+     "anim": [
+      "blink"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "woman",
      "x": 420,
-     "y": 620,
+     "y": 720,
      "kw": {
       "expr": "smile",
       "look": "right",
@@ -143,7 +162,7 @@
     {
      "kind": "dog",
      "x": 800,
-     "y": 1250,
+     "y": 1300,
      "s": 0.8,
      "kw": {
       "look": [
@@ -152,15 +171,6 @@
       ],
       "ears_up": true
      },
-     "set": [
-      {
-       "at": 4,
-       "dt": 0.6,
-       "kw": {
-        "tilt": 0.3
-       }
-      }
-     ],
      "anim": [
       "wag"
      ]
@@ -168,31 +178,58 @@
     {
      "kind": "bubble",
      "s": "WHO'S A\nGOOD BOY?!",
-     "x": 600,
-     "y": 450,
+     "x": 620,
+     "y": 540,
      "tail": [
       470,
-      560
+      650
      ],
      "size": 60,
-     "from": 4
+     "from": 5
     }
    ]
   },
   {
-   "at": 5,
+   "at": 6,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 920,
+     "s": 1.6,
+     "kw": {
+      "look": [
+       0,
+       -1
+      ]
+     },
+     "set": [
+      {
+       "at": 6,
+       "dt": 1.0,
+       "kw": {
+        "tilt": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
    "bg": "close",
    "sticker": {
-    "text": "NO IDEA.",
-    "at": 5,
-    "dt": 0.8,
-    "y": 1320
+    "text": "WHO?!",
+    "at": 7,
+    "dt": 0.5,
+    "y": 1350
    },
    "items": [
     {
      "kind": "dog",
      "x": 540,
-     "y": 860,
+     "y": 920,
      "s": 1.6,
      "kw": {
       "mouth": "flat",
@@ -206,13 +243,13 @@
    ]
   },
   {
-   "at": 6,
+   "at": 8,
    "bg": "room",
    "sticker": {
     "text": "LOUDER.",
-    "at": 7,
+    "at": 8,
     "dt": 0.6,
-    "y": 1080
+    "y": 1150
    },
    "items": [
     {
@@ -222,7 +259,7 @@
     {
      "kind": "woman",
      "x": 420,
-     "y": 620,
+     "y": 720,
      "kw": {
       "expr": "smile",
       "look": "right",
@@ -232,7 +269,7 @@
     {
      "kind": "dog",
      "x": 800,
-     "y": 1250,
+     "y": 1300,
      "s": 0.8,
      "kw": {
       "look": [
@@ -248,26 +285,25 @@
     {
      "kind": "bubble",
      "s": "WHO'S A\nGOOD BOY?!",
-     "x": 600,
-     "y": 450,
+     "x": 620,
+     "y": 560,
      "tail": [
       470,
-      560
+      650
      ],
-     "size": 74,
-     "from": 7
+     "size": 76
     }
    ]
   },
   {
-   "at": 8,
+   "at": 9,
    "bg": "burst",
    "items": [
     {
      "kind": "dog",
      "x": 540,
-     "y": 1120,
-     "s": 1.2,
+     "y": 1150,
+     "s": 1.15,
      "kw": {
       "mouth": "open",
       "tilt": 0.2
@@ -279,10 +315,36 @@
     },
     {
      "kind": "fact",
-     "y": 640
+     "y": 700
     }
    ]
   }
  ],
- "topic": "talking to pets"
+ "topic": "talking to pets",
+ "premise": "A DOG'S REPORT: MY HUMAN'S 'DOG VOICE'",
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 4,
+  "attempt": 6,
+  "twist": 8,
+  "fact": 9,
+  "ending": 10
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "8": 0.45
+ },
+ "sfx": [
+  {
+   "kind": "ding",
+   "at": 5
+  }
+ ],
+ "hook": "WHY DOES HER\nVOICE DO THAT?!",
+ "loop": true
 }

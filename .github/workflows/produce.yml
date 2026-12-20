@@ -56,6 +56,9 @@ jobs:
           else
             python worker/pipeline.py ${{ inputs.command || 'comic' }}
           fi
+      - name: Drop work/ of clips already posted on every platform, so the cache stops growing (owner, 2026-12-15)
+        if: always()
+        run: python worker/prune_work.py
       - name: List previews (one artifact per file keeps each under the 50 MB Apps Script fetch limit)
         id: list
         run: |
@@ -77,6 +80,7 @@ jobs:
         if: always()
         run: |
           python worker/attach_artifacts.py "${{ github.run_id }}"
+          python worker/slots.py || echo "slot assignment skipped"   # one clip per slot (config post_slots)
           git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"
           git add state/ && git commit -m "pipeline run ${{ github.run_id }}" || true
           # another run may have committed state meanwhile: replay ours on top, our files win on conflict

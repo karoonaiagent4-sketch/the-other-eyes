@@ -163,3 +163,28 @@ test('new request for a story supersedes the old pending item', () => {
   const r = decide(s, C.parseReply('APPROVE STORY-002'));
   assert.strictEqual(r.outcomes['STORY-002'], 'SUPERSEDED_NEEDS_NEW_REQUEST');
 });
+
+test('cleanupCandidates: only stories posted on both platforms past the grace period, not cleaned, same file', () => {
+  const now = Date.parse('2026-12-15T12:00:00Z');
+  const P = (slot, ah = 'h') => ({ status: 'PUBLISHED', slot, platformId: 'x', assetHash: ah });
+  const s = { previews: { A: { assetHash: 'h' }, B: { assetHash: 'h', cleaned: { at: 'x' } }, C: { assetHash: 'h' }, D: { assetHash: 'other' }, E: { assetHash: 'h' } },
+    publish: { 'A:youtube': P('2026-12-13T05:00:00Z'), 'A:facebook': P('2026-12-13T05:30:00Z'),
+      'B:youtube': P('2026-12-13T05:00:00Z'), 'B:facebook': P('2026-12-13T05:30:00Z'),
+      'C:youtube': P('2026-12-13T05:00:00Z'),
+      'D:youtube': P('2026-12-13T05:00:00Z'), 'D:facebook': P('2026-12-13T05:30:00Z'),
+      'E:youtube': P('2026-12-13T05:00:00Z'), 'E:facebook': { status: 'PUBLISHED', slot: '2026-12-13T05:30:00Z' } } };
+  assert.deepStrictEqual(C.cleanupCandidates(s, now, 24 * H), ['A']);
+  assert.deepStrictEqual(C.cleanupCandidates({}, now, 24 * H), []);
+});
+
+test('one clip per slot: the second approved story takes the next free slot on each platform', () => {
+  const s = fresh();
+  decide(s, C.parseReply('APPROVE'));
+  const o2 = (sid, h) => ({ now: T0 + H, slots: ['18:50', '19:00'], assetHash: h, copyHash: 'c' + sid.slice(-1) });
+  const a = C.enqueuePublish(s, 'STORY-001', 'youtube', o2('STORY-001', 'a1'));
+  const b = C.enqueuePublish(s, 'STORY-002', 'youtube', o2('STORY-002', 'a2'));
+  const c = C.enqueuePublish(s, 'STORY-001', 'facebook', o2('STORY-001', 'a1'));
+  assert.ok(a.ok && b.ok && c.ok);
+  assert.strictEqual(b.slot - a.slot, 10 * 60e3, 'STORY-002 at 19:00, ten minutes after STORY-001 at 18:50');
+  assert.strictEqual(c.slot, a.slot, 'the other platform has its own slots');
+});

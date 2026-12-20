@@ -363,6 +363,720 @@
         "9x16": 16594601995
       },
       "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-002",
+      "title": "My cat's field notes on my phone habit #Shorts",
+      "synopsis_th": "แมวจดบันทึกว่าคนของมันจ้องสี่เหลี่ยมเรืองแสงทั้งวัน จนมันต้องไปนอนทับแล็ปท็อป เกร็ด: แมวโตแทบไม่ร้องเหมียวใส่กันเอง",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "19003744a9b241856f7d8b0143de41f5e6c4cacb50545d09df12472f920e766f",
+      "copy_hash": "a8051859963f1b4ab4e0dc3fe653955cb03b4f06e7f9cd45fdc505974808e685",
+      "copy": {
+        "youtube": {
+          "title": "My cat's field notes on my phone habit #Shorts",
+          "description": "Field notes, day 412: my cat has been studying my phone habit. The findings are not flattering.\n\nReal fact: Adult cats hardly ever meow at each other.\nSources:\n• The Conversation (2024). Why cats meow at humans more than each other. https://theconversation.com/why-cats-meow-at-humans-more-than-each-other-232865\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat's field notes on my phone habit #Shorts\n\nField notes, day 412: my cat has been studying my phone habit. The findings are not flattering.\n\nReal fact: Adult cats hardly ever meow at each other.\nSources:\n• The Conversation (2024). Why cats meow at humans more than each other. https://theconversation.com/why-cats-meow-at-humans-more-than-each-other-232865\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.83 s, -15.6 LUFS, 11.7 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-002_16x9_v1.mp4",
+        "9x16": "CX-002_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "f46d88b11aa9cd569eec9a7853380cf80db2a04c3655212b57fce06da9d53287",
+        "9x16": "f46d88b11aa9cd569eec9a7853380cf80db2a04c3655212b57fce06da9d53287"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16651818101,
+        "9x16": 16651987320
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-006",
+      "title": "My dog's report on my 'dog voice' #Shorts",
+      "synopsis_th": "หมารายงานว่าคนมีสองเสียง เสียงหนึ่งไว้คุยกับคน อีกเสียงไว้ถาม 'ใครเป็นเด็กดี' แต่ไม่เคยบอกคำตอบ เกร็ด: หมาชอบอยู่กับคนที่พูดเสียงสูงแบบคุยกับหมา",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "6dbba3ee31b04331e11ad0e83d68e7d7a473dbbd46ed8ce634bc164c65c59da7",
+      "copy_hash": "77b1dfc7ada8443774a25323d029d50b9270426d29eea0ce765c942b08afb460",
+      "copy": {
+        "youtube": {
+          "title": "My dog's report on my 'dog voice' #Shorts",
+          "description": "Daily report from Agent Biscuit: the human has a second voice, used only for one question. She never gives the answer.\n\nReal fact: Dogs prefer people who use that high, sing-song dog voice.\nSources:\n• Benjamin, A. & Slocombe, K. (2018). 'Who's a good boy?!' Dogs prefer naturalistic dog-directed speech. Animal Cognition. https://doi.org/10.1007/s10071-018-1172-4\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog's report on my 'dog voice' #Shorts\n\nDaily report from Agent Biscuit: the human has a second voice, used only for one question. She never gives the answer.\n\nReal fact: Dogs prefer people who use that high, sing-song dog voice.\nSources:\n• Benjamin, A. & Slocombe, K. (2018). 'Who's a good boy?!' Dogs prefer naturalistic dog-directed speech. Animal Cognition. https://doi.org/10.1007/s10071-018-1172-4\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.8 s, -15.1 LUFS, 12.0 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-006_16x9_v1.mp4",
+        "9x16": "CX-006_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "ef75ca56ce7788f73fe6cfd032e5958cf1d4cab614fa14dae4106c2190a6264e",
+        "9x16": "ef75ca56ce7788f73fe6cfd032e5958cf1d4cab614fa14dae4106c2190a6264e"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16652335437,
+        "9x16": 16651812423
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-007",
+      "title": "My cat has decided it is not called Mochi #Shorts",
+      "synopsis_th": "แมวได้ยินคนเรียก 'โมจิ' ทั้งวันแล้วตัดสินใจว่าโมจิไม่ใช่มัน จนได้ยินเสียงเขย่าถุงขนม เกร็ด: แมวแยกชื่อตัวเองออกจากคำอื่นได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "6d4e59b925f3188bf3cb609279788ec7c1eb0488f031dfdecf93831fc273d3fa",
+      "copy_hash": "92aa28c772096728bbf5e55ba2b299b57179c1da5a671a2a3ee914dc5be2dda5",
+      "copy": {
+        "youtube": {
+          "title": "My cat has decided it is not called Mochi #Shorts",
+          "description": "Field notes, day 414: the human keeps saying one word. My cat has investigated and concluded it is not about him. Until the treats come out.\n\nReal fact: Cats can tell their own name apart from other words.\nSources:\n• Saito, A. et al. (2019). Domestic cats (Felis catus) discriminate their names from other words. Scientific Reports 9, 5394. https://pmc.ncbi.nlm.nih.gov/articles/PMC6449508\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat has decided it is not called Mochi #Shorts\n\nField notes, day 414: the human keeps saying one word. My cat has investigated and concluded it is not about him. Until the treats come out.\n\nReal fact: Cats can tell their own name apart from other words.\nSources:\n• Saito, A. et al. (2019). Domestic cats (Felis catus) discriminate their names from other words. Scientific Reports 9, 5394. https://pmc.ncbi.nlm.nih.gov/articles/PMC6449508\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.34 s, -15.5 LUFS, 12.1 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-007_16x9_v1.mp4",
+        "9x16": "CX-007_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "92ce198fda461d56e714ac9f75aafc07925c437770c2593b2bc073013e28a080",
+        "9x16": "92ce198fda461d56e714ac9f75aafc07925c437770c2593b2bc073013e28a080"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16713910137,
+        "9x16": 16713910133
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-008",
+      "title": "My dog explains why every lamppost matters #Shorts",
+      "synopsis_th": "หมาอธิบายว่าการเดินเล่นคือการอ่านข่าว เสาไฟแต่ละต้นมีข่าวว่าใครมา กินอะไร รู้สึกยังไง เกร็ด: จมูกหมามีตัวรับกลิ่นได้ถึง 300 ล้าน คนมีราว 6 ล้าน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "57724070c69b7620b4ab708791fd63eb85d0db48d9dbda056680c0f9f3b3ecfe",
+      "copy_hash": "52f1593dfe6b06a37e19c3c2e6048a6469ac7e525bf56209c5c231d90c5072a9",
+      "copy": {
+        "youtube": {
+          "title": "My dog explains why every lamppost matters #Shorts",
+          "description": "Daily report from Agent Biscuit: the human thinks a walk is exercise. It is actually the news.\n\nReal fact: Dog nose: up to 300 million scent receptors. You: about 6M.\nSources:\n• NOVA (PBS). Dogs' Dazzling Sense of Smell. https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog explains why every lamppost matters #Shorts\n\nDaily report from Agent Biscuit: the human thinks a walk is exercise. It is actually the news.\n\nReal fact: Dog nose: up to 300 million scent receptors. You: about 6M.\nSources:\n• NOVA (PBS). Dogs' Dazzling Sense of Smell. https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.46 s, -15.1 LUFS, 14.1 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-008_16x9_v1.mp4",
+        "9x16": "CX-008_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "27f94362f3a7597db634fb0836ab5389d0b14f412687a06f6487e79499385759",
+        "9x16": "27f94362f3a7597db634fb0836ab5389d0b14f412687a06f6487e79499385759"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16713008313,
+        "9x16": 16713681719
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-009",
+      "title": "A pigeon reviews a man jogging in circles #Shorts",
+      "synopsis_th": "นกพิราบงงกับผู้ชายที่วิ่งผ่านม้านั่งรอบแล้วรอบเล่า ไม่ได้ไปไหนสักที เกร็ด: นกพิราบหาทางกลับบ้านได้จากระยะหลายร้อยกิโลเมตร",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "410313f3cdf1d28f7acf5d8a4129669b7b7b6d9860127cc8efd426abcc4c360b",
+      "copy_hash": "df69b92e9f47da3380a39d58da747d71cbafacac810a2f2e2b75541be5ce83ba",
+      "copy": {
+        "youtube": {
+          "title": "A pigeon reviews a man jogging in circles #Shorts",
+          "description": "Bench Reviews, episode three: a man runs past the same bench again and again. He has no food and no destination. Our critic has questions.\n\nReal fact: Homing pigeons find home from hundreds of kilometres away.\nSources:\n• Walcott, C. (1996). Pigeon homing: observations, experiments and confusions. Journal of Experimental Biology 199(1).\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A pigeon reviews a man jogging in circles #Shorts\n\nBench Reviews, episode three: a man runs past the same bench again and again. He has no food and no destination. Our critic has questions.\n\nReal fact: Homing pigeons find home from hundreds of kilometres away.\nSources:\n• Walcott, C. (1996). Pigeon homing: observations, experiments and confusions. Journal of Experimental Biology 199(1).\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.5 s, -15.1 LUFS, 11.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-009_16x9_v1.mp4",
+        "9x16": "CX-009_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "1545b62aabfadf0309bad25075a8599fa6dcadc8d9727e816fb8f70021172b30",
+        "9x16": "1545b62aabfadf0309bad25075a8599fa6dcadc8d9727e816fb8f70021172b30"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16837153382,
+        "9x16": 16837158508
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-010",
+      "title": "My cat's field notes on my baking #Shorts",
+      "synopsis_th": "แมวดูคนทำเค้กที่หวานมาก ลองเลียช้อนแล้วไม่รู้สึกอะไรเลย เกร็ด: แมวรับรสหวานไม่ได้ เพราะยีนรับรสหวานของมันเสีย",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "580aac6e1c5bf262b0a149487d259435adca342224515d557dc250b3aa6e81cf",
+      "copy_hash": "8fec6656322866f65c925cb0145361b7aaf81e8721b8884d726512d915285245",
+      "copy": {
+        "youtube": {
+          "title": "My cat's field notes on my baking #Shorts",
+          "description": "Field notes, day 415: the human is baking. There is a lot of sugar involved. My cat tries it, for science.\n\nReal fact: Cats can't taste sweet. Their sweet-taste gene is broken.\nSources:\n• Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat's field notes on my baking #Shorts\n\nField notes, day 415: the human is baking. There is a lot of sugar involved. My cat tries it, for science.\n\nReal fact: Cats can't taste sweet. Their sweet-taste gene is broken.\nSources:\n• Li, X. et al. (2005). Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar. PLoS Genetics 1(1): e3. https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 35.28 s, -15.4 LUFS, 13.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-010_16x9_v1.mp4",
+        "9x16": "CX-010_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "e6d009384f3393405bbd963f7a1b41595a168dc00e7cdb648c7ddb5c5e13df2d",
+        "9x16": "e6d009384f3393405bbd963f7a1b41595a168dc00e7cdb648c7ddb5c5e13df2d"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 16953483881,
+        "9x16": 16952644637
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-011",
+      "title": "My dog thinks my yoga is an invitation #Shorts",
+      "synopsis_th": "หมาเห็นคนทำโยคะท่าก้มตัว คิดว่าเป็นท่าชวนเล่น เลยคาบลูกบอลมาสองลูก เกร็ด: หมาใช้ท่าก้มตัวชวนเล่นเพื่อบอกว่าต่อจากนี้คือการเล่น",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "ee01e93510c1ebadcb1d3fa552653c59953a61a619558b2d40ba78a77c80988c",
+      "copy_hash": "6fd7cd506c52bac10c53316d5a88eb706d391b7cd328600c5c7ce105e94ac58c",
+      "copy": {
+        "youtube": {
+          "title": "My dog thinks my yoga is an invitation #Shorts",
+          "description": "Daily report from Agent Biscuit: the human put her hands down and her tail up. In dog, that only means one thing.\n\nReal fact: Dogs play-bow to say: what comes next is just play.\nSources:\n• Bekoff, M. (1995). Play signals as punctuation: the structure of social play in canids. Behaviour 132(5-6), 419-429.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog thinks my yoga is an invitation #Shorts\n\nDaily report from Agent Biscuit: the human put her hands down and her tail up. In dog, that only means one thing.\n\nReal fact: Dogs play-bow to say: what comes next is just play.\nSources:\n• Bekoff, M. (1995). Play signals as punctuation: the structure of social play in canids. Behaviour 132(5-6), 419-429.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.42 s, -15.4 LUFS, 11.7 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-011_16x9_v1.mp4",
+        "9x16": "CX-011_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "d5b34091717de63c9a5f2d0f97a52e3d60b558ff65a3a6ee17d60869274b063e",
+        "9x16": "d5b34091717de63c9a5f2d0f97a52e3d60b558ff65a3a6ee17d60869274b063e"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17007387308,
+        "9x16": 17006568430
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-012",
+      "title": "A pigeon reviews the painter in the park #Shorts",
+      "synopsis_th": "นกพิราบน้อยใจที่คนวาดรูปในสวนวาดทุกอย่างยกเว้นมัน เลยไปยืนโพสหน้าขาตั้งรูป สุดท้ายได้อยู่ในภาพจนได้ เกร็ด: นกพิราบฝึกแยกภาพวาดของโมเนต์กับปิกัสโซได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "acb18d008ab8189816aa2269659c241565eed734732e72aa34dc88e42edeff5c",
+      "copy_hash": "338f753a6a05c95ab3da46ccbd4ccabfc7d500e87a71196030e291db40c15dc8",
+      "copy": {
+        "youtube": {
+          "title": "A pigeon reviews the painter in the park #Shorts",
+          "description": "Bench Reviews, episode four: a man paints the whole park, every day. Trees, pond, even the ducks. Our critic is not in a single one.\n\nReal fact: Pigeons can learn to tell a Monet from a Picasso.\nSources:\n• Watanabe, S., Sakamoto, J. & Wakita, M. (1995). Pigeons' discrimination of paintings by Monet and Picasso. Journal of the Experimental Analysis of Behavior 63(2): 165-174. https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A pigeon reviews the painter in the park #Shorts\n\nBench Reviews, episode four: a man paints the whole park, every day. Trees, pond, even the ducks. Our critic is not in a single one.\n\nReal fact: Pigeons can learn to tell a Monet from a Picasso.\nSources:\n• Watanabe, S., Sakamoto, J. & Wakita, M. (1995). Pigeons' discrimination of paintings by Monet and Picasso. Journal of the Experimental Analysis of Behavior 63(2): 165-174. https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BenchReviews #pigeon #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 27.28 s, -15.2 LUFS, 10.3 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-012_16x9_v1.mp4",
+        "9x16": "CX-012_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "724d0c1e19cdb3a19f355a4bcb45f9beb69ed9f2a79f192a310fce6392051391",
+        "9x16": "724d0c1e19cdb3a19f355a4bcb45f9beb69ed9f2a79f192a310fce6392051391"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17007522067,
+        "9x16": 17007467128
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-013",
+      "title": "My cat's field notes on the fancy bed I bought #Shorts",
+      "synopsis_th": "คนซื้อที่นอนแมวราคา 80 ดอลลาร์ แต่แมวเลือกนอนในกล่องที่ใส่มา เกร็ด: ในการทดลองที่ศูนย์พักพิง แมวที่มีกล่องให้ซ่อนหายเครียดเร็วกว่า",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "5833226963346591198a27e4907f91e58029625da04305225e1ae0559ae1c14c",
+      "copy_hash": "c83beec51adc17de118f24662078bfdffb6111a293350fe2b5959555b64badea",
+      "copy": {
+        "youtube": {
+          "title": "My cat's field notes on the fancy bed I bought #Shorts",
+          "description": "Field notes, day 418: the human bought a soft purple bed. It cost eighty dollars. It came in a box.\n\nReal fact: Shelter cats with a hiding box got less stressed, faster.\nSources:\n• Vinke, C. M., Godijn, L. M. & van der Leij, W. J. R. (2014). Will a hiding box provide stress reduction for shelter cats? Applied Animal Behaviour Science 160: 86-93. https://research-portal.uu.nl/en/publications/will-a-hiding-box-provide-stress-reduction-for-shelter-cats/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat's field notes on the fancy bed I bought #Shorts\n\nField notes, day 418: the human bought a soft purple bed. It cost eighty dollars. It came in a box.\n\nReal fact: Shelter cats with a hiding box got less stressed, faster.\nSources:\n• Vinke, C. M., Godijn, L. M. & van der Leij, W. J. R. (2014). Will a hiding box provide stress reduction for shelter cats? Applied Animal Behaviour Science 160: 86-93. https://research-portal.uu.nl/en/publications/will-a-hiding-box-provide-stress-reduction-for-shelter-cats/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#FieldNotes #cat #catsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.1 s, -15.6 LUFS, 10.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-013_16x9_v1.mp4",
+        "9x16": "CX-013_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "c69006b76437a296e9f8e33f1df8497bc25a76956eb5c394636e56af7f773f45",
+        "9x16": "c69006b76437a296e9f8e33f1df8497bc25a76956eb5c394636e56af7f773f45"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17104244303,
+        "9x16": 17105026129
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-014",
+      "title": "My dog's report on the pillow incident #Shorts",
+      "synopsis_th": "คนกลับบ้านมาเจอขนหมอนเต็มบ้าน หมาทำหน้ารู้สึกผิดจนคนหัวเราะ เกร็ด: หน้ารู้สึกผิดของหมาส่วนใหญ่เป็นปฏิกิริยาต่อการถูกดุ ไม่ใช่ความรู้สึกผิด",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "678fa215faa1a8db24a98e1a68dfaf1e17cb41f4e288f67dcb35f56023a8082c",
+      "copy_hash": "239b5aaa69ac2139e3498b810a6ea0f64e230f03c53214814113e41e0ebea052",
+      "copy": {
+        "youtube": {
+          "title": "My dog's report on the pillow incident #Shorts",
+          "description": "Daily report from Agent Biscuit: the human came home, there were feathers everywhere, and nobody knows how.\n\nReal fact: The 'guilty look' is mostly a reaction to being scolded.\nSources:\n• Horowitz, A. (2009). Disambiguating the \"guilty look\": salient prompts to a familiar dog behaviour. Behavioural Processes 81(3): 447-452. https://pubmed.ncbi.nlm.nih.gov/19520245/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog's report on the pillow incident #Shorts\n\nDaily report from Agent Biscuit: the human came home, there were feathers everywhere, and nobody knows how.\n\nReal fact: The 'guilty look' is mostly a reaction to being scolded.\nSources:\n• Horowitz, A. (2009). Disambiguating the \"guilty look\": salient prompts to a familiar dog behaviour. Behavioural Processes 81(3): 447-452. https://pubmed.ncbi.nlm.nih.gov/19520245/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.22 s, -15.3 LUFS, 12.3 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-014_16x9_v1.mp4",
+        "9x16": "CX-014_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "0b123eb8a888d39bd4e3e58a26ed0236fc1fb0d8374c2e75ff35cbfcc735485d",
+        "9x16": "0b123eb8a888d39bd4e3e58a26ed0236fc1fb0d8374c2e75ff35cbfcc735485d"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17104641917,
+        "9x16": 17105330118
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-016",
+      "title": "An owl watches my late-night key hunt #Shorts",
+      "synopsis_th": "นกฮูกนอกหน้าต่างดูคนหากุญแจทั่วบ้าน หมุนตัวหาจนเวียนหัว สุดท้ายกุญแจอยู่ในมือตัวเองตลอด เกร็ด: นกฮูกหันหัวได้ราว 270 องศา",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "fcf6efd242b53236f72bf7ad772105739890fa85f503d50e10b7f9d9bb701cff",
+      "copy_hash": "575ecbd68e151644365310118dd157a2cb95f93a2da08c22512c948f60eaa674",
+      "copy": {
+        "youtube": {
+          "title": "An owl watches my late-night key hunt #Shorts",
+          "description": "Night Shift, report one: the owl outside the window watches a human look everywhere for her keys. Everywhere except one place.\n\nReal fact: Owls can turn their heads about 270 degrees.\nSources:\n• de Kok-Mercado, F. et al. (2013). Adaptations of the owl's cervical and cephalic arteries in relation to extreme neck rotation. Science 339(6119): 514. Summary: https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#NightShift #owl #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "An owl watches my late-night key hunt #Shorts\n\nNight Shift, report one: the owl outside the window watches a human look everywhere for her keys. Everywhere except one place.\n\nReal fact: Owls can turn their heads about 270 degrees.\nSources:\n• de Kok-Mercado, F. et al. (2013). Adaptations of the owl's cervical and cephalic arteries in relation to extreme neck rotation. Science 339(6119): 514. Summary: https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#NightShift #owl #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.41 s, -15.4 LUFS, 11.1 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-016_16x9_v1.mp4",
+        "9x16": "CX-016_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "59574c1aae934825838a0da49a86553c291237c68350592e2544a079aa81bf53",
+        "9x16": "59574c1aae934825838a0da49a86553c291237c68350592e2544a079aa81bf53"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17187040046,
+        "9x16": 17185479358
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-017",
+      "title": "My goldfish remembers more than I do #Shorts",
+      "synopsis_th": "คนเดินเข้าครัวแล้วลืมว่าเข้ามาทำอะไร ปลาทองเลยว่ายไปมุมให้อาหารเป็นใบ้ เกร็ด: ปลาทองไม่ได้ความจำสามวินาที มันจำเรื่องต่างๆ ได้เป็นเดือน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "8ca179bfb4841bb965b50b51e6453dad0031221138f6b1ffc15a9c5cbd3402bc",
+      "copy_hash": "e95e427b8b5e66f053a937bd6fc9cf15de3970e35bca25ad3e6ab49aed794f3e",
+      "copy": {
+        "youtube": {
+          "title": "My goldfish remembers more than I do #Shorts",
+          "description": "Bowl View, episode one: the human walks into the kitchen and forgets why. The goldfish, famous for forgetting, does not.\n\nReal fact: No three-second memory: fish remember for months.\nSources:\n• Brown, C. (2015). Fish intelligence, sentience and ethics. Animal Cognition 18: 1-17. https://link.springer.com/content/pdf/10.1007%2Fs10071-014-0761-0.pdf\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BowlView #goldfish #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My goldfish remembers more than I do #Shorts\n\nBowl View, episode one: the human walks into the kitchen and forgets why. The goldfish, famous for forgetting, does not.\n\nReal fact: No three-second memory: fish remember for months.\nSources:\n• Brown, C. (2015). Fish intelligence, sentience and ethics. Animal Cognition 18: 1-17. https://link.springer.com/content/pdf/10.1007%2Fs10071-014-0761-0.pdf\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#BowlView #goldfish #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.6 s, -15.2 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-017_16x9_v1.mp4",
+        "9x16": "CX-017_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "bce349b45043ee28d0669ea09937b1dee06560655eff0e6f9a5e32d6513e8f77",
+        "9x16": "bce349b45043ee28d0669ea09937b1dee06560655eff0e6f9a5e32d6513e8f77"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17187045048,
+        "9x16": 17185829914
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-018",
+      "title": "An octopus watches a man lose to a pickle jar #Shorts",
+      "synopsis_th": "พนักงานพิพิธภัณฑ์สัตว์น้ำเปิดขวดแตงกวาดองไม่ออก ปลาหมึกยักษ์เลยขอลองเปิดขวดใส่ปูเอง เกร็ด: ปลาหมึกยักษ์เรียนรู้วิธีเปิดขวดที่ปิดอยู่เพื่อเอาอาหารข้างในได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "adc9927e58fd81ca4bfa512627c18479362571bd617229a8855a9da73ccb8f81",
+      "copy_hash": "6522d6f5d64031e7042e6f071bf43d42351f06f4ebd08cb03bd9c77efd83dd9c",
+      "copy": {
+        "youtube": {
+          "title": "An octopus watches a man lose to a pickle jar #Shorts",
+          "description": "Tank Notes, entry one: the aquarium guy cannot open his pickle jar. The octopus in tank four has eight arms and an idea.\n\nReal fact: Octopuses can learn to open a closed jar to get food.\nSources:\n• Fiorito, G., von Planta, C. & Scotto, P. (1990). Problem solving ability of Octopus vulgaris Lamarck (Mollusca, Cephalopoda). Behavioral and Neural Biology 53(2): 217-230. https://pubmed.ncbi.nlm.nih.gov/2331233/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#TankNotes #octopus #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "An octopus watches a man lose to a pickle jar #Shorts\n\nTank Notes, entry one: the aquarium guy cannot open his pickle jar. The octopus in tank four has eight arms and an idea.\n\nReal fact: Octopuses can learn to open a closed jar to get food.\nSources:\n• Fiorito, G., von Planta, C. & Scotto, P. (1990). Problem solving ability of Octopus vulgaris Lamarck (Mollusca, Cephalopoda). Behavioral and Neural Biology 53(2): 217-230. https://pubmed.ncbi.nlm.nih.gov/2331233/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#TankNotes #octopus #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 27.44 s, -15.4 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-018_16x9_v1.mp4",
+        "9x16": "CX-018_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "54df10486ce7d353ae6b6ad45b199a682775cb6d32416bafc4c76dd2f4e4c47a",
+        "9x16": "54df10486ce7d353ae6b6ad45b199a682775cb6d32416bafc4c76dd2f4e4c47a"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17283964695,
+        "9x16": 17285560286
+      },
+      "status": "READY_FOR_APPROVAL"
+    },
+    {
+      "story_id": "CX-019",
+      "title": "A penguin teaches a man to walk on ice #Shorts",
+      "synopsis_th": "ผู้ชายเดินบนทางน้ำแข็งแบบเกร็งจนลื่น นกเพนกวินในสวนสัตว์เลยสาธิตการเดินเตาะแตะให้ดู เกร็ด: การเดินเตาะแตะของเพนกวินไม่ได้เปลืองแรง มันช่วยประหยัดพลังงาน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "a5c5a555195f49535e8ce09594d113723aec37ad7542bd260020956cb91b1f8a",
+      "copy_hash": "7c8731f5b962df8fc227f5975d5b54ab99c851dd07e3bf880c8a2a5373791b26",
+      "copy": {
+        "youtube": {
+          "title": "A penguin teaches a man to walk on ice #Shorts",
+          "description": "Zoo Report, day one: a man walks on the icy path like he has never seen ice. The expert lives right next to the path.\n\nReal fact: Waddling isn't clumsy. It saves penguins energy.\nSources:\n• Griffin, T. M. & Kram, R. (2000). Penguin waddling is not wasteful. Nature 408: 929. https://www.nature.com/articles/35050167\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#ZooReport #penguin #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A penguin teaches a man to walk on ice #Shorts\n\nZoo Report, day one: a man walks on the icy path like he has never seen ice. The expert lives right next to the path.\n\nReal fact: Waddling isn't clumsy. It saves penguins energy.\nSources:\n• Griffin, T. M. & Kram, R. (2000). Penguin waddling is not wasteful. Nature 408: 929. https://www.nature.com/articles/35050167\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#ZooReport #penguin #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 30.45 s, -15.3 LUFS, 13.3 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-019_16x9_v1.mp4",
+        "9x16": "CX-019_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "242d81a4a25fb8edb641ce9b503db78219ca5f4ede010c0691a8dda375958cad",
+        "9x16": "242d81a4a25fb8edb641ce9b503db78219ca5f4ede010c0691a8dda375958cad"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17285340616,
+        "9x16": 17285575665
+      },
+      "status": "READY_FOR_APPROVAL"
     }
   ]
 }

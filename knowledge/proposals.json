@@ -11,9 +11,11 @@
       "evidence": [
         "https://www.youtube.com/watch?v=okO9m1eRYTY"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 1,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-002",
@@ -26,9 +28,11 @@
       "evidence": [
         "https://doi.org/10.53765/20512201.29.3.104"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 2,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-003",
@@ -41,9 +45,11 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Chekhov's_gun"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 3,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-004",
@@ -56,9 +62,11 @@
       "evidence": [
         "https://arxiv.org/pdf/2608.00674v1"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 4,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-005",
@@ -71,9 +79,11 @@
       "evidence": [
         "https://doi.org/10.5210/fm.v26i2.10547"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 5,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-006",
@@ -86,9 +96,11 @@
       "evidence": [
         "https://doi.org/10.69560/cujast.1843247"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 6,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-007",
@@ -101,9 +113,11 @@
       "evidence": [
         "https://support.google.com/youtube/answer/14328491?hl=en"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 7,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-008",
@@ -117,9 +131,11 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
         "https://www.youtube.com/watch?v=D-FBTLrVsTM"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 8,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-009",
@@ -132,9 +148,11 @@
       "evidence": [
         "https://doi.org/10.1145/3543873.3584654"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 9,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-010",
@@ -147,9 +165,11 @@
       "evidence": [
         "https://arxiv.org/pdf/2611.25588v1"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 10,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-011",
@@ -162,9 +182,11 @@
       "evidence": [
         "https://en.wikipedia.org/wiki/Content_strategy"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 11,
+      "applied_at": "2026-12-13"
     },
     {
       "id": "PROP-012",
@@ -177,9 +199,224 @@
       "evidence": [
         "https://openalex.org/W3163064821"
       ],
-      "status": "approved",
+      "status": "applied",
       "decided_by": "owner-chat",
-      "decided_at": "2026-12-12"
+      "decided_at": "2026-12-12",
+      "playbook_version": 12,
+      "applied_at": "2026-12-13"
+    },
+    {
+      "id": "PROP-013",
+      "role": "story_director",
+      "created": "2026-12-13",
+      "lesson_en": "Add ‘Include a curiosity question in opening 3‑5 s’ to the hook checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "คำถามเปิดลูปทำให้ผู้ชมต้องการดูต่อเพื่อหาคำตอบ เพิ่มการเก็บรักษาและคลิกผ่าน",
+      "evidence": [
+        "https://openalex.org/W7236532125"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-014",
+      "role": "visual_design",
+      "created": "2026-12-13",
+      "lesson_en": "Add size guideline to prompt checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้วัตถุสำคัญเห็นชัดบนหน้าจอมือถือ",
+      "evidence": [
+        "https://doi.org/10.47941/ijhss.3599"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-015",
+      "role": "editing_sound",
+      "created": "2026-12-13",
+      "lesson_en": "Add a checklist item to verify key sound is at least +3 dB above ambient",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ตรวจสอบมั่นใจว่าเสียงสำคัญได้ยินชัดเจนตามมาตรฐาน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/EBU_R_128",
+        "https://en.wikipedia.org/wiki/Foley_(sound_design)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-016",
+      "role": "analytics",
+      "created": "2026-12-15",
+      "lesson_en": "Add a minimum sample size check to the review checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยหลีกเลี่ยงการสรุปจากข้อมูลตัวอย่างเล็ก",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Simpson's_paradox",
+        "https://doi.org/10.1145/3097983.3098024",
+        "https://en.wikipedia.org/wiki/Survivorship_bias"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-017",
+      "role": "research",
+      "created": "2026-12-15",
+      "lesson_en": "Add a prompt note to label each claim as fact, opinion, or unverified in research templates",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมแยกแยะประเภทข้ออ้างได้ชัดเจน ลดความสับสนในขั้นตอนการตรวจสอบ",
+      "evidence": [
+        "https://doi.org/10.34190/icair.7.1.5684",
+        "https://en.wikipedia.org/wiki/Primary_source"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-018",
+      "role": "story_director",
+      "created": "2026-12-16",
+      "lesson_en": "Add a checklist item to verify at least one protagonist sound cue per shot",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อแก้ปัญหาเสียงจากตัวละครที่ขาดหาย",
+      "evidence": [
+        "https://doi.org/10.1038/s41598-024-73066-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-019",
+      "role": "visual_design",
+      "created": "2026-12-16",
+      "lesson_en": "Add contrast guidelines to the prompt checklist for each key visual element.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้สีของวัตถุสำคัญโดดเด่นตามหลักการของ visual hierarchy",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Visual_hierarchy"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-020",
+      "role": "editing_sound",
+      "created": "2026-12-17",
+      "lesson_en": "Add a checklist item to verify that any pan or zoom on still images uses eased motion and consistent direction.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้การเคลื่อนที่ของภาพนิ่งรู้สึกเป็นฟิสิกส์และสอดคล้องกับมุมมองระดับดวงตา",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Ken_Burns_effect"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-021",
+      "role": "final_qc",
+      "created": "2026-12-17",
+      "lesson_en": "Add a license‑verification checklist for AI sounds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อหลีกเลี่ยงการละเมิดลิขสิทธิ์",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Creative_Commons_license",
+        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-022",
+      "role": "head_producer",
+      "created": "2026-12-18",
+      "lesson_en": "Add an automated visual contrast check for color‑change cues",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ตรวจจับความแตกต่างของสีอัตโนมัติจะช่วยให้สีเปลี่ยนของปลาหมึกชัดเจนขึ้นและลดการแก้ไขในขั้นตอนหลัง",
+      "evidence": [
+        "https://www.youtube.com/watch?v=y556dhUHnM8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-023",
+      "role": "analytics",
+      "created": "2026-12-19",
+      "lesson_en": "Add single‑variable rule to experiment checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "หลีกเลี่ยงการเปลี่ยนหลายตัวแปรพร้อมกันเพื่อให้ผลการทดลองชัดเจน",
+      "evidence": [
+        "https://doi.org/10.1111/j.1420-9101.2004.00792.x"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-024",
+      "role": "story_director",
+      "created": "2026-12-19",
+      "lesson_en": "Match climax sound cue to visual peak",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ทำให้จุดพีคอารมณ์ชัดเจนและเพิ่มการมีส่วนร่วม",
+      "evidence": [
+        "https://openalex.org/W2614466724"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-025",
+      "role": "visual_design",
+      "created": "2026-12-19",
+      "lesson_en": "Add a low‑key lighting entry to the prompt checklist specifying key‑only or optional weak fill",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้แสง low‑key สม่ำเสมอและคอนทราสต์ของสีปลาหมึกชัดเจนขึ้น",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Low-key_lighting"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-026",
+      "role": "learning",
+      "created": "2026-12-20",
+      "lesson_en": "Add checklist item to confirm key visual detail fills ≥80% of 9x16 frame",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้รายละเอียดสำคัญไม่หลุดกรอบและลดการแก้ไขในขั้นตอนหลัง",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.03412v3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-027",
+      "role": "editing_sound",
+      "created": "2026-12-20",
+      "lesson_en": "Add checklist item to confirm AI‑assisted foley boost applied to key sounds",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าเสียงฟองที่สำคัญไม่ถูกบดบังในฉาก",
+      "evidence": [
+        "https://arxiv.org/pdf/2611.08695v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-028",
+      "role": "post_production_review",
+      "created": "2026-12-20",
+      "lesson_en": "Add a visual contrast check for key color changes to the post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้สีที่เปลี่ยนแปลงของปลาหมึกสังเกตได้ง่ายขึ้นและลดการแก้ไขในขั้นตอนต่อไป",
+      "evidence": [
+        "https://doi.org/10.1111/cgf.15036"
+      ],
+      "status": "pending"
     }
   ]
 }

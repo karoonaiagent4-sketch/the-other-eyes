@@ -1,0 +1,374 @@
+{
+ "id": "CX-032",
+ "series": "LILY PAD LOG",
+ "issue": "#1",
+ "animal": "frog",
+ "topic": "health",
+ "premise": "A FROG'S REPORT: THE BIG PILL",
+ "title": "My frog swallows better than I do #Shorts",
+ "description": "Lily Pad Log, entry one: the human cannot swallow her vitamin pill. The frog has a trick that humans cannot copy.",
+ "synopsis_th": "คนกลืนวิตามินเม็ดใหญ่ไม่ลง กบเลยสาธิตการกลืนด้วยการกะพริบตา เธอขำจนกลืนลง เกร็ด: กบดึงลูกตาลงไปในหัวเพื่อช่วยดันอาหารลงคอ",
+ "hashtags": [
+  "#Lilypadlog",
+  "#frog",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more lily pad log",
+ "hook": "WHY WON'T IT\nGO DOWN?!",
+ "lines": [
+  "My human can't swallow her vitamin pill. I swallow with my eyes.",
+  "I'm her frog. I have a trick.",
+  "Real fact at the end.",
+  "She tilts her head back. Water. Gulp. Nothing.",
+  "The pill is still there.",
+  "So I show her. I catch a fly and blink.",
+  "She tries blinking. She laughs. The pill goes down.",
+  "Teamwork.",
+  "Real fact: frogs pull their eyes down into their head to help push food down.",
+  "Humans can't do that. And every morning,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Frogs pull their eyes down",
+   "to help push food down."
+  ],
+  "cite": "Levine et al. (2004), J. Exp. Biol. 207: 1361-1368"
+ },
+ "sources": [
+  "Levine, R. P., Monroy, J. A. & Brainerd, E. L. (2004). Contribution of eye retraction to swallowing performance in the northern leopard frog, Rana pipiens. Journal of Experimental Biology 207: 1361-1368."
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "VITAMIN",
+     "x": 330,
+     "y": 520,
+     "bg": "yel"
+    },
+    {
+     "kind": "frog",
+     "x": 820,
+     "y": 1000,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "frog",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "frog",
+     "x": 820,
+     "y": 1000,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "GULP!",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 1.2,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "frog",
+     "x": 820,
+     "y": 1000,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "STILL THERE.",
+     "x": 700,
+     "y": 560,
+     "from": 4,
+     "dt": 0.3,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "frog",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ],
+     "set": [
+      {
+       "at": 5,
+       "dt": 1.4,
+       "kw": {
+        "blink": true
+       }
+      }
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "BLINK.",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "text",
+     "s": "HA HA!",
+     "x": 540,
+     "y": 520,
+     "size": 80,
+     "color": "yel",
+     "from": 6,
+     "dt": 1.0,
+     "pop": true
+    },
+    {
+     "kind": "frog",
+     "x": 820,
+     "y": 1000,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "frog",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "TEAMWORK.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "frog",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "VITAMIN",
+     "x": 330,
+     "y": 520,
+     "bg": "yel"
+    },
+    {
+     "kind": "frog",
+     "x": 820,
+     "y": 1000,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

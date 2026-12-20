@@ -1,312 +1,312 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 20,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "YouTube Creators channel (titles + descriptions only)"
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 10,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-20",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-20",
     "label": "AI agents workflow"
   },
   "openalex_strategy": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "online video content strategy creators engagement"
   },
   "wiki_evergreen_head": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 6,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "wiki_evergreen_head"
   },
   "openalex_factcheck": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "fact-checking lateral reading source credibility"
   },
   "openalex_animal_behaviour": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "animal behaviour perception senses field study"
   },
   "wiki_evergreen_research": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 5,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "wiki_evergreen_research"
   },
   "hn_research": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-18",
     "items": 15,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-18",
     "label": "fact checking"
   },
   "openalex_narrative": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-19",
     "label": "narrative transportation short film audience engagement"
   },
   "openalex_suspense": {
-    "last_status": "error",
-    "last_ok": "2026-12-08",
+    "last_status": "ok",
+    "last_ok": "2026-12-19",
     "items": 15,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "checked": "2026-12-09",
+    "error": null,
+    "checked": "2026-12-19",
     "label": "suspense curiosity information gap viewers"
   },
   "wiki_evergreen_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
-    "items": 2,
+    "last_ok": "2026-12-19",
+    "items": 7,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-19",
     "label": "wiki_evergreen_story"
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 30,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-19",
     "label": "storytelling"
   },
   "arxiv_image_consistency": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-19",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-19",
     "label": "abs:\"subject consistency\" AND abs:diffusion"
   },
   "openalex_visual_attention": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-19",
     "label": "visual attention composition film viewers eye tracking"
   },
   "cf_changelog": {
     "last_status": "error",
     "items": 0,
-    "error": "ParseError: no element found: line 9481, column 247",
-    "checked": "2026-12-10",
+    "error": "ParseError: no element found: line 9562, column 946",
+    "checked": "2026-12-19",
     "label": "Cloudflare changelog (Workers AI models we use)"
   },
   "wiki_evergreen_visual": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-19",
     "items": 8,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-19",
     "label": "wiki_evergreen_visual"
   },
   "hn_imagegen": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
-    "items": 6,
+    "last_ok": "2026-12-19",
+    "items": 8,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-19",
     "label": "image generation consistency"
   },
   "openalex_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "film editing cuts attentional synchrony continuity perception"
   },
   "openalex_audiovisual": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "audiovisual congruence sound effects film perception"
   },
   "arxiv_audio_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "abs:\"sound effects\" AND abs:generation"
   },
   "arxiv_video_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "abs:\"image-to-video\" AND abs:motion"
   },
   "wiki_evergreen_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 9,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "wiki_evergreen_editing"
   },
   "hn_video": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "video editing"
   },
   "arxiv_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 10,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "abs:\"AI-generated video\" AND abs:quality"
   },
   "openalex_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-20",
     "items": 15,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "video quality assessment perceptual artifacts"
   },
   "wiki_evergreen_qa": {
     "last_status": "ok",
-    "last_ok": "2026-12-10",
-    "items": 5,
+    "last_ok": "2026-12-20",
+    "items": 6,
     "error": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "label": "wiki_evergreen_qa"
   },
   "watch_yt_altered": {
     "last_status": "ok",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "items": 1,
     "error": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-17",
     "label": "YouTube: disclosing altered or synthetic content"
   },
   "watch_yt_inauthentic": {
     "last_status": "ok",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-18",
     "items": 1,
     "error": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "label": "YouTube channel monetization policies (reused / inauthentic content)"
   },
   "watch_meta_ai_label": {
     "last_status": "ok",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "items": 1,
     "error": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-17",
     "label": "Meta: labeling AI-generated content"
   },
   "wiki_evergreen_compliance": {
     "last_status": "ok",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "items": 5,
     "error": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-17",
     "label": "wiki_evergreen_compliance"
   },
   "search_central": {
     "last_status": "error",
     "items": 0,
     "error": "HTTPError: HTTP Error 404: Not Found",
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "label": "Google Search Central blog"
   },
   "openalex_experiments": {
     "last_status": "ok",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "label": "online controlled experiments A/B testing pitfalls"
   },
   "wiki_evergreen_stats": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-20",
     "items": 5,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-20",
     "label": "wiki_evergreen_stats"
   },
   "hn_analytics": {
     "last_status": "ok",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-19",
     "items": 15,
     "error": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "label": "A/B testing"
   },
   "arxiv_llm_eval": {
     "last_status": "ok",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-20",
     "items": 10,
     "error": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-20",
     "label": "abs:\"LLM-as-a-judge\" AND abs:rubric"
   }
 }

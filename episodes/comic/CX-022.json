@@ -1,0 +1,363 @@
+{
+ "id": "CX-022",
+ "series": "COOP NEWS",
+ "issue": "#1",
+ "animal": "chicken",
+ "topic": "exercise",
+ "premise": "A CHICKEN'S REPORT: THE SQUAT COUNT",
+ "title": "My chicken counts my squats better than I do #Shorts",
+ "description": "Coop News, issue one: the human does squats in the yard and loses count every time. The chicken does not.",
+ "synopsis_th": "คนออกกำลังกายสควอชในสวนแล้วนับเลขผิดทุกครั้ง ไก่เลยร้องกุ๊กนับให้ทีละครั้ง เกร็ด: ลูกเจี๊ยบแรกเกิดติดตามการบวกลบง่ายๆ ได้",
+ "hashtags": [
+  "#Coopnews",
+  "#chicken",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more coop news",
+ "hook": "WAS THAT 7\nOR 8?!",
+ "lines": [
+  "My human does squats in the yard. She always loses count.",
+  "I'm a chicken. I count everything.",
+  "Real fact at the end.",
+  "One, two, three, four. Then she stops to breathe.",
+  "Then she says: was that seven or eight?",
+  "So I cluck once for every squat.",
+  "Now she listens to me. Ten squats, exactly.",
+  "Coach Chicken.",
+  "Real fact: newborn chicks can keep track of simple adding and taking away.",
+  "So yes, I can count. And every morning,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [
+  {
+   "kind": "boop",
+   "at": 5,
+   "dt": 0.8,
+   "n": 3,
+   "gap": 0.3
+  }
+ ],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Newborn chicks can track",
+   "simple adding and taking away."
+  ],
+  "cite": "Rugani et al. (2009), Proc. R. Soc. B 276: 2451-2460"
+ },
+ "sources": [
+  "Rugani, R. et al. (2009). Arithmetic in newborn chicks. Proceedings of the Royal Society B 276: 2451-2460. https://pmc.ncbi.nlm.nih.gov/articles/PMC2690459"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "counter",
+     "fmt": "SQUATS: {}",
+     "n0": 1,
+     "n1": 4,
+     "over": [
+      3,
+      4
+     ],
+     "x": 540,
+     "y": 560
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "up",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "7 OR 8?",
+     "x": 700,
+     "y": 560,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "CLUCK!",
+    "at": 5,
+    "dt": 0.8,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "counter",
+     "fmt": "SQUATS: {}",
+     "n0": 1,
+     "n1": 10,
+     "over": [
+      6,
+      7
+     ],
+     "x": 540,
+     "y": 560
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "COACH CHICKEN.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "id": "CX-028",
+ "series": "NUT NEWS",
+ "issue": "#1",
+ "animal": "squirrel",
+ "topic": "food",
+ "premise": "A SQUIRREL'S REPORT: HIDING THE CHOCOLATE",
+ "title": "A squirrel teaches my human to hide chocolate #Shorts",
+ "description": "Nut News, issue one: the human tries to hide her chocolate from her roommate. The squirrel outside has done this professionally for years.",
+ "synopsis_th": "คนพยายามซ่อนช็อกโกแลตไม่ให้รูมเมตเจอแต่ถูกหาเจอทุกที กระรอกเลยสอนท่าแกล้งซ่อน เกร็ด: กระรอกเทาแกล้งฝังถั่วเวลามีกระรอกตัวอื่นแอบดู",
+ "hashtags": [
+  "#Nutnews",
+  "#squirrel",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more nut news",
+ "hook": "WHERE DO I\nHIDE THIS?!",
+ "lines": [
+  "My human hid her chocolate from her roommate. Badly.",
+  "I'm the squirrel by her window. I'm a hiding expert.",
+  "Real fact at the end.",
+  "First, the cookie jar. Too obvious.",
+  "Then under the sofa. He finds it.",
+  "So I show her my trick: fake hiding.",
+  "She fake-hides it in the fridge. He searches the fridge.",
+  "Real chocolate: in her sock drawer.",
+  "Real fact: grey squirrels fake-bury nuts when other squirrels are watching.",
+  "Works every time. Unlike yesterday, when"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Grey squirrels fake-bury nuts",
+   "when other squirrels watch."
+  ],
+  "cite": "Steele et al. (2008), Animal Behaviour 75: 705-714"
+ },
+ "sources": [
+  "Steele, M. A. et al. (2008). Cache protection strategies of a scatter-hoarding rodent: do tree squirrels engage in behavioural deception? Animal Behaviour 75(2): 705-714. Summary: https://www.nwf.org/Magazines/National-Wildlife/2008/Science-Sleuths-How-Squirrels-Hide-Nuts"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "CHOCOLATE",
+     "x": 330,
+     "y": 1180,
+     "bg": "red"
+    },
+    {
+     "kind": "squirrel",
+     "x": 860,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "squirrel",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "squirrel",
+     "x": 860,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "COOKIE JAR?",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.3,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "sofa",
+     "y": 1250
+    },
+    {
+     "kind": "man",
+     "x": 760,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 4,
+     "dt": 0.8
+    },
+    {
+     "kind": "squirrel",
+     "x": 860,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "FOUND IT.",
+    "at": 4,
+    "dt": 1.2,
+    "y": 900
+   }
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "squirrel",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "nut": true
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "FAKE HIDE.",
+    "at": 5,
+    "dt": 1.2,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 760,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "FRIDGE",
+     "x": 760,
+     "y": 560,
+     "from": 6,
+     "dt": 1.2
+    },
+    {
+     "kind": "squirrel",
+     "x": 860,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "squirrel",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "SOCK DRAWER",
+     "x": 540,
+     "y": 1500,
+     "bg": "yel"
+    }
+   ],
+   "sticker": {
+    "text": "GENIUS.",
+    "at": 7,
+    "dt": 0.6,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "squirrel",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "CHOCOLATE",
+     "x": 330,
+     "y": 1180,
+     "bg": "red"
+    },
+    {
+     "kind": "squirrel",
+     "x": 860,
+     "y": 1290,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

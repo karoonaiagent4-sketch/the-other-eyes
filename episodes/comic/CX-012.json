@@ -1,0 +1,332 @@
+{
+ "series": "BENCH REVIEWS",
+ "animal": "pigeon",
+ "hashtags": [
+  "#BenchReviews",
+  "#pigeon",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bench reviews",
+ "id": "CX-012",
+ "issue": "#4",
+ "topic": "art",
+ "premise": "A PIGEON'S REVIEW: THE MAN WHO PAINTS THE PARK",
+ "title": "A pigeon reviews the painter in the park #Shorts",
+ "description": "Bench Reviews, episode four: a man paints the whole park, every day. Trees, pond, even the ducks. Our critic is not in a single one.",
+ "synopsis_th": "นกพิราบน้อยใจที่คนวาดรูปในสวนวาดทุกอย่างยกเว้นมัน เลยไปยืนโพสหน้าขาตั้งรูป สุดท้ายได้อยู่ในภาพจนได้ เกร็ด: นกพิราบฝึกแยกภาพวาดของโมเนต์กับปิกัสโซได้",
+ "hook": "WHY AM I NOT\nIN HIS ART?!",
+ "lines": [
+  "A man paints the park daily. I'm in none of them.",
+  "I'm a pigeon. I'm an art critic now.",
+  "Real fact at the end.",
+  "He paints the trees. He paints the pond.",
+  "He even paints the ducks.",
+  "So I pose in front of his easel.",
+  "He shoos me away.",
+  "So I sit on the painting. Now I'm in it.",
+  "Real fact: pigeons can learn to tell a Monet painting from a Picasso.",
+  "So yes, I know art. And honestly,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 7,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "6": 0.45
+ },
+ "sfx": [
+  {
+   "kind": "pop",
+   "at": 3,
+   "dt": 0.6,
+   "n": 2,
+   "gap": 1.0
+  }
+ ],
+ "fact": {
+  "rows": [
+   "Pigeons can learn to tell",
+   "a Monet from a Picasso."
+  ],
+  "cite": "Watanabe et al. (1995), JEAB 63(2): 165-174"
+ },
+ "sources": [
+  "Watanabe, S., Sakamoto, J. & Wakita, M. (1995). Pigeons' discrimination of paintings by Monet and Picasso. Journal of the Experimental Analysis of Behavior 63(2): 165-174. https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "easel",
+     "x": 760,
+     "y": 1560,
+     "s": 0.85,
+     "kw": {
+      "art": "dots"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 230,
+     "y": 1500,
+     "s": 0.7,
+     "anim": [
+      "bob"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 1050,
+     "s": 1.5,
+     "anim": [
+      "bob"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "easel",
+     "x": 760,
+     "y": 1560,
+     "s": 0.85,
+     "kw": {
+      "art": "dots"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "TREES",
+     "x": 760,
+     "y": 560,
+     "from": 3,
+     "dt": 0.6
+    },
+    {
+     "kind": "tag",
+     "s": "POND",
+     "x": 760,
+     "y": 660,
+     "from": 3,
+     "dt": 1.6,
+     "bg": "cyan"
+    },
+    {
+     "kind": "tag",
+     "s": "DUCKS?!",
+     "x": 760,
+     "y": 760,
+     "from": 4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "park",
+   "sticker": {
+    "text": "SHOO!",
+    "at": 6,
+    "y": 700
+   },
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "easel",
+     "x": 760,
+     "y": 1560,
+     "s": 0.85,
+     "kw": {
+      "art": "dots"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 760,
+     "y": 1330,
+     "s": 0.85,
+     "anim": [
+      "bob"
+     ],
+     "set": [
+      {
+       "at": 6,
+       "dt": 0.4,
+       "x": 980,
+       "y": 1500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "sticker": {
+    "text": "MASTERPIECE.",
+    "at": 7,
+    "dt": 1.4,
+    "y": 1260
+   },
+   "items": [
+    {
+     "kind": "easel",
+     "x": 540,
+     "y": 1900,
+     "s": 1.6,
+     "kw": {
+      "art": "dots"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 1050,
+     "s": 1.0,
+     "anim": [
+      "bob"
+     ],
+     "move": {
+      "at": 7,
+      "from": [
+       1300,
+       600
+      ],
+      "to": [
+       540,
+       1050
+      ],
+      "dur": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 1150,
+     "s": 1.15,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "kind": "easel",
+     "x": 760,
+     "y": 1560,
+     "s": 0.85,
+     "kw": {
+      "art": "pigeon"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 230,
+     "y": 1500,
+     "s": 0.7,
+     "anim": [
+      "bob"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "FINALLY.",
+     "x": 760,
+     "y": 1000,
+     "from": 9,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  }
+ ],
+ "loop": true
+}

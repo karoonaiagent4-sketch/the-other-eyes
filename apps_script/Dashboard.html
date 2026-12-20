@@ -90,7 +90,7 @@ function fromLive(d){ // shape the Apps Script data like DEMO
  const ids=[...new Set([...ready.map(s=>s.story_id),...Object.keys(pl)])].sort().slice(-2);
  return {mode:d.mode,paused:!!ap.paused,stories:ids.map(id=>{const r=ready.find(s=>s.story_id===id)||{},p=pl[id]||{},a=(ap.approvals||{})[id];
    return {id,title:r.title||id,stage:a&&a.status==="APPROVED"?"APPROVED":(p.stage||"SCHEDULED"),version:r.version||"-",review:r.review_by_file||{},qc:r.qc||{},
-     approval:a?a.status+" · "+a.method+" · "+a.at:"รออนุมัติ",previews:((ap.previews||{})[id]||{}).links||{},why:(p.history||[]).slice(-1)[0]?.reason||""}}),
+     approval:a?a.status+" · "+a.method+" · "+a.at:"รออนุมัติ",previews:((ap.previews||{})[id]||{}).cleaned?{}:(((ap.previews||{})[id]||{}).links||{}),why:(p.history||[]).slice(-1)[0]?.reason||""}}),
   agents:Object.fromEntries(Object.entries((d.pipeline||{}).agents||{}).map(([k,x])=>[k,[x.story,x.status]])),
   queue:Object.entries(ap.publish||{}).map(([k,q])=>[k,q.slot,q.status,q.url]),
   holds:Object.entries(pl).filter(([k,p])=>["HOLD","REVISION_REQUESTED","ERROR"].includes(p.status)||p.stage==="HOLD").map(([k,p])=>[k,p.stage,(p.history||[]).slice(-1)[0]?.reason||""]),

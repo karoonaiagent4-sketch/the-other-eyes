@@ -367,6 +367,34 @@
       },
       "messageId": "<CAOhhn9C4drWJMRXfAJAc5C=Yc68kHPnGTk3mBM2mE91aTcBLzw@mail.gmail.com>",
       "threadId": "1a28d35929f84a11"
+    },
+    "APR-20261220-1": {
+      "requestId": "APR-20261220-1",
+      "batchId": "B-20261220",
+      "createdAt": "2026-12-20T07:30:21.300Z",
+      "expiresAt": "2026-12-21T19:30:21.300Z",
+      "approver": "karoonaiagent4@gmail.com",
+      "approverAliases": [
+        "karoontar@gmail.com",
+        "karoontarvariety@gmail.com"
+      ],
+      "status": "ACTIVE",
+      "items": {
+        "CX-020": {
+          "assetVersion": "v1",
+          "assetHash": "2aa60b2558d40b99bcc023de00a1b97b4e9903543f8e0e087baebd673c68fd20",
+          "copyHash": "c6b49fed1374f0a03525c66ca347d300bae457b36121f0de5c6e11daddb02f48",
+          "status": "PENDING"
+        },
+        "CX-021": {
+          "assetVersion": "v1",
+          "assetHash": "bdf88b390b361c7173dad12816a0c0948d7ea11d4b444000dba621081b3bedfc",
+          "copyHash": "4429f6548517d923359ea38bbb5cb7768b31919cba3a068efce6c323f0df4cf8",
+          "status": "PENDING"
+        }
+      },
+      "messageId": "<CAOhhn9CyvHFkPnKm7XCGiMc7jdL8LOr_R_1i60uOkU6OiWxTNg@mail.gmail.com>",
+      "threadId": "1a2925bd6a58e75c"
     }
   },
   "approvals": {
@@ -3084,6 +3112,22 @@
       "errors": [
         "expireStep: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json"
       ]
+    },
+    {
+      "at": "2026-12-20T07:30:21.300Z",
+      "event": "REQUEST_CREATED",
+      "requestId": "APR-20261220-1",
+      "stories": [
+        "CX-020",
+        "CX-021"
+      ]
+    },
+    {
+      "at": "2026-12-20T07:30:22.125Z",
+      "event": "EMAIL_SENT",
+      "requestId": "APR-20261220-1",
+      "gmailMessageId": "1a2925bd6a58e75c",
+      "threadId": "1a2925bd6a58e75c"
     }
   ],
   "paused": false,
@@ -3582,6 +3626,34 @@
         "9x16": {
           "url": "https://drive.google.com/file/d/1VNUdNG7u70BlGvc8LEuFYadjuEesDFzC/view",
           "driveId": "1VNUdNG7u70BlGvc8LEuFYadjuEesDFzC"
+        }
+      }
+    },
+    "CX-020": {
+      "assetHash": "2aa60b2558d40b99bcc023de00a1b97b4e9903543f8e0e087baebd673c68fd20",
+      "version": "v1",
+      "links": {
+        "16x9": {
+          "url": "https://drive.google.com/file/d/1cJ2MHyg68yU-cswwpjemisgTJR2wXbD0/view",
+          "driveId": "1cJ2MHyg68yU-cswwpjemisgTJR2wXbD0"
+        },
+        "9x16": {
+          "url": "https://drive.google.com/file/d/1KiaZowUDDB8sJr9v0WclIAga5rCrc5bH/view",
+          "driveId": "1KiaZowUDDB8sJr9v0WclIAga5rCrc5bH"
+        }
+      }
+    },
+    "CX-021": {
+      "assetHash": "bdf88b390b361c7173dad12816a0c0948d7ea11d4b444000dba621081b3bedfc",
+      "version": "v1",
+      "links": {
+        "16x9": {
+          "url": "https://drive.google.com/file/d/1Sl-qT5-jZfxF8Kg9yluai6vu9wOhWCeN/view",
+          "driveId": "1Sl-qT5-jZfxF8Kg9yluai6vu9wOhWCeN"
+        },
+        "9x16": {
+          "url": "https://drive.google.com/file/d/10HczlrkAF-AX4novXUp5Dy1oFr0Wp0F9/view",
+          "driveId": "10HczlrkAF-AX4novXUp5Dy1oFr0Wp0F9"
         }
       }
     }

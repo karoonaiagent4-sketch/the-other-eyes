@@ -3077,6 +3077,13 @@
       "errors": [
         "publishDue: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/ready.json"
       ]
+    },
+    {
+      "at": "2026-12-20T01:40:40.445Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "expireStep: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json"
+      ]
     }
   ],
   "paused": false,

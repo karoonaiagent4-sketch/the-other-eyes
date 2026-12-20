@@ -100,6 +100,10 @@
         {
           "date": "2026-12-20",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-21",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -283,6 +287,10 @@
         },
         {
           "date": "2026-12-20",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-21",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -578,6 +586,48 @@
       "baseline": "Current cue level (baseline)",
       "variant": "Cue level raised by 3 dB",
       "metric": "เปอร์เซ็นต์การผ่านการตรวจสอบเสียง",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-037",
+      "role": "final_qc",
+      "created": "2026-12-21",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a voice‑comment compliance check to the publishing checklist reduces violation flags",
+      "factor": "Checklist item for voice‑comment compliance",
+      "baseline": "Current process without the item",
+      "variant": "Process with the new checklist item",
+      "metric": "Violation flags per 100 videos",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-038",
+      "role": "head_producer",
+      "created": "2026-12-21",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a brief visual cue before key sound moments will reduce the number of sound‑level reviewer fixes.",
+      "factor": "presence of visual cue",
+      "baseline": "episodes without visual cue",
+      "variant": "episodes with visual cue",
+      "metric": "count of sound‑level fix requests per episode",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-039",
+      "role": "research",
+      "created": "2026-12-21",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a short lateral‑reading checklist reduces factual errors in story premises",
+      "factor": "Checklist presence",
+      "baseline": "Current workflow without checklist",
+      "variant": "Workflow with 3‑step checklist",
+      "metric": "Number of factual errors per 10 story premises",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

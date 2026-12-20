@@ -417,6 +417,32 @@
         "https://doi.org/10.1111/cgf.15036"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-029",
+      "role": "final_qc",
+      "created": "2026-12-21",
+      "lesson_en": "Add a prompt note to the publishing checklist to verify voice/audio content against updated community guidelines",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ทีมไม่พลาดการตรวจสอบเสียงใหม่ตามนโยบาย",
+      "evidence": [
+        "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-030",
+      "role": "head_producer",
+      "created": "2026-12-21",
+      "lesson_en": "Include a visual cue check for key sound events",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมตรวจจับและแก้ไขปัญหาเสียงได้ง่ายขึ้น",
+      "evidence": [
+        "https://www.youtube.com/watch?v=GARb8OeA_vo"
+      ],
+      "status": "pending"
     }
   ]
 }

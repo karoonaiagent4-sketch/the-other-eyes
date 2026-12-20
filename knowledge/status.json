@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-20 02:22 (Asia/Bangkok)",
-  "last_daily": "2026-12-20",
+  "updated": "2026-12-21 02:27 (Asia/Bangkok)",
+  "last_daily": "2026-12-21",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "workflow bottlenecks and cycle time",
-      "last": "2026-12-18",
+      "topic": "data-informed decision making",
+      "last": "2026-12-21",
       "mode": "learned",
       "why": null,
-      "entries": 12,
+      "entries": 15,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 11
+        "high": 14
       },
-      "topics_covered": 4,
+      "topics_covered": 5,
       "topics_total": 8,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "cross-checking facts across references",
-      "last": "2026-12-18",
+      "topic": "finding under-told animal and object stories",
+      "last": "2026-12-21",
       "mode": "learned",
       "why": null,
-      "entries": 12,
+      "entries": 15,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 11
+        "high": 14
       },
-      "topics_covered": 4,
+      "topics_covered": 5,
       "topics_total": 7,
       "proposals": 3,
       "applied": 2
@@ -106,19 +106,19 @@
     },
     "final_qc": {
       "name": "Final Quality Control Agent",
-      "topic": "copyright and licences of AI models and sound",
-      "last": "2026-12-17",
+      "topic": "platform community guidelines changes",
+      "last": "2026-12-21",
       "mode": "learned",
       "why": null,
-      "entries": 7,
+      "entries": 10,
       "by_reliability": {
         "low": 0,
-        "medium": 4,
-        "high": 3
+        "medium": 5,
+        "high": 5
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 6,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     },
     "publishing": {
@@ -173,8 +173,98 @@
       "applied": 1
     }
   },
-  "kb_total": 97,
+  "kb_total": 106,
   "kb_recent": [
+    {
+      "date": "2026-12-21",
+      "agent": "research",
+      "topic": "finding under-told animal and object stories",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "แรงจูงใจทางการเงินเพิ่มการตรวจจับข้อมูลเท็จ",
+      "url": "https://doi.org/10.1038/s41598-022-09168-y",
+      "title": "Lateral reading and monetary incentives to spot disinformation about science"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "research",
+      "topic": "finding under-told animal and object stories",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การฝึกอ่านแนวข้างช่วยนักศึกษาแพทย์ตรวจจับความลำเอียงได้ดีขึ้น",
+      "url": "https://doi.org/10.1080/10401334.2024.2405542",
+      "title": "Empowering Third-Year Medical Students to Detect Bias and Medical Misinformation Online via Experiential Learning of \"Lateral Reading,\" A Fact-Checker’s Technique"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "research",
+      "topic": "finding under-told animal and object stories",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เกม Sketch the Truth สอนการตรวจสอบข้อมูลผ่านการวาดภาพ",
+      "url": "https://doi.org/10.5281/zenodo.17629409",
+      "title": "Unfake Social Media - Lateral Reading Games - Game 6 - Sketch the Truth"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "head_producer",
+      "topic": "data-informed decision making",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Effect Maker ให้สร้างเอฟเฟกต์ Shorts แบบโต้ตอบด้วย AI",
+      "url": "https://www.youtube.com/watch?v=GARb8OeA_vo",
+      "title": "Effect Maker Tutorial: Makeup 102 with @royer.louise"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "head_producer",
+      "topic": "data-informed decision making",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube Image Posts สามารถแสดงบนทีวีได้",
+      "url": "https://www.youtube.com/shorts/hzm812lVgr0",
+      "title": "New! YouTube Image Posts on TV"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "head_producer",
+      "topic": "data-informed decision making",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube กำลังเปิดตัว dynamic thumbnails ทั่วโลก",
+      "url": "https://www.youtube.com/watch?v=CPsqCjjG47o",
+      "title": "New! Video channel banners, collabs on channel pages, dynamic thumbnails, posts on TV, and more!"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "final_qc",
+      "topic": "platform community guidelines changes",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "แนวทางของ YouTube ต้องเคารพหลักการ Fair Use",
+      "url": "https://en.wikipedia.org/wiki/Fair_use",
+      "title": "Fair use"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "final_qc",
+      "topic": "platform community guidelines changes",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ฟีเจอร์ใหม่บน TV เช่น คอมเมนต์ด้วยเสียงอาจต้องการแนวทางใหม่",
+      "url": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/",
+      "title": "The best of YouTube on TVs in 2026"
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "final_qc",
+      "topic": "platform community guidelines changes",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "YouTube กำลังอัปเดตนโยบายเพื่อสนับสนุนครีเอเตอร์และปรับปรุงแนวทางชุมชน",
+      "url": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
+      "title": "Smart policy decisions made now will drive the creator economy to new heights in the future"
+    },
     {
       "date": "2026-12-20",
       "agent": "post_production_review",
@@ -204,96 +294,6 @@
       "key_point_th": "ระดับเสียงของสัญญาณสำคัญต้องอยู่เหนือระดับพื้นหลังอย่างน้อย 3 dB เพื่อให้ผู้ตรวจจับได้ชัดเจน",
       "url": "https://openalex.org/W2568776356",
       "title": "Perceptual Video Quality Assessment and Enhancement"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "editing_sound",
-      "topic": "foley and contact sound for small creatures and objects",
-      "reliability": "high",
-      "evidence_type": "opinion",
-      "key_point_th": "เสียงเอฟเฟกต์ที่ชัดเจนช่วยเพิ่มความตึงเครียดและการจดจำของผู้ชม",
-      "url": "https://doi.org/10.21834/e-bpj.v10isi36.7559",
-      "title": "Role of Sound Effects and Music in Creating Mood in Radio Dramas"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "editing_sound",
-      "topic": "foley and contact sound for small creatures and objects",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "SkyAudio‑V1 สามารถแยกและขยายเสียงในฉากซับซ้อนได้",
-      "url": "https://arxiv.org/pdf/2612.11830v1",
-      "title": "SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "editing_sound",
-      "topic": "foley and contact sound for small creatures and objects",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "FoleyForge สามารถเพิ่มระดับเสียงเอฟเฟกต์เฉพาะโดยไม่กระทบเสียงพื้นหลัง",
-      "url": "https://arxiv.org/pdf/2611.08695v1",
-      "title": "FoleyForge: Free-form, Controllable, Rectified-flow Editing of Sound Effects"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "learning",
-      "topic": "learning from failed experiments",
-      "reliability": "low",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การเรียนรู้เชิงวนลูปจากข้อมูลการตรวจสอบช่วยปรับปรุงผลลัพธ์ได้",
-      "url": "https://news.ycombinator.com/item?id=50471281",
-      "title": "Show HN: Kapso – Iterative learning from enterprise data"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "learning",
-      "topic": "learning from failed experiments",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "โมเดลรางวัลยังประเมินความละเอียดสูงในบริบทยาวได้ไม่แม่น",
-      "url": "https://arxiv.org/pdf/2611.10156v1",
-      "title": "DeepResearch RewardBench: Evaluating Reward Models for Deep Research Report"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "learning",
-      "topic": "learning from failed experiments",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การประเมินโครงการทั้งหมดทำให้พบส่วนที่อ่อนแอได้ง่ายขึ้น",
-      "url": "https://arxiv.org/pdf/2611.03412v3",
-      "title": "DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "visual_design",
-      "topic": "cinematic lighting in low light scenes",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ดนตรีที่เล่นในฉากอาจทำให้ผู้ชมรับรู้แสงมืดได้ต่างกัน",
-      "url": "https://doi.org/10.3389/fpsyg.2020.02242",
-      "title": "How Soundtracks Shape What We See: Analyzing the Influence of Music on Visual Scenes Through Self-Assessment, Eye Tracking, and Pupillometry"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "visual_design",
-      "topic": "cinematic lighting in low light scenes",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การใช้ low-key lighting จะใช้ไฟหลักเพียงไฟเดียว หรือเพิ่มไฟเติมอ่อน ๆ เท่านั้น",
-      "url": "https://en.wikipedia.org/wiki/Low-key_lighting",
-      "title": "Low-key lighting"
-    },
-    {
-      "date": "2026-12-19",
-      "agent": "story_director",
-      "topic": "emotional peaks and payoff",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การสร้างความไม่สมดุลของข้อมูลทำให้การเปิดเผยตอนจบให้ความรู้สึกพอใจ",
-      "url": "https://doi.org/10.1080/25785273.2026.2714690",
-      "title": "Viewer–character information asymmetry as a cultural-creative strategy in global cinema"
     }
   ],
   "pending": [
@@ -509,6 +509,32 @@
         "https://doi.org/10.1111/cgf.15036"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-029",
+      "role": "final_qc",
+      "created": "2026-12-21",
+      "lesson_en": "Add a prompt note to the publishing checklist to verify voice/audio content against updated community guidelines",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ทีมไม่พลาดการตรวจสอบเสียงใหม่ตามนโยบาย",
+      "evidence": [
+        "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-030",
+      "role": "head_producer",
+      "created": "2026-12-21",
+      "lesson_en": "Include a visual cue check for key sound events",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมตรวจจับและแก้ไขปัญหาเสียงได้ง่ายขึ้น",
+      "evidence": [
+        "https://www.youtube.com/watch?v=GARb8OeA_vo"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -720,39 +746,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-027",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "การเพิ่มการตรวจสอบอัตโนมัติด้วย PBDM จะลดจำนวนการแก้ไขหลังการผลิตที่เกี่ยวกับข้อบกพร่องภาพลง 30%",
-      "metric": "จำนวนการแก้ไขต่อเรื่อง",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-028",
-      "role": "final_qc",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a license‑verification checklist will reduce copyright flags on AI‑generated sound",
-      "metric": "Copyright claims per 100 videos",
-      "min_n": 10,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-029",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "AI‑assisted framing suggestions will increase the first‑pass pass rate of 9x16 key‑detail framing",
-      "metric": "% of shots meeting frame requirement on first review",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-030",
       "role": "research",
       "status": "designed",
@@ -825,6 +818,39 @@
       "type": "design_only",
       "hypothesis": "เพิ่มระดับเสียง cue 'diver bubbles' ขึ้น 3 dB จะทำให้ผู้ตรวจสอบพบเสียงได้มากขึ้น",
       "metric": "เปอร์เซ็นต์การผ่านการตรวจสอบเสียง",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-037",
+      "role": "final_qc",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a voice‑comment compliance check to the publishing checklist reduces violation flags",
+      "metric": "Violation flags per 100 videos",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-038",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a brief visual cue before key sound moments will reduce the number of sound‑level reviewer fixes.",
+      "metric": "count of sound‑level fix requests per episode",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-039",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a short lateral‑reading checklist reduces factual errors in story premises",
+      "metric": "Number of factual errors per 10 story premises",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -988,7 +1014,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -1052,6 +1078,10 @@
     {
       "collected_at": "2026-12-18T23:14:01.681Z",
       "videos_with_data": 36
+    },
+    {
+      "collected_at": "2026-12-19T23:14:01.469Z",
+      "videos_with_data": 40
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",

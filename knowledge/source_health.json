@@ -1,90 +1,90 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 20,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "YouTube Creators channel (titles + descriptions only)"
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-21",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 10,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
     "last_status": "ok",
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "label": "AI agents workflow"
   },
   "openalex_strategy": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "online video content strategy creators engagement"
   },
   "wiki_evergreen_head": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 6,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "wiki_evergreen_head"
   },
   "openalex_factcheck": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "fact-checking lateral reading source credibility"
   },
   "openalex_animal_behaviour": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "animal behaviour perception senses field study"
   },
   "wiki_evergreen_research": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 5,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "wiki_evergreen_research"
   },
   "hn_research": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 15,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "fact checking"
   },
   "openalex_narrative": {
@@ -240,34 +240,34 @@
   },
   "watch_yt_altered": {
     "last_status": "ok",
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-21",
     "items": 1,
     "error": null,
-    "checked": "2026-12-17",
+    "checked": "2026-12-21",
     "label": "YouTube: disclosing altered or synthetic content"
   },
   "watch_yt_inauthentic": {
     "last_status": "ok",
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-21",
     "items": 1,
     "error": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-21",
     "label": "YouTube channel monetization policies (reused / inauthentic content)"
   },
   "watch_meta_ai_label": {
     "last_status": "ok",
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-21",
     "items": 1,
     "error": null,
-    "checked": "2026-12-17",
+    "checked": "2026-12-21",
     "label": "Meta: labeling AI-generated content"
   },
   "wiki_evergreen_compliance": {
     "last_status": "ok",
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-21",
     "items": 5,
     "error": null,
-    "checked": "2026-12-17",
+    "checked": "2026-12-21",
     "label": "wiki_evergreen_compliance"
   },
   "search_central": {

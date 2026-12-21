@@ -443,6 +443,32 @@
         "https://www.youtube.com/watch?v=GARb8OeA_vo"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-031",
+      "role": "story_director",
+      "created": "2026-12-22",
+      "lesson_en": "Add a checklist item: ‘Opening shot must contain a visual pattern interrupt (e.g., in‑media‑res) without extra gimmicks’",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมตรวจสอบได้ง่ายว่าภาพเปิดมีการหยุดชะงักตามหลักการที่ศึกษา",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/In_medias_res"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-032",
+      "role": "visual_design",
+      "created": "2026-12-22",
+      "lesson_en": "Add a ΔE >20 rule to the prompt checklist for any color‑change event.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้การสื่อสารด้วยสีของปลาหมึกชัดเจนตามข้อกำหนด ΔE >20",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Chiaroscuro"
+      ],
+      "status": "pending"
     }
   ]
 }

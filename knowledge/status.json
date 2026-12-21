@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21 03:27 (Asia/Bangkok)",
-  "last_daily": "2026-12-21",
+  "updated": "2026-12-22 02:31 (Asia/Bangkok)",
+  "last_daily": "2026-12-22",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -38,36 +38,36 @@
     },
     "story_director": {
       "name": "Story Director",
-      "topic": "emotional peaks and payoff",
-      "last": "2026-12-19",
+      "topic": "pattern interrupt without gimmicks",
+      "last": "2026-12-22",
+      "mode": "learned",
+      "why": null,
+      "entries": 15,
+      "by_reliability": {
+        "low": 0,
+        "medium": 3,
+        "high": 12
+      },
+      "topics_covered": 5,
+      "topics_total": 8,
+      "proposals": 5,
+      "applied": 1
+    },
+    "visual_design": {
+      "name": "Visual Design Agent",
+      "topic": "colour theory for a recognisable series look",
+      "last": "2026-12-22",
       "mode": "learned",
       "why": null,
       "entries": 12,
       "by_reliability": {
         "low": 0,
-        "medium": 2,
-        "high": 10
+        "medium": 7,
+        "high": 5
       },
-      "topics_covered": 4,
+      "topics_covered": 5,
       "topics_total": 8,
-      "proposals": 4,
-      "applied": 1
-    },
-    "visual_design": {
-      "name": "Visual Design Agent",
-      "topic": "cinematic lighting in low light scenes",
-      "last": "2026-12-19",
-      "mode": "learned",
-      "why": null,
-      "entries": 10,
-      "by_reliability": {
-        "low": 0,
-        "medium": 6,
-        "high": 4
-      },
-      "topics_covered": 4,
-      "topics_total": 8,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 1
     },
     "editing_sound": {
@@ -124,7 +124,7 @@
     "publishing": {
       "name": "Publishing Agent",
       "topic": "Facebook Reels distribution (official sources only)",
-      "last": "2026-12-18",
+      "last": "2026-12-22",
       "mode": "learned",
       "why": null,
       "entries": 3,
@@ -173,8 +173,58 @@
       "applied": 1
     }
   },
-  "kb_total": 106,
+  "kb_total": 111,
   "kb_recent": [
+    {
+      "date": "2026-12-22",
+      "agent": "visual_design",
+      "topic": "colour theory for a recognisable series look",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "สีสันที่อิ่มตัวและคอนทราสต์สูงดึงความสนใจในเฟรมแนวตั้ง",
+      "url": "https://doi.org/10.55737/trt/sr25.138",
+      "title": "Dynamics of Viewer's Attention: Making Content More Engaging in a Vertical Frame"
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "visual_design",
+      "topic": "colour theory for a recognisable series look",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การใช้คอนทราสต์สูงระหว่างแสงและเงาช่วยให้รูปทรงดูชัดเจน",
+      "url": "https://en.wikipedia.org/wiki/Chiaroscuro",
+      "title": "Chiaroscuro"
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "story_director",
+      "topic": "pattern interrupt without gimmicks",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "โครงสร้างเรื่องแบบไม่เชิงเส้นเพิ่มความตึงเครียดและทำให้ผู้ชมคาดเดาได้ยาก",
+      "url": "https://doi.org/10.37390/avancacinema.2023.a500",
+      "title": "Modern narrative structure in animated short films: a tool to increase suspense"
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "story_director",
+      "topic": "pattern interrupt without gimmicks",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การเริ่มเรื่องในจุดกลาง (in medias res) ทำให้ผู้ชมต้องการรู้เหตุการณ์ก่อนหน้า",
+      "url": "https://en.wikipedia.org/wiki/In_medias_res",
+      "title": "In medias res"
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "story_director",
+      "topic": "pattern interrupt without gimmicks",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความอยากรู้เป็นแรงผลักดันหลักให้ผู้ชมหยุดและสนใจภาพแรก",
+      "url": "https://doi.org/10.28938/9780995527706",
+      "title": "On Curiosity The Art of Market Seduction"
+    },
     {
       "date": "2026-12-21",
       "agent": "research",
@@ -244,56 +294,6 @@
       "key_point_th": "แนวทางของ YouTube ต้องเคารพหลักการ Fair Use",
       "url": "https://en.wikipedia.org/wiki/Fair_use",
       "title": "Fair use"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "final_qc",
-      "topic": "platform community guidelines changes",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ฟีเจอร์ใหม่บน TV เช่น คอมเมนต์ด้วยเสียงอาจต้องการแนวทางใหม่",
-      "url": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/",
-      "title": "The best of YouTube on TVs in 2026"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "final_qc",
-      "topic": "platform community guidelines changes",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube กำลังอัปเดตนโยบายเพื่อสนับสนุนครีเอเตอร์และปรับปรุงแนวทางชุมชน",
-      "url": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
-      "title": "Smart policy decisions made now will drive the creator economy to new heights in the future"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "post_production_review",
-      "topic": "root cause analysis of repeated review failures",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การเปลี่ยนสีของปลาหมึกต้องมีคอนทราสต์ที่มองเห็นได้ชัด (ΔE > 20) เพื่อสื่อสารได้",
-      "url": "https://doi.org/10.1111/cgf.15036",
-      "title": "Perceptual Quality Assessment of NeRF and Neural View Synthesis Methods for Front‐Facing Views"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "post_production_review",
-      "topic": "root cause analysis of repeated review failures",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "รายละเอียดสำคัญต้องอยู่ในกรอบ 9×16 อย่างน้อย 70 % ของพื้นที่ภาพ",
-      "url": "https://doi.org/10.20948/prepr-2022-81",
-      "title": "Compressed Video Quality Assessment for Super-Resolution: A Benchmark and a Quality Metric"
-    },
-    {
-      "date": "2026-12-20",
-      "agent": "post_production_review",
-      "topic": "root cause analysis of repeated review failures",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ระดับเสียงของสัญญาณสำคัญต้องอยู่เหนือระดับพื้นหลังอย่างน้อย 3 dB เพื่อให้ผู้ตรวจจับได้ชัดเจน",
-      "url": "https://openalex.org/W2568776356",
-      "title": "Perceptual Video Quality Assessment and Enhancement"
     }
   ],
   "pending": [
@@ -535,6 +535,32 @@
         "https://www.youtube.com/watch?v=GARb8OeA_vo"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-031",
+      "role": "story_director",
+      "created": "2026-12-22",
+      "lesson_en": "Add a checklist item: ‘Opening shot must contain a visual pattern interrupt (e.g., in‑media‑res) without extra gimmicks’",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมตรวจสอบได้ง่ายว่าภาพเปิดมีการหยุดชะงักตามหลักการที่ศึกษา",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/In_medias_res"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-032",
+      "role": "visual_design",
+      "created": "2026-12-22",
+      "lesson_en": "Add a ΔE >20 rule to the prompt checklist for any color‑change event.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้การสื่อสารด้วยสีของปลาหมึกชัดเจนตามข้อกำหนด ΔE >20",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Chiaroscuro"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -746,28 +772,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-030",
-      "role": "research",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "A brief lateral‑reading checklist will raise the accuracy of claim classification.",
-      "metric": "Percentage of claims correctly labeled as fact, opinion, or unverified",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-031",
-      "role": "analytics",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Dynamic thumbnails increase video click‑through rate compared to a single static thumbnail",
-      "metric": "Click‑through rate (CTR)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-032",
       "role": "story_director",
       "status": "designed",
@@ -851,6 +855,28 @@
       "type": "design_only",
       "hypothesis": "Adding a short lateral‑reading checklist reduces factual errors in story premises",
       "metric": "Number of factual errors per 10 story premises",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-040",
+      "role": "story_director",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเปิดด้วยภาพ in‑media‑res ที่ตัดสั้นใน 2 วินาทีจะเพิ่มอัตราการคงดูถึง 10 วินาทีอย่างน้อย 5% เมื่อเทียบกับการเปิดแบบเชิงเส้น",
+      "metric": "อัตราการคงดูถึง 10 วินาที (retention)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-041",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the ΔE of the octopus color change above 20 improves viewer detection of the communication cue.",
+      "metric": "Percentage of reviewers who notice the color change",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1014,7 +1040,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -1082,6 +1108,10 @@
     {
       "collected_at": "2026-12-19T23:14:01.469Z",
       "videos_with_data": 40
+    },
+    {
+      "collected_at": "2026-12-20T23:14:01.399Z",
+      "videos_with_data": 44
     }
   ],
   "performance_note": "จาก state/analytics.json (YouTube/Facebook API ผ่าน Apps Script) ว่างจนกว่าจะมีคลิปเผยแพร่",
@@ -1089,7 +1119,7 @@
     "ok": 37,
     "error": 2,
     "errors": {
-      "cf_changelog": "ParseError: no element found: line 9562, column 946",
+      "cf_changelog": "ParseError: no element found: line 9547, column 58",
       "search_central": "HTTPError: HTTP Error 404: Not Found"
     }
   },

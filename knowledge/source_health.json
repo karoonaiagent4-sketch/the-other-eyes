@@ -1,34 +1,34 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "items": 20,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "label": "YouTube Creators channel (titles + descriptions only)"
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "items": 10,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
@@ -89,81 +89,81 @@
   },
   "openalex_narrative": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 15,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "narrative transportation short film audience engagement"
   },
   "openalex_suspense": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 15,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "suspense curiosity information gap viewers"
   },
   "wiki_evergreen_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 7,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "wiki_evergreen_story"
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-22",
     "items": 30,
     "error": null,
-    "checked": "2026-12-20",
+    "checked": "2026-12-22",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 15,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "storytelling"
   },
   "arxiv_image_consistency": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 10,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "abs:\"subject consistency\" AND abs:diffusion"
   },
   "openalex_visual_attention": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 15,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "visual attention composition film viewers eye tracking"
   },
   "cf_changelog": {
     "last_status": "error",
     "items": 0,
-    "error": "ParseError: no element found: line 9562, column 946",
-    "checked": "2026-12-19",
+    "error": "ParseError: no element found: line 9547, column 58",
+    "checked": "2026-12-22",
     "label": "Cloudflare changelog (Workers AI models we use)"
   },
   "wiki_evergreen_visual": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "items": 8,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "wiki_evergreen_visual"
   },
   "hn_imagegen": {
     "last_status": "ok",
-    "last_ok": "2026-12-19",
-    "items": 8,
+    "last_ok": "2026-12-22",
+    "items": 5,
     "error": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "label": "image generation consistency"
   },
   "openalex_editing": {
@@ -248,10 +248,10 @@
   },
   "watch_yt_inauthentic": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "items": 1,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "label": "YouTube channel monetization policies (reused / inauthentic content)"
   },
   "watch_meta_ai_label": {
@@ -274,7 +274,7 @@
     "last_status": "error",
     "items": 0,
     "error": "HTTPError: HTTP Error 404: Not Found",
-    "checked": "2026-12-18",
+    "checked": "2026-12-22",
     "label": "Google Search Central blog"
   },
   "openalex_experiments": {

@@ -104,6 +104,10 @@
         {
           "date": "2026-12-21",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-22",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -291,6 +295,10 @@
         },
         {
           "date": "2026-12-21",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-22",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -628,6 +636,34 @@
       "baseline": "Current workflow without checklist",
       "variant": "Workflow with 3‑step checklist",
       "metric": "Number of factual errors per 10 story premises",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-040",
+      "role": "story_director",
+      "created": "2026-12-22",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเปิดด้วยภาพ in‑media‑res ที่ตัดสั้นใน 2 วินาทีจะเพิ่มอัตราการคงดูถึง 10 วินาทีอย่างน้อย 5% เมื่อเทียบกับการเปิดแบบเชิงเส้น",
+      "factor": "รูปแบบการเปิด (in‑media‑res vs linear)",
+      "baseline": "เปิดแบบเชิงเส้นตามสคริปต์เดิม",
+      "variant": "เปิดด้วยการตัดสั้นที่แสดงเหตุการณ์กำลังดำเนินอยู่แล้วค่อยย้อนกลับ",
+      "metric": "อัตราการคงดูถึง 10 วินาที (retention)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-041",
+      "role": "visual_design",
+      "created": "2026-12-22",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Increasing the ΔE of the octopus color change above 20 improves viewer detection of the communication cue.",
+      "factor": "Color contrast level (ΔE)",
+      "baseline": "Current ΔE ≈ 10",
+      "variant": "ΔE > 20",
+      "metric": "Percentage of reviewers who notice the color change",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

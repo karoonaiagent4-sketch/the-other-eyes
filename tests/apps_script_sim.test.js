@@ -86,10 +86,8 @@ function makeWorld(startIso) {
         const [head, body] = [raw.slice(0, raw.indexOf('\r\n\r\n')), raw.slice(raw.indexOf('\r\n\r\n') + 4)];
         const H = {}; head.replace(/\r\n /g, ' ').split('\r\n').forEach(l => { const i = l.indexOf(':'); H[l.slice(0, i)] = l.slice(i + 2); });
         const dec = v => v.replace(/=\?UTF-8\?B\?([^?]*)\?=\s*/g, (m, b) => Buffer.from(b, 'base64').toString('utf8'));
-        const b = H['Content-Type'].match(/boundary="([^"]+)"/)[1];
-        const parts = body.split('--' + b).slice(1, -1).map(p => { const i = p.indexOf('\r\n\r\n'); return { h: p.slice(0, i), text: Buffer.from(p.slice(i + 4).replace(/\s+/g, ''), 'base64').toString('utf8') }; });
-        const html = parts.find(p => /text\/html/.test(p.h)).text, plain = parts.find(p => /text\/plain/.test(p.h)).text;
-        const t = newThread(); const m = mkMsg(OWNER, plain, dec(H.Subject), { thread: t.id, labels: ['SENT'] }); t.msgs.push(m);
+        const html = Buffer.from(body.replace(/\s+/g, ''), 'base64').toString('utf8');
+        const t = newThread(); const m = mkMsg(OWNER, html, dec(H.Subject), { thread: t.id, labels: ['SENT'] }); t.msgs.push(m);
         W.sent.push({ to: H.To, subject: dec(H.Subject), html }); return { id: m.id, threadId: t.id };
       } } } },
     HtmlService: { createTemplateFromFile: () => ({ evaluate() { return { getContent: () => '<html>approval</html>' }; } }) },
@@ -221,7 +219,7 @@ test('YouTube not connected: held, never falls back to the script owner account'
   assert.match(st.publish['STORY-001:youtube'].why, /not connected/);
 });
 
-test('approval email is well-formed MIME: ASCII headers, declared boundary, folded encoded-word subject', () => {
+test('approval email is single-part HTML: ASCII headers, no multipart, folded encoded-word subject', () => {
   const W = makeWorld('2026-12-06T10:05:00Z');
   W.ctx.tick();
   assert.strictEqual(W.rawMime.length, 1);
@@ -230,7 +228,9 @@ test('approval email is well-formed MIME: ASCII headers, declared boundary, fold
   assert.ok(raw.split('\r\n').every(l => l.length <= 78), 'no line over 78 chars');
   assert.ok(!/\r(?!\n)|(?<!\r)\n/.test(raw), 'CRLF line endings only');
   const head = raw.slice(0, raw.indexOf('\r\n\r\n'));
-  assert.match(head, /^Content-Type: multipart\/alternative; boundary="toe-[0-9a-f]+"$/m);
+  assert.match(head, /^Content-Type: text\/html; charset=UTF-8$/m);
+  assert.match(head, /^Content-Transfer-Encoding: base64$/m);
+  assert.ok(!/multipart|boundary/i.test(raw), 'no multipart structure');
   assert.match(head, /^MIME-Version: 1\.0$/m);
   const sent = W.sent.find(s => s.html);
   assert.match(sent.subject, /^\[APR-20261206-1\] ขออนุมัติคลิป STORY-001, STORY-002 — The Other Eyes$/);

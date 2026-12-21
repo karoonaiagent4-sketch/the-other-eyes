@@ -1981,20 +1981,50 @@
       }
     },
     "CX-023:youtube": {
-      "status": "QUEUED",
+      "status": "PUBLISHED",
       "slot": "2026-12-21T12:00:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "4d117968eed5157e28fc7259eebd7017042b367edb0b7fcab219054bdbde82b0",
       "requestId": "APR-20261221-1",
-      "movedFromProposed": false
+      "movedFromProposed": false,
+      "platformId": "X8Nl8NUkOcg",
+      "url": "https://www.youtube.com/watch?v=X8Nl8NUkOcg",
+      "doneAt": "2026-12-21T12:00:21.906Z",
+      "evidence": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "selfDeclaredMadeForKids": false
+      }
     },
     "CX-023:facebook": {
-      "status": "QUEUED",
+      "status": "PUBLISHED",
       "slot": "2026-12-21T12:00:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "4d117968eed5157e28fc7259eebd7017042b367edb0b7fcab219054bdbde82b0",
       "requestId": "APR-20261221-1",
-      "movedFromProposed": false
+      "movedFromProposed": false,
+      "platformId": "1221746257188519",
+      "url": "https://www.facebook.com/reel/1221746257188519/",
+      "doneAt": "2026-12-21T12:00:43.546Z",
+      "evidence": {
+        "video_status": "upload_complete",
+        "uploading_phase": {
+          "status": "complete",
+          "bytes_transferred": 11606631
+        },
+        "processing_phase": {
+          "status": "not_started"
+        },
+        "publishing_phase": {
+          "status": "not_started"
+        },
+        "copyright_check_status": {
+          "status": "in_progress"
+        }
+      }
     }
   },
   "log": [
@@ -3535,6 +3565,20 @@
         "1KiaZowUDDB8sJr9v0WclIAga5rCrc5bH"
       ],
       "missing": []
+    },
+    {
+      "at": "2026-12-21T12:00:21.906Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "CX-023:youtube",
+      "status": "PUBLISHED",
+      "id": "X8Nl8NUkOcg"
+    },
+    {
+      "at": "2026-12-21T12:00:43.546Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "CX-023:facebook",
+      "status": "PUBLISHED",
+      "id": "1221746257188519"
     }
   ],
   "paused": false,

@@ -1181,6 +1181,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-022",
+      "title": "My chicken counts my squats better than I do #Shorts",
+      "synopsis_th": "คนออกกำลังกายสควอชในสวนแล้วนับเลขผิดทุกครั้ง ไก่เลยร้องกุ๊กนับให้ทีละครั้ง เกร็ด: ลูกเจี๊ยบแรกเกิดติดตามการบวกลบง่ายๆ ได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "e0283ad5876e7846717bd9f7d35691feea91ca6280d35ac2662351557957811b",
+      "copy_hash": "99f42c795b17cd8f3b39a838b622f7e16cdc3d7bc5ab1da5b559e1d22197a979",
+      "copy": {
+        "youtube": {
+          "title": "My chicken counts my squats better than I do #Shorts",
+          "description": "Coop News, issue one: the human does squats in the yard and loses count every time. The chicken does not.\n\nReal fact: Newborn chicks can track simple adding and taking away.\nSources:\n• Rugani, R. et al. (2009). Arithmetic in newborn chicks. Proceedings of the Royal Society B 276: 2451-2460. https://pmc.ncbi.nlm.nih.gov/articles/PMC2690459\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Coopnews #chicken #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My chicken counts my squats better than I do #Shorts\n\nCoop News, issue one: the human does squats in the yard and loses count every time. The chicken does not.\n\nReal fact: Newborn chicks can track simple adding and taking away.\nSources:\n• Rugani, R. et al. (2009). Arithmetic in newborn chicks. Proceedings of the Royal Society B 276: 2451-2460. https://pmc.ncbi.nlm.nih.gov/articles/PMC2690459\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Coopnews #chicken #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 33.35 s, -15.4 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-022_16x9_v1.mp4",
+        "9x16": "CX-022_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "34886e553580e1fcb25a32068d9343bf69396a0a671bd902d206177af90b3026",
+        "9x16": "34886e553580e1fcb25a32068d9343bf69396a0a671bd902d206177af90b3026"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17400933365,
+        "9x16": 17401218365
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-21T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-023",
+      "title": "A crow helps my human remember a name #Shorts",
+      "synopsis_th": "คนกับเพื่อนบ้านโบกมือทักกันทุกเช้าแต่จำชื่อกันไม่ได้ อีกาเลยบินไปเคาะป้ายชื่อที่ตู้จดหมายให้ เกร็ด: อีกาจำหน้าคนได้นานหลายปี",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "4d117968eed5157e28fc7259eebd7017042b367edb0b7fcab219054bdbde82b0",
+      "copy_hash": "34c33d6b03fcd99308848680e80f93ca4a7aa5bbd81bd1254861f5250a1795d6",
+      "copy": {
+        "youtube": {
+          "title": "A crow helps my human remember a name #Shorts",
+          "description": "Sky Watch, report one: two neighbours have waved at each other for years. Neither knows the other's name. The crow on the roof does.\n\nReal fact: Crows can remember a human face for years.\nSources:\n• Marzluff, J. M. et al. (2010). Lasting recognition of threatening people by wild American crows. Animal Behaviour 79(3): 699-707. Summary: https://www.washington.edu/news/2012/09/10/crows-react-to-threats-in-human-like-way/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Skywatch #crow #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A crow helps my human remember a name #Shorts\n\nSky Watch, report one: two neighbours have waved at each other for years. Neither knows the other's name. The crow on the roof does.\n\nReal fact: Crows can remember a human face for years.\nSources:\n• Marzluff, J. M. et al. (2010). Lasting recognition of threatening people by wild American crows. Animal Behaviour 79(3): 699-707. Summary: https://www.washington.edu/news/2012/09/10/crows-react-to-threats-in-human-like-way/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Skywatch #crow #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 30.41 s, -15.4 LUFS, 11.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-023_16x9_v1.mp4",
+        "9x16": "CX-023_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "a410157863df530a759b65bf1c4520b3dc28644a5edd24b99a04c310a00a47ac",
+        "9x16": "a410157863df530a759b65bf1c4520b3dc28644a5edd24b99a04c310a00a47ac"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17400704441,
+        "9x16": 17401820614
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-21T12:00:00.000Z"
     }
   ]
 }

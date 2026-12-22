@@ -469,6 +469,32 @@
         "https://en.wikipedia.org/wiki/Chiaroscuro"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-033",
+      "role": "analytics",
+      "created": "2026-12-23",
+      "lesson_en": "Add a checklist item to verify multi-language audio is enabled for new videos",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ช่องใหม่ใช้คุณลักษณะเสียงหลายภาษาและเพิ่มการเข้าถึง",
+      "evidence": [
+        "https://www.youtube.com/shorts/d6XzUqD2axw"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-034",
+      "role": "post_production_review",
+      "created": "2026-12-23",
+      "lesson_en": "Add a reviewer prompt to flag any key sound that is less than 3 dB above background",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าเสียงสำคัญได้ยินชัดเจน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Compression_artifact"
+      ],
+      "status": "pending"
     }
   ]
 }

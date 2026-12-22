@@ -108,6 +108,10 @@
         {
           "date": "2026-12-22",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-23",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -299,6 +303,10 @@
         },
         {
           "date": "2026-12-22",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-23",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -664,6 +672,48 @@
       "baseline": "Current ΔE ≈ 10",
       "variant": "ΔE > 20",
       "metric": "Percentage of reviewers who notice the color change",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-042",
+      "role": "analytics",
+      "created": "2026-12-23",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding multi-language audio tracks will increase average view duration for new channel videos",
+      "factor": "presence of multi-language audio",
+      "baseline": "videos without multi-language audio",
+      "variant": "videos with multi-language audio",
+      "metric": "average view duration (seconds)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-043",
+      "role": "editing_sound",
+      "created": "2026-12-23",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Separating key sound into its own track and boosting it +3 dB will increase reviewer detection rate.",
+      "factor": "Audio track separation and volume boost",
+      "baseline": "Mixed audio track with key sound +1.5 dB above background",
+      "variant": "Separate key sound track boosted to +3 dB above background",
+      "metric": "Reviewer pass rate for key sound audibility",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-044",
+      "role": "post_production_review",
+      "created": "2026-12-23",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding an automated LUFS loudness check for key sound cues will reduce inaudible cues by at least 30%",
+      "factor": "LUFS loudness check presence",
+      "baseline": "Current manual loudness review",
+      "variant": "Automated LUFS check with alert",
+      "metric": "Percentage of key cues >3 dB above background after mix",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 02:31 (Asia/Bangkok)",
-  "last_daily": "2026-12-22",
+  "updated": "2026-12-23 02:35 (Asia/Bangkok)",
+  "last_daily": "2026-12-23",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -72,36 +72,36 @@
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
-      "topic": "foley and contact sound for small creatures and objects",
-      "last": "2026-12-20",
+      "topic": "continuity editing and screen direction",
+      "last": "2026-12-23",
       "mode": "learned",
       "why": null,
-      "entries": 12,
+      "entries": 15,
       "by_reliability": {
         "low": 0,
-        "medium": 10,
+        "medium": 13,
         "high": 2
       },
-      "topics_covered": 4,
+      "topics_covered": 5,
       "topics_total": 8,
       "proposals": 4,
       "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "root cause analysis of repeated review failures",
-      "last": "2026-12-20",
+      "topic": "writing review notes that lead to a fix",
+      "last": "2026-12-23",
       "mode": "learned",
       "why": null,
-      "entries": 11,
+      "entries": 14,
       "by_reliability": {
         "low": 0,
-        "medium": 2,
-        "high": 9
+        "medium": 3,
+        "high": 11
       },
-      "topics_covered": 4,
+      "topics_covered": 5,
       "topics_total": 5,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     },
     "final_qc": {
@@ -140,19 +140,19 @@
     },
     "analytics": {
       "name": "Analytics Agent",
-      "topic": "experiment design with one variable",
-      "last": "2026-12-19",
+      "topic": "benchmarking new channels honestly",
+      "last": "2026-12-23",
       "mode": "learned",
       "why": null,
-      "entries": 9,
+      "entries": 12,
       "by_reliability": {
         "low": 0,
         "medium": 4,
-        "high": 5
+        "high": 8
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 6,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 1
     },
     "learning": {
@@ -173,8 +173,98 @@
       "applied": 1
     }
   },
-  "kb_total": 111,
+  "kb_total": 120,
   "kb_recent": [
+    {
+      "date": "2026-12-23",
+      "agent": "post_production_review",
+      "topic": "writing review notes that lead to a fix",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การบีบอัดทำให้เกิด artefact ที่ลดความชัดเจนของสัญญาณเสียงสำคัญ",
+      "url": "https://en.wikipedia.org/wiki/Compression_artifact",
+      "title": "Compression artifact"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "post_production_review",
+      "topic": "writing review notes that lead to a fix",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความสบายการมองเห็นลดลงเมื่อมุมมองเปลี่ยนเร็วและรายละเอียดสำคัญถูกตัด",
+      "url": "https://doi.org/10.1109/lsp.2017.2695897",
+      "title": "Subjective Assessment of Super Multiview Video with Coding Artifacts"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "post_production_review",
+      "topic": "writing review notes that lead to a fix",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "โมเดล IQT ช่วยตรวจจับความแตกต่างภาพตามการรับรู้ของผู้ชม",
+      "url": "https://doi.org/10.1109/cvprw53098.2021.00054",
+      "title": "Perceptual Image Quality Assessment with Transformers"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "editing_sound",
+      "topic": "continuity editing and screen direction",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Soundwich แยกแหล่งเสียงเป็นแทร็กหลายชั้นทำให้ควบคุมระดับเสียงได้ง่าย",
+      "url": "https://arxiv.org/pdf/2610.00691v2",
+      "title": "Soundwich: Video Generation with Layered and Controllable Audio"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "editing_sound",
+      "topic": "continuity editing and screen direction",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การรีคัทฉากหลายครั้งและใช้ไทม์ไลน์สีช่วยให้ค้นหาการต่อเนื่องที่ดีที่สุด",
+      "url": "https://nofilmschool.com/when-a-scene-works-recut-it-editing-lessons-from-la-bola-negra",
+      "title": "When a Scene Works, Recut It: Editing Lessons from 'La Bola Negra'"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "editing_sound",
+      "topic": "continuity editing and screen direction",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "เอฟเฟกต์คูลชอฟแสดงว่าการต่อต่อช็อตอย่างต่อเนื่องสร้างความหมายให้ผู้ชม",
+      "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
+      "title": "Kuleshov effect"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "analytics",
+      "topic": "benchmarking new channels honestly",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การตรวจจับลักษณะบนมือถืออาจส่งผลต่อการตรวจสอบช่องใหม่",
+      "url": "https://www.youtube.com/watch?v=TLqvQ-dc6I8",
+      "title": "New! Likeness Detection on mobile, multi-language audio expansion, updating back catalog"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "analytics",
+      "topic": "benchmarking new channels honestly",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "คำบรรยายอัตโนมัติที่ดียิ่งขึ้นช่วยลดข้อผิดพลาด",
+      "url": "https://www.youtube.com/shorts/5hjMQ9WR_b0",
+      "title": "New! YouTube Create gets upgraded captions"
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "analytics",
+      "topic": "benchmarking new channels honestly",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การเพิ่มเสียงหลายภาษาเปิดให้ช่องใหม่เข้าถึงผู้ชมทั่วโลก",
+      "url": "https://www.youtube.com/shorts/d6XzUqD2axw",
+      "title": "New! Multi-Language Audio expansion"
+    },
     {
       "date": "2026-12-22",
       "agent": "visual_design",
@@ -204,96 +294,6 @@
       "key_point_th": "โครงสร้างเรื่องแบบไม่เชิงเส้นเพิ่มความตึงเครียดและทำให้ผู้ชมคาดเดาได้ยาก",
       "url": "https://doi.org/10.37390/avancacinema.2023.a500",
       "title": "Modern narrative structure in animated short films: a tool to increase suspense"
-    },
-    {
-      "date": "2026-12-22",
-      "agent": "story_director",
-      "topic": "pattern interrupt without gimmicks",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การเริ่มเรื่องในจุดกลาง (in medias res) ทำให้ผู้ชมต้องการรู้เหตุการณ์ก่อนหน้า",
-      "url": "https://en.wikipedia.org/wiki/In_medias_res",
-      "title": "In medias res"
-    },
-    {
-      "date": "2026-12-22",
-      "agent": "story_director",
-      "topic": "pattern interrupt without gimmicks",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความอยากรู้เป็นแรงผลักดันหลักให้ผู้ชมหยุดและสนใจภาพแรก",
-      "url": "https://doi.org/10.28938/9780995527706",
-      "title": "On Curiosity The Art of Market Seduction"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "research",
-      "topic": "finding under-told animal and object stories",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "แรงจูงใจทางการเงินเพิ่มการตรวจจับข้อมูลเท็จ",
-      "url": "https://doi.org/10.1038/s41598-022-09168-y",
-      "title": "Lateral reading and monetary incentives to spot disinformation about science"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "research",
-      "topic": "finding under-told animal and object stories",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การฝึกอ่านแนวข้างช่วยนักศึกษาแพทย์ตรวจจับความลำเอียงได้ดีขึ้น",
-      "url": "https://doi.org/10.1080/10401334.2024.2405542",
-      "title": "Empowering Third-Year Medical Students to Detect Bias and Medical Misinformation Online via Experiential Learning of \"Lateral Reading,\" A Fact-Checker’s Technique"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "research",
-      "topic": "finding under-told animal and object stories",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เกม Sketch the Truth สอนการตรวจสอบข้อมูลผ่านการวาดภาพ",
-      "url": "https://doi.org/10.5281/zenodo.17629409",
-      "title": "Unfake Social Media - Lateral Reading Games - Game 6 - Sketch the Truth"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "head_producer",
-      "topic": "data-informed decision making",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Effect Maker ให้สร้างเอฟเฟกต์ Shorts แบบโต้ตอบด้วย AI",
-      "url": "https://www.youtube.com/watch?v=GARb8OeA_vo",
-      "title": "Effect Maker Tutorial: Makeup 102 with @royer.louise"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "head_producer",
-      "topic": "data-informed decision making",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube Image Posts สามารถแสดงบนทีวีได้",
-      "url": "https://www.youtube.com/shorts/hzm812lVgr0",
-      "title": "New! YouTube Image Posts on TV"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "head_producer",
-      "topic": "data-informed decision making",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "YouTube กำลังเปิดตัว dynamic thumbnails ทั่วโลก",
-      "url": "https://www.youtube.com/watch?v=CPsqCjjG47o",
-      "title": "New! Video channel banners, collabs on channel pages, dynamic thumbnails, posts on TV, and more!"
-    },
-    {
-      "date": "2026-12-21",
-      "agent": "final_qc",
-      "topic": "platform community guidelines changes",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "แนวทางของ YouTube ต้องเคารพหลักการ Fair Use",
-      "url": "https://en.wikipedia.org/wiki/Fair_use",
-      "title": "Fair use"
     }
   ],
   "pending": [
@@ -561,6 +561,32 @@
         "https://en.wikipedia.org/wiki/Chiaroscuro"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-033",
+      "role": "analytics",
+      "created": "2026-12-23",
+      "lesson_en": "Add a checklist item to verify multi-language audio is enabled for new videos",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ช่องใหม่ใช้คุณลักษณะเสียงหลายภาษาและเพิ่มการเข้าถึง",
+      "evidence": [
+        "https://www.youtube.com/shorts/d6XzUqD2axw"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-034",
+      "role": "post_production_review",
+      "created": "2026-12-23",
+      "lesson_en": "Add a reviewer prompt to flag any key sound that is less than 3 dB above background",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้แน่ใจว่าเสียงสำคัญได้ยินชัดเจน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Compression_artifact"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -772,39 +798,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-032",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a distinct protagonist sound cue at the emotional peak will increase average watch time by at least 5%",
-      "metric": "average watch time (seconds)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-033",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a very weak fill reflector to a key‑only low‑key setup improves visibility of subtle colour changes without reducing overall contrast",
-      "metric": "Viewer rating of colour‑change clarity (1‑5)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-034",
-      "role": "learning",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "เพิ่มระดับเสียงสำคัญ 3 dB จะลดจำนวนการแก้ไขเสียงจากผู้ตรวจสอบลงครึ่งหนึ่ง",
-      "metric": "average reviewer fix count per story (sound issues)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-035",
       "role": "editing_sound",
       "status": "designed",
@@ -877,6 +870,39 @@
       "type": "design_only",
       "hypothesis": "Increasing the ΔE of the octopus color change above 20 improves viewer detection of the communication cue.",
       "metric": "Percentage of reviewers who notice the color change",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-042",
+      "role": "analytics",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding multi-language audio tracks will increase average view duration for new channel videos",
+      "metric": "average view duration (seconds)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-043",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Separating key sound into its own track and boosting it +3 dB will increase reviewer detection rate.",
+      "metric": "Reviewer pass rate for key sound audibility",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-044",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding an automated LUFS loudness check for key sound cues will reduce inaudible cues by at least 30%",
+      "metric": "Percentage of key cues >3 dB above background after mix",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1040,7 +1066,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

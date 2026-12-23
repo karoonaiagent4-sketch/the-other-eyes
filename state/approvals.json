@@ -462,19 +462,19 @@
         "karoontar@gmail.com",
         "karoontarvariety@gmail.com"
       ],
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "items": {
         "CX-026": {
           "assetVersion": "v1",
           "assetHash": "1143df2c6804a71a7d867aa518f62a263faffdc57a1cdfef70be23395f63adf7",
           "copyHash": "b0debc9c1c3a41881d05e14fd601db50a03ec55fd34e3f8763e03d10e8d4a217",
-          "status": "PENDING"
+          "status": "APPROVED"
         },
         "CX-027": {
           "assetVersion": "v1",
           "assetHash": "72ce7c29271baccfe43dacb04264560ccae904c68d623c95a0a4671beb357602",
           "copyHash": "635b9b798dcc38e68b280db81d51581bf1546d22a2024d76eb03ae90064cb3ee",
-          "status": "PENDING"
+          "status": "APPROVED"
         }
       },
       "messageId": "<CAOhhn9CV42BwUZbhXFSVc6RsXxfQsfvr053387ymR-1U-9wn+Q@mail.gmail.com>",
@@ -800,6 +800,28 @@
       "sentFrom": "karoonaiagent4@gmail.com",
       "at": "2026-12-22T08:00:10.066Z",
       "method": "reply"
+    },
+    "CX-026": {
+      "status": "APPROVED",
+      "requestId": "APR-20261223-1",
+      "assetVersion": "v1",
+      "assetHash": "1143df2c6804a71a7d867aa518f62a263faffdc57a1cdfef70be23395f63adf7",
+      "copyHash": "b0debc9c1c3a41881d05e14fd601db50a03ec55fd34e3f8763e03d10e8d4a217",
+      "approver": "karoonaiagent4@gmail.com",
+      "sentFrom": "owner chat (Claude thread)",
+      "at": "2026-12-23T12:21:00.000Z",
+      "method": "owner-chat"
+    },
+    "CX-027": {
+      "status": "APPROVED",
+      "requestId": "APR-20261223-1",
+      "assetVersion": "v1",
+      "assetHash": "72ce7c29271baccfe43dacb04264560ccae904c68d623c95a0a4671beb357602",
+      "copyHash": "635b9b798dcc38e68b280db81d51581bf1546d22a2024d76eb03ae90064cb3ee",
+      "approver": "karoonaiagent4@gmail.com",
+      "sentFrom": "owner chat (Claude thread)",
+      "at": "2026-12-23T12:21:00.000Z",
+      "method": "owner-chat"
     }
   },
   "publish": {
@@ -2199,6 +2221,38 @@
           "status": "in_progress"
         }
       }
+    },
+    "CX-026:youtube": {
+      "status": "QUEUED",
+      "slot": "2026-12-23T12:30:00.000Z",
+      "attempts": 0,
+      "assetHash": "1143df2c6804a71a7d867aa518f62a263faffdc57a1cdfef70be23395f63adf7",
+      "requestId": "APR-20261223-1",
+      "movedFromProposed": false
+    },
+    "CX-026:facebook": {
+      "status": "QUEUED",
+      "slot": "2026-12-23T12:30:00.000Z",
+      "attempts": 0,
+      "assetHash": "1143df2c6804a71a7d867aa518f62a263faffdc57a1cdfef70be23395f63adf7",
+      "requestId": "APR-20261223-1",
+      "movedFromProposed": false
+    },
+    "CX-027:youtube": {
+      "status": "QUEUED",
+      "slot": "2026-12-23T13:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "72ce7c29271baccfe43dacb04264560ccae904c68d623c95a0a4671beb357602",
+      "requestId": "APR-20261223-1",
+      "movedFromProposed": false
+    },
+    "CX-027:facebook": {
+      "status": "QUEUED",
+      "slot": "2026-12-23T13:00:00.000Z",
+      "attempts": 0,
+      "assetHash": "72ce7c29271baccfe43dacb04264560ccae904c68d623c95a0a4671beb357602",
+      "requestId": "APR-20261223-1",
+      "movedFromProposed": false
     }
   },
   "log": [
@@ -3910,6 +3964,34 @@
       "requestId": "APR-20261223-1",
       "gmailMessageId": "1a2a2d86df465e89",
       "threadId": "1a2a2d86df465e89"
+    },
+    {
+      "at": "2026-12-23T12:21:00.000Z",
+      "event": "APPROVED",
+      "storyId": "CX-026",
+      "requestId": "APR-20261223-1",
+      "method": "owner-chat",
+      "note": "owner asked in chat (Dec 23 19:17 Bangkok) to post without the email reply, CX-026 19:30 and CX-027 20:00"
+    },
+    {
+      "at": "2026-12-23T12:21:00.000Z",
+      "event": "QUEUED_BY_OPERATOR",
+      "storyId": "CX-026",
+      "slot": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "at": "2026-12-23T12:21:00.000Z",
+      "event": "APPROVED",
+      "storyId": "CX-027",
+      "requestId": "APR-20261223-1",
+      "method": "owner-chat",
+      "note": "owner asked in chat (Dec 23 19:17 Bangkok) to post without the email reply, CX-026 19:30 and CX-027 20:00"
+    },
+    {
+      "at": "2026-12-23T12:21:00.000Z",
+      "event": "QUEUED_BY_OPERATOR",
+      "storyId": "CX-027",
+      "slot": "2026-12-23T13:00:00.000Z"
     }
   ],
   "paused": false,

@@ -112,6 +112,10 @@
         {
           "date": "2026-12-23",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-24",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -308,6 +312,10 @@
         {
           "date": "2026-12-23",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-24",
+          "why": "RuntimeError: HTTP 408 from /3324ee5148cd6a74bb467388844d6093/ai/run/@cf/meta/llama-4-scout-17b-16e-instruct: {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (adc2af"
         }
       ]
     },
@@ -714,6 +722,48 @@
       "baseline": "Current manual loudness review",
       "variant": "Automated LUFS check with alert",
       "metric": "Percentage of key cues >3 dB above background after mix",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-045",
+      "role": "learning",
+      "created": "2026-12-24",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มเช็คลิสต์ตรวจกรอบภาพจะทำให้รายละเอียดสำคัญอยู่ในกรอบ 9x16 มากกว่า 80% ของเรื่อง",
+      "factor": "เช็คลิสต์ตรวจกรอบภาพ",
+      "baseline": "ไม่มีเช็คลิสต์",
+      "variant": "มีเช็คลิสต์",
+      "metric": "เปอร์เซ็นต์เรื่องที่รายละเอียดสำคัญครอบกรอบ ≥80%",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-046",
+      "role": "head_producer",
+      "created": "2026-12-24",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Raising the key sound cue level by +2 dB will increase the post‑production sound‑check pass rate",
+      "factor": "sound level of key cue",
+      "baseline": "current mix without boost",
+      "variant": "+2 dB boost on key cue",
+      "metric": "percentage of stories passing sound check",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-047",
+      "role": "research",
+      "created": "2026-12-24",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเปิดภาพคำถามที่ชัดเจนใน 3 วินาทีแรกเพิ่มระยะเวลาการดูเฉลี่ยของผู้ชม",
+      "factor": "สไตล์การเปิด (คำถามภาพ vs. เปิดทั่วไป)",
+      "baseline": "เปิดทั่วไปโดยไม่มีคำถามชัดเจน",
+      "variant": "เปิดด้วยภาพคำถามที่สื่อความสงสัย",
+      "metric": "Average watch‑time percentage per video",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-23 02:35 (Asia/Bangkok)",
-  "last_daily": "2026-12-23",
+  "updated": "2026-12-24 02:34 (Asia/Bangkok)",
+  "last_daily": "2026-12-24",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "data-informed decision making",
-      "last": "2026-12-21",
+      "topic": "competitor analysis of POV and short-fiction channels",
+      "last": "2026-12-24",
       "mode": "learned",
       "why": null,
-      "entries": 15,
+      "entries": 18,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 14
+        "high": 17
       },
-      "topics_covered": 5,
+      "topics_covered": 6,
       "topics_total": 8,
       "proposals": 4,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "finding under-told animal and object stories",
-      "last": "2026-12-21",
+      "topic": "emerging audience interests",
+      "last": "2026-12-24",
       "mode": "learned",
       "why": null,
-      "entries": 15,
+      "entries": 18,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 14
+        "high": 17
       },
-      "topics_covered": 5,
+      "topics_covered": 6,
       "topics_total": 7,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 2
     },
     "story_director": {
@@ -157,24 +157,114 @@
     },
     "learning": {
       "name": "Learning & Experimentation Agent",
-      "topic": "learning from failed experiments",
-      "last": "2026-12-20",
+      "topic": "knowledge management for teams",
+      "last": "2026-12-24",
       "mode": "learned",
       "why": null,
-      "entries": 9,
+      "entries": 12,
       "by_reliability": {
         "low": 1,
-        "medium": 8,
+        "medium": 11,
         "high": 0
       },
-      "topics_covered": 3,
+      "topics_covered": 4,
       "topics_total": 4,
-      "proposals": 2,
+      "proposals": 3,
       "applied": 1
     }
   },
-  "kb_total": 120,
+  "kb_total": 129,
   "kb_recent": [
+    {
+      "date": "2026-12-24",
+      "agent": "research",
+      "topic": "emerging audience interests",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "เช็คลิสต์แบบเดิมอาจไม่ตอบโจทย์ผู้ใช้ในสภาพแวดล้อมออนไลน์",
+      "url": "https://openalex.org/W3025135398",
+      "title": "SIFTing and Four-Moving Online: Opportunities and Challenges with Teaching Lateral Reading through an Online Module (conference presentation)"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "research",
+      "topic": "emerging audience interests",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การสอนการอ่านด้านข้างทำให้นักศึกษาปรับปรุงความสามารถในการตรวจสอบข่าว",
+      "url": "https://doi.org/10.1177/23328584211038937",
+      "title": "Associations Between Online Instruction in Lateral Reading Strategies and Fact-Checking COVID-19 News Among College Students"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "research",
+      "topic": "emerging audience interests",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "วิดีโอทำให้เยาวชนฝึกอ่านด้านข้างได้ดีขึ้นกว่าข้อความ",
+      "url": "https://doi.org/10.1080/0144929x.2024.2308046",
+      "title": "The advantage of videos over text to boost adolescents' lateral reading in a digital workshop"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "head_producer",
+      "topic": "competitor analysis of POV and short-fiction channels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Collabs แสดงบนแท็บช่องทำให้ผู้ชมค้นหาได้ง่าย",
+      "url": "https://www.youtube.com/shorts/heQ9vXagUUw",
+      "title": "New! Collabs on your channel page"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "head_producer",
+      "topic": "competitor analysis of POV and short-fiction channels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "แบนเนอร์ช่องแบบวิดีโอวนลูปแสดงบรรยากาศของซีรีส์",
+      "url": "https://www.youtube.com/shorts/jnHL94e74PI",
+      "title": "New! Video channel banners on YouTube"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "head_producer",
+      "topic": "competitor analysis of POV and short-fiction channels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เพิ่ม Motion ให้ Shorts ช่วยดึงความสนใจ",
+      "url": "https://www.youtube.com/watch?v=V_7GADH4rKc",
+      "title": "YouTube Insider's top moments of 2026!"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "learning",
+      "topic": "knowledge management for teams",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การประเมินความปลอดภัยต้องทำระดับผลิตภัณฑ์ ไม่ใช่แค่โมเดลพื้นฐาน",
+      "url": "https://arxiv.org/pdf/2610.39782v1",
+      "title": "Assessing AI Companion Chatbot Safety for Vulnerable Users: A Crisis-Stage Multi-Platform Evaluation"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "learning",
+      "topic": "knowledge management for teams",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Benchmark ต้องคำนึงถึงความต้องการผู้ใช้และข้อจำกัดเชิงโครงสร้าง",
+      "url": "https://arxiv.org/pdf/2611.27349v1",
+      "title": "EcomWriteBench: A Real-World Benchmark for E-commerce Writing Tasks"
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "learning",
+      "topic": "knowledge management for teams",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "FinAuditor ใช้เส้นทางหลักฐานที่เป็นโครงสร้างเพื่อบันทึกการค้นหาและการคำนวณ",
+      "url": "https://arxiv.org/pdf/2612.08550v1",
+      "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality"
+    },
     {
       "date": "2026-12-23",
       "agent": "post_production_review",
@@ -204,96 +294,6 @@
       "key_point_th": "โมเดล IQT ช่วยตรวจจับความแตกต่างภาพตามการรับรู้ของผู้ชม",
       "url": "https://doi.org/10.1109/cvprw53098.2021.00054",
       "title": "Perceptual Image Quality Assessment with Transformers"
-    },
-    {
-      "date": "2026-12-23",
-      "agent": "editing_sound",
-      "topic": "continuity editing and screen direction",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "Soundwich แยกแหล่งเสียงเป็นแทร็กหลายชั้นทำให้ควบคุมระดับเสียงได้ง่าย",
-      "url": "https://arxiv.org/pdf/2610.00691v2",
-      "title": "Soundwich: Video Generation with Layered and Controllable Audio"
-    },
-    {
-      "date": "2026-12-23",
-      "agent": "editing_sound",
-      "topic": "continuity editing and screen direction",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การรีคัทฉากหลายครั้งและใช้ไทม์ไลน์สีช่วยให้ค้นหาการต่อเนื่องที่ดีที่สุด",
-      "url": "https://nofilmschool.com/when-a-scene-works-recut-it-editing-lessons-from-la-bola-negra",
-      "title": "When a Scene Works, Recut It: Editing Lessons from 'La Bola Negra'"
-    },
-    {
-      "date": "2026-12-23",
-      "agent": "editing_sound",
-      "topic": "continuity editing and screen direction",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "เอฟเฟกต์คูลชอฟแสดงว่าการต่อต่อช็อตอย่างต่อเนื่องสร้างความหมายให้ผู้ชม",
-      "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
-      "title": "Kuleshov effect"
-    },
-    {
-      "date": "2026-12-23",
-      "agent": "analytics",
-      "topic": "benchmarking new channels honestly",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การตรวจจับลักษณะบนมือถืออาจส่งผลต่อการตรวจสอบช่องใหม่",
-      "url": "https://www.youtube.com/watch?v=TLqvQ-dc6I8",
-      "title": "New! Likeness Detection on mobile, multi-language audio expansion, updating back catalog"
-    },
-    {
-      "date": "2026-12-23",
-      "agent": "analytics",
-      "topic": "benchmarking new channels honestly",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "คำบรรยายอัตโนมัติที่ดียิ่งขึ้นช่วยลดข้อผิดพลาด",
-      "url": "https://www.youtube.com/shorts/5hjMQ9WR_b0",
-      "title": "New! YouTube Create gets upgraded captions"
-    },
-    {
-      "date": "2026-12-23",
-      "agent": "analytics",
-      "topic": "benchmarking new channels honestly",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การเพิ่มเสียงหลายภาษาเปิดให้ช่องใหม่เข้าถึงผู้ชมทั่วโลก",
-      "url": "https://www.youtube.com/shorts/d6XzUqD2axw",
-      "title": "New! Multi-Language Audio expansion"
-    },
-    {
-      "date": "2026-12-22",
-      "agent": "visual_design",
-      "topic": "colour theory for a recognisable series look",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "สีสันที่อิ่มตัวและคอนทราสต์สูงดึงความสนใจในเฟรมแนวตั้ง",
-      "url": "https://doi.org/10.55737/trt/sr25.138",
-      "title": "Dynamics of Viewer's Attention: Making Content More Engaging in a Vertical Frame"
-    },
-    {
-      "date": "2026-12-22",
-      "agent": "visual_design",
-      "topic": "colour theory for a recognisable series look",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การใช้คอนทราสต์สูงระหว่างแสงและเงาช่วยให้รูปทรงดูชัดเจน",
-      "url": "https://en.wikipedia.org/wiki/Chiaroscuro",
-      "title": "Chiaroscuro"
-    },
-    {
-      "date": "2026-12-22",
-      "agent": "story_director",
-      "topic": "pattern interrupt without gimmicks",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "โครงสร้างเรื่องแบบไม่เชิงเส้นเพิ่มความตึงเครียดและทำให้ผู้ชมคาดเดาได้ยาก",
-      "url": "https://doi.org/10.37390/avancacinema.2023.a500",
-      "title": "Modern narrative structure in animated short films: a tool to increase suspense"
     }
   ],
   "pending": [
@@ -587,6 +587,32 @@
         "https://en.wikipedia.org/wiki/Compression_artifact"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-035",
+      "role": "learning",
+      "created": "2026-12-24",
+      "lesson_en": "Create a shared evidence log for visual and sound decisions",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมมีข้อมูลอ้างอิงที่ตรวจสอบได้และลดความสับสนในการแก้ไขปัญหา",
+      "evidence": [
+        "https://arxiv.org/pdf/2612.08550v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-036",
+      "role": "research",
+      "created": "2026-12-24",
+      "lesson_en": "Tag each episode with audience‑interest type",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมวางแผนเนื้อหาและเพิ่มการจับกลุ่มผู้ชมได้ดีขึ้น",
+      "evidence": [
+        "https://doi.org/10.1080/0144929x.2024.2308046"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -798,39 +824,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-035",
-      "role": "editing_sound",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "AI‑assisted boost of the 'diver bubbles' cue using FoleyForge will raise audibility scores without increasing overall mix level",
-      "metric": "Reviewer audibility rating (1‑5) and overall loudness compliance (LUFS)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-036",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "เพิ่มระดับเสียง cue 'diver bubbles' ขึ้น 3 dB จะทำให้ผู้ตรวจสอบพบเสียงได้มากขึ้น",
-      "metric": "เปอร์เซ็นต์การผ่านการตรวจสอบเสียง",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-037",
-      "role": "final_qc",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a voice‑comment compliance check to the publishing checklist reduces violation flags",
-      "metric": "Violation flags per 100 videos",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-038",
       "role": "head_producer",
       "status": "designed",
@@ -903,6 +896,39 @@
       "type": "design_only",
       "hypothesis": "Adding an automated LUFS loudness check for key sound cues will reduce inaudible cues by at least 30%",
       "metric": "Percentage of key cues >3 dB above background after mix",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-045",
+      "role": "learning",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มเช็คลิสต์ตรวจกรอบภาพจะทำให้รายละเอียดสำคัญอยู่ในกรอบ 9x16 มากกว่า 80% ของเรื่อง",
+      "metric": "เปอร์เซ็นต์เรื่องที่รายละเอียดสำคัญครอบกรอบ ≥80%",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-046",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Raising the key sound cue level by +2 dB will increase the post‑production sound‑check pass rate",
+      "metric": "percentage of stories passing sound check",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-047",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเปิดภาพคำถามที่ชัดเจนใน 3 วินาทีแรกเพิ่มระยะเวลาการดูเฉลี่ยของผู้ชม",
+      "metric": "Average watch‑time percentage per video",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1066,7 +1092,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

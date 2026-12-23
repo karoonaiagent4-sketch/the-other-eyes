@@ -1,90 +1,90 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-24",
     "items": 20,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "label": "YouTube Creators channel (titles + descriptions only)"
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-24",
     "items": 10,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "AI agents workflow"
   },
   "openalex_strategy": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "online video content strategy creators engagement"
   },
   "wiki_evergreen_head": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
-    "items": 6,
+    "last_ok": "2026-12-24",
+    "items": 5,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "wiki_evergreen_head"
   },
   "openalex_factcheck": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "fact-checking lateral reading source credibility"
   },
   "openalex_animal_behaviour": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "animal behaviour perception senses field study"
   },
   "wiki_evergreen_research": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-24",
     "items": 5,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "wiki_evergreen_research"
   },
   "hn_research": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-24",
     "items": 15,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "label": "fact checking"
   },
   "openalex_narrative": {
@@ -287,10 +287,10 @@
   },
   "wiki_evergreen_stats": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "items": 5,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "label": "wiki_evergreen_stats"
   },
   "hn_analytics": {
@@ -303,10 +303,10 @@
   },
   "arxiv_llm_eval": {
     "last_status": "ok",
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-24",
     "items": 10,
     "error": null,
-    "checked": "2026-12-20",
+    "checked": "2026-12-24",
     "label": "abs:\"LLM-as-a-judge\" AND abs:rubric"
   }
 }

@@ -495,6 +495,32 @@
         "https://en.wikipedia.org/wiki/Compression_artifact"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-035",
+      "role": "learning",
+      "created": "2026-12-24",
+      "lesson_en": "Create a shared evidence log for visual and sound decisions",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมมีข้อมูลอ้างอิงที่ตรวจสอบได้และลดความสับสนในการแก้ไขปัญหา",
+      "evidence": [
+        "https://arxiv.org/pdf/2612.08550v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-036",
+      "role": "research",
+      "created": "2026-12-24",
+      "lesson_en": "Tag each episode with audience‑interest type",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมวางแผนเนื้อหาและเพิ่มการจับกลุ่มผู้ชมได้ดีขึ้น",
+      "evidence": [
+        "https://doi.org/10.1080/0144929x.2024.2308046"
+      ],
+      "status": "pending"
     }
   ]
 }

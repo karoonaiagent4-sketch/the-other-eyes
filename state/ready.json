@@ -1389,6 +1389,109 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-026",
+      "title": "My hamster packs lighter than I do #Shorts",
+      "synopsis_th": "คนจัดกระเป๋าไปเที่ยวสุดสัปดาห์ต้องใช้สามใบและปิดไม่ลง แฮมสเตอร์เลยโชว์การเก็บของในแก้ม เกร็ด: กระพุ้งแก้มแฮมสเตอร์ยืดได้ยาวไปถึงไหล่",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "1143df2c6804a71a7d867aa518f62a263faffdc57a1cdfef70be23395f63adf7",
+      "copy_hash": "b0debc9c1c3a41881d05e14fd601db50a03ec55fd34e3f8763e03d10e8d4a217",
+      "copy": {
+        "youtube": {
+          "title": "My hamster packs lighter than I do #Shorts",
+          "description": "Cheek Report, issue one: the human packs three bags for two days. The hamster packs everything in its face.\n\nReal fact: Hamster cheek pouches can stretch back to the shoulders.\nSources:\n• Encyclopaedia Britannica. Hamster (rodent): cheek pouches. https://www.britannica.com/animal/hamster\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Cheekreport #hamster #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My hamster packs lighter than I do #Shorts\n\nCheek Report, issue one: the human packs three bags for two days. The hamster packs everything in its face.\n\nReal fact: Hamster cheek pouches can stretch back to the shoulders.\nSources:\n• Encyclopaedia Britannica. Hamster (rodent): cheek pouches. https://www.britannica.com/animal/hamster\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Cheekreport #hamster #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 33.67 s, -15.3 LUFS, 11.4 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-026_16x9_v1.mp4",
+        "9x16": "CX-026_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "5509c8c87b7c8a555c4c82a4533a8167a871421a6f0351354a1551287a011942",
+        "9x16": "5509c8c87b7c8a555c4c82a4533a8167a871421a6f0351354a1551287a011942"
+      },
+      "credits": {},
+      "artifacts": {
+        "9x16": 17617980597
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-23T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-027",
+      "title": "My rabbit fixed my pen-chewing habit #Shorts",
+      "synopsis_th": "คนกัดปากกาทั้งวันเวลาคิดงานหรือเครียด กระต่ายเลยเอาแครอทมาให้แทน เกร็ด: ฟันกระต่ายไม่หยุดยาว การแทะช่วยให้ฟันสั้นพอดี",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "72ce7c29271baccfe43dacb04264560ccae904c68d623c95a0a4671beb357602",
+      "copy_hash": "635b9b798dcc38e68b280db81d51581bf1546d22a2024d76eb03ae90064cb3ee",
+      "copy": {
+        "youtube": {
+          "title": "My rabbit fixed my pen-chewing habit #Shorts",
+          "description": "Bunny Brief, issue one: the human chews her pen all day. The rabbit chews everything all day, but for a reason.\n\nReal fact: A rabbit's teeth never stop growing. Chewing keeps them short.\nSources:\n• Encyclopaedia Britannica. Lagomorph: ever-growing incisors. https://www.britannica.com/animal/lagomorph\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Bunnybrief #rabbit #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My rabbit fixed my pen-chewing habit #Shorts\n\nBunny Brief, issue one: the human chews her pen all day. The rabbit chews everything all day, but for a reason.\n\nReal fact: A rabbit's teeth never stop growing. Chewing keeps them short.\nSources:\n• Encyclopaedia Britannica. Lagomorph: ever-growing incisors. https://www.britannica.com/animal/lagomorph\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Bunnybrief #rabbit #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.14 s, -15.3 LUFS, 11.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-027_16x9_v1.mp4",
+        "9x16": "CX-027_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "541d37bf1d1d5dc31c87d8396ae6e9baec52ea227e3bc50fd6dd3c0a3848870b",
+        "9x16": "541d37bf1d1d5dc31c87d8396ae6e9baec52ea227e3bc50fd6dd3c0a3848870b"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17617436364,
+        "9x16": 17617037195
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-23T12:00:00.000Z"
     }
   ]
 }

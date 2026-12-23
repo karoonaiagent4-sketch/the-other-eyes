@@ -1436,7 +1436,8 @@
       },
       "credits": {},
       "artifacts": {
-        "9x16": 17617980597
+        "9x16": 17617980597,
+        "16x9": 17615534912
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-23T11:50:00.000Z"

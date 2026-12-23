@@ -79,7 +79,7 @@ jobs:
       - name: Commit state (audit trail)
         if: always()
         run: |
-          python worker/attach_artifacts.py "${{ github.run_id }}"
+          python worker/attach_artifacts.py "${{ github.run_id }}" ${{ steps.list.outputs.n1 }} ${{ steps.list.outputs.n2 }} ${{ steps.list.outputs.n3 }} ${{ steps.list.outputs.n4 }}
           python worker/slots.py || echo "slot assignment skipped"   # one clip per slot (config post_slots)
           git config user.name "toe-bot"; git config user.email "toe-bot@users.noreply.github.com"
           git add state/ && git commit -m "pipeline run ${{ github.run_id }}" || true

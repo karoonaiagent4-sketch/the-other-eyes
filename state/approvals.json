@@ -3839,6 +3839,13 @@
         "1e5BBIaAQTFPyNqxBs692MV2DrrZIVsl4"
       ],
       "missing": []
+    },
+    {
+      "at": "2026-12-23T07:30:12.904Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "sendApprovalEmailIfDue: artifact undefined HTTP 404 {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/actions/artifacts#download-an-artifact\",\"status\":\"404\"}"
+      ]
     }
   ],
   "paused": false,

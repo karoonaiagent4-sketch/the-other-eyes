@@ -3846,6 +3846,16 @@
       "errors": [
         "sendApprovalEmailIfDue: artifact undefined HTTP 404 {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/actions/artifacts#download-an-artifact\",\"status\":\"404\"}"
       ]
+    },
+    {
+      "at": "2026-12-23T11:50:14.314Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-024",
+      "trashed": [
+        "1o2_lc-AAleY1Rpg3nby_IvO6ky0lJMTN",
+        "1i_7V7coB7f0QMoTPS4oVQZzvzIkGFS77"
+      ],
+      "missing": []
     }
   ],
   "paused": false,
@@ -4466,6 +4476,14 @@
           "url": "https://drive.google.com/file/d/1i_7V7coB7f0QMoTPS4oVQZzvzIkGFS77/view",
           "driveId": "1i_7V7coB7f0QMoTPS4oVQZzvzIkGFS77"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-23T11:50:14.314Z",
+        "trashed": [
+          "1o2_lc-AAleY1Rpg3nby_IvO6ky0lJMTN",
+          "1i_7V7coB7f0QMoTPS4oVQZzvzIkGFS77"
+        ],
+        "missing": []
       }
     },
     "CX-025": {

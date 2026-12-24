@@ -1,10 +1,10 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-24",
+    "last_ok": "2026-12-25",
     "items": 20,
     "error": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
@@ -25,10 +25,10 @@
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-24",
+    "last_ok": "2026-12-25",
     "items": 10,
     "error": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
@@ -89,81 +89,81 @@
   },
   "openalex_narrative": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 15,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "narrative transportation short film audience engagement"
   },
   "openalex_suspense": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 15,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "suspense curiosity information gap viewers"
   },
   "wiki_evergreen_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 7,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "wiki_evergreen_story"
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-25",
     "items": 30,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-25",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 15,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "storytelling"
   },
   "arxiv_image_consistency": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 10,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "abs:\"subject consistency\" AND abs:diffusion"
   },
   "openalex_visual_attention": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 15,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "visual attention composition film viewers eye tracking"
   },
   "cf_changelog": {
     "last_status": "error",
     "items": 0,
-    "error": "ParseError: no element found: line 9547, column 58",
-    "checked": "2026-12-22",
+    "error": "ParseError: no element found: line 9669, column 102",
+    "checked": "2026-12-25",
     "label": "Cloudflare changelog (Workers AI models we use)"
   },
   "wiki_evergreen_visual": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 8,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "wiki_evergreen_visual"
   },
   "hn_imagegen": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 5,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "image generation consistency"
   },
   "openalex_editing": {
@@ -240,34 +240,34 @@
   },
   "watch_yt_altered": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-25",
     "items": 1,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-25",
     "label": "YouTube: disclosing altered or synthetic content"
   },
   "watch_yt_inauthentic": {
     "last_status": "ok",
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "items": 1,
     "error": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-25",
     "label": "YouTube channel monetization policies (reused / inauthentic content)"
   },
   "watch_meta_ai_label": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-25",
     "items": 1,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-25",
     "label": "Meta: labeling AI-generated content"
   },
   "wiki_evergreen_compliance": {
     "last_status": "ok",
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-25",
     "items": 5,
     "error": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-25",
     "label": "wiki_evergreen_compliance"
   },
   "search_central": {

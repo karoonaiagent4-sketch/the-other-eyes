@@ -521,6 +521,45 @@
         "https://doi.org/10.1080/0144929x.2024.2308046"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-037",
+      "role": "final_qc",
+      "created": "2026-12-25",
+      "lesson_en": "Add a prompt note to verify factual claims in titles and descriptions against reliable sources",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยลดความผิดพลาดของข้อมูลที่อาจทำให้ผู้ชมเข้าใจผิด",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Content_ID"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-038",
+      "role": "story_director",
+      "created": "2026-12-25",
+      "lesson_en": "Add a checklist item to include a visual suspense cue in the opening 3‑5 s.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยดึงความสนใจและลดการพึ่งพาเสียงในช่วงเริ่มต้น",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Suspense"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-039",
+      "role": "visual_design",
+      "created": "2026-12-25",
+      "lesson_en": "Add a ΔE >20 rule for color changes in the thumbnail checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้สีที่เปลี่ยนเห็นได้ชัดและดึงความสนใจ",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Color_scheme"
+      ],
+      "status": "pending"
     }
   ]
 }

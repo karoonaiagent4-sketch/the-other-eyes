@@ -116,6 +116,10 @@
         {
           "date": "2026-12-24",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-25",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -316,6 +320,10 @@
         {
           "date": "2026-12-24",
           "why": "RuntimeError: HTTP 408 from /3324ee5148cd6a74bb467388844d6093/ai/run/@cf/meta/llama-4-scout-17b-16e-instruct: {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (adc2af"
+        },
+        {
+          "date": "2026-12-25",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -764,6 +772,34 @@
       "baseline": "เปิดทั่วไปโดยไม่มีคำถามชัดเจน",
       "variant": "เปิดด้วยภาพคำถามที่สื่อความสงสัย",
       "metric": "Average watch‑time percentage per video",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-048",
+      "role": "story_director",
+      "created": "2026-12-25",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a visual suspense element in the first 3‑5 s will increase video completion rate when sound is off.",
+      "factor": "visual suspense presence",
+      "baseline": "Current version without visual suspense",
+      "variant": "Version with a looming shadow or abrupt movement in opening",
+      "metric": "completion_rate_percentage",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-049",
+      "role": "visual_design",
+      "created": "2026-12-25",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a high‑contrast color accent to the thumbnail will raise click‑through rate without appearing as clickbait",
+      "factor": "High‑contrast accent (ΔE >20) vs no accent",
+      "baseline": "Thumbnail without accent",
+      "variant": "Thumbnail with high‑contrast accent",
+      "metric": "Click‑through rate (CTR)",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

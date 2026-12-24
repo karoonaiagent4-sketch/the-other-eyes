@@ -1493,6 +1493,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-028",
+      "title": "A squirrel teaches my human to hide chocolate #Shorts",
+      "synopsis_th": "คนพยายามซ่อนช็อกโกแลตไม่ให้รูมเมตเจอแต่ถูกหาเจอทุกที กระรอกเลยสอนท่าแกล้งซ่อน เกร็ด: กระรอกเทาแกล้งฝังถั่วเวลามีกระรอกตัวอื่นแอบดู",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "5c703eafb724bef643d45e377df2af649b49e876f59cbd5a00f0b4254f343940",
+      "copy_hash": "a6db6bc806d96574f8d9b75483c5711a1a10359b027535d01f8961203e30e023",
+      "copy": {
+        "youtube": {
+          "title": "A squirrel teaches my human to hide chocolate #Shorts",
+          "description": "Nut News, issue one: the human tries to hide her chocolate from her roommate. The squirrel outside has done this professionally for years.\n\nReal fact: Grey squirrels fake-bury nuts when other squirrels watch.\nSources:\n• Steele, M. A. et al. (2008). Cache protection strategies of a scatter-hoarding rodent: do tree squirrels engage in behavioural deception? Animal Behaviour 75(2): 705-714. Summary: https://www.nwf.org/Magazines/National-Wildlife/2008/Science-Sleuths-How-Squirrels-Hide-Nuts\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Nutnews #squirrel #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A squirrel teaches my human to hide chocolate #Shorts\n\nNut News, issue one: the human tries to hide her chocolate from her roommate. The squirrel outside has done this professionally for years.\n\nReal fact: Grey squirrels fake-bury nuts when other squirrels watch.\nSources:\n• Steele, M. A. et al. (2008). Cache protection strategies of a scatter-hoarding rodent: do tree squirrels engage in behavioural deception? Animal Behaviour 75(2): 705-714. Summary: https://www.nwf.org/Magazines/National-Wildlife/2008/Science-Sleuths-How-Squirrels-Hide-Nuts\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Nutnews #squirrel #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.13 s, -15.3 LUFS, 11.2 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-028_16x9_v1.mp4",
+        "9x16": "CX-028_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "04d89747131c5215e85536d5f6c02daa3ad878ca514829c747a0bc37e1c2cb28",
+        "9x16": "04d89747131c5215e85536d5f6c02daa3ad878ca514829c747a0bc37e1c2cb28"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17727419574,
+        "9x16": 17728032738
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-24T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-029",
+      "title": "My cow is tidier than my farmer #Shorts",
+      "synopsis_th": "ชาวนาทิ้งขยะเรี่ยราดทั่วฟาร์ม วัวเลยเดินไปเข้าห้องน้ำวัวของตัวเองให้ดู จนเขาอายแล้วเก็บขยะ เกร็ด: ในงานวิจัย ลูกวัวเรียนรู้การใช้คอกห้องน้ำที่ชื่อ MooLoo ได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "a93c8646e99cc6c8d3e7b80e35f6b46eeb7ef5b8bc0a648522b631816bbb9f95",
+      "copy_hash": "e0aaa531cd89720054c2d541a6f1ad92b68d4b80b69aea838803dc65c25c9d9d",
+      "copy": {
+        "youtube": {
+          "title": "My cow is tidier than my farmer #Shorts",
+          "description": "Moo Minutes, item one: the farmer drops his wrappers everywhere. The cow, meanwhile, has her own toilet.\n\nReal fact: Calves learned to use a toilet stall: the MooLoo.\nSources:\n• Dirksen, N. et al. (2021). Learned control of urinary reflexes in cattle to help reduce greenhouse gas emissions. Current Biology 31(18): R1033-R1034. Summary: https://www.eurekalert.org/news-releases/927878\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Moominutes #cow #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cow is tidier than my farmer #Shorts\n\nMoo Minutes, item one: the farmer drops his wrappers everywhere. The cow, meanwhile, has her own toilet.\n\nReal fact: Calves learned to use a toilet stall: the MooLoo.\nSources:\n• Dirksen, N. et al. (2021). Learned control of urinary reflexes in cattle to help reduce greenhouse gas emissions. Current Biology 31(18): R1033-R1034. Summary: https://www.eurekalert.org/news-releases/927878\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Moominutes #cow #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.54 s, -15.4 LUFS, 11.2 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-029_16x9_v1.mp4",
+        "9x16": "CX-029_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "0a3f5fdafb69e03dc844175769fab408453e53d39a7f74cb058a388b7c5bd7e4",
+        "9x16": "0a3f5fdafb69e03dc844175769fab408453e53d39a7f74cb058a388b7c5bd7e4"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17727123736,
+        "9x16": 17726954053
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-24T12:00:00.000Z"
     }
   ]
 }

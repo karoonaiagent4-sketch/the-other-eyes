@@ -3412,6 +3412,84 @@
       ],
       "loops": {},
       "status": "OK"
+    },
+    "CX-028": {
+      "stage": "READY_FOR_APPROVAL",
+      "history": [
+        {
+          "at": "2026-12-24 08:50 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "format": "comic",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-24 08:55 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "duration_s": 31.13,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-24 08:55 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "verdict": "PASS",
+          "issues": [],
+          "duration_s": 31.13,
+          "lufs": -15.3,
+          "size_mb": 11.2,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-24 08:55 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "OK"
+    },
+    "CX-029": {
+      "stage": "READY_FOR_APPROVAL",
+      "history": [
+        {
+          "at": "2026-12-24 08:55 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "RUNNING",
+          "format": "comic",
+          "gen": 0
+        },
+        {
+          "at": "2026-12-24 09:01 (Asia/Bangkok)",
+          "stage": "RENDER",
+          "status": "OK",
+          "duration_s": 31.54,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-24 09:01 (Asia/Bangkok)",
+          "stage": "QC",
+          "status": "OK",
+          "verdict": "PASS",
+          "issues": [],
+          "duration_s": 31.54,
+          "lufs": -15.4,
+          "size_mb": 11.2,
+          "gen": 0
+        },
+        {
+          "at": "2026-12-24 09:01 (Asia/Bangkok)",
+          "stage": "READY_FOR_APPROVAL",
+          "status": "OK",
+          "version": "v1",
+          "gen": 0
+        }
+      ],
+      "loops": {},
+      "status": "OK"
     }
   },
   "agents": {
@@ -3434,10 +3512,10 @@
       "at": "2026-12-10 09:49 (Asia/Bangkok)"
     },
     "editing_sound": {
-      "story": "CX-027",
+      "story": "CX-029",
       "stage": "RENDER",
       "status": "OK",
-      "at": "2026-12-23 09:05 (Asia/Bangkok)"
+      "at": "2026-12-24 09:01 (Asia/Bangkok)"
     },
     "post_production_review": {
       "story": "STORY-009",
@@ -3446,16 +3524,16 @@
       "at": "2026-12-10 09:53 (Asia/Bangkok)"
     },
     "head_producer": {
-      "story": "CX-027",
+      "story": "CX-029",
       "stage": "READY_FOR_APPROVAL",
       "status": "OK",
-      "at": "2026-12-23 09:05 (Asia/Bangkok)"
+      "at": "2026-12-24 09:01 (Asia/Bangkok)"
     },
     "final_qc": {
-      "story": "CX-027",
+      "story": "CX-029",
       "stage": "QC",
       "status": "OK",
-      "at": "2026-12-23 09:05 (Asia/Bangkok)"
+      "at": "2026-12-24 09:01 (Asia/Bangkok)"
     }
   }
 }

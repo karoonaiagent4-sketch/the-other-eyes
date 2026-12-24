@@ -490,19 +490,19 @@
         "karoontar@gmail.com",
         "karoontarvariety@gmail.com"
       ],
-      "status": "ACTIVE",
+      "status": "CLOSED",
       "items": {
         "CX-028": {
           "assetVersion": "v1",
           "assetHash": "5c703eafb724bef643d45e377df2af649b49e876f59cbd5a00f0b4254f343940",
           "copyHash": "a6db6bc806d96574f8d9b75483c5711a1a10359b027535d01f8961203e30e023",
-          "status": "PENDING"
+          "status": "APPROVED"
         },
         "CX-029": {
           "assetVersion": "v1",
           "assetHash": "a93c8646e99cc6c8d3e7b80e35f6b46eeb7ef5b8bc0a648522b631816bbb9f95",
           "copyHash": "e0aaa531cd89720054c2d541a6f1ad92b68d4b80b69aea838803dc65c25c9d9d",
-          "status": "PENDING"
+          "status": "APPROVED"
         }
       },
       "messageId": "<CAOhhn9D-Hkpv7vrFtakxdYso+4MZL55yrNAS22+bT5KgfxKwWw@mail.gmail.com>",
@@ -850,6 +850,28 @@
       "sentFrom": "owner chat (Claude thread)",
       "at": "2026-12-23T12:21:00.000Z",
       "method": "owner-chat"
+    },
+    "CX-028": {
+      "status": "APPROVED",
+      "requestId": "APR-20261224-1",
+      "assetVersion": "v1",
+      "assetHash": "5c703eafb724bef643d45e377df2af649b49e876f59cbd5a00f0b4254f343940",
+      "copyHash": "a6db6bc806d96574f8d9b75483c5711a1a10359b027535d01f8961203e30e023",
+      "approver": "karoonaiagent4@gmail.com",
+      "sentFrom": "karoonaiagent4@gmail.com",
+      "at": "2026-12-24T08:40:08.922Z",
+      "method": "reply"
+    },
+    "CX-029": {
+      "status": "APPROVED",
+      "requestId": "APR-20261224-1",
+      "assetVersion": "v1",
+      "assetHash": "a93c8646e99cc6c8d3e7b80e35f6b46eeb7ef5b8bc0a648522b631816bbb9f95",
+      "copyHash": "e0aaa531cd89720054c2d541a6f1ad92b68d4b80b69aea838803dc65c25c9d9d",
+      "approver": "karoonaiagent4@gmail.com",
+      "sentFrom": "karoonaiagent4@gmail.com",
+      "at": "2026-12-24T08:40:08.922Z",
+      "method": "reply"
     }
   },
   "publish": {
@@ -4127,6 +4149,22 @@
       "requestId": "APR-20261224-1",
       "gmailMessageId": "1a2a6f5850e87039",
       "threadId": "1a2a6f5850e87039"
+    },
+    {
+      "at": "2026-12-24T08:40:08.922Z",
+      "event": "APPROVED",
+      "requestId": "APR-20261224-1",
+      "storyId": "CX-028",
+      "method": "reply",
+      "assetVersion": "v1"
+    },
+    {
+      "at": "2026-12-24T08:40:08.922Z",
+      "event": "APPROVED",
+      "requestId": "APR-20261224-1",
+      "storyId": "CX-029",
+      "method": "reply",
+      "assetVersion": "v1"
     }
   ],
   "paused": false,
@@ -4146,7 +4184,8 @@
     "1a28e3e43af4b173": true,
     "1a2927ead5b69082": true,
     "1a297a304f1fce90": true,
-    "1a29cbb425344e07": true
+    "1a29cbb425344e07": true,
+    "1a2a72c31de71dca": true
   },
   "previews": {
     "ANT-TEST-001": {

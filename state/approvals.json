@@ -4333,6 +4333,13 @@
         "11R1aFp0Qfwe83r4uohTLqBpjgbQynL7b"
       ],
       "missing": []
+    },
+    {
+      "at": "2026-12-24T18:11:13.822Z",
+      "event": "TICK_ERROR",
+      "errors": [
+        "pollReplies: Address unavailable: https://api.github.com/repos/karoonaiagent4-sketch/the-other-eyes/contents/state/approvals.json"
+      ]
     }
   ],
   "paused": false,

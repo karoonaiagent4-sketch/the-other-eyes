@@ -1597,6 +1597,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-030",
+      "title": "My horse knows I'm cold before I admit it #Shorts",
+      "synopsis_th": "คนขี่ม้ายืนยันว่าไม่หนาวทั้งที่ฟันกระทบกัน ม้าเลยชี้จมูกไปที่ป้ายผ้าห่ม เกร็ด: ม้าเรียนรู้ใช้สัญลักษณ์บอกคนว่าอยากได้ผ้าห่มได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "1702b6d1dc648ca533252d69378e370ac044133afc983a5b474cdf2b0f68958e",
+      "copy_hash": "f8b705bcfa335f8206280d6a0e3e9b9eb47022547582105de9689f99c083317f",
+      "copy": {
+        "youtube": {
+          "title": "My horse knows I'm cold before I admit it #Shorts",
+          "description": "Stable Talk, episode one: the rider says she is not cold. Her teeth disagree. The horse has a sign for this.\n\nReal fact: Horses can learn to use symbols to ask for a blanket.\nSources:\n• Mejdell, C. M. et al. (2016). Horses can learn to use symbols to communicate their preferences. Applied Animal Behaviour Science 184: 66-73.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Stabletalk #horse #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My horse knows I'm cold before I admit it #Shorts\n\nStable Talk, episode one: the rider says she is not cold. Her teeth disagree. The horse has a sign for this.\n\nReal fact: Horses can learn to use symbols to ask for a blanket.\nSources:\n• Mejdell, C. M. et al. (2016). Horses can learn to use symbols to communicate their preferences. Applied Animal Behaviour Science 184: 66-73.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Stabletalk #horse #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 28.39 s, -15.3 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-030_16x9_v1.mp4",
+        "9x16": "CX-030_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "800af29ac801e9312cda582c9ff9583f4ce5ef9dca29218e70eab830508043b7",
+        "9x16": "800af29ac801e9312cda582c9ff9583f4ce5ef9dca29218e70eab830508043b7"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17817057238,
+        "9x16": 17817243197
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-25T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-031",
+      "title": "My tortoise taught me to slow down #Shorts",
+      "synopsis_th": "คนรีบทุกอย่างทั้งวันจนลืมกุญแจ เต่าเดินช้าๆ ให้ดูจนเธอนั่งลงหายใจ เกร็ด: โจนาธาน เต่ายักษ์ อายุมากกว่า 190 ปี",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "4cb248330ca66c09bb4ff9775a73604aeffa842fc617cb21004f56cec5734c2b",
+      "copy_hash": "129e0a4d3579e6f6c37b944f1c03eadb2a01f55b9989be3de71fc42f89bb1157",
+      "copy": {
+        "youtube": {
+          "title": "My tortoise taught me to slow down #Shorts",
+          "description": "Slow News, issue one: the human is in a hurry from morning to night. The tortoise has never been in a hurry in its life.\n\nReal fact: Jonathan the giant tortoise is over 190 years old.\nSources:\n• Guinness World Records. Oldest land animal (living): Jonathan the tortoise. https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Slownews #tortoise #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My tortoise taught me to slow down #Shorts\n\nSlow News, issue one: the human is in a hurry from morning to night. The tortoise has never been in a hurry in its life.\n\nReal fact: Jonathan the giant tortoise is over 190 years old.\nSources:\n• Guinness World Records. Oldest land animal (living): Jonathan the tortoise. https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Slownews #tortoise #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.2 s, -15.1 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-031_16x9_v1.mp4",
+        "9x16": "CX-031_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "851e0ad8f48e7c5df7b2492522d22ca48e1c7fce051c213dd0e4b0db9559b6f0",
+        "9x16": "851e0ad8f48e7c5df7b2492522d22ca48e1c7fce051c213dd0e4b0db9559b6f0"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17817253108,
+        "9x16": 17816394217
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-25T12:00:00.000Z"
     }
   ]
 }

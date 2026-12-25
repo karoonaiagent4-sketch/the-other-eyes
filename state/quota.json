@@ -123,5 +123,14 @@
     "groq_tokens": 21998,
     "learn_neurons": 0,
     "learn_calls": 5
+  },
+  "2026-12-25": {
+    "groq_requests": 4,
+    "groq_tokens": 17089,
+    "learn_neurons": 78.4,
+    "learn_calls": 5,
+    "fallback_groq": 1,
+    "cf_neurons": 78.4,
+    "cf_llm_requests": 1
   }
 }

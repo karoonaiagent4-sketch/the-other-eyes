@@ -120,6 +120,10 @@
         {
           "date": "2026-12-25",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-26",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -323,6 +327,10 @@
         },
         {
           "date": "2026-12-25",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-26",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -800,6 +808,20 @@
       "baseline": "Thumbnail without accent",
       "variant": "Thumbnail with high‑contrast accent",
       "metric": "Click‑through rate (CTR)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-050",
+      "role": "post_production_review",
+      "created": "2026-12-26",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มการตรวจสอบ VMAF จะลดจำนวนการแก้ไขภาพที่มี artefacts ลง 30%",
+      "factor": "ใช้ VMAF threshold 80 %",
+      "baseline": "ไม่มีการตรวจสอบอัตโนมัติในขั้นตอนปัจจุบัน",
+      "variant": "เพิ่ม VMAF check ก่อนส่งไฟล์",
+      "metric": "อัตราการรีวิวที่ต้องแก้ไขหลังตรวจสอบ",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

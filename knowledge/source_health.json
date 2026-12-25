@@ -1,34 +1,34 @@
 {
   "yt_blog": {
     "last_status": "ok",
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "items": 20,
     "error": null,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "label": "YouTube Official Blog"
   },
   "yt_creators_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-24",
+    "last_ok": "2026-12-26",
     "items": 15,
     "error": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-26",
     "label": "YouTube Creators channel (titles + descriptions only)"
   },
   "creator_insider_rss": {
     "last_status": "ok",
-    "last_ok": "2026-12-24",
+    "last_ok": "2026-12-26",
     "items": 15,
     "error": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-26",
     "label": "Creator Insider (YouTube staff; titles + descriptions only)"
   },
   "meta_newsroom": {
     "last_status": "ok",
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "items": 10,
     "error": null,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "label": "Meta Newsroom"
   },
   "hn_agents": {
@@ -113,10 +113,10 @@
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "items": 30,
     "error": null,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
@@ -168,74 +168,74 @@
   },
   "openalex_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 15,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "film editing cuts attentional synchrony continuity perception"
   },
   "openalex_audiovisual": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 15,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "audiovisual congruence sound effects film perception"
   },
   "arxiv_audio_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 10,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "abs:\"sound effects\" AND abs:generation"
   },
   "arxiv_video_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 10,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "abs:\"image-to-video\" AND abs:motion"
   },
   "wiki_evergreen_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 9,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "wiki_evergreen_editing"
   },
   "hn_video": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 15,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "video editing"
   },
   "arxiv_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 10,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "abs:\"AI-generated video\" AND abs:quality"
   },
   "openalex_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 15,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "video quality assessment perceptual artifacts"
   },
   "wiki_evergreen_qa": {
     "last_status": "ok",
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-26",
     "items": 6,
     "error": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-26",
     "label": "wiki_evergreen_qa"
   },
   "watch_yt_altered": {
@@ -248,10 +248,10 @@
   },
   "watch_yt_inauthentic": {
     "last_status": "ok",
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "items": 1,
     "error": null,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "label": "YouTube channel monetization policies (reused / inauthentic content)"
   },
   "watch_meta_ai_label": {
@@ -274,7 +274,7 @@
     "last_status": "error",
     "items": 0,
     "error": "HTTPError: HTTP Error 404: Not Found",
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "label": "Google Search Central blog"
   },
   "openalex_experiments": {

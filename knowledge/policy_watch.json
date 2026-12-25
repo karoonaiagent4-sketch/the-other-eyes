@@ -8,10 +8,10 @@
   },
   "watch_yt_inauthentic": {
     "url": "https://support.google.com/youtube/answer/1311392?hl=en",
-    "sha256": "494b7e1cd2203f37f2536917706041943af64bb2313997a1ee2912a6f31ad974",
-    "checked": "2026-12-25",
+    "sha256": "64b8f8cfa0d7637794b899fa03f6a7655e050f19a561a6ad9de306c76fc16f2f",
+    "checked": "2026-12-26",
     "chars": 28821,
-    "last_change": "2026-12-25"
+    "last_change": "2026-12-26"
   },
   "watch_meta_ai_label": {
     "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",

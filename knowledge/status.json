@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 02:30 (Asia/Bangkok)",
-  "last_daily": "2026-12-25",
+  "updated": "2026-12-26 02:30 (Asia/Bangkok)",
+  "last_daily": "2026-12-26",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -72,32 +72,32 @@
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
-      "topic": "continuity editing and screen direction",
-      "last": "2026-12-23",
+      "topic": "loudness standards for streaming platforms",
+      "last": "2026-12-26",
       "mode": "learned",
       "why": null,
-      "entries": 15,
+      "entries": 16,
       "by_reliability": {
         "low": 0,
-        "medium": 13,
+        "medium": 14,
         "high": 2
       },
-      "topics_covered": 5,
+      "topics_covered": 6,
       "topics_total": 8,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "writing review notes that lead to a fix",
-      "last": "2026-12-23",
+      "topic": "detecting visual artefacts in AI images",
+      "last": "2026-12-26",
       "mode": "learned",
       "why": null,
-      "entries": 14,
+      "entries": 17,
       "by_reliability": {
         "low": 0,
         "medium": 3,
-        "high": 11
+        "high": 14
       },
       "topics_covered": 5,
       "topics_total": 5,
@@ -124,7 +124,7 @@
     "publishing": {
       "name": "Publishing Agent",
       "topic": "Facebook Reels distribution (official sources only)",
-      "last": "2026-12-22",
+      "last": "2026-12-26",
       "mode": "learned",
       "why": null,
       "entries": 3,
@@ -173,8 +173,48 @@
       "applied": 1
     }
   },
-  "kb_total": 135,
+  "kb_total": 139,
   "kb_recent": [
+    {
+      "date": "2026-12-26",
+      "agent": "post_production_review",
+      "topic": "detecting visual artefacts in AI images",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ใช้ OmniVQA ตรวจจับข้อบกพร่องของ AI เช่น การบิดรูป",
+      "url": "https://doi.org/10.1609/aaai.v40i27.39386",
+      "title": "Scaling-up Perceptual Video Quality Assessment"
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "post_production_review",
+      "topic": "detecting visual artefacts in AI images",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "วัดความแตกต่างสี ΔE เพื่อให้สีเปลี่ยนเด่นชัด",
+      "url": "https://openalex.org/W1173194931",
+      "title": "Perceptual Video Quality Assessment Tool"
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "post_production_review",
+      "topic": "detecting visual artefacts in AI images",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้ VMAF ตรวจจับเฟรมที่มีคุณภาพต่ำ",
+      "url": "https://doi.org/10.3390/electronics8080854",
+      "title": "Practical Evaluation of VMAF Perceptual Video Quality for WebRTC Applications"
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "editing_sound",
+      "topic": "loudness standards for streaming platforms",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "",
+      "url": "https://nofilmschool.com/krotos-studio-update-3-2-3",
+      "title": "Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update"
+    },
     {
       "date": "2026-12-25",
       "agent": "visual_design",
@@ -254,46 +294,6 @@
       "key_point_th": "การสอนการอ่านด้านข้างทำให้นักศึกษาปรับปรุงความสามารถในการตรวจสอบข่าว",
       "url": "https://doi.org/10.1177/23328584211038937",
       "title": "Associations Between Online Instruction in Lateral Reading Strategies and Fact-Checking COVID-19 News Among College Students"
-    },
-    {
-      "date": "2026-12-24",
-      "agent": "research",
-      "topic": "emerging audience interests",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "วิดีโอทำให้เยาวชนฝึกอ่านด้านข้างได้ดีขึ้นกว่าข้อความ",
-      "url": "https://doi.org/10.1080/0144929x.2024.2308046",
-      "title": "The advantage of videos over text to boost adolescents' lateral reading in a digital workshop"
-    },
-    {
-      "date": "2026-12-24",
-      "agent": "head_producer",
-      "topic": "competitor analysis of POV and short-fiction channels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Collabs แสดงบนแท็บช่องทำให้ผู้ชมค้นหาได้ง่าย",
-      "url": "https://www.youtube.com/shorts/heQ9vXagUUw",
-      "title": "New! Collabs on your channel page"
-    },
-    {
-      "date": "2026-12-24",
-      "agent": "head_producer",
-      "topic": "competitor analysis of POV and short-fiction channels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "แบนเนอร์ช่องแบบวิดีโอวนลูปแสดงบรรยากาศของซีรีส์",
-      "url": "https://www.youtube.com/shorts/jnHL94e74PI",
-      "title": "New! Video channel banners on YouTube"
-    },
-    {
-      "date": "2026-12-24",
-      "agent": "head_producer",
-      "topic": "competitor analysis of POV and short-fiction channels",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เพิ่ม Motion ให้ Shorts ช่วยดึงความสนใจ",
-      "url": "https://www.youtube.com/watch?v=V_7GADH4rKc",
-      "title": "YouTube Insider's top moments of 2026!"
     }
   ],
   "pending": [
@@ -652,6 +652,19 @@
         "https://en.wikipedia.org/wiki/Color_scheme"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-040",
+      "role": "editing_sound",
+      "created": "2026-12-26",
+      "lesson_en": "Verify key sound loudness relative to ambient noise.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "การบีบอัดทำให้เกิด artefact ที่ลดความชัดเจนของสัญญาณเสียงสำคัญ",
+      "evidence": [
+        "https://nofilmschool.com/krotos-studio-update-3-2-3"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -863,17 +876,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-040",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "การเปิดด้วยภาพ in‑media‑res ที่ตัดสั้นใน 2 วินาทีจะเพิ่มอัตราการคงดูถึง 10 วินาทีอย่างน้อย 5% เมื่อเทียบกับการเปิดแบบเชิงเส้น",
-      "metric": "อัตราการคงดูถึง 10 วินาที (retention)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-041",
       "role": "visual_design",
       "status": "designed",
@@ -968,6 +970,17 @@
       "type": "design_only",
       "hypothesis": "Adding a high‑contrast color accent to the thumbnail will raise click‑through rate without appearing as clickbait",
       "metric": "Click‑through rate (CTR)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-050",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มการตรวจสอบ VMAF จะลดจำนวนการแก้ไขภาพที่มี artefacts ลง 30%",
+      "metric": "อัตราการรีวิวที่ต้องแก้ไขหลังตรวจสอบ",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1131,7 +1144,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

@@ -560,6 +560,19 @@
         "https://en.wikipedia.org/wiki/Color_scheme"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-040",
+      "role": "editing_sound",
+      "created": "2026-12-26",
+      "lesson_en": "Verify key sound loudness relative to ambient noise.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "การบีบอัดทำให้เกิด artefact ที่ลดความชัดเจนของสัญญาณเสียงสำคัญ",
+      "evidence": [
+        "https://nofilmschool.com/krotos-studio-update-3-2-3"
+      ],
+      "status": "pending"
     }
   ]
 }

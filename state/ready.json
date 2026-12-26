@@ -1701,6 +1701,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-032",
+      "title": "My frog swallows better than I do #Shorts",
+      "synopsis_th": "คนกลืนวิตามินเม็ดใหญ่ไม่ลง กบเลยสาธิตการกลืนด้วยการกะพริบตา เธอขำจนกลืนลง เกร็ด: กบดึงลูกตาลงไปในหัวเพื่อช่วยดันอาหารลงคอ",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "0288fc8fe85a46ce39850dde390db91123d5e31803d13be0d1ca78999abf483c",
+      "copy_hash": "4edfd6784e99908ab7a4e88189d8bb8daa7b1fab9f6a5b3ffceb079eaaa90493",
+      "copy": {
+        "youtube": {
+          "title": "My frog swallows better than I do #Shorts",
+          "description": "Lily Pad Log, entry one: the human cannot swallow her vitamin pill. The frog has a trick that humans cannot copy.\n\nReal fact: Frogs pull their eyes down to help push food down.\nSources:\n• Levine, R. P., Monroy, J. A. & Brainerd, E. L. (2004). Contribution of eye retraction to swallowing performance in the northern leopard frog, Rana pipiens. Journal of Experimental Biology 207: 1361-1368.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Lilypadlog #frog #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My frog swallows better than I do #Shorts\n\nLily Pad Log, entry one: the human cannot swallow her vitamin pill. The frog has a trick that humans cannot copy.\n\nReal fact: Frogs pull their eyes down to help push food down.\nSources:\n• Levine, R. P., Monroy, J. A. & Brainerd, E. L. (2004). Contribution of eye retraction to swallowing performance in the northern leopard frog, Rana pipiens. Journal of Experimental Biology 207: 1361-1368.\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Lilypadlog #frog #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.06 s, -15.4 LUFS, 11.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-032_16x9_v1.mp4",
+        "9x16": "CX-032_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "f3326ff022a47878f792b9f33efba5e787ab09c925cad7df35678bf3ddc26e18",
+        "9x16": "f3326ff022a47878f792b9f33efba5e787ab09c925cad7df35678bf3ddc26e18"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17885727101,
+        "9x16": 17885642548
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-26T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-015",
+      "title": "My dog started a yawning contest with me #Shorts",
+      "synopsis_th": "คนทำงานดึกแล้วหาว หมาหาวตาม กลายเป็นการแข่งหาวจนคนต้องปิดคอมไปนอน เกร็ด: หมาติดการหาวจากคนได้เหมือนที่คนติดกันเอง",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "a8ffe9f143743a03c44aeaf374ee285c444dde4b6dbecb198e22ca3e30b7b09d",
+      "copy_hash": "90a28f9ebe333cc02af19a954aa425a0970c0b5fc3c3e54a1618387c7c80c3ef",
+      "copy": {
+        "youtube": {
+          "title": "My dog started a yawning contest with me #Shorts",
+          "description": "Daily report from Agent Biscuit: the human is working late and yawning. Agent Biscuit yawns back. It escalates.\n\nReal fact: Dogs can catch yawns from humans.\nSources:\n• Joly-Mascheroni, R. M., Senju, A. & Shepherd, A. J. (2008). Dogs catch human yawns. Biology Letters 4(5): 446-448. https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog started a yawning contest with me #Shorts\n\nDaily report from Agent Biscuit: the human is working late and yawning. Agent Biscuit yawns back. It escalates.\n\nReal fact: Dogs can catch yawns from humans.\nSources:\n• Joly-Mascheroni, R. M., Senju, A. & Shepherd, A. J. (2008). Dogs catch human yawns. Biology Letters 4(5): 446-448. https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#DailyReport #dog #dogsofyoutube #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.91 s, -15.1 LUFS, 11.2 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-015_16x9_v1.mp4",
+        "9x16": "CX-015_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "4a1ee02ef14c20e534da5bfb8d4e472f80af86cc5621323c5cb3ba3208e85459",
+        "9x16": "4a1ee02ef14c20e534da5bfb8d4e472f80af86cc5621323c5cb3ba3208e85459"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 17885662864,
+        "9x16": 17885553344
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-26T12:00:00.000Z"
     }
   ]
 }

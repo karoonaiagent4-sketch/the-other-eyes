@@ -4837,6 +4837,16 @@
       "key": "CX-015:facebook",
       "status": "PUBLISHED",
       "id": "1205552925155837"
+    },
+    {
+      "at": "2026-12-26T12:03:07.193Z",
+      "event": "PREVIEW_TRASHED",
+      "storyId": "CX-031",
+      "trashed": [
+        "1fhmrqIzKPiFvu7bgOv1ylWn-3DvMFXEE",
+        "1vDSsWzKHAuCl4CMCf0SdbDzF4fqbz_RU"
+      ],
+      "missing": []
     }
   ],
   "paused": false,
@@ -5614,6 +5624,14 @@
           "url": "https://drive.google.com/file/d/1vDSsWzKHAuCl4CMCf0SdbDzF4fqbz_RU/view",
           "driveId": "1vDSsWzKHAuCl4CMCf0SdbDzF4fqbz_RU"
         }
+      },
+      "cleaned": {
+        "at": "2026-12-26T12:03:07.193Z",
+        "trashed": [
+          "1fhmrqIzKPiFvu7bgOv1ylWn-3DvMFXEE",
+          "1vDSsWzKHAuCl4CMCf0SdbDzF4fqbz_RU"
+        ],
+        "missing": []
       }
     },
     "CX-032": {

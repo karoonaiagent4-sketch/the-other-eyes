@@ -573,6 +573,46 @@
         "https://nofilmschool.com/krotos-studio-update-3-2-3"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-041",
+      "role": "analytics",
+      "created": "2026-12-27",
+      "lesson_en": "Add a data‑quality indicator field to the metric checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้เมตริกมีคุณภาพและลดความผิดพลาดในการวิเคราะห์ผล",
+      "evidence": [
+        "https://doi.org/10.1145/3292500.3332297",
+        "https://doi.org/10.1145/3534678.3539160"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-042",
+      "role": "head_producer",
+      "created": "2026-12-27",
+      "lesson_en": "Add a daily quota usage check to the task checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมเห็นการใช้โควต้าแบบเรียลไทม์และหลีกเลี่ยงการเกิน",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Bq1jh2MmScI"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-043",
+      "role": "research",
+      "created": "2026-12-27",
+      "lesson_en": "Add a lateral‑reading checklist prompt to the video description.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ชมพัฒนานิสัยตรวจสอบข้อมูลและเพิ่มความน่าเชื่อถือของช่อง",
+      "evidence": [
+        "https://doi.org/10.5281/zenodo.17629249"
+      ],
+      "status": "pending"
     }
   ]
 }

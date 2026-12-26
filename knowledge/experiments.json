@@ -124,6 +124,10 @@
         {
           "date": "2026-12-26",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-27",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -331,6 +335,10 @@
         },
         {
           "date": "2026-12-26",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-27",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -822,6 +830,48 @@
       "baseline": "ไม่มีการตรวจสอบอัตโนมัติในขั้นตอนปัจจุบัน",
       "variant": "เพิ่ม VMAF check ก่อนส่งไฟล์",
       "metric": "อัตราการรีวิวที่ต้องแก้ไขหลังตรวจสอบ",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-051",
+      "role": "analytics",
+      "created": "2026-12-27",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a guardrail metric reduces the false‑positive rate of experiment conclusions",
+      "factor": "Presence of guardrail metric (yes/no)",
+      "baseline": "Experiments without guardrail metric",
+      "variant": "Experiments with guardrail metric",
+      "metric": "False‑positive rate (percentage of experiments later flagged for review)",
+      "min_n": 30,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-052",
+      "role": "head_producer",
+      "created": "2026-12-27",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a larger quota buffer reduces missed quota days",
+      "factor": "quota buffer size",
+      "baseline": "20% reserve",
+      "variant": "25% reserve",
+      "metric": "stories completed without quota breach",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-053",
+      "role": "research",
+      "created": "2026-12-27",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a brief lateral‑reading prompt before the video will increase average watch time.",
+      "factor": "Presence of a 5‑second prompt that asks viewers to check the source of the opening claim.",
+      "baseline": "Video without any prompt.",
+      "variant": "Video with the 5‑second prompt.",
+      "metric": "Average watch time (seconds) per viewer.",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

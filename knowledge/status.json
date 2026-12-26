@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-26 02:30 (Asia/Bangkok)",
-  "last_daily": "2026-12-26",
+  "updated": "2026-12-27 02:23 (Asia/Bangkok)",
+  "last_daily": "2026-12-27",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "competitor analysis of POV and short-fiction channels",
-      "last": "2026-12-24",
+      "topic": "cost and quota management on free tiers",
+      "last": "2026-12-27",
       "mode": "learned",
       "why": null,
-      "entries": 18,
+      "entries": 21,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 17
+        "high": 20
       },
-      "topics_covered": 6,
+      "topics_covered": 7,
       "topics_total": 8,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "emerging audience interests",
-      "last": "2026-12-24",
+      "topic": "audience insight methods",
+      "last": "2026-12-27",
       "mode": "learned",
       "why": null,
-      "entries": 18,
+      "entries": 21,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 17
+        "high": 20
       },
-      "topics_covered": 6,
+      "topics_covered": 7,
       "topics_total": 7,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 2
     },
     "story_director": {
@@ -140,19 +140,19 @@
     },
     "analytics": {
       "name": "Analytics Agent",
-      "topic": "benchmarking new channels honestly",
-      "last": "2026-12-23",
+      "topic": "root cause analysis",
+      "last": "2026-12-27",
       "mode": "learned",
       "why": null,
-      "entries": 12,
+      "entries": 15,
       "by_reliability": {
         "low": 0,
         "medium": 4,
-        "high": 8
+        "high": 11
       },
-      "topics_covered": 4,
+      "topics_covered": 5,
       "topics_total": 6,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 1
     },
     "learning": {
@@ -173,8 +173,98 @@
       "applied": 1
     }
   },
-  "kb_total": 139,
+  "kb_total": 148,
   "kb_recent": [
+    {
+      "date": "2026-12-27",
+      "agent": "research",
+      "topic": "audience insight methods",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "เกมการอ่านด้านข้างทำให้ผู้ใช้ฝึกตรวจสอบข้อมูลอย่างสนุกสนาน",
+      "url": "https://doi.org/10.5281/zenodo.17629249",
+      "title": "Unfake Social Media - Lateral Reading Games - Game 3 - Truth Trek"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "research",
+      "topic": "audience insight methods",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Gen Z ให้ความสำคัญกับการตรวจสอบแหล่งข้อมูลและอ่านอย่างวิพากษ์",
+      "url": "https://doi.org/10.36989/didaktik.v12i04.20760",
+      "title": "EVALUATING GEN Z’S CRITICAL READING HABITS AND FACT-CHECKING PRACTICES IN SOCIAL MEDIA SCIENCE INFORMATION"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "research",
+      "topic": "audience insight methods",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "พฤติกรรมกลุ่มของสัตว์แสดงว่าแบบจำลองแบบง่าย ๆ สามารถอธิบายการเคลื่อนที่ของผู้ชมได้",
+      "url": "https://doi.org/10.1098/rsfs.2012.0031",
+      "title": "The modelling cycle for collective animal behaviour"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "head_producer",
+      "topic": "cost and quota management on free tiers",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ผู้สร้างที่ปรับเนื้อหาให้สอดคล้องกับแนวทางแพลตฟอร์มลดการแก้ไขซ้ำ",
+      "url": "https://blog.youtube/news-and-events/youtube-creators-clio-creator-awards-2026/",
+      "title": "YouTube Creators Win Big at the Inaugural Clio Creator Awards"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "head_producer",
+      "topic": "cost and quota management on free tiers",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "อัลกอริทึมของแพลตฟอร์มส่งเสริมการโพสต์บ่อยทำให้ใช้ทรัพยากรเพิ่ม",
+      "url": "https://doi.org/10.61994/equivalent.v4i2.2631",
+      "title": "The Digital Persuasion Ecosystem: Short-Video Platform Algorithms, Content Creator Strategies, and Problematic Social Media Use among Children"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "head_producer",
+      "topic": "cost and quota management on free tiers",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "Free tier ของ Effect Maker มีขีดจำกัดการสร้างภาพต่อเดือน",
+      "url": "https://www.youtube.com/watch?v=Bq1jh2MmScI",
+      "title": "Effect Maker Tutorial: Gaming 101 with @cloves_ar"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "analytics",
+      "topic": "root cause analysis",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การทดลองแบบส่วนบุคคลทำให้กลุ่มผู้ใช้ไม่เท่าเทียมและอาจเกิดอคติ",
+      "url": "https://doi.org/10.48550/arxiv.1803.06258",
+      "title": "Online Controlled Experiments for Personalised e-Commerce Strategies: Design, Challenges, and Pitfalls"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "analytics",
+      "topic": "root cause analysis",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความเข้าใจผิดตามสัญชาตญาณทำให้ผลการทดลองบิดเบือนและวิเคราะห์สาเหตุผิดพลาด",
+      "url": "https://doi.org/10.1145/3534678.3539160",
+      "title": "A/B Testing Intuition Busters: Common Misunderstandings in Online Controlled Experiments"
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "analytics",
+      "topic": "root cause analysis",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การออกแบบเมตริกที่ถูกต้องต้องรวมเกณฑ์ตรวจสอบคุณภาพข้อมูลและเกรดเกรดเพื่อป้องกันผลลัพธ์บิดเบือน",
+      "url": "https://doi.org/10.1145/3292500.3332297",
+      "title": "Challenges, Best Practices and Pitfalls in Evaluating Results of Online Controlled Experiments"
+    },
     {
       "date": "2026-12-26",
       "agent": "post_production_review",
@@ -204,96 +294,6 @@
       "key_point_th": "ใช้ VMAF ตรวจจับเฟรมที่มีคุณภาพต่ำ",
       "url": "https://doi.org/10.3390/electronics8080854",
       "title": "Practical Evaluation of VMAF Perceptual Video Quality for WebRTC Applications"
-    },
-    {
-      "date": "2026-12-26",
-      "agent": "editing_sound",
-      "topic": "loudness standards for streaming platforms",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "",
-      "url": "https://nofilmschool.com/krotos-studio-update-3-2-3",
-      "title": "Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update"
-    },
-    {
-      "date": "2026-12-25",
-      "agent": "visual_design",
-      "topic": "thumbnail psychology without clickbait",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "โทนสีที่มี ΔE มากกว่า 20 ทำให้วัตถุเด่นชัด",
-      "url": "https://en.wikipedia.org/wiki/Color_scheme",
-      "title": "Color scheme"
-    },
-    {
-      "date": "2026-12-25",
-      "agent": "visual_design",
-      "topic": "thumbnail psychology without clickbait",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "สีและสัญลักษณ์ของประเทศดึงความสนใจของผู้ชม",
-      "url": "https://doi.org/10.1080/21645515.2025.2506865",
-      "title": "The influence of national origin cues in HPV vaccination advertising: An eye-tracking study of visual attention and vaccine perception using quantitative and qualitative analysis"
-    },
-    {
-      "date": "2026-12-25",
-      "agent": "story_director",
-      "topic": "visual storytelling with sound off",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "เสียงรอบทิศทางเพิ่มการมีส่วนร่วม แต่หากไม่มีเสียงต้องเสริมภาพให้ชัด",
-      "url": "https://doi.org/10.17605/osf.io/q7exy",
-      "title": "Measuring Narrative Engagement with Dolby Atmos Immersive Audio"
-    },
-    {
-      "date": "2026-12-25",
-      "agent": "story_director",
-      "topic": "visual storytelling with sound off",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ความตึงเครียดสร้างความสนใจโดยไม่ต้องพึ่งเสียง",
-      "url": "https://en.wikipedia.org/wiki/Suspense",
-      "title": "Suspense"
-    },
-    {
-      "date": "2026-12-25",
-      "agent": "story_director",
-      "topic": "visual storytelling with sound off",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การดึงผู้ชมให้รู้สึกอยู่ในเรื่องต้องเริ่มด้วยภาพที่กระตุ้นความสนใจ",
-      "url": "https://doi.org/10.1037/gpr0000130",
-      "title": "Individual Differences in Transportation into Narrative Drama"
-    },
-    {
-      "date": "2026-12-25",
-      "agent": "final_qc",
-      "topic": "fact checking titles and descriptions",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ระบบ Content ID ตรวจสอบลิขสิทธิ์วิดีโอ",
-      "url": "https://en.wikipedia.org/wiki/Content_ID",
-      "title": "Content ID"
-    },
-    {
-      "date": "2026-12-24",
-      "agent": "research",
-      "topic": "emerging audience interests",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "เช็คลิสต์แบบเดิมอาจไม่ตอบโจทย์ผู้ใช้ในสภาพแวดล้อมออนไลน์",
-      "url": "https://openalex.org/W3025135398",
-      "title": "SIFTing and Four-Moving Online: Opportunities and Challenges with Teaching Lateral Reading through an Online Module (conference presentation)"
-    },
-    {
-      "date": "2026-12-24",
-      "agent": "research",
-      "topic": "emerging audience interests",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การสอนการอ่านด้านข้างทำให้นักศึกษาปรับปรุงความสามารถในการตรวจสอบข่าว",
-      "url": "https://doi.org/10.1177/23328584211038937",
-      "title": "Associations Between Online Instruction in Lateral Reading Strategies and Fact-Checking COVID-19 News Among College Students"
     }
   ],
   "pending": [
@@ -665,6 +665,46 @@
         "https://nofilmschool.com/krotos-studio-update-3-2-3"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-041",
+      "role": "analytics",
+      "created": "2026-12-27",
+      "lesson_en": "Add a data‑quality indicator field to the metric checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้เมตริกมีคุณภาพและลดความผิดพลาดในการวิเคราะห์ผล",
+      "evidence": [
+        "https://doi.org/10.1145/3292500.3332297",
+        "https://doi.org/10.1145/3534678.3539160"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-042",
+      "role": "head_producer",
+      "created": "2026-12-27",
+      "lesson_en": "Add a daily quota usage check to the task checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ทีมเห็นการใช้โควต้าแบบเรียลไทม์และหลีกเลี่ยงการเกิน",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Bq1jh2MmScI"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-043",
+      "role": "research",
+      "created": "2026-12-27",
+      "lesson_en": "Add a lateral‑reading checklist prompt to the video description.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยให้ผู้ชมพัฒนานิสัยตรวจสอบข้อมูลและเพิ่มความน่าเชื่อถือของช่อง",
+      "evidence": [
+        "https://doi.org/10.5281/zenodo.17629249"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -876,39 +916,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-041",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Increasing the ΔE of the octopus color change above 20 improves viewer detection of the communication cue.",
-      "metric": "Percentage of reviewers who notice the color change",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-042",
-      "role": "analytics",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding multi-language audio tracks will increase average view duration for new channel videos",
-      "metric": "average view duration (seconds)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-043",
-      "role": "editing_sound",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Separating key sound into its own track and boosting it +3 dB will increase reviewer detection rate.",
-      "metric": "Reviewer pass rate for key sound audibility",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-044",
       "role": "post_production_review",
       "status": "designed",
@@ -981,6 +988,39 @@
       "type": "design_only",
       "hypothesis": "เพิ่มการตรวจสอบ VMAF จะลดจำนวนการแก้ไขภาพที่มี artefacts ลง 30%",
       "metric": "อัตราการรีวิวที่ต้องแก้ไขหลังตรวจสอบ",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-051",
+      "role": "analytics",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a guardrail metric reduces the false‑positive rate of experiment conclusions",
+      "metric": "False‑positive rate (percentage of experiments later flagged for review)",
+      "min_n": 30,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-052",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a larger quota buffer reduces missed quota days",
+      "metric": "stories completed without quota breach",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-053",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a brief lateral‑reading prompt before the video will increase average watch time.",
+      "metric": "Average watch time (seconds) per viewer.",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1144,7 +1184,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

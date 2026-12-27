@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 02:24 (Asia/Bangkok)",
+  "updated": "2026-12-28 03:17 (Asia/Bangkok)",
   "last_daily": "2026-12-28",
   "agents": {
     "head_producer": {
@@ -1308,16 +1308,14 @@
     }
   },
   "weekly": {
-    "week": "2026-W52",
-    "summary_th": "สัปดาห์ 2026-W52: ความรู้ใหม่ 59 รายการ, ข้อเสนอ 15, นำไปใช้จริง 0. คลิปที่รีวิวสัปดาห์นี้ 1 เวอร์ชัน (REVISE เฉลี่ย 12.0 ต่อเวอร์ชัน เทียบสัปดาห์ก่อน 0.0; คะแนน checklist เฉลี่ย 85.0 เทียบ 92.25). ยังไม่บรรลุ: Head Producer / Orchestrator, Research Agent, Story Director, Visual Design Agent, Editing & Sound Agent, Post-Production Review Agent, Final Quality Control Agent, Analytics Agent, Learning & Experimentation Agent เรียนเยอะแต่ยังไม่มีอะไรถูกนำไปใช้",
+    "week": "2026-W53",
+    "summary_th": "สัปดาห์ 2026-W53: ความรู้ใหม่ 51 รายการ, ข้อเสนอ 16, นำไปใช้จริง 0. คลิปที่รีวิวสัปดาห์นี้ 1 เวอร์ชัน (REVISE เฉลี่ย 12.0 ต่อเวอร์ชัน เทียบสัปดาห์ก่อน None; คะแนน checklist เฉลี่ย 85.0 เทียบ None). ยังไม่บรรลุ: Head Producer / Orchestrator, Research Agent, Story Director, Visual Design Agent, Post-Production Review Agent, Analytics Agent, Learning & Experimentation Agent เรียนเยอะแต่ยังไม่มีอะไรถูกนำไปใช้",
     "not_met": [
       "head_producer",
       "research",
       "story_director",
       "visual_design",
-      "editing_sound",
       "post_production_review",
-      "final_qc",
       "analytics",
       "learning"
     ]

@@ -613,6 +613,46 @@
         "https://doi.org/10.5281/zenodo.17629249"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-044",
+      "role": "learning",
+      "created": "2026-12-28",
+      "lesson_en": "Add a checklist item to run LLM output through an automated rubric check",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้มั่นใจว่าข้อความและคำบรรยายตรงตามเกณฑ์ภาษาอังกฤษระดับ B1",
+      "evidence": [
+        "https://news.ycombinator.com/item?id=50154029"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-045",
+      "role": "story_director",
+      "created": "2026-12-28",
+      "lesson_en": "Add a checklist item that requires at least one concrete sensory detail (sound or visual) in the opening sentence",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ทุกเรื่องเริ่มด้วยจุดสนใจที่เป็นเอกลักษณ์และลดการใช้ภาษาทั่วไปที่ดูเป็น AI",
+      "evidence": [
+        "https://doi.org/10.31234/phdfu",
+        "https://doi.org/10.30707/etd2015.mishra.s"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-046",
+      "role": "visual_design",
+      "created": "2026-12-28",
+      "lesson_en": "Add a checklist entry for 'persistent anchor frame' in prompt notes.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้โมเดลรักษารูปร่างและสีของตัวละครตลอดวิดีโอ",
+      "evidence": [
+        "https://arxiv.org/pdf/2612.15158v1"
+      ],
+      "status": "pending"
     }
   ]
 }

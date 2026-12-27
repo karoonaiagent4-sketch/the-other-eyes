@@ -128,6 +128,10 @@
         {
           "date": "2026-12-27",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-28",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -339,6 +343,10 @@
         },
         {
           "date": "2026-12-27",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-28",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -872,6 +880,48 @@
       "baseline": "Video without any prompt.",
       "variant": "Video with the 5‑second prompt.",
       "metric": "Average watch time (seconds) per viewer.",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-054",
+      "role": "learning",
+      "created": "2026-12-28",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding an automated rubric check before human review will increase issue detection rate by at least 30%",
+      "factor": "automated rubric check",
+      "baseline": "human review only",
+      "variant": "human review plus automated rubric check",
+      "metric": "% of known issues detected in post‑production review",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-055",
+      "role": "story_director",
+      "created": "2026-12-28",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a concrete protagonist sound cue in the opening 3‑5 s makes the story feel less generic AI‑sounding",
+      "factor": "presence of protagonist sound cue (present vs absent)",
+      "baseline": "current opening without specific sound",
+      "variant": "opening with a clear sound made by the protagonist (e.g., a bird chirp)",
+      "metric": "average viewer rating of natural language (1‑5)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-056",
+      "role": "visual_design",
+      "created": "2026-12-28",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a persistent anchor frame reduces identity drift and increases color contrast (ΔE) for key events.",
+      "factor": "anchor usage (none vs persistent first‑frame anchor)",
+      "baseline": "current video diffusion pipeline without anchor",
+      "variant": "pipeline with persistent anchor frame included in every prompt",
+      "metric": "ΔE of color change, VMAF score for visual quality",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

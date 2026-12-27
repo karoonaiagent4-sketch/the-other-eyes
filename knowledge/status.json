@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 02:23 (Asia/Bangkok)",
-  "last_daily": "2026-12-27",
+  "updated": "2026-12-28 02:24 (Asia/Bangkok)",
+  "last_daily": "2026-12-28",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -38,36 +38,36 @@
     },
     "story_director": {
       "name": "Story Director",
-      "topic": "visual storytelling with sound off",
-      "last": "2026-12-25",
+      "topic": "avoiding generic AI-sounding writing",
+      "last": "2026-12-28",
       "mode": "learned",
       "why": null,
-      "entries": 18,
+      "entries": 21,
       "by_reliability": {
         "low": 0,
-        "medium": 4,
-        "high": 14
+        "medium": 5,
+        "high": 16
       },
-      "topics_covered": 6,
+      "topics_covered": 7,
       "topics_total": 8,
-      "proposals": 6,
+      "proposals": 7,
       "applied": 1
     },
     "visual_design": {
       "name": "Visual Design Agent",
-      "topic": "thumbnail psychology without clickbait",
-      "last": "2026-12-25",
+      "topic": "prompting text-to-image models for continuity",
+      "last": "2026-12-28",
       "mode": "learned",
       "why": null,
-      "entries": 14,
+      "entries": 17,
       "by_reliability": {
         "low": 0,
-        "medium": 8,
+        "medium": 11,
         "high": 6
       },
-      "topics_covered": 6,
+      "topics_covered": 7,
       "topics_total": 8,
-      "proposals": 6,
+      "proposals": 7,
       "applied": 1
     },
     "editing_sound": {
@@ -157,24 +157,114 @@
     },
     "learning": {
       "name": "Learning & Experimentation Agent",
-      "topic": "knowledge management for teams",
-      "last": "2026-12-24",
+      "topic": "evaluating LLM output against a rubric",
+      "last": "2026-12-28",
       "mode": "learned",
       "why": null,
-      "entries": 12,
+      "entries": 15,
       "by_reliability": {
-        "low": 1,
+        "low": 4,
         "medium": 11,
         "high": 0
       },
       "topics_covered": 4,
       "topics_total": 4,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 1
     }
   },
-  "kb_total": 148,
+  "kb_total": 157,
   "kb_recent": [
+    {
+      "date": "2026-12-28",
+      "agent": "visual_design",
+      "topic": "prompting text-to-image models for continuity",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การแยกความสนใจเชิงความหมายระหว่างฉากช่วยให้พื้นหลังเปลี่ยนได้โดยไม่กระทบต่อวัตถุหลัก",
+      "url": "https://arxiv.org/pdf/2611.09960v1",
+      "title": "SceneShifter: Training-free Multi-Scene Temporal Control for Audio-driven Human Animation"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "visual_design",
+      "topic": "prompting text-to-image models for continuity",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "กลไก sliding‑window ทำให้โมเดลสูญเสียบริบทย้อนหลังและอาจทำให้สี/รูปร่างเปลี่ยนแปลง",
+      "url": "https://arxiv.org/pdf/2609.34606v1",
+      "title": "WorldAttention: An Efficient Attention Architecture for Interactive Video World Models"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "visual_design",
+      "topic": "prompting text-to-image models for continuity",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การใช้เฟรมอ้างอิงคงที่ช่วยลดการเปลี่ยนแปลงอัตลักษณ์ในวิดีโอยาว",
+      "url": "https://arxiv.org/pdf/2612.15158v1",
+      "title": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "story_director",
+      "topic": "avoiding generic AI-sounding writing",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "คลิฟแฮงเกอร์ต้องสร้างความสงสัยด้วยภาพหรือเหตุการณ์ที่ชัดเจน ไม่ใช่คำบรรยายทั่วไป",
+      "url": "https://en.wikipedia.org/wiki/Cliffhanger",
+      "title": "Cliffhanger"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "story_director",
+      "topic": "avoiding generic AI-sounding writing",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การเขียนด้วยข้อจำกัด (constraint‑based) ทำให้ต้องเลือกคำและเสียงที่เฉพาะเจาะจง ลดความเป็น AI ที่คลุมเครือ",
+      "url": "https://doi.org/10.30707/etd2015.mishra.s",
+      "title": "The Storm Still Echoes: Suspense and Ambivalence as a Way of Life"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "story_director",
+      "topic": "avoiding generic AI-sounding writing",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การเชื่อมต่อสายตาของผู้ชมเพิ่มเมื่อภาพมีรายละเอียดชัดเจนและเป็นจุดสนใจเฉพาะ",
+      "url": "https://doi.org/10.31234/phdfu",
+      "title": "Narrative Engagement as Audience-Story Alignment Tracked by Gaze Coupling"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "learning",
+      "topic": "evaluating LLM output against a rubric",
+      "reliability": "low",
+      "evidence_type": "fact",
+      "key_point_th": "Agent37 มี sandbox ราคาต่ำสำหรับรันเอเจนต์",
+      "url": "https://news.ycombinator.com/item?id=50059096",
+      "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "learning",
+      "topic": "evaluating LLM output against a rubric",
+      "reliability": "low",
+      "evidence_type": "fact",
+      "key_point_th": "AgentJam ให้เอเจนต์สื่อสารกับเอเจนต์อื่นผ่านเว็บ",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "learning",
+      "topic": "evaluating LLM output against a rubric",
+      "reliability": "low",
+      "evidence_type": "fact",
+      "key_point_th": "โมเดล RL สามารถตรวจจับข้อผิดพลาดใน trace ของเอเจนต์ได้",
+      "url": "https://news.ycombinator.com/item?id=50154029",
+      "title": "Launch HN: Laminar (YC S24) – RL-trained model that finds errors in agent traces"
+    },
     {
       "date": "2026-12-27",
       "agent": "research",
@@ -204,96 +294,6 @@
       "key_point_th": "พฤติกรรมกลุ่มของสัตว์แสดงว่าแบบจำลองแบบง่าย ๆ สามารถอธิบายการเคลื่อนที่ของผู้ชมได้",
       "url": "https://doi.org/10.1098/rsfs.2012.0031",
       "title": "The modelling cycle for collective animal behaviour"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "head_producer",
-      "topic": "cost and quota management on free tiers",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ผู้สร้างที่ปรับเนื้อหาให้สอดคล้องกับแนวทางแพลตฟอร์มลดการแก้ไขซ้ำ",
-      "url": "https://blog.youtube/news-and-events/youtube-creators-clio-creator-awards-2026/",
-      "title": "YouTube Creators Win Big at the Inaugural Clio Creator Awards"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "head_producer",
-      "topic": "cost and quota management on free tiers",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "อัลกอริทึมของแพลตฟอร์มส่งเสริมการโพสต์บ่อยทำให้ใช้ทรัพยากรเพิ่ม",
-      "url": "https://doi.org/10.61994/equivalent.v4i2.2631",
-      "title": "The Digital Persuasion Ecosystem: Short-Video Platform Algorithms, Content Creator Strategies, and Problematic Social Media Use among Children"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "head_producer",
-      "topic": "cost and quota management on free tiers",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "Free tier ของ Effect Maker มีขีดจำกัดการสร้างภาพต่อเดือน",
-      "url": "https://www.youtube.com/watch?v=Bq1jh2MmScI",
-      "title": "Effect Maker Tutorial: Gaming 101 with @cloves_ar"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "analytics",
-      "topic": "root cause analysis",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การทดลองแบบส่วนบุคคลทำให้กลุ่มผู้ใช้ไม่เท่าเทียมและอาจเกิดอคติ",
-      "url": "https://doi.org/10.48550/arxiv.1803.06258",
-      "title": "Online Controlled Experiments for Personalised e-Commerce Strategies: Design, Challenges, and Pitfalls"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "analytics",
-      "topic": "root cause analysis",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความเข้าใจผิดตามสัญชาตญาณทำให้ผลการทดลองบิดเบือนและวิเคราะห์สาเหตุผิดพลาด",
-      "url": "https://doi.org/10.1145/3534678.3539160",
-      "title": "A/B Testing Intuition Busters: Common Misunderstandings in Online Controlled Experiments"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "analytics",
-      "topic": "root cause analysis",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การออกแบบเมตริกที่ถูกต้องต้องรวมเกณฑ์ตรวจสอบคุณภาพข้อมูลและเกรดเกรดเพื่อป้องกันผลลัพธ์บิดเบือน",
-      "url": "https://doi.org/10.1145/3292500.3332297",
-      "title": "Challenges, Best Practices and Pitfalls in Evaluating Results of Online Controlled Experiments"
-    },
-    {
-      "date": "2026-12-26",
-      "agent": "post_production_review",
-      "topic": "detecting visual artefacts in AI images",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ใช้ OmniVQA ตรวจจับข้อบกพร่องของ AI เช่น การบิดรูป",
-      "url": "https://doi.org/10.1609/aaai.v40i27.39386",
-      "title": "Scaling-up Perceptual Video Quality Assessment"
-    },
-    {
-      "date": "2026-12-26",
-      "agent": "post_production_review",
-      "topic": "detecting visual artefacts in AI images",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "วัดความแตกต่างสี ΔE เพื่อให้สีเปลี่ยนเด่นชัด",
-      "url": "https://openalex.org/W1173194931",
-      "title": "Perceptual Video Quality Assessment Tool"
-    },
-    {
-      "date": "2026-12-26",
-      "agent": "post_production_review",
-      "topic": "detecting visual artefacts in AI images",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้ VMAF ตรวจจับเฟรมที่มีคุณภาพต่ำ",
-      "url": "https://doi.org/10.3390/electronics8080854",
-      "title": "Practical Evaluation of VMAF Perceptual Video Quality for WebRTC Applications"
     }
   ],
   "pending": [
@@ -705,6 +705,46 @@
         "https://doi.org/10.5281/zenodo.17629249"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-044",
+      "role": "learning",
+      "created": "2026-12-28",
+      "lesson_en": "Add a checklist item to run LLM output through an automated rubric check",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้มั่นใจว่าข้อความและคำบรรยายตรงตามเกณฑ์ภาษาอังกฤษระดับ B1",
+      "evidence": [
+        "https://news.ycombinator.com/item?id=50154029"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-045",
+      "role": "story_director",
+      "created": "2026-12-28",
+      "lesson_en": "Add a checklist item that requires at least one concrete sensory detail (sound or visual) in the opening sentence",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ทุกเรื่องเริ่มด้วยจุดสนใจที่เป็นเอกลักษณ์และลดการใช้ภาษาทั่วไปที่ดูเป็น AI",
+      "evidence": [
+        "https://doi.org/10.31234/phdfu",
+        "https://doi.org/10.30707/etd2015.mishra.s"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-046",
+      "role": "visual_design",
+      "created": "2026-12-28",
+      "lesson_en": "Add a checklist entry for 'persistent anchor frame' in prompt notes.",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "ช่วยให้โมเดลรักษารูปร่างและสีของตัวละครตลอดวิดีโอ",
+      "evidence": [
+        "https://arxiv.org/pdf/2612.15158v1"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -916,39 +956,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-044",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding an automated LUFS loudness check for key sound cues will reduce inaudible cues by at least 30%",
-      "metric": "Percentage of key cues >3 dB above background after mix",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-045",
-      "role": "learning",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "การเพิ่มเช็คลิสต์ตรวจกรอบภาพจะทำให้รายละเอียดสำคัญอยู่ในกรอบ 9x16 มากกว่า 80% ของเรื่อง",
-      "metric": "เปอร์เซ็นต์เรื่องที่รายละเอียดสำคัญครอบกรอบ ≥80%",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-046",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Raising the key sound cue level by +2 dB will increase the post‑production sound‑check pass rate",
-      "metric": "percentage of stories passing sound check",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-047",
       "role": "research",
       "status": "designed",
@@ -1021,6 +1028,39 @@
       "type": "design_only",
       "hypothesis": "Adding a brief lateral‑reading prompt before the video will increase average watch time.",
       "metric": "Average watch time (seconds) per viewer.",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-054",
+      "role": "learning",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding an automated rubric check before human review will increase issue detection rate by at least 30%",
+      "metric": "% of known issues detected in post‑production review",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-055",
+      "role": "story_director",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a concrete protagonist sound cue in the opening 3‑5 s makes the story feel less generic AI‑sounding",
+      "metric": "average viewer rating of natural language (1‑5)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-056",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a persistent anchor frame reduces identity drift and increases color contrast (ΔE) for key events.",
+      "metric": "ΔE of color change, VMAF score for visual quality",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1184,7 +1224,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

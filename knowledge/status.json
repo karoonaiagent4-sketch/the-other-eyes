@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 03:17 (Asia/Bangkok)",
-  "last_daily": "2026-12-28",
+  "updated": "2026-12-29 02:32 (Asia/Bangkok)",
+  "last_daily": "2026-12-29",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -72,51 +72,51 @@
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
-      "topic": "loudness standards for streaming platforms",
-      "last": "2026-12-26",
+      "topic": "subtitle and caption design for phones",
+      "last": "2026-12-29",
       "mode": "learned",
       "why": null,
-      "entries": 16,
+      "entries": 18,
       "by_reliability": {
         "low": 0,
-        "medium": 14,
-        "high": 2
+        "medium": 15,
+        "high": 3
       },
-      "topics_covered": 6,
+      "topics_covered": 7,
       "topics_total": 8,
-      "proposals": 5,
+      "proposals": 6,
       "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "detecting visual artefacts in AI images",
-      "last": "2026-12-26",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "last": "2026-12-29",
       "mode": "learned",
       "why": null,
-      "entries": 17,
+      "entries": 20,
       "by_reliability": {
         "low": 0,
-        "medium": 3,
-        "high": 14
+        "medium": 4,
+        "high": 16
       },
       "topics_covered": 5,
       "topics_total": 5,
-      "proposals": 3,
+      "proposals": 4,
       "applied": 1
     },
     "final_qc": {
       "name": "Final Quality Control Agent",
-      "topic": "fact checking titles and descriptions",
-      "last": "2026-12-25",
+      "topic": "QC checklist design",
+      "last": "2026-12-29",
       "mode": "learned",
       "why": null,
-      "entries": 11,
+      "entries": 13,
       "by_reliability": {
         "low": 0,
-        "medium": 6,
-        "high": 5
+        "medium": 7,
+        "high": 6
       },
-      "topics_covered": 5,
+      "topics_covered": 6,
       "topics_total": 6,
       "proposals": 4,
       "applied": 1
@@ -173,8 +173,78 @@
       "applied": 1
     }
   },
-  "kb_total": 157,
+  "kb_total": 164,
   "kb_recent": [
+    {
+      "date": "2026-12-29",
+      "agent": "post_production_review",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การบิดเบือนชั่วคราวในสัญญาณทำให้คุณภาพรับรู้ลดลง",
+      "url": "https://openalex.org/W162139452",
+      "title": "Video quality assessment based on motion models"
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "post_production_review",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ความแตกต่างเชิงรับรู้ของระดับเสียงมีขีดจำกัดที่ผู้ชมสามารถสังเกตได้",
+      "url": "https://doi.org/10.1109/tbc.2016.2570022",
+      "title": "Perceptual Quality Driven Frame-Rate Selection (PQD-FRS) for High-Frame-Rate Video"
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "post_production_review",
+      "topic": "audio defect detection (masking, clipping, sync)",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การมาสก์เสียงทำให้เสียงสำคัญถูกบดบังเมื่ออยู่ใกล้เสียงอื่นที่ดังกว่า",
+      "url": "https://en.wikipedia.org/wiki/Auditory_masking",
+      "title": "Auditory masking"
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "editing_sound",
+      "topic": "subtitle and caption design for phones",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "ขนาดข้อความที่ใหญ่พอจะช่วยให้สมองประมวลผลได้ง่ายขึ้น",
+      "url": "https://doi.org/10.3390/bs16050639",
+      "title": "Rethinking Naturalistic Movie Neuroimaging Through Film Form"
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "editing_sound",
+      "topic": "subtitle and caption design for phones",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Vegas Pro 2027.0.2 มีฟีเจอร์ปรับข้อความให้คมชัดขึ้น",
+      "url": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
+      "title": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates"
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "final_qc",
+      "topic": "QC checklist design",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "ต้องตรวจสอบสื่อสังเคราะห์เพื่อหลีกเลี่ยง deepfake",
+      "url": "https://en.wikipedia.org/wiki/Deepfake",
+      "title": "Deepfake"
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "final_qc",
+      "topic": "QC checklist design",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ต้องเพิ่มขั้นตอนเปิดเผยเนื้อหา AI ในเช็คลิสต์",
+      "url": "https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/",
+      "title": "Emily D. Baker on the power of live streaming and memberships"
+    },
     {
       "date": "2026-12-28",
       "agent": "visual_design",
@@ -224,76 +294,6 @@
       "key_point_th": "การเขียนด้วยข้อจำกัด (constraint‑based) ทำให้ต้องเลือกคำและเสียงที่เฉพาะเจาะจง ลดความเป็น AI ที่คลุมเครือ",
       "url": "https://doi.org/10.30707/etd2015.mishra.s",
       "title": "The Storm Still Echoes: Suspense and Ambivalence as a Way of Life"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "story_director",
-      "topic": "avoiding generic AI-sounding writing",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การเชื่อมต่อสายตาของผู้ชมเพิ่มเมื่อภาพมีรายละเอียดชัดเจนและเป็นจุดสนใจเฉพาะ",
-      "url": "https://doi.org/10.31234/phdfu",
-      "title": "Narrative Engagement as Audience-Story Alignment Tracked by Gaze Coupling"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "learning",
-      "topic": "evaluating LLM output against a rubric",
-      "reliability": "low",
-      "evidence_type": "fact",
-      "key_point_th": "Agent37 มี sandbox ราคาต่ำสำหรับรันเอเจนต์",
-      "url": "https://news.ycombinator.com/item?id=50059096",
-      "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "learning",
-      "topic": "evaluating LLM output against a rubric",
-      "reliability": "low",
-      "evidence_type": "fact",
-      "key_point_th": "AgentJam ให้เอเจนต์สื่อสารกับเอเจนต์อื่นผ่านเว็บ",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "learning",
-      "topic": "evaluating LLM output against a rubric",
-      "reliability": "low",
-      "evidence_type": "fact",
-      "key_point_th": "โมเดล RL สามารถตรวจจับข้อผิดพลาดใน trace ของเอเจนต์ได้",
-      "url": "https://news.ycombinator.com/item?id=50154029",
-      "title": "Launch HN: Laminar (YC S24) – RL-trained model that finds errors in agent traces"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "research",
-      "topic": "audience insight methods",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "เกมการอ่านด้านข้างทำให้ผู้ใช้ฝึกตรวจสอบข้อมูลอย่างสนุกสนาน",
-      "url": "https://doi.org/10.5281/zenodo.17629249",
-      "title": "Unfake Social Media - Lateral Reading Games - Game 3 - Truth Trek"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "research",
-      "topic": "audience insight methods",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "Gen Z ให้ความสำคัญกับการตรวจสอบแหล่งข้อมูลและอ่านอย่างวิพากษ์",
-      "url": "https://doi.org/10.36989/didaktik.v12i04.20760",
-      "title": "EVALUATING GEN Z’S CRITICAL READING HABITS AND FACT-CHECKING PRACTICES IN SOCIAL MEDIA SCIENCE INFORMATION"
-    },
-    {
-      "date": "2026-12-27",
-      "agent": "research",
-      "topic": "audience insight methods",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "พฤติกรรมกลุ่มของสัตว์แสดงว่าแบบจำลองแบบง่าย ๆ สามารถอธิบายการเคลื่อนที่ของผู้ชมได้",
-      "url": "https://doi.org/10.1098/rsfs.2012.0031",
-      "title": "The modelling cycle for collective animal behaviour"
     }
   ],
   "pending": [
@@ -745,6 +745,32 @@
         "https://arxiv.org/pdf/2612.15158v1"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-047",
+      "role": "editing_sound",
+      "created": "2026-12-29",
+      "lesson_en": "Add checklist item to verify subtitle size and safe‑zone for phone format",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ซับไตเติลอ่านง่ายบนหน้าจอมือถือ",
+      "evidence": [
+        "https://doi.org/10.3390/bs16050639"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-048",
+      "role": "post_production_review",
+      "created": "2026-12-29",
+      "lesson_en": "Add a checklist item to verify key sound level ≥3 dB above background.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อป้องกันการมาสก์เสียงสำคัญตามหลักการมาสก์ของการได้ยิน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Auditory_masking"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -956,39 +982,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-047",
-      "role": "research",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "การเปิดภาพคำถามที่ชัดเจนใน 3 วินาทีแรกเพิ่มระยะเวลาการดูเฉลี่ยของผู้ชม",
-      "metric": "Average watch‑time percentage per video",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-048",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a visual suspense element in the first 3‑5 s will increase video completion rate when sound is off.",
-      "metric": "completion_rate_percentage",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-049",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a high‑contrast color accent to the thumbnail will raise click‑through rate without appearing as clickbait",
-      "metric": "Click‑through rate (CTR)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-050",
       "role": "post_production_review",
       "status": "designed",
@@ -1061,6 +1054,39 @@
       "type": "design_only",
       "hypothesis": "Adding a persistent anchor frame reduces identity drift and increases color contrast (ΔE) for key events.",
       "metric": "ΔE of color change, VMAF score for visual quality",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-057",
+      "role": "final_qc",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A mobile‑optimized QC checklist will reduce review time by at least 20%",
+      "metric": "Average QC review time (minutes)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-058",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Larger subtitle height improves readability on phone screens",
+      "metric": "Average comprehension score from viewer quiz",
+      "min_n": 10,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-059",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Key sound cues that are at least 3 dB louder than background are heard by >90% of viewers.",
+      "metric": "Percentage of viewers reporting hearing the cue",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1224,7 +1250,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

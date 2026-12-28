@@ -132,6 +132,10 @@
         {
           "date": "2026-12-28",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-29",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -347,6 +351,10 @@
         },
         {
           "date": "2026-12-28",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-29",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -922,6 +930,48 @@
       "baseline": "current video diffusion pipeline without anchor",
       "variant": "pipeline with persistent anchor frame included in every prompt",
       "metric": "ΔE of color change, VMAF score for visual quality",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-057",
+      "role": "final_qc",
+      "created": "2026-12-29",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "A mobile‑optimized QC checklist will reduce review time by at least 20%",
+      "factor": "Checklist format (mobile‑friendly vs current)",
+      "baseline": "Current desktop‑focused checklist",
+      "variant": "Mobile‑friendly checklist with concise items",
+      "metric": "Average QC review time (minutes)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-058",
+      "role": "editing_sound",
+      "created": "2026-12-29",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Larger subtitle height improves readability on phone screens",
+      "factor": "Subtitle height (2.2% vs 1.5% of frame)",
+      "baseline": "Current subtitles at 1.5% frame height",
+      "variant": "Subtitles at 2.2% frame height",
+      "metric": "Average comprehension score from viewer quiz",
+      "min_n": 10,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-059",
+      "role": "post_production_review",
+      "created": "2026-12-29",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Key sound cues that are at least 3 dB louder than background are heard by >90% of viewers.",
+      "factor": "Sound level offset (dB) of key cue",
+      "baseline": "Current mix with +1.5 dB offset",
+      "variant": "+3 dB offset",
+      "metric": "Percentage of viewers reporting hearing the cue",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

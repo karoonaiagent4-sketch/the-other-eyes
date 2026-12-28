@@ -653,6 +653,32 @@
         "https://arxiv.org/pdf/2612.15158v1"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-047",
+      "role": "editing_sound",
+      "created": "2026-12-29",
+      "lesson_en": "Add checklist item to verify subtitle size and safe‑zone for phone format",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อให้ซับไตเติลอ่านง่ายบนหน้าจอมือถือ",
+      "evidence": [
+        "https://doi.org/10.3390/bs16050639"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-048",
+      "role": "post_production_review",
+      "created": "2026-12-29",
+      "lesson_en": "Add a checklist item to verify key sound level ≥3 dB above background.",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อป้องกันการมาสก์เสียงสำคัญตามหลักการมาสก์ของการได้ยิน",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Auditory_masking"
+      ],
+      "status": "pending"
     }
   ]
 }

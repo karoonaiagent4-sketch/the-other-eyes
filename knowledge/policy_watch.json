@@ -1,22 +1,22 @@
 {
   "watch_yt_altered": {
     "url": "https://support.google.com/youtube/answer/14328491?hl=en",
-    "sha256": "a1cf5efdd3cf8bf1c97ba5088abc7ed7f4c085dac5d343f6da66cc33a893c686",
-    "checked": "2026-12-25",
+    "sha256": "f71d6b5f3d8e872f01de7d94ac7bdb5d5ccacf91fb4b0ae4e01d5b9a914faf28",
+    "checked": "2026-12-29",
     "chars": 10092,
-    "last_change": "2026-12-25"
+    "last_change": "2026-12-29"
   },
   "watch_yt_inauthentic": {
     "url": "https://support.google.com/youtube/answer/1311392?hl=en",
-    "sha256": "64b8f8cfa0d7637794b899fa03f6a7655e050f19a561a6ad9de306c76fc16f2f",
-    "checked": "2026-12-26",
+    "sha256": "f2b754853a1a0cf8aa1cfab546a56782e3dd97503636dc0886ffe01fb0164e1e",
+    "checked": "2026-12-29",
     "chars": 28821,
-    "last_change": "2026-12-26"
+    "last_change": "2026-12-29"
   },
   "watch_meta_ai_label": {
     "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
     "sha256": "9b3bf01458ba710063580f161764d558514843e47392d2796a014583f4a7a1e0",
-    "checked": "2026-12-25",
+    "checked": "2026-12-29",
     "chars": 15691,
     "last_change": "2026-12-25"
   }

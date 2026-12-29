@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-29 02:32 (Asia/Bangkok)",
-  "last_daily": "2026-12-29",
+  "updated": "2026-12-30 02:37 (Asia/Bangkok)",
+  "last_daily": "2026-12-30",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
-      "topic": "cost and quota management on free tiers",
-      "last": "2026-12-27",
+      "topic": "team quality standards and review loops",
+      "last": "2026-12-30",
       "mode": "learned",
       "why": null,
-      "entries": 21,
+      "entries": 23,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 20
+        "high": 22
       },
-      "topics_covered": 7,
+      "topics_covered": 8,
       "topics_total": 8,
-      "proposals": 5,
+      "proposals": 6,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "audience insight methods",
-      "last": "2026-12-27",
+      "topic": "source verification and lateral reading",
+      "last": "2026-12-30",
       "mode": "learned",
       "why": null,
-      "entries": 21,
+      "entries": 24,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 20
+        "high": 23
       },
       "topics_covered": 7,
       "topics_total": 7,
-      "proposals": 5,
+      "proposals": 6,
       "applied": 2
     },
     "story_director": {
@@ -124,7 +124,7 @@
     "publishing": {
       "name": "Publishing Agent",
       "topic": "Facebook Reels distribution (official sources only)",
-      "last": "2026-12-26",
+      "last": "2026-12-30",
       "mode": "learned",
       "why": null,
       "entries": 3,
@@ -173,8 +173,58 @@
       "applied": 1
     }
   },
-  "kb_total": 164,
+  "kb_total": 169,
   "kb_recent": [
+    {
+      "date": "2026-12-30",
+      "agent": "research",
+      "topic": "source verification and lateral reading",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การสอนให้นักเรียนประเมินแหล่งข้อมูลช่วยลดการแชร์ข้อมูลเท็จ",
+      "url": "https://openalex.org/W7160365328",
+      "title": "Digital Citizenship in the Age of Misinformation: Teaching Students to Think Before Sharing"
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "research",
+      "topic": "source verification and lateral reading",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ผลลัพธ์จาก AI อาจมีความไม่ถูกต้องและต้องตรวจสอบ",
+      "url": "https://doi.org/10.17605/osf.io/d76eg",
+      "title": "Checked the facts? A qualitative observational and guided-interview study on fact-checking behavior regarding AI-generated outputs"
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "research",
+      "topic": "source verification and lateral reading",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การเข้าถึงข้อมูลง่ายไม่ได้หมายความว่าข้อมูลถูกต้อง",
+      "url": "https://doi.org/10.5281/zenodo.23963660",
+      "title": "Teaching Young People to Evaluate Information in the Digital Age"
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "head_producer",
+      "topic": "team quality standards and review loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้คุณสมบัติการตรวจสอบคลิปในแอปเพื่อคัดกรองกรอบภาพ",
+      "url": "https://www.youtube.com/shorts/4SUzDNBrk3Y",
+      "title": "New! YouTube Create gets a built-in camera"
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "head_producer",
+      "topic": "team quality standards and review loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ใช้ทฤษฎีดนตรีออกแบบเสียงหลักให้เด่นชัด",
+      "url": "https://doi.org/10.1093/mts/mtae027",
+      "title": "Music Theory Influencing: The Content Creator “Musicpreneur”"
+    },
     {
       "date": "2026-12-29",
       "agent": "post_production_review",
@@ -244,56 +294,6 @@
       "key_point_th": "ต้องเพิ่มขั้นตอนเปิดเผยเนื้อหา AI ในเช็คลิสต์",
       "url": "https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/",
       "title": "Emily D. Baker on the power of live streaming and memberships"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "visual_design",
-      "topic": "prompting text-to-image models for continuity",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การแยกความสนใจเชิงความหมายระหว่างฉากช่วยให้พื้นหลังเปลี่ยนได้โดยไม่กระทบต่อวัตถุหลัก",
-      "url": "https://arxiv.org/pdf/2611.09960v1",
-      "title": "SceneShifter: Training-free Multi-Scene Temporal Control for Audio-driven Human Animation"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "visual_design",
-      "topic": "prompting text-to-image models for continuity",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "กลไก sliding‑window ทำให้โมเดลสูญเสียบริบทย้อนหลังและอาจทำให้สี/รูปร่างเปลี่ยนแปลง",
-      "url": "https://arxiv.org/pdf/2609.34606v1",
-      "title": "WorldAttention: An Efficient Attention Architecture for Interactive Video World Models"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "visual_design",
-      "topic": "prompting text-to-image models for continuity",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การใช้เฟรมอ้างอิงคงที่ช่วยลดการเปลี่ยนแปลงอัตลักษณ์ในวิดีโอยาว",
-      "url": "https://arxiv.org/pdf/2612.15158v1",
-      "title": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "story_director",
-      "topic": "avoiding generic AI-sounding writing",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "คลิฟแฮงเกอร์ต้องสร้างความสงสัยด้วยภาพหรือเหตุการณ์ที่ชัดเจน ไม่ใช่คำบรรยายทั่วไป",
-      "url": "https://en.wikipedia.org/wiki/Cliffhanger",
-      "title": "Cliffhanger"
-    },
-    {
-      "date": "2026-12-28",
-      "agent": "story_director",
-      "topic": "avoiding generic AI-sounding writing",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การเขียนด้วยข้อจำกัด (constraint‑based) ทำให้ต้องเลือกคำและเสียงที่เฉพาะเจาะจง ลดความเป็น AI ที่คลุมเครือ",
-      "url": "https://doi.org/10.30707/etd2015.mishra.s",
-      "title": "The Storm Still Echoes: Suspense and Ambivalence as a Way of Life"
     }
   ],
   "pending": [
@@ -771,6 +771,33 @@
         "https://en.wikipedia.org/wiki/Auditory_masking"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-049",
+      "role": "head_producer",
+      "created": "2026-12-30",
+      "lesson_en": "Add a framing checklist item to the pre‑production script",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยลดข้อผิดพลาดกรอบภาพที่สำคัญ",
+      "evidence": [
+        "https://www.youtube.com/shorts/4SUzDNBrk3Y"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-050",
+      "role": "research",
+      "created": "2026-12-30",
+      "lesson_en": "Add source‑verification badge to research docs",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ทำให้ผู้ทำวิจัยเห็นแหล่งที่ผ่านการตรวจสอบอย่างชัดเจน",
+      "evidence": [
+        "https://doi.org/10.5281/zenodo.23963660",
+        "https://doi.org/10.17605/osf.io/d76eg"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -982,28 +1009,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-050",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "เพิ่มการตรวจสอบ VMAF จะลดจำนวนการแก้ไขภาพที่มี artefacts ลง 30%",
-      "metric": "อัตราการรีวิวที่ต้องแก้ไขหลังตรวจสอบ",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-051",
-      "role": "analytics",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a guardrail metric reduces the false‑positive rate of experiment conclusions",
-      "metric": "False‑positive rate (percentage of experiments later flagged for review)",
-      "min_n": 30,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-052",
       "role": "head_producer",
       "status": "designed",
@@ -1087,6 +1092,28 @@
       "type": "design_only",
       "hypothesis": "Key sound cues that are at least 3 dB louder than background are heard by >90% of viewers.",
       "metric": "Percentage of viewers reporting hearing the cue",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-060",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a framing checklist at the start of each shoot will reduce P2 framing errors by at least 50%",
+      "metric": "Number of stories with P2 issues",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-061",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a lateral‑reading checklist increases the correct citation rate",
+      "metric": "Percentage of citations verified as correct",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1250,7 +1277,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

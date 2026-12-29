@@ -136,6 +136,10 @@
         {
           "date": "2026-12-29",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-30",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -356,6 +360,10 @@
         {
           "date": "2026-12-29",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-30",
+          "why": "RuntimeError: HTTP 408 from /3324ee5148cd6a74bb467388844d6093/ai/run/@cf/meta/llama-4-scout-17b-16e-instruct: {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (4747bd"
         }
       ]
     },
@@ -972,6 +980,34 @@
       "baseline": "Current mix with +1.5 dB offset",
       "variant": "+3 dB offset",
       "metric": "Percentage of viewers reporting hearing the cue",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-060",
+      "role": "head_producer",
+      "created": "2026-12-30",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a framing checklist at the start of each shoot will reduce P2 framing errors by at least 50%",
+      "factor": "presence of framing checklist",
+      "baseline": "Current P2 error rate (4/6 stories)",
+      "variant": "Checklist used in 5 new shoots",
+      "metric": "Number of stories with P2 issues",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-061",
+      "role": "research",
+      "created": "2026-12-30",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a lateral‑reading checklist increases the correct citation rate",
+      "factor": "Checklist presence",
+      "baseline": "Current workflow without checklist",
+      "variant": "Workflow with a brief lateral‑reading checklist",
+      "metric": "Percentage of citations verified as correct",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

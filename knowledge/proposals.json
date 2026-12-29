@@ -679,6 +679,33 @@
         "https://en.wikipedia.org/wiki/Auditory_masking"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-049",
+      "role": "head_producer",
+      "created": "2026-12-30",
+      "lesson_en": "Add a framing checklist item to the pre‑production script",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "ช่วยลดข้อผิดพลาดกรอบภาพที่สำคัญ",
+      "evidence": [
+        "https://www.youtube.com/shorts/4SUzDNBrk3Y"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-050",
+      "role": "research",
+      "created": "2026-12-30",
+      "lesson_en": "Add source‑verification badge to research docs",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ทำให้ผู้ทำวิจัยเห็นแหล่งที่ผ่านการตรวจสอบอย่างชัดเจน",
+      "evidence": [
+        "https://doi.org/10.5281/zenodo.23963660",
+        "https://doi.org/10.17605/osf.io/d76eg"
+      ],
+      "status": "pending"
     }
   ]
 }

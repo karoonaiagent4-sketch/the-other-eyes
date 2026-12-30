@@ -706,6 +706,19 @@
         "https://doi.org/10.17605/osf.io/d76eg"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-051",
+      "role": "visual_design",
+      "created": "2026-12-31",
+      "lesson_en": "Add a checklist entry for low-angle POV with required camera height and framing",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "มุมมองต่ำทำให้สัตว์ขนาดเล็กเต็มเฟรมและสีเปลี่ยนเด่นชัดขึ้น",
+      "evidence": [
+        "https://openalex.org/W7222370305"
+      ],
+      "status": "pending"
     }
   ]
 }

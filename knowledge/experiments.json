@@ -140,6 +140,10 @@
         {
           "date": "2026-12-30",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2026-12-31",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -364,6 +368,10 @@
         {
           "date": "2026-12-30",
           "why": "RuntimeError: HTTP 408 from /3324ee5148cd6a74bb467388844d6093/ai/run/@cf/meta/llama-4-scout-17b-16e-instruct: {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (4747bd"
+        },
+        {
+          "date": "2026-12-31",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -1008,6 +1016,48 @@
       "baseline": "Current workflow without checklist",
       "variant": "Workflow with a brief lateral‑reading checklist",
       "metric": "Percentage of citations verified as correct",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-062",
+      "role": "analytics",
+      "created": "2026-12-31",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a minimum sample‑size check before publishing a video will increase average view duration.",
+      "factor": "presence of minimum sample‑size check (yes/no)",
+      "baseline": "current workflow without sample‑size check",
+      "variant": "workflow with enforced minimum sample‑size check",
+      "metric": "averageViewDuration",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-063",
+      "role": "story_director",
+      "created": "2026-12-31",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a distinct protagonist sound cue in every shot will raise average watch time by at least 5%",
+      "factor": "Presence of per‑shot protagonist sound cue",
+      "baseline": "Current videos without consistent protagonist sounds",
+      "variant": "Videos where each shot contains a clear sound made by the protagonist or its contact",
+      "metric": "Average watch time (% change)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-064",
+      "role": "visual_design",
+      "created": "2026-12-31",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Low-angle POV (camera height 2 cm above ground) makes octopus color change more noticeable than eye‑level POV",
+      "factor": "Camera height (low-angle vs eye‑level)",
+      "baseline": "Eye‑level shot (camera at protagonist eye height)",
+      "variant": "Low-angle shot (camera 2 cm above ground, protagonist fills central safe area)",
+      "metric": "Measured ΔE contrast of color change and viewer recall score",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

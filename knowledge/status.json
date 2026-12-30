@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 02:37 (Asia/Bangkok)",
-  "last_daily": "2026-12-30",
+  "updated": "2026-12-31 02:37 (Asia/Bangkok)",
+  "last_daily": "2026-12-31",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -38,36 +38,36 @@
     },
     "story_director": {
       "name": "Story Director",
-      "topic": "avoiding generic AI-sounding writing",
-      "last": "2026-12-28",
+      "topic": "non-human point of view as a story engine",
+      "last": "2026-12-31",
       "mode": "learned",
       "why": null,
-      "entries": 21,
+      "entries": 24,
       "by_reliability": {
         "low": 0,
-        "medium": 5,
-        "high": 16
+        "medium": 6,
+        "high": 18
       },
-      "topics_covered": 7,
+      "topics_covered": 8,
       "topics_total": 8,
       "proposals": 7,
       "applied": 1
     },
     "visual_design": {
       "name": "Visual Design Agent",
-      "topic": "prompting text-to-image models for continuity",
-      "last": "2026-12-28",
+      "topic": "low-angle and small-creature POV framing",
+      "last": "2026-12-31",
       "mode": "learned",
       "why": null,
-      "entries": 17,
+      "entries": 20,
       "by_reliability": {
         "low": 0,
-        "medium": 11,
-        "high": 6
+        "medium": 13,
+        "high": 7
       },
-      "topics_covered": 7,
+      "topics_covered": 8,
       "topics_total": 8,
-      "proposals": 7,
+      "proposals": 8,
       "applied": 1
     },
     "editing_sound": {
@@ -140,17 +140,17 @@
     },
     "analytics": {
       "name": "Analytics Agent",
-      "topic": "root cause analysis",
-      "last": "2026-12-27",
+      "topic": "turning metrics into actions",
+      "last": "2026-12-31",
       "mode": "learned",
       "why": null,
-      "entries": 15,
+      "entries": 18,
       "by_reliability": {
         "low": 0,
         "medium": 4,
-        "high": 11
+        "high": 14
       },
-      "topics_covered": 5,
+      "topics_covered": 6,
       "topics_total": 6,
       "proposals": 5,
       "applied": 1
@@ -173,8 +173,98 @@
       "applied": 1
     }
   },
-  "kb_total": 169,
+  "kb_total": 178,
   "kb_recent": [
+    {
+      "date": "2026-12-31",
+      "agent": "visual_design",
+      "topic": "low-angle and small-creature POV framing",
+      "reliability": "medium",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การควบคุมกล้องในโมเดลโลกเสมือนทำให้มุมมองคงที่และเพิ่มการมองเห็นของวัตถุขนาดเล็ก",
+      "url": "https://arxiv.org/pdf/2608.29910v1",
+      "title": "Matrix-Game 3.5: Enhancing Real-Time Streaming Interactive World Models with Patch Memory"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "visual_design",
+      "topic": "low-angle and small-creature POV framing",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "ช่วง Golden hour ให้แสงสีอุ่นและอ่อน ทำให้ความแตกต่างของสีเด่นขึ้น",
+      "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+      "title": "Golden hour (photography)"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "visual_design",
+      "topic": "low-angle and small-creature POV framing",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การจัดองค์ประกอบภาพโดยใช้มุมมองต่ำช่วยให้ผู้ชมมองไปที่วัตถุเล็ก ๆ อย่างชัดเจน",
+      "url": "https://openalex.org/W7222370305",
+      "title": "COMPOSING, FRAMING, SEQUENCING: HOW PALAEOART DIRECTED THE VIEWER'S EYE"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "story_director",
+      "topic": "non-human point of view as a story engine",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ประสบการณ์การเดินทางในเรื่องราวขึ้นกับการกระตุ้นประสาทสัมผัสหลายแบบ",
+      "url": "https://openalex.org/W2615918254",
+      "title": "The Phenomenological Experience Of Narrative Transportation"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "story_director",
+      "topic": "non-human point of view as a story engine",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การถ่ายภาพจากมุมมองของตัวละครทำให้ผู้ชมเห็นสิ่งที่ตัวละครเห็นโดยตรง",
+      "url": "https://en.wikipedia.org/wiki/Point-of-view_shot",
+      "title": "Point-of-view shot"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "story_director",
+      "topic": "non-human point of view as a story engine",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การเล่าเรื่องจากมุมมองช่วยให้ผู้ชมรู้สึกดื่มด่ำและมีส่วนร่วมมากขึ้น",
+      "url": "https://doi.org/10.14293/pr2199.000068.v1",
+      "title": "Narrative transportation, identification, and storytelling in environmental (science) communication: Immersing audiences in a story."
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "analytics",
+      "topic": "turning metrics into actions",
+      "reliability": "high",
+      "evidence_type": "hypothesis",
+      "key_point_th": "การใช้กฎตัวแปรเดียวช่วยลดความสับสนในผลการทดลอง",
+      "url": "https://doi.org/10.48550/arxiv.1710.08217",
+      "title": "Democratizing online controlled experiments at Booking.com"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "analytics",
+      "topic": "turning metrics into actions",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ความแตกต่างเล็กน้อยของเมตริก (ระดับเศษเปอร์เซ็นต์) อาจส่งผลต่อรายได้อย่างมหาศาล",
+      "url": "https://doi.org/10.1145/2433396.2433413",
+      "title": "Improving the sensitivity of online controlled experiments by utilizing pre-experiment data"
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "analytics",
+      "topic": "turning metrics into actions",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การออกแบบเมตริกที่เหมาะสมและมีเกณฑ์ป้องกันเป็นพื้นฐานของการทดลองที่เชื่อถือได้",
+      "url": "https://doi.org/10.1145/3366424.3383117",
+      "title": "Challenges, Best Practices and Pitfalls in Evaluating Results of Online Controlled Experiments"
+    },
     {
       "date": "2026-12-30",
       "agent": "research",
@@ -204,96 +294,6 @@
       "key_point_th": "การเข้าถึงข้อมูลง่ายไม่ได้หมายความว่าข้อมูลถูกต้อง",
       "url": "https://doi.org/10.5281/zenodo.23963660",
       "title": "Teaching Young People to Evaluate Information in the Digital Age"
-    },
-    {
-      "date": "2026-12-30",
-      "agent": "head_producer",
-      "topic": "team quality standards and review loops",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้คุณสมบัติการตรวจสอบคลิปในแอปเพื่อคัดกรองกรอบภาพ",
-      "url": "https://www.youtube.com/shorts/4SUzDNBrk3Y",
-      "title": "New! YouTube Create gets a built-in camera"
-    },
-    {
-      "date": "2026-12-30",
-      "agent": "head_producer",
-      "topic": "team quality standards and review loops",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ใช้ทฤษฎีดนตรีออกแบบเสียงหลักให้เด่นชัด",
-      "url": "https://doi.org/10.1093/mts/mtae027",
-      "title": "Music Theory Influencing: The Content Creator “Musicpreneur”"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "post_production_review",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การบิดเบือนชั่วคราวในสัญญาณทำให้คุณภาพรับรู้ลดลง",
-      "url": "https://openalex.org/W162139452",
-      "title": "Video quality assessment based on motion models"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "post_production_review",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ความแตกต่างเชิงรับรู้ของระดับเสียงมีขีดจำกัดที่ผู้ชมสามารถสังเกตได้",
-      "url": "https://doi.org/10.1109/tbc.2016.2570022",
-      "title": "Perceptual Quality Driven Frame-Rate Selection (PQD-FRS) for High-Frame-Rate Video"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "post_production_review",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การมาสก์เสียงทำให้เสียงสำคัญถูกบดบังเมื่ออยู่ใกล้เสียงอื่นที่ดังกว่า",
-      "url": "https://en.wikipedia.org/wiki/Auditory_masking",
-      "title": "Auditory masking"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "editing_sound",
-      "topic": "subtitle and caption design for phones",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "ขนาดข้อความที่ใหญ่พอจะช่วยให้สมองประมวลผลได้ง่ายขึ้น",
-      "url": "https://doi.org/10.3390/bs16050639",
-      "title": "Rethinking Naturalistic Movie Neuroimaging Through Film Form"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "editing_sound",
-      "topic": "subtitle and caption design for phones",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "Vegas Pro 2027.0.2 มีฟีเจอร์ปรับข้อความให้คมชัดขึ้น",
-      "url": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
-      "title": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "final_qc",
-      "topic": "QC checklist design",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ต้องตรวจสอบสื่อสังเคราะห์เพื่อหลีกเลี่ยง deepfake",
-      "url": "https://en.wikipedia.org/wiki/Deepfake",
-      "title": "Deepfake"
-    },
-    {
-      "date": "2026-12-29",
-      "agent": "final_qc",
-      "topic": "QC checklist design",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ต้องเพิ่มขั้นตอนเปิดเผยเนื้อหา AI ในเช็คลิสต์",
-      "url": "https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/",
-      "title": "Emily D. Baker on the power of live streaming and memberships"
     }
   ],
   "pending": [
@@ -798,6 +798,19 @@
         "https://doi.org/10.17605/osf.io/d76eg"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-051",
+      "role": "visual_design",
+      "created": "2026-12-31",
+      "lesson_en": "Add a checklist entry for low-angle POV with required camera height and framing",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "มุมมองต่ำทำให้สัตว์ขนาดเล็กเต็มเฟรมและสีเปลี่ยนเด่นชัดขึ้น",
+      "evidence": [
+        "https://openalex.org/W7222370305"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -1009,39 +1022,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-052",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a larger quota buffer reduces missed quota days",
-      "metric": "stories completed without quota breach",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-053",
-      "role": "research",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a brief lateral‑reading prompt before the video will increase average watch time.",
-      "metric": "Average watch time (seconds) per viewer.",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-054",
-      "role": "learning",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding an automated rubric check before human review will increase issue detection rate by at least 30%",
-      "metric": "% of known issues detected in post‑production review",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-055",
       "role": "story_director",
       "status": "designed",
@@ -1114,6 +1094,39 @@
       "type": "design_only",
       "hypothesis": "Adding a lateral‑reading checklist increases the correct citation rate",
       "metric": "Percentage of citations verified as correct",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-062",
+      "role": "analytics",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a minimum sample‑size check before publishing a video will increase average view duration.",
+      "metric": "averageViewDuration",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-063",
+      "role": "story_director",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a distinct protagonist sound cue in every shot will raise average watch time by at least 5%",
+      "metric": "Average watch time (% change)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-064",
+      "role": "visual_design",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Low-angle POV (camera height 2 cm above ground) makes octopus color change more noticeable than eye‑level POV",
+      "metric": "Measured ΔE contrast of color change and viewer recall score",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1277,7 +1290,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,
@@ -1356,7 +1369,7 @@
     "ok": 37,
     "error": 2,
     "errors": {
-      "cf_changelog": "ParseError: no element found: line 9669, column 102",
+      "cf_changelog": "ParseError: no element found: line 9669, column 66",
       "search_central": "HTTPError: HTTP Error 404: Not Found"
     }
   },

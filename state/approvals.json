@@ -2854,20 +2854,52 @@
       }
     },
     "CX-035:youtube": {
-      "status": "QUEUED",
+      "status": "PUBLISHED",
       "slot": "2026-12-31T12:00:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "763ebd39b8aed0dbd02b523d6e60435177553d2d0432aa775a8d35f50563432c",
       "requestId": "APR-20261231-1",
-      "movedFromProposed": false
+      "movedFromProposed": false,
+      "platformId": "SFD-DuZIqfc",
+      "url": "https://www.youtube.com/watch?v=SFD-DuZIqfc",
+      "doneAt": "2026-12-31T12:00:33.404Z",
+      "evidence": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      }
     },
     "CX-035:facebook": {
-      "status": "QUEUED",
+      "status": "PUBLISHED",
       "slot": "2026-12-31T12:00:00.000Z",
-      "attempts": 0,
+      "attempts": 1,
       "assetHash": "763ebd39b8aed0dbd02b523d6e60435177553d2d0432aa775a8d35f50563432c",
       "requestId": "APR-20261231-1",
-      "movedFromProposed": false
+      "movedFromProposed": false,
+      "platformId": "2125195484866471",
+      "url": "https://www.facebook.com/reel/2125195484866471/",
+      "doneAt": "2026-12-31T12:01:02.030Z",
+      "evidence": {
+        "video_status": "processing",
+        "processing_progress": 0,
+        "uploading_phase": {
+          "status": "complete",
+          "bytes_transferred": 10370566
+        },
+        "processing_phase": {
+          "status": "in_progress"
+        },
+        "publishing_phase": {
+          "status": "not_started"
+        },
+        "copyright_check_status": {
+          "status": "in_progress"
+        }
+      }
     }
   },
   "log": [
@@ -5051,6 +5083,20 @@
       "key": "CX-034:facebook",
       "status": "PUBLISHED",
       "id": "1235534768816538"
+    },
+    {
+      "at": "2026-12-31T12:00:33.404Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "CX-035:youtube",
+      "status": "PUBLISHED",
+      "id": "SFD-DuZIqfc"
+    },
+    {
+      "at": "2026-12-31T12:01:02.030Z",
+      "event": "PUBLISH_ATTEMPT",
+      "key": "CX-035:facebook",
+      "status": "PUBLISHED",
+      "id": "2125195484866471"
     }
   ],
   "paused": false,

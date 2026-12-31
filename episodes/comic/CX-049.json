@@ -1,0 +1,358 @@
+{
+ "id": "CX-049",
+ "series": "BOWL VIEW",
+ "issue": "#2",
+ "animal": "goldfish",
+ "topic": "driving",
+ "premise": "A GOLDFISH'S REPORT: THE PARKING TEST",
+ "title": "My goldfish can drive better than me #Shorts",
+ "description": "Bowl View, issue two: the human failed her driving test for the third time. The goldfish has a licence. Sort of.",
+ "synopsis_th": "คนสอบขับรถตกเป็นครั้งที่สามเพราะถอยจอดไม่เป็น ปลาทองเลยโชว์วิธีเลี้ยว จนเธอสอบผ่านครั้งที่สี่ เกร็ด: นักวิทยาศาสตร์ฝึกปลาทองให้ขับรถถังติดล้อไปหาเป้าหมายได้",
+ "hashtags": [
+  "#Bowlview",
+  "#goldfish",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bowl view",
+ "hook": "FAILED\nAGAIN?!",
+ "lines": [
+  "My human failed her driving test. Third time. Parking.",
+  "I'm her goldfish. I can drive.",
+  "Real fact at the end.",
+  "Forward. Back. Forward. Bump.",
+  "She studies the book in the kitchen. Still confused.",
+  "So I show her. Steer left. Little turn. Done.",
+  "She tries again. Fourth time. She passes!",
+  "Coach of the year.",
+  "Real fact: scientists taught goldfish to drive a tank on wheels to a target.",
+  "Really. Last week,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Scientists taught goldfish to drive",
+   "a tank on wheels to a target."
+  ],
+  "cite": "Givon et al. (2022), Behavioural Brain Research 419: 113711"
+ },
+ "sources": [
+  "Givon, S., Samina, M., Ben-Shahar, O. & Segev, R. (2022). From fish out of water to new insights on navigation mechanisms in animals. Behavioural Brain Research 419: 113711. Summary: https://www.npr.org/2022/01/11/1072095219/goldfish-driving-car-israel-study"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "FORWARD",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "BUMP!",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "STILL CONFUSED.",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 1.0,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "STEER LEFT.",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "TEST: PASSED",
+     "x": 330,
+     "y": 520,
+     "bg": "yel",
+     "from": 6,
+     "dt": 1.0
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "COACH OF THE YEAR.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "goldfish",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "book"
+     }
+    },
+    {
+     "kind": "goldfish",
+     "x": 790,
+     "y": 965,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

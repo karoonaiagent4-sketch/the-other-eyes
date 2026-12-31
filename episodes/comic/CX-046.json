@@ -1,0 +1,355 @@
+{
+ "id": "CX-046",
+ "series": "MOO MINUTES",
+ "issue": "#2",
+ "animal": "cow",
+ "topic": "names",
+ "premise": "A COW'S REPORT: HEY, YOU",
+ "title": "The new farmhand learns my cow's name #Shorts",
+ "description": "Moo Minutes, issue two: the new farmhand calls every cow 'hey, you'. Nobody moves. Daisy is waiting for her name.",
+ "synopsis_th": "คนงานฟาร์มคนใหม่เรียกวัวทุกตัวว่า เฮ้ แก ไม่มีวัวตัวไหนขยับ จนเขาอ่านป้ายแล้วเรียกชื่อเดซี่ วัวถึงเดินมา เกร็ด: ฟาร์มที่เรียกวัวด้วยชื่อรายงานว่าได้นมมากกว่า",
+ "hashtags": [
+  "#Moominutes",
+  "#cow",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more moo minutes",
+ "hook": "HEY, YOU?\nSERIOUSLY?!",
+ "lines": [
+  "The new farmhand calls every cow: hey, you.",
+  "I'm a cow. My name is Daisy.",
+  "Real fact at the end.",
+  "Hey you, move. Hey you, eat. Hey you.",
+  "Nobody moves. He sighs.",
+  "So I wait. For my real name.",
+  "He reads the tags. Good morning, Daisy. I come.",
+  "Manners.",
+  "Real fact: farms that call cows by name reported more milk.",
+  "Names matter. On his first day,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Farms that call cows by name",
+   "reported more milk."
+  ],
+  "cite": "Bertenshaw & Rowlinson (2009), Anthrozoos 22(1): 59-69"
+ },
+ "sources": [
+  "Bertenshaw, C. & Rowlinson, P. (2009). Exploring stock managers' perceptions of the human-animal relationship on dairy farms and an association with milk production. Anthrozoos 22(1): 59-69. https://doi.org/10.2752/175303708X390473"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1040,
+     "s": 1.2,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "HEY YOU!",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "HEY YOU!!",
+     "x": 720,
+     "y": 660,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "SIGH.",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "WAITING.",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "text",
+     "s": "DAISY!",
+     "x": 540,
+     "y": 480,
+     "size": 80,
+     "color": "yel",
+     "from": 6,
+     "dt": 0.6,
+     "pop": true
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "MANNERS.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cow",
+     "x": 540,
+     "y": 1170,
+     "s": 1.02,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "cow",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

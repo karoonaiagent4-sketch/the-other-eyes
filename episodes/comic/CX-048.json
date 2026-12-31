@@ -1,0 +1,381 @@
+{
+ "id": "CX-048",
+ "series": "STABLE TALK",
+ "issue": "#2",
+ "animal": "horse",
+ "topic": "moods",
+ "premise": "A HORSE'S REPORT: YESTERDAY'S FROWN",
+ "title": "My horse remembered my bad mood #Shorts",
+ "description": "Stable Talk, issue two: the human was grumpy at the stable yesterday. Today she's all smiles. The horse has a good memory.",
+ "synopsis_th": "เมื่อวานคนมาคอกม้าด้วยหน้าบึ้ง วันนี้ยิ้มแย้มพร้อมแครอท แต่ม้ายังถอยหนึ่งก้าวเพราะจำได้ เกร็ด: ม้าจำสีหน้าโกรธหรือยิ้มของคนได้หลายชั่วโมงต่อมา",
+ "hashtags": [
+  "#Stabletalk",
+  "#horse",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more stable talk",
+ "hook": "ALL SMILES\nNOW?!",
+ "lines": [
+  "My human came to the stable angry yesterday. Today she's all smiles.",
+  "I'm her horse. I remember yesterday.",
+  "Real fact at the end.",
+  "Yesterday: big frown. Loud voice.",
+  "Today: carrots and a happy hello.",
+  "So I take one slow step back. Just checking.",
+  "She says sorry. Gives me two more carrots.",
+  "Forgiven.",
+  "Real fact: horses remember a person's angry or happy face hours later.",
+  "Smile more. Because one morning,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Horses remember a person's angry",
+   "or happy face hours later."
+  ],
+  "cite": "Proops et al. (2018), Current Biology 28: 1428-1432"
+ },
+ "sources": [
+  "Proops, L., Grounds, K., Smith, A. V. & McComb, K. (2018). Animals remember previous facial expressions that specific humans have exhibited. Current Biology 28(9): 1428-1432. https://www.sussex.ac.uk/broadcast/read/44626"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "carrot",
+     "x": 560,
+     "y": 1100,
+     "s": 0.6
+    },
+    {
+     "kind": "horse",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "horse",
+     "x": 540,
+     "y": 1040,
+     "s": 1.2,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "horse",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "YESTERDAY",
+     "x": 330,
+     "y": 520,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "carrot",
+     "x": 560,
+     "y": 1100,
+     "s": 0.6
+    },
+    {
+     "kind": "horse",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "TODAY",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.2,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "horse",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "JUST CHECKING.",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "carrot",
+     "x": 560,
+     "y": 1100,
+     "s": 0.6
+    },
+    {
+     "kind": "carrot",
+     "x": 620,
+     "y": 1140,
+     "s": 0.6
+    },
+    {
+     "kind": "text",
+     "s": "SORRY!",
+     "x": 330,
+     "y": 480,
+     "size": 70,
+     "color": "yel",
+     "from": 6,
+     "dt": 0.4,
+     "pop": true
+    },
+    {
+     "kind": "horse",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "horse",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "FORGIVEN.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "horse",
+     "x": 540,
+     "y": 1170,
+     "s": 1.02,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.85,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "carrot",
+     "x": 560,
+     "y": 1100,
+     "s": 0.6
+    },
+    {
+     "kind": "horse",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

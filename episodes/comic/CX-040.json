@@ -1,0 +1,402 @@
+{
+ "id": "CX-040",
+ "series": "SKY WATCH",
+ "issue": "#2",
+ "animal": "crow",
+ "topic": "accidents",
+ "premise": "A CROW'S REPORT: THE RING IN THE VASE",
+ "title": "A crow gets my ring out of the vase #Shorts",
+ "description": "Sky Watch, issue two: the human drops her ring into a tall vase of water. The crow on the window knows an old trick.",
+ "synopsis_th": "คนทำแหวนตกลงไปในแจกันทรงสูงที่มีน้ำ มือล้วงไม่ถึง อีกาเลยหย่อนก้อนกรวดลงไปจนน้ำสูงขึ้น เกร็ด: อีกาหย่อนหินลงน้ำเพื่อให้น้ำสูงขึ้นจนถึงอาหาร",
+ "hashtags": [
+  "#Skywatch",
+  "#crow",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more sky watch",
+ "hook": "IT'S IN\nTHE VASE?!",
+ "lines": [
+  "My human dropped her ring into a tall vase of water.",
+  "I'm the crow on her window. I can fix that.",
+  "Real fact at the end.",
+  "Her hand won't fit. Her fork is too short.",
+  "She says: I'll have to break it.",
+  "So I drop pebbles in. One. Two. Three.",
+  "The water rises. She can reach it now.",
+  "Vase saved.",
+  "Real fact: crows drop stones into water to raise it and reach food.",
+  "Call a crow. Because yesterday,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Crows drop stones into water",
+   "to raise it and reach food."
+  ],
+  "cite": "Jelbert et al. (2014), PLOS ONE 9(3): e92895"
+ },
+ "sources": [
+  "Jelbert, S. A. et al. (2014). Using the Aesop's Fable paradigm to investigate causal understanding of water displacement by New Caledonian crows. PLOS ONE 9(3): e92895. https://doi.org/10.1371/journal.pone.0092895"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 600,
+     "y": 1040,
+     "s": 0.6,
+     "kw": {
+      "label": "VASE"
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 820,
+     "y": 1000,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 600,
+     "y": 1040,
+     "s": 0.6,
+     "kw": {
+      "label": "VASE"
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 820,
+     "y": 1000,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "HAND: NO",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "FORK: NO",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.3,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 820,
+     "y": 1000,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "BREAK IT?",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "pebble",
+     "x": 760,
+     "y": 1380,
+     "s": 0.8
+    }
+   ],
+   "sticker": {
+    "text": "PLINK!",
+    "at": 5,
+    "dt": 1.2,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 600,
+     "y": 1040,
+     "s": 0.6,
+     "kw": {
+      "label": "VASE"
+     }
+    },
+    {
+     "kind": "text",
+     "s": "GOT IT!",
+     "x": 540,
+     "y": 480,
+     "size": 70,
+     "color": "yel",
+     "from": 6,
+     "dt": 1.0,
+     "pop": true
+    },
+    {
+     "kind": "crow",
+     "x": 820,
+     "y": 1000,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "VASE SAVED.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "crow",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 600,
+     "y": 1040,
+     "s": 0.6,
+     "kw": {
+      "label": "VASE"
+     }
+    },
+    {
+     "kind": "crow",
+     "x": 820,
+     "y": 1000,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

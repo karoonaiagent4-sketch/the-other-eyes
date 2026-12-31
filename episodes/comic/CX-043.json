@@ -1,0 +1,379 @@
+{
+ "id": "CX-043",
+ "series": "CHEEK REPORT",
+ "issue": "#2",
+ "animal": "hamster",
+ "topic": "sleep",
+ "premise": "A HAMSTER'S REPORT: THE NIGHT SHIFT",
+ "title": "My hamster starts his day when I go to bed #Shorts",
+ "description": "Cheek Report, issue two: the human goes to bed at ten. That is exactly when the hamster's day begins.",
+ "synopsis_th": "คนเข้านอนตอนสี่ทุ่ม ซึ่งเป็นเวลาที่หนูแฮมสเตอร์เริ่มวิ่งวงล้อเสียงดัง สุดท้ายคนซื้อวงล้อแบบเงียบ เกร็ด: หนูแฮมสเตอร์ตื่นตัวมากที่สุดตอนกลางคืน",
+ "hashtags": [
+  "#Cheekreport",
+  "#hamster",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more cheek report",
+ "hook": "WHO'S\nSQUEAKING?!",
+ "lines": [
+  "My human goes to bed at ten. That's when my day starts.",
+  "I'm her hamster. Night shift is my shift.",
+  "Real fact at the end.",
+  "She turns off the light. I start my wheel.",
+  "Squeak. Squeak. Squeak. She covers her ears.",
+  "So I run faster. Big run tonight.",
+  "She buys a silent wheel. Now we both win.",
+  "Good night.",
+  "Real fact: hamsters are mostly active at night, while you sleep.",
+  "Sleep tight, human. Every night,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Hamsters are mostly active",
+   "at night, while you sleep."
+  ],
+  "cite": "RSPCA, 'Understanding hamster behaviour'"
+ },
+ "sources": [
+  "RSPCA. Understanding hamster behaviour. https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/behaviour"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "pillow",
+     "x": 330,
+     "y": 1080,
+     "s": 0.7
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "LIGHTS: OFF",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "WHEEL: ON",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.3,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "SQUEAK!",
+     "x": 700,
+     "y": 560,
+     "from": 4,
+     "dt": 0.2,
+     "bg": "red"
+    },
+    {
+     "kind": "tag",
+     "s": "SQUEAK!",
+     "x": 760,
+     "y": 680,
+     "from": 4,
+     "dt": 0.8,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "FASTER!",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "SILENT WHEEL",
+     "x": 760,
+     "y": 1100,
+     "bg": "cyan",
+     "from": 6,
+     "dt": 0.4
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "GOOD NIGHT.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "hamster",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "room",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "blink",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "pillow",
+     "x": 330,
+     "y": 1080,
+     "s": 0.7
+    },
+    {
+     "kind": "hamster",
+     "x": 850,
+     "y": 1300,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

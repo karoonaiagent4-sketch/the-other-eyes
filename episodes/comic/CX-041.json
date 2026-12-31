@@ -1,0 +1,355 @@
+{
+ "id": "CX-041",
+ "series": "POND POST",
+ "issue": "#2",
+ "animal": "duck",
+ "topic": "sleep",
+ "premise": "A DUCK'S REPORT: THE MISSED BUS STOP",
+ "title": "A duck teaches my human to nap on the bus #Shorts",
+ "description": "Pond Post, issue two: the human falls asleep on the bus and misses his stop. Again. The duck has a better system.",
+ "synopsis_th": "ผู้ชายหลับบนรถเมล์จนเลยป้ายทุกวัน เป็ดเลยโชว์วิธีหลับตาข้างเดียว เกร็ด: เป็ดหลับได้โดยใช้สมองครึ่งเดียว และลืมตาข้างหนึ่งไว้ระวังภัย",
+ "hashtags": [
+  "#Pondpost",
+  "#duck",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more pond post",
+ "hook": "MISSED HIS\nSTOP AGAIN?!",
+ "lines": [
+  "My human fell asleep on the bus. Again. Missed his stop.",
+  "I'm a duck. I sleep with one eye open.",
+  "Real fact at the end.",
+  "He sets an alarm. He sleeps right through it.",
+  "He wakes up at the last stop. Again.",
+  "So I show him. One eye shut. One eye watching.",
+  "He tries it. Both eyes close in five seconds.",
+  "Humans.",
+  "Real fact: ducks can sleep with half the brain, keeping one eye open.",
+  "Practice, human. Tomorrow morning,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Ducks can sleep with half the brain,",
+   "keeping one eye open."
+  ],
+  "cite": "Rattenborg, Lima & Amlaner (1999), Nature 397: 397-398"
+ },
+ "sources": [
+  "Rattenborg, N. C., Lima, S. L. & Amlaner, C. J. (1999). Half-awake to the risk of predation. Nature 397: 397-398. https://doi.org/10.1038/17037"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 820,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 820,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "ALARM: 7:00",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "ZZZ",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.3,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 820,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "LAST STOP.",
+     "x": 360,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "ONE EYE ON.",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "text",
+     "s": "ZZZ...",
+     "x": 360,
+     "y": 480,
+     "size": 70,
+     "color": "white",
+     "from": 6,
+     "dt": 1.2,
+     "pop": true
+    },
+    {
+     "kind": "duck",
+     "x": 820,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "HUMANS.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "duck",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "street",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "duck",
+     "x": 820,
+     "y": 1330,
+     "s": 0.45,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

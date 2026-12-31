@@ -1,0 +1,419 @@
+{
+ "id": "CX-047",
+ "series": "FARM FILES",
+ "issue": "#2",
+ "animal": "goat",
+ "topic": "asking for help",
+ "premise": "A GOAT'S REPORT: THE STUCK JAR",
+ "title": "My goat knows how to ask for help #Shorts",
+ "description": "Farm Files, issue two: the human fights a jar lid for an hour and won't ask anyone. The goat shows her how it's done.",
+ "synopsis_th": "คนพยายามเปิดฝาขวดอยู่ชั่วโมงหนึ่งแต่ไม่ยอมขอให้ใครช่วย แพะเลยทำให้ดูว่าแค่มองหาคนช่วยก็พอ เกร็ด: แพะจะหันมองคนเพื่อขอความช่วยเหลือเมื่อเจอโจทย์ยาก",
+ "hashtags": [
+  "#Farmfiles",
+  "#goat",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more farm files",
+ "hook": "AN HOUR?\nFOR ONE JAR?!",
+ "lines": [
+  "My human fought a jar lid for an hour. Alone.",
+  "I'm her goat. I'd just ask for help.",
+  "Real fact at the end.",
+  "She twists. She taps it. She twists again.",
+  "Her neighbor walks by. She says: I'm fine.",
+  "So I show her. I look at the neighbor. Then the jar.",
+  "He opens it in one second.",
+  "Teamwork.",
+  "Real fact: goats look at humans for help when a task is too hard.",
+  "Just ask. Because yesterday,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Goats look at humans for help",
+   "when a task is too hard."
+  ],
+  "cite": "Nawroth et al. (2016), Biology Letters 12: 20160283"
+ },
+ "sources": [
+  "Nawroth, C., Brett, J. M. & McElligott, A. G. (2016). Goats display audience-dependent human-directed gazing behaviour in a problem-solving task. Biology Letters 12: 20160283. https://www.qmul.ac.uk/news/latest-news/2016/se/could-goats-become-mans-best-friend.html"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 560,
+     "y": 1150,
+     "s": 0.5,
+     "kw": {
+      "label": "JAM"
+     }
+    },
+    {
+     "kind": "goat",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "goat",
+     "x": 540,
+     "y": 1040,
+     "s": 1.2,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 560,
+     "y": 1150,
+     "s": 0.5,
+     "kw": {
+      "label": "JAM"
+     }
+    },
+    {
+     "kind": "goat",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "TWIST",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "TAP TAP",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.0,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 780,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 4,
+     "dt": 0.4
+    },
+    {
+     "kind": "goat",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "I'M FINE.",
+     "x": 340,
+     "y": 520,
+     "from": 4,
+     "dt": 1.2,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "goat",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "LOOK. LOOK.",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 780,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 600,
+     "y": 1150,
+     "s": 0.5,
+     "kw": {
+      "label": "JAM",
+      "open": true
+     }
+    },
+    {
+     "kind": "text",
+     "s": "POP!",
+     "x": 600,
+     "y": 520,
+     "size": 80,
+     "color": "yel",
+     "from": 6,
+     "dt": 0.6,
+     "pop": true
+    },
+    {
+     "kind": "goat",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "goat",
+     "x": 540,
+     "y": 1000,
+     "s": 1.2,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "TEAMWORK.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "goat",
+     "x": 540,
+     "y": 1170,
+     "s": 1.02,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "jar",
+     "x": 560,
+     "y": 1150,
+     "s": 0.5,
+     "kw": {
+      "label": "JAM"
+     }
+    },
+    {
+     "kind": "goat",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "id": "CX-051",
+ "series": "TANK NOTES",
+ "issue": "#2",
+ "animal": "octopus",
+ "topic": "exercise",
+ "premise": "AN OCTOPUS'S REPORT: THREE HEARTS",
+ "title": "My octopus has more hearts than me #Shorts",
+ "description": "Tank Notes, issue two: the keeper runs up the stairs and clutches his chest. The octopus has hearts to spare.",
+ "synopsis_th": "ผู้ดูแลวิ่งขึ้นบันไดจนหอบแล้วบอกว่าหัวใจจะวาย ปลาหมึกยักษ์โบกมือแบบชิลๆ เพราะมีหัวใจสามดวง เกร็ด: ปลาหมึกยักษ์มีหัวใจสามดวงและเลือดสีฟ้า",
+ "hashtags": [
+  "#Tanknotes",
+  "#octopus",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more tank notes",
+ "hook": "MY HEART!\nMY HEART!",
+ "lines": [
+  "My keeper ran up the stairs. Now he says: my heart!",
+  "I'm an octopus. I have three hearts.",
+  "Real fact at the end.",
+  "He's out of breath. He holds his chest.",
+  "He says: one heart is not enough.",
+  "So I wave. Three hearts. Very relaxed.",
+  "He takes the lift next time. Smart.",
+  "Heart to heart.",
+  "Real fact: octopuses have three hearts and blue blood.",
+  "Pumping. This morning,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Octopuses have three hearts",
+   "and blue blood."
+  ],
+  "cite": "Smithsonian Magazine, 'Ten wild facts about octopuses'"
+ },
+ "sources": [
+  "Smithsonian Magazine (2013). Ten wild facts about octopuses: they have three hearts, big brains and blue blood. https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "PUFF",
+     "x": 360,
+     "y": 520,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "PUFF!",
+     "x": 460,
+     "y": 600,
+     "from": 3,
+     "dt": 1.0,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "1 HEART",
+     "x": 360,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "3 HEARTS.",
+    "at": 5,
+    "dt": 1.2,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "LIFT",
+     "x": 700,
+     "y": 560,
+     "bg": "cyan",
+     "from": 6,
+     "dt": 0.4
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "HEART TO HEART.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "octopus",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "aquarium",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "octopus",
+     "x": 820,
+     "y": 1250,
+     "s": 0.55,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

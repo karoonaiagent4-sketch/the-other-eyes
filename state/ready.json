@@ -1805,6 +1805,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-26T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-034",
+      "title": "A pigeon finds the puzzle piece in two seconds #Shorts",
+      "synopsis_th": "ผู้ชายหาชิ้นจิ๊กซอว์ชิ้นสุดท้ายอยู่ชั่วโมงหนึ่ง นกพิราบจิกให้ดูว่าอยู่ข้างรองเท้า เกร็ด: นกพิราบถูกฝึกให้แยกภาพเนื้อเยื่อมะเร็งเต้านมกับเนื้อเยื่อปกติได้",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "fcc5f43ad8891e01576b8465d4a128acb593fbc370c1142962f55f6e2a784526",
+      "copy_hash": "5176b2aee1c1458bcd488e985de06ca35f08dd6431e6d30eb64ebcd2ed04b801",
+      "copy": {
+        "youtube": {
+          "title": "A pigeon finds the puzzle piece in two seconds #Shorts",
+          "description": "Bench Reviews, episode five: a man spends an hour looking for one puzzle piece. Our critic spots it immediately.\n\nReal fact: Pigeons learned to tell cancer from healthy tissue in images.\nSources:\n• Levenson, R. M. et al. (2015). Pigeons (Columba livia) as trainable observers of pathology and radiology breast cancer images. PLOS ONE 10(11): e0141357. https://pmc.ncbi.nlm.nih.gov/articles/PMC4651348\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Benchreviews #pigeon #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A pigeon finds the puzzle piece in two seconds #Shorts\n\nBench Reviews, episode five: a man spends an hour looking for one puzzle piece. Our critic spots it immediately.\n\nReal fact: Pigeons learned to tell cancer from healthy tissue in images.\nSources:\n• Levenson, R. M. et al. (2015). Pigeons (Columba livia) as trainable observers of pathology and radiology breast cancer images. PLOS ONE 10(11): e0141357. https://pmc.ncbi.nlm.nih.gov/articles/PMC4651348\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Benchreviews #pigeon #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.51 s, -15.5 LUFS, 11.0 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-034_16x9_v1.mp4",
+        "9x16": "CX-034_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "5b5ea2a14e7f17429c46e79f48df0046331be8bae50dfc61b6bb77758135acce",
+        "9x16": "5b5ea2a14e7f17429c46e79f48df0046331be8bae50dfc61b6bb77758135acce"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 18300691719,
+        "9x16": 18299514951
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-31T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-035",
+      "title": "My parrot has better rhythm than me #Shorts",
+      "synopsis_th": "คนเต้นในปาร์ตี้แต่ไม่ตรงจังหวะสักที นกแก้วเลยเต้นโชว์ตรงจังหวะจนทุกคนถ่ายแต่มัน เกร็ด: นกกระตั้วชื่อสโนว์บอลเต้นตามจังหวะได้และมีท่าเต้น 14 ท่า",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "763ebd39b8aed0dbd02b523d6e60435177553d2d0432aa775a8d35f50563432c",
+      "copy_hash": "3a87dfd0a6ff9c39f3f1ef895b8a6d828614caa8e0318c939640821c41056dc1",
+      "copy": {
+        "youtube": {
+          "title": "My parrot has better rhythm than me #Shorts",
+          "description": "Repeat After Me, episode two: the human dances at her party, always one step off the beat. The parrot steps in.\n\nReal fact: Snowball the cockatoo dances to the beat: 14 different moves.\nSources:\n• Keehn, R. J. J. et al. (2019). Spontaneity and diversity of movement to music are not uniquely human. Current Biology 29(13): 2181-2189. Summary: https://news.harvard.edu/gazette/story/2019/07/study-of-snowball-the-cockatoo-suggests-humans-arent-the-only-ones-who-can-dance/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Repeatafterme #parrot #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My parrot has better rhythm than me #Shorts\n\nRepeat After Me, episode two: the human dances at her party, always one step off the beat. The parrot steps in.\n\nReal fact: Snowball the cockatoo dances to the beat: 14 different moves.\nSources:\n• Keehn, R. J. J. et al. (2019). Spontaneity and diversity of movement to music are not uniquely human. Current Biology 29(13): 2181-2189. Summary: https://news.harvard.edu/gazette/story/2019/07/study-of-snowball-the-cockatoo-suggests-humans-arent-the-only-ones-who-can-dance/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Repeatafterme #parrot #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 30.46 s, -15.1 LUFS, 10.4 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-035_16x9_v1.mp4",
+        "9x16": "CX-035_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "135bd2c0d6482afb9fd982f1f0e7bd0bd72620e78d33e7b2f4a0ad146278bf2e",
+        "9x16": "135bd2c0d6482afb9fd982f1f0e7bd0bd72620e78d33e7b2f4a0ad146278bf2e"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 18299444865,
+        "9x16": 18301280300
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2026-12-31T12:00:00.000Z"
     }
   ]
 }

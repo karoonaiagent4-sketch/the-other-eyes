@@ -1,0 +1,396 @@
+{
+ "id": "CX-034",
+ "series": "BENCH REVIEWS",
+ "issue": "#5",
+ "animal": "pigeon",
+ "topic": "puzzles",
+ "premise": "A PIGEON'S REVIEW: THE LOST PUZZLE PIECE",
+ "title": "A pigeon finds the puzzle piece in two seconds #Shorts",
+ "description": "Bench Reviews, episode five: a man spends an hour looking for one puzzle piece. Our critic spots it immediately.",
+ "synopsis_th": "ผู้ชายหาชิ้นจิ๊กซอว์ชิ้นสุดท้ายอยู่ชั่วโมงหนึ่ง นกพิราบจิกให้ดูว่าอยู่ข้างรองเท้า เกร็ด: นกพิราบถูกฝึกให้แยกภาพเนื้อเยื่อมะเร็งเต้านมกับเนื้อเยื่อปกติได้",
+ "hashtags": [
+  "#Benchreviews",
+  "#pigeon",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more bench reviews",
+ "hook": "WHERE'S THE\nLAST PIECE?!",
+ "lines": [
+  "A man has been looking for one puzzle piece for an hour.",
+  "I'm a pigeon. I found it in two seconds.",
+  "Real fact at the end.",
+  "He checks the box. He checks under the bench.",
+  "He says: it must be lost forever.",
+  "So I peck at it, by his shoe.",
+  "He finds it. Puzzle done. I get crumbs.",
+  "Five stars.",
+  "Real fact: pigeons learned to tell cancer from healthy tissue in medical images.",
+  "So trust the pigeon. Meanwhile,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Pigeons learned to tell cancer",
+   "from healthy tissue in images."
+  ],
+  "cite": "Levenson et al. (2015), PLOS ONE 10(11): e0141357"
+ },
+ "sources": [
+  "Levenson, R. M. et al. (2015). Pigeons (Columba livia) as trainable observers of pathology and radiology breast cancer images. PLOS ONE 10(11): e0141357. https://pmc.ncbi.nlm.nih.gov/articles/PMC4651348"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 780,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "box",
+     "x": 700,
+     "y": 1450,
+     "s": 0.6,
+     "kw": {
+      "label": "PUZZLE"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 220,
+     "y": 1370,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 780,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "box",
+     "x": 700,
+     "y": 1450,
+     "s": 0.6,
+     "kw": {
+      "label": "PUZZLE"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 220,
+     "y": 1370,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "BOX?",
+     "x": 760,
+     "y": 560,
+     "from": 3,
+     "dt": 0.3,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "BENCH?",
+     "x": 760,
+     "y": 660,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 780,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 220,
+     "y": 1370,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "LOST FOREVER.",
+     "x": 360,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "1 PIECE",
+     "x": 760,
+     "y": 1400,
+     "bg": "yel",
+     "from": 5,
+     "dt": 0.6
+    }
+   ],
+   "sticker": {
+    "text": "PECK!",
+    "at": 5,
+    "dt": 0.6,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 780,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "PUZZLE: DONE",
+     "x": 700,
+     "y": 560,
+     "bg": "yel",
+     "from": 6,
+     "dt": 0.8
+    },
+    {
+     "kind": "pigeon",
+     "x": 220,
+     "y": 1370,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    },
+    {
+     "kind": "stars",
+     "from": 7,
+     "dt": 0.4,
+     "y": 1330,
+     "n": 5
+    }
+   ],
+   "sticker": {
+    "text": "FIVE STARS.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "pigeon",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "man",
+     "x": 360,
+     "y": 780,
+     "s": 0.85,
+     "kw": {
+      "look": "front",
+      "phone": false
+     }
+    },
+    {
+     "kind": "box",
+     "x": 700,
+     "y": 1450,
+     "s": 0.6,
+     "kw": {
+      "label": "PUZZLE"
+     }
+    },
+    {
+     "kind": "pigeon",
+     "x": 220,
+     "y": 1370,
+     "s": 0.6,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

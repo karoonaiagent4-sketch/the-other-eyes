@@ -1,0 +1,379 @@
+{
+ "id": "CX-036",
+ "series": "NIGHT SHIFT",
+ "issue": "#2",
+ "animal": "owl",
+ "topic": "snacks",
+ "premise": "AN OWL'S REPORT: THE MIDNIGHT SNACK",
+ "title": "An owl watches the loudest midnight snack ever #Shorts",
+ "description": "Night Shift, report two: the human sneaks to the fridge at midnight. Everyone in the house hears it. The owl outside makes no sound at all.",
+ "synopsis_th": "คนแอบลงไปหาของกินตอนเที่ยงคืนแต่เสียงดังจนรูมเมตตื่น นกฮูกบินผ่านหน้าต่างให้ดูแบบไม่มีเสียงเลย เกร็ด: ขนปีกนกฮูกนุ่มและขอบเป็นซี่ ทำให้บินเกือบเงียบสนิท",
+ "hashtags": [
+  "#Nightshift",
+  "#owl",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more night shift",
+ "hook": "WHY IS SHE\nSO LOUD?!",
+ "lines": [
+  "My human sneaks to the fridge at midnight. Everyone hears her.",
+  "I'm the owl outside. I'm much quieter.",
+  "Real fact at the end.",
+  "Creak goes the stairs. Bang goes the cupboard.",
+  "Her roommate wakes up. Busted.",
+  "So I fly past the window. Not a sound.",
+  "She tries again tomorrow. Socks on. Very slow.",
+  "Still busted.",
+  "Real fact: owls have soft, comb-like feathers that make their flight almost silent.",
+  "Humans have socks. Tonight,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Soft, comb-like feathers make",
+   "owl flight almost silent."
+  ],
+  "cite": "Jaworski & Peake (2020), Annu. Rev. Fluid Mech. 52: 395-420"
+ },
+ "sources": [
+  "Jaworski, J. W. & Peake, N. (2020). Aeroacoustics of silent owl flight. Annual Review of Fluid Mechanics 52: 395-420. https://annualreviews.org/content/journals/10.1146/annurev-fluid-010518-040436"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "spotlight",
+     "x": 330,
+     "y": 800,
+     "r": 520
+    },
+    {
+     "kind": "owl",
+     "x": 840,
+     "y": 1010,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "owl",
+     "x": 840,
+     "y": 1010,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "CREAK",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "BANG!",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.3,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "man",
+     "x": 780,
+     "y": 760,
+     "s": 0.8,
+     "kw": {
+      "look": "front",
+      "phone": false
+     },
+     "from": 4,
+     "dt": 0.6
+    },
+    {
+     "kind": "owl",
+     "x": 840,
+     "y": 1010,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "BUSTED.",
+    "at": 4,
+    "dt": 1.0,
+    "y": 1000
+   }
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "...",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "SOCKS: ON",
+     "x": 330,
+     "y": 520,
+     "bg": "yel",
+     "from": 6,
+     "dt": 0.8
+    },
+    {
+     "kind": "owl",
+     "x": 840,
+     "y": 1010,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "STILL BUSTED.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "owl",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "gasp",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "spotlight",
+     "x": 330,
+     "y": 800,
+     "r": 520
+    },
+    {
+     "kind": "owl",
+     "x": 840,
+     "y": 1010,
+     "s": 0.4,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "id": "CX-033",
+ "series": "DAILY REPORT",
+ "issue": "#7",
+ "animal": "dog",
+ "topic": "sport",
+ "premise": "A DOG'S REPORT: THE INVISIBLE RED BALL",
+ "title": "My dog can't see the red ball and here's why #Shorts",
+ "description": "Daily report from Agent Biscuit: the human throws a red ball onto green grass and expects it to be found. Science says good luck.",
+ "synopsis_th": "คนโยนลูกบอลสีแดงลงสนามหญ้าแล้วหงุดหงิดที่หมาหาไม่เจอ พอเปลี่ยนเป็นลูกสีฟ้า หมาเจอในวินาทีเดียว เกร็ด: หมาเห็นสีฟ้ากับเหลืองเป็นหลัก สีแดงกับเขียวดูคล้ายกัน",
+ "hashtags": [
+  "#Dailyreport",
+  "#dog",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more daily report",
+ "hook": "WHERE IS\nTHE BALL?!",
+ "lines": [
+  "My human threw the red ball. Then got mad at me.",
+  "I'm her dog. The ball is invisible.",
+  "Real fact at the end.",
+  "Red ball. Green grass. To me, they look the same.",
+  "She points. There! Right there!",
+  "So I sniff the whole park. Nose down.",
+  "She buys a blue ball. Found it in one second.",
+  "Best day ever.",
+  "Real fact: dogs see mostly blue and yellow. Red and green look alike to them.",
+  "So buy blue balls. Because yesterday,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Dogs see mostly blue and yellow.",
+   "Red and green look alike."
+  ],
+  "cite": "Neitz, Geist & Jacobs (1989), Visual Neuroscience 3: 119-125"
+ },
+ "sources": [
+  "Neitz, J., Geist, T. & Jacobs, G. H. (1989). Color vision in the dog. Visual Neuroscience 3(2): 119-125. https://www.cambridge.org/core/product/5A30E35A384D10B6A2B46B01C896D3D5"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "ball",
+     "x": 560,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "color": [
+       0.9,
+       0.16,
+       0.2
+      ]
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1250,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "ball",
+     "x": 560,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "color": [
+       0.9,
+       0.16,
+       0.2
+      ]
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1250,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "RED + GREEN = ???",
+     "x": 600,
+     "y": 560,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1250,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "THERE!",
+     "x": 540,
+     "y": 1300,
+     "from": 4,
+     "dt": 0.3,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "SNIFF SNIFF.",
+    "at": 5,
+    "dt": 0.8,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "ball",
+     "x": 560,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "color": [
+       0.25,
+       0.45,
+       0.95
+      ]
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1250,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "BEST DAY EVER.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "dog",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.9,
+     "kw": {
+      "expr": "annoyed",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "ball",
+     "x": 560,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "color": [
+       0.9,
+       0.16,
+       0.2
+      ]
+     }
+    },
+    {
+     "kind": "dog",
+     "x": 840,
+     "y": 1250,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

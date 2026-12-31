@@ -499,9 +499,9 @@ def cake(ctx, x, y, s=1.0, candle=False):
     ctx.restore()
 
 
-def ball(ctx, x, y, s=1.0):
+def ball(ctx, x, y, s=1.0, color=(0.80, 0.95, 0.25)):
     ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ellipse(ctx, 0, 0, 50, 50); stroke_fill(ctx, (0.80, 0.95, 0.25))
+    ellipse(ctx, 0, 0, 50, 50); stroke_fill(ctx, tuple(color))
     ctx.move_to(-45, -20); ctx.curve_to(-10, -5, -10, 25, -30, 40); ctx.move_to(45, 20); ctx.curve_to(10, 5, 10, -25, 30, -40)
     ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(7); ctx.stroke()
     ctx.restore()

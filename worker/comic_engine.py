@@ -155,6 +155,17 @@ PROP = {"cake": A.cake, "ball": A.ball, "mat": A.mat, "treats": A.treats, "sandw
         "bowl": A.bowl, "lamppost": A.lamppost, "desk": A.desk, "box": A.box, "catbed": A.catbed, "pillow": A.pillow, "easel": A.easel, **Z.PROPS}
 
 
+def _fit(fn, kw):
+    """Drop keywords a drawing function does not take (e.g. smug for the dog), so one template fits the whole cast."""
+    import inspect
+    ps = inspect.signature(fn).parameters
+    if any(p.kind == p.VAR_KEYWORD for p in ps.values()): return kw
+    kw = {k: v for k, v in kw.items() if k in ps}
+    if "look" in kw and isinstance(ps["look"].default, int) and isinstance(kw["look"], (tuple, list)):
+        kw["look"] = -1 if kw["look"][0] < 0 else 1          # the pigeon only faces left or right
+    return kw
+
+
 class Episode:
     def __init__(self, ep, wd):
         self.ep = ep; self.wd = wd
@@ -260,7 +271,7 @@ class Episode:
 
     def _draw(self, ctx, it, k, x, y, s, kw, t, t0):
         if k in CHAR:
-            fn = CHAR[k]
+            fn = CHAR[k]; kw = _fit(fn, kw)
             if it.get("shadow", True): A.shadow(ctx, fn, x, y, s, **kw)
             else: fn(ctx, x, y, s, **kw)
         elif k in PROP:

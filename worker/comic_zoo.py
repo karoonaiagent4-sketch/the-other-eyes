@@ -409,3 +409,11 @@ def beach(ctx):
 
 PROPS.update({"chips": chips, "carrot": carrot})
 BACKGROUNDS["beach"] = beach
+
+
+def pebble(ctx, x, y, s=1.0):
+    _start(ctx, x, y, s); ellipse(ctx, 0, 0, 60, 42); stroke_fill(ctx, (0.70, 0.72, 0.76), 6)
+    ellipse(ctx, -18, -14, 16, 8); ctx.set_source_rgb(1, 1, 1); ctx.fill(); ctx.restore()
+
+
+PROPS["pebble"] = pebble

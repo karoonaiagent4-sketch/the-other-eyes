@@ -1,0 +1,375 @@
+{
+ "id": "CX-037",
+ "series": "FIELD NOTES",
+ "issue": "#6",
+ "animal": "cat",
+ "topic": "food",
+ "premise": "A CAT'S REPORT: THE CARTOON MILK",
+ "title": "My cat refused the milk and she was right #Shorts",
+ "description": "Field notes, day 430: the human pours a bowl of milk, just like in the cartoons. The cat has read the science.",
+ "synopsis_th": "คนเทนมใส่ชามให้แมวเหมือนในการ์ตูน แมวดมแล้วเดินหนีอย่างสุภาพ เกร็ด: แมวโตหลายตัวย่อยนมได้ไม่ดี อาจทำให้ท้องเสีย",
+ "hashtags": [
+  "#Fieldnotes",
+  "#cat",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more field notes",
+ "hook": "MILK? LIKE IN\nTHE CARTOONS?!",
+ "lines": [
+  "My human gave me a bowl of milk. Like in the cartoons.",
+  "I'm her cat. Cartoons lie.",
+  "Real fact at the end.",
+  "She pours it slowly. She smiles at me.",
+  "She says: your favourite!",
+  "So I sniff it. I walk away. Very politely.",
+  "She gives me water. And a tiny piece of chicken.",
+  "Much better.",
+  "Real fact: many adult cats can't digest milk well. It can upset their stomach.",
+  "So skip the milk. Even when"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Many adult cats can't digest",
+   "milk well."
+  ],
+  "cite": "Cats Protection (UK): 'Giving your cat milk may not be safe'"
+ },
+ "sources": [
+  "Cats Protection. Giving your cat milk may not be safe. https://www.cats.org.uk/cats-blog/are-cats-lactose-intolerant"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bowl",
+     "x": 600,
+     "y": 1060,
+     "s": 0.6,
+     "kw": {
+      "label": "MILK",
+      "full": true
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 820,
+     "y": 1000,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bowl",
+     "x": 600,
+     "y": 1060,
+     "s": 0.6,
+     "kw": {
+      "label": "MILK",
+      "full": true
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 820,
+     "y": 1000,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 820,
+     "y": 1000,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "YOUR FAVOURITE!",
+     "x": 540,
+     "y": 520,
+     "from": 4,
+     "dt": 0.2,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "look": [
+       1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "NO, THANK YOU.",
+    "at": 5,
+    "dt": 1.4,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bowl",
+     "x": 600,
+     "y": 1060,
+     "s": 0.6,
+     "kw": {
+      "label": "WATER"
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 820,
+     "y": 1000,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "MUCH BETTER.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "bowl",
+     "x": 600,
+     "y": 1060,
+     "s": 0.6,
+     "kw": {
+      "label": "MILK",
+      "full": true
+     }
+    },
+    {
+     "kind": "cat",
+     "x": 820,
+     "y": 1000,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

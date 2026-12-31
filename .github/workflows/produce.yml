@@ -12,7 +12,7 @@ on:
     inputs:
       command: {description: "comic [CX-xxx] | animal [AV-xxx] | retire ID.. | daily (old story format) | pilot | smoke | llmcompare | revise STORY-xxx note", default: "comic"}
 concurrency: {group: produce, cancel-in-progress: false}
-permissions: {contents: write, actions: read}
+permissions: {contents: write, actions: read, issues: write}
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -76,6 +76,20 @@ jobs:
       - if: steps.list.outputs.f4 != ''
         uses: actions/upload-artifact@v4
         with: {name: "${{ steps.list.outputs.n4 }}", path: "${{ steps.list.outputs.f4 }}", retention-days: 3}
+      - name: Warn when fewer than 4 stories are left (owner, 2026-12-31)
+        if: always()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          n=$(python worker/library_left.py || echo 99)
+          echo "unmade comic episodes: $n"
+          if [ "$n" -lt 4 ]; then
+            open=$(gh api "repos/${{ github.repository }}/issues?state=open&labels=story-library-low" --jq length || echo 0)
+            if [ "$open" = "0" ]; then
+              gh api "repos/${{ github.repository }}/issues" -f title="Only $n comic stories left: write more before posting stops" \
+                -f body="The daily run has $n unmade episodes in episodes/comic/ (2 are made per day). Add a new batch now. @karoonaiagent2-beep" \
+                -f "labels[]=story-library-low" > /dev/null && echo "opened a low-library issue"
+            fi
+          fi
       - name: Commit state (audit trail)
         if: always()
         run: |

@@ -1,0 +1,367 @@
+{
+ "id": "CX-050",
+ "series": "SLOW NEWS",
+ "issue": "#2",
+ "animal": "tortoise",
+ "topic": "memory",
+ "premise": "A TORTOISE'S REPORT: THE FORGOTTEN PASSWORD",
+ "title": "My tortoise remembers more than my phone #Shorts",
+ "description": "Slow News, issue two: the human forgot the phone password she set yesterday. The tortoise still remembers a lesson from years ago.",
+ "synopsis_th": "คนลืมรหัสโทรศัพท์ที่เพิ่งตั้งเมื่อวาน เต่าโชว์ว่ายังจำบทเรียนเมื่อหลายปีก่อนได้ เกร็ด: เต่ายักษ์ยังจำงานที่เคยถูกฝึกได้แม้ผ่านไปเก้าปี",
+ "hashtags": [
+  "#Slownews",
+  "#tortoise",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more slow news",
+ "hook": "YOU FORGOT\nIT ALREADY?!",
+ "lines": [
+  "My human forgot her phone password. She changed it yesterday.",
+  "I'm her tortoise. I remember things for years.",
+  "Real fact at the end.",
+  "Wrong. Wrong. Wrong. Phone locked.",
+  "She says: my brain is full.",
+  "So I tap my red bowl. Learned it years ago.",
+  "She resets it. And writes it down.",
+  "Slow but smart.",
+  "Real fact: giant tortoises remembered a trained task nine years later.",
+  "Nine years. And yesterday,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Giant tortoises remembered a trained",
+   "task nine years later."
+  ],
+  "cite": "Gutnick, Weissenbacher & Kuba (2020), Animal Cognition 23: 159-167"
+ },
+ "sources": [
+  "Gutnick, T., Weissenbacher, A. & Kuba, M. J. (2020). The underestimated giant: operant conditioning, visual discrimination and long-term memory in giant tortoises. Animal Cognition 23: 159-167. Summary: https://phys.org/news/2019-12-giant-tortoises-trainable-memories.html"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "phone",
+      "hold": "phone"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1040,
+     "s": 0.8,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "phone",
+      "hold": "phone"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "WRONG",
+     "x": 700,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "red"
+    },
+    {
+     "kind": "tag",
+     "s": "LOCKED",
+     "x": 700,
+     "y": 660,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "phone"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "BRAIN: FULL",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1000,
+     "s": 0.8,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    },
+    {
+     "kind": "bowl",
+     "x": 800,
+     "y": 1160,
+     "s": 0.7,
+     "kw": {
+      "label": "RED"
+     }
+    }
+   ],
+   "sticker": {
+    "text": "TAP.",
+    "at": 5,
+    "dt": 1.4,
+    "y": 640
+   }
+  },
+  {
+   "at": 6,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "phone",
+      "hold": "phone"
+     }
+    },
+    {
+     "kind": "tag",
+     "s": "PASSWORD: RESET",
+     "x": 330,
+     "y": 520,
+     "bg": "cyan",
+     "from": 6,
+     "dt": 0.4
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1000,
+     "s": 0.8,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "SLOW BUT SMART.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "tortoise",
+     "x": 540,
+     "y": 1250,
+     "s": 0.68,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "kitchen",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "phone",
+      "hold": "phone"
+     }
+    },
+    {
+     "kind": "tortoise",
+     "x": 820,
+     "y": 1060,
+     "s": 0.3,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

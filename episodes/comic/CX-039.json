@@ -1,0 +1,360 @@
+{
+ "id": "CX-039",
+ "series": "COOP NEWS",
+ "issue": "#2",
+ "animal": "chicken",
+ "topic": "clothes",
+ "premise": "A CHICKEN'S REPORT: THE TWO WHITE SHIRTS",
+ "title": "My chicken picked my shirt and she was right #Shorts",
+ "description": "Coop News, issue two: the human can't choose between two white shirts. To a chicken, they are not even close.",
+ "synopsis_th": "คนเลือกไม่ได้ระหว่างเสื้อขาวสองตัวที่ดูเหมือนกัน แต่ไก่เห็นว่าตัวหนึ่งเรืองแสงสีฟ้า เลยจิกเลือกให้ เกร็ด: ไก่มีเซลล์รับสี 4 แบบ คนมีแค่ 3",
+ "hashtags": [
+  "#Coopnews",
+  "#chicken",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more coop news",
+ "hook": "THEY'RE\nTHE SAME?!",
+ "lines": [
+  "My human can't choose between two white shirts. They look the same.",
+  "I'm her chicken. They are not the same.",
+  "Real fact at the end.",
+  "One is white. One has a soft blue glow.",
+  "She holds them up. Same, same, same.",
+  "So I peck the glowing one. Clearly the best.",
+  "She wears it. Everyone says: nice shirt!",
+  "Fashion advice: free.",
+  "Real fact: chickens have four kinds of colour cones. Humans only have three.",
+  "Ask your chicken. This morning,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Chickens have four kinds of colour cones.",
+   "Humans only have three."
+  ],
+  "cite": "Kram et al. (2010), PLoS ONE 5(2): e8992"
+ },
+ "sources": [
+  "Kram, Y. A., Mantey, S. & Corbo, J. C. (2010). Avian cone photoreceptors tile the retina as five independent, self-organizing mosaics. PLoS ONE 5(2): e8992. Summary: https://source.washu.edu/2010/02/birds-oneup-humans-in-ability-to-see-color/"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "neutral",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "SHIRT A",
+     "x": 720,
+     "y": 560,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "SHIRT B: GLOWS",
+     "x": 720,
+     "y": 660,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "cyan"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "front",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "SAME?",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "PECK!",
+    "at": 5,
+    "dt": 1.0,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "text",
+     "s": "NICE SHIRT!",
+     "x": 540,
+     "y": 480,
+     "size": 70,
+     "color": "yel",
+     "from": 6,
+     "dt": 0.8,
+     "pop": true
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "FASHION: FREE.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "chicken",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "park",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 700,
+     "s": 0.95,
+     "kw": {
+      "expr": "annoyed",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chicken",
+     "x": 840,
+     "y": 1270,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

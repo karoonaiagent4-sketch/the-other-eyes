@@ -1,0 +1,378 @@
+{
+ "id": "CX-042",
+ "series": "BEACH BEAT",
+ "issue": "#2",
+ "animal": "seagull",
+ "topic": "food",
+ "premise": "A SEAGULL'S REPORT: THE DECOY CHIPS",
+ "title": "My decoy chips did not fool the seagull #Shorts",
+ "description": "Beach Beat, issue two: the human puts a decoy chip bag on the sand to distract the gull. The gull is watching something else.",
+ "synopsis_th": "คนวางถุงมันฝรั่งล่อไว้บนทราย หวังให้นกนางนวลไปกินถุงนั้น แต่นกจ้องมือคนแทน เกร็ด: นกนางนวลเลือกอาหารที่คนเพิ่งจับมากกว่า",
+ "hashtags": [
+  "#Beachbeat",
+  "#seagull",
+  "#animals",
+  "#funnyanimals",
+  "#Shorts"
+ ],
+ "outro": "Follow for more beach beat",
+ "hook": "A DECOY?\nFOR ME?!",
+ "lines": [
+  "My human put a decoy chip bag on the sand. For me.",
+  "I'm a seagull. I'm not falling for that.",
+  "Real fact at the end.",
+  "The decoy sits there. She eats her real chips.",
+  "She smiles. Her plan is working.",
+  "So I ignore the bag. I watch her hands.",
+  "She drops one chip. I get it.",
+  "Plan failed.",
+  "Real fact: gulls prefer food that humans have just touched.",
+  "Hands tell everything. At lunch,"
+ ],
+ "beats": {
+  "hook": 0,
+  "setup": 1,
+  "tease": 2,
+  "problem": 3,
+  "attempt": 5,
+  "twist": 6,
+  "fact": 8,
+  "ending": 9
+ },
+ "pauses": {
+  "0": 0.25,
+  "1": 0.3,
+  "2": 0.3,
+  "5": 0.4,
+  "6": 0.35
+ },
+ "sfx": [],
+ "loop": true,
+ "fact": {
+  "rows": [
+   "Gulls prefer food that humans",
+   "have just touched."
+  ],
+  "cite": "Goumas, Boogert & Kelley (2020), R. Soc. Open Sci. 7: 191959"
+ },
+ "sources": [
+  "Goumas, M., Boogert, N. J. & Kelley, L. A. (2020). Urban herring gulls use human behavioural cues to locate food. Royal Society Open Science 7: 191959. Summary: https://www.sciencedaily.com/releases/2020/02/200225221344.htm"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 600,
+     "y": 1400,
+     "s": 0.6
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 1,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 1020,
+     "s": 1.3,
+     "anim": [
+      "blink",
+      "tail",
+      "breathe"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 600,
+     "y": 1400,
+     "s": 0.6
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "DECOY",
+     "x": 600,
+     "y": 1260,
+     "from": 3,
+     "dt": 0.2,
+     "bg": "white"
+    },
+    {
+     "kind": "tag",
+     "s": "REAL CHIPS",
+     "x": 330,
+     "y": 560,
+     "from": 3,
+     "dt": 1.4,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 4,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "expr": "smile",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    },
+    {
+     "kind": "tag",
+     "s": "PLAN: WORKING",
+     "x": 330,
+     "y": 520,
+     "from": 4,
+     "dt": 0.6,
+     "bg": "yel"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {},
+     "anim": [
+      "blink",
+      "tail",
+      "jiggle"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "WATCHING HANDS.",
+    "at": 5,
+    "dt": 1.2,
+    "y": 1260
+   }
+  },
+  {
+   "at": 6,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "expr": "gasp",
+      "look": "right",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "text",
+     "s": "HEY!",
+     "x": 540,
+     "y": 480,
+     "size": 80,
+     "color": "yel",
+     "from": 6,
+     "dt": 1.0,
+     "pop": true
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ]
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "bg": "close",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "kw": {
+      "smug": true
+     },
+     "anim": [
+      "tail"
+     ]
+    }
+   ],
+   "sticker": {
+    "text": "PLAN FAILED.",
+    "at": 7,
+    "dt": 0.0,
+    "y": 640
+   }
+  },
+  {
+   "at": 8,
+   "bg": "burst",
+   "items": [
+    {
+     "kind": "seagull",
+     "x": 540,
+     "y": 1170,
+     "s": 1.05,
+     "anim": [
+      "blink",
+      "tail"
+     ],
+     "set": [
+      {
+       "at": 9,
+       "kw": {
+        "smug": true
+       }
+      }
+     ]
+    },
+    {
+     "kind": "fact",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": "beach",
+   "items": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "y": 760,
+     "s": 0.9,
+     "kw": {
+      "expr": "smile",
+      "look": "down",
+      "hold": "none"
+     }
+    },
+    {
+     "kind": "chips",
+     "x": 600,
+     "y": 1400,
+     "s": 0.6
+    },
+    {
+     "kind": "seagull",
+     "x": 820,
+     "y": 1330,
+     "s": 0.5,
+     "kw": {
+      "look": [
+       -1,
+       0
+      ],
+      "smug": true
+     },
+     "anim": [
+      "blink",
+      "tail"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -719,6 +719,46 @@
         "https://openalex.org/W7222370305"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-052",
+      "role": "learning",
+      "created": "2027-01-01",
+      "lesson_en": "Add a mandatory sound‑level note to the script prompt template",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้ทีมผลิตตรวจสอบระดับเสียงได้ง่ายและสอดคล้องกับเกณฑ์ตรวจสอบ",
+      "evidence": [
+        "https://arxiv.org/pdf/2612.46110v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-053",
+      "role": "editing_sound",
+      "created": "2027-01-01",
+      "lesson_en": "Use multi‑stem audio generation to separate key sounds before mixing",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ควบคุมระดับเสียงสำคัญได้ง่ายขึ้นและลดความเสี่ยงของเสียงสำคัญถูกบดบัง",
+      "evidence": [
+        "https://arxiv.org/pdf/2610.00691v3",
+        "https://arxiv.org/pdf/2610.11361v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-054",
+      "role": "post_production_review",
+      "created": "2027-01-01",
+      "lesson_en": "Integrate an AI‑based perceptual quality check into the post‑production workflow.",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยกรองวิดีโอที่คุณภาพต่ำก่อนการตรวจสอบคน ลดภาระและความผิดพลาด",
+      "evidence": [
+        "https://doi.org/10.1109/icicnis66685.2025.11315593"
+      ],
+      "status": "pending"
     }
   ]
 }

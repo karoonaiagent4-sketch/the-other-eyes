@@ -33,10 +33,10 @@
   },
   "hn_agents": {
     "last_status": "ok",
-    "last_ok": "2026-12-30",
+    "last_ok": "2027-01-01",
     "items": 15,
     "error": null,
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "label": "AI agents workflow"
   },
   "openalex_strategy": {
@@ -113,10 +113,10 @@
   },
   "nofilmschool": {
     "last_status": "ok",
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "items": 30,
     "error": null,
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "label": "No Film School (filmmaking craft)"
   },
   "hn_story": {
@@ -168,74 +168,74 @@
   },
   "openalex_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 15,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "film editing cuts attentional synchrony continuity perception"
   },
   "openalex_audiovisual": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 15,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "audiovisual congruence sound effects film perception"
   },
   "arxiv_audio_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 10,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "abs:\"sound effects\" AND abs:generation"
   },
   "arxiv_video_gen": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 10,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "abs:\"image-to-video\" AND abs:motion"
   },
   "wiki_evergreen_editing": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 9,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "wiki_evergreen_editing"
   },
   "hn_video": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 15,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "video editing"
   },
   "arxiv_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 10,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "abs:\"AI-generated video\" AND abs:quality"
   },
   "openalex_quality": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
+    "last_ok": "2027-01-01",
     "items": 15,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "video quality assessment perceptual artifacts"
   },
   "wiki_evergreen_qa": {
     "last_status": "ok",
-    "last_ok": "2026-12-29",
-    "items": 6,
+    "last_ok": "2027-01-01",
+    "items": 5,
     "error": null,
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "label": "wiki_evergreen_qa"
   },
   "watch_yt_altered": {
@@ -287,10 +287,10 @@
   },
   "wiki_evergreen_stats": {
     "last_status": "ok",
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "items": 5,
     "error": null,
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "label": "wiki_evergreen_stats"
   },
   "hn_analytics": {
@@ -303,10 +303,10 @@
   },
   "arxiv_llm_eval": {
     "last_status": "ok",
-    "last_ok": "2026-12-28",
+    "last_ok": "2027-01-01",
     "items": 10,
     "error": null,
-    "checked": "2026-12-28",
+    "checked": "2027-01-01",
     "label": "abs:\"LLM-as-a-judge\" AND abs:rubric"
   }
 }

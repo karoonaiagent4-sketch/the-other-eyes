@@ -144,6 +144,10 @@
         {
           "date": "2026-12-31",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2027-01-01",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -371,6 +375,10 @@
         },
         {
           "date": "2026-12-31",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2027-01-01",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -1058,6 +1066,48 @@
       "baseline": "Eye‑level shot (camera at protagonist eye height)",
       "variant": "Low-angle shot (camera 2 cm above ground, protagonist fills central safe area)",
       "metric": "Measured ΔE contrast of color change and viewer recall score",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-065",
+      "role": "learning",
+      "created": "2027-01-01",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มโน้ตใน prompt ว่า \"เสียงหลักต้องดังอย่างน้อย 3 dB เหนือพื้นหลัง\" จะทำให้เปอร์เซ็นต์เรื่องที่ผ่านการตรวจสอบเสียงในครั้งแรกเพิ่มขึ้น",
+      "factor": "prompt sound‑level note",
+      "baseline": "prompt ปกติไม่มีโน้ตระดับเสียง",
+      "variant": "prompt มีโน้ตระดับเสียงอย่างชัดเจน",
+      "metric": "อัตราการผ่านการตรวจสอบเสียงในรอบแรก (%)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-066",
+      "role": "editing_sound",
+      "created": "2027-01-01",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "If we isolate the diver bubble sound as a separate stem and boost it by +3 dB, listeners will hear it clearly above the bed sound",
+      "factor": "audio stem isolation and gain increase",
+      "baseline": "mixed audio where bubbles are +1.5 dB above bed",
+      "variant": "isolated bubble stem boosted +3 dB",
+      "metric": "average listener rating of bubble audibility (1‑5)",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-067",
+      "role": "post_production_review",
+      "created": "2027-01-01",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Reducing test clip length to 5 seconds does not significantly lower correlation with full‑length MOS scores.",
+      "factor": "Clip duration (5 s vs 10 s)",
+      "baseline": "10‑second clips",
+      "variant": "5‑second clips",
+      "metric": "Pearson correlation of MOS between short and full clips",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

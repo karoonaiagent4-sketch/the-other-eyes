@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31 02:37 (Asia/Bangkok)",
-  "last_daily": "2026-12-31",
+  "updated": "2027-01-01 02:29 (Asia/Bangkok)",
+  "last_daily": "2027-01-01",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
@@ -72,36 +72,36 @@
     },
     "editing_sound": {
       "name": "Editing & Sound Agent",
-      "topic": "subtitle and caption design for phones",
-      "last": "2026-12-29",
+      "topic": "AI video and audio generation tools",
+      "last": "2027-01-01",
       "mode": "learned",
       "why": null,
-      "entries": 18,
+      "entries": 21,
       "by_reliability": {
         "low": 0,
-        "medium": 15,
+        "medium": 18,
         "high": 3
       },
-      "topics_covered": 7,
+      "topics_covered": 8,
       "topics_total": 8,
-      "proposals": 6,
+      "proposals": 7,
       "applied": 1
     },
     "post_production_review": {
       "name": "Post-Production Review Agent",
-      "topic": "audio defect detection (masking, clipping, sync)",
-      "last": "2026-12-29",
+      "topic": "video quality metrics usable without a human",
+      "last": "2027-01-01",
       "mode": "learned",
       "why": null,
-      "entries": 20,
+      "entries": 23,
       "by_reliability": {
         "low": 0,
         "medium": 4,
-        "high": 16
+        "high": 19
       },
       "topics_covered": 5,
       "topics_total": 5,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 1
     },
     "final_qc": {
@@ -157,24 +157,94 @@
     },
     "learning": {
       "name": "Learning & Experimentation Agent",
-      "topic": "evaluating LLM output against a rubric",
-      "last": "2026-12-28",
+      "topic": "prompt changes that measurably help",
+      "last": "2027-01-01",
       "mode": "learned",
       "why": null,
-      "entries": 15,
+      "entries": 16,
       "by_reliability": {
         "low": 4,
-        "medium": 11,
+        "medium": 12,
         "high": 0
       },
       "topics_covered": 4,
       "topics_total": 4,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 1
     }
   },
-  "kb_total": 178,
+  "kb_total": 185,
   "kb_recent": [
+    {
+      "date": "2027-01-01",
+      "agent": "post_production_review",
+      "topic": "video quality metrics usable without a human",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Composite AI Oracle สามารถประเมินคุณภาพวิดีโอ AI‑generated โดยไม่ต้องอ้างอิงภาพต้นฉบับ",
+      "url": "https://doi.org/10.1109/icicnis66685.2025.11315593",
+      "title": "A Composite AI Oracle for the Perceptual Quality Assessment of AI-Generated Video"
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "post_production_review",
+      "topic": "video quality metrics usable without a human",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "ฐานข้อมูล Band-2k ให้เมตริกการตรวจจับแถบสี (banding) อย่างแม่นยำ",
+      "url": "https://doi.org/10.1109/tcsvt.2024.3366522",
+      "title": "BAND-2k: Banding Artifact Noticeable Database for Banding Detection and Quality Assessment"
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "post_production_review",
+      "topic": "video quality metrics usable without a human",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การทดลองคุณภาพวิดีโออาจใช้ช่วงเวลาสั้นกว่า 10 วินาทีเพื่อเพิ่มประสิทธิภาพ",
+      "url": "https://doi.org/10.1109/tcsvt.2015.2461971",
+      "title": "On the Optimal Presentation Duration for Subjective Video Quality Assessment"
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "editing_sound",
+      "topic": "AI video and audio generation tools",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Match cut ช่วยให้การตัดต่อต่อเนื่องและไม่ขัดจังหวะการรับรู้เสียง",
+      "url": "https://en.wikipedia.org/wiki/Match_cut",
+      "title": "Match cut"
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "editing_sound",
+      "topic": "AI video and audio generation tools",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "SepGen รองรับการแยกและสร้างหลายสเตมเสียง‑วิดีโอในโมเดลเดียว",
+      "url": "https://arxiv.org/pdf/2610.11361v1",
+      "title": "SepGen: Multi-Stem Audio-Video Separation and Generation in a Single Model"
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "editing_sound",
+      "topic": "AI video and audio generation tools",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "Soundwich สามารถแยกเสียงเป็นหลายแทร็กเพื่อควบคุมระดับได้",
+      "url": "https://arxiv.org/pdf/2610.00691v3",
+      "title": "Soundwich: Video Generation with Layered and Controllable Audio"
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "learning",
+      "topic": "prompt changes that measurably help",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การให้เกณฑ์การประเมินชัดเจนช่วยให้ผลการตรวจสอบสอดคล้องกัน",
+      "url": "https://arxiv.org/pdf/2612.46110v1",
+      "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading"
+    },
     {
       "date": "2026-12-31",
       "agent": "visual_design",
@@ -224,76 +294,6 @@
       "key_point_th": "การถ่ายภาพจากมุมมองของตัวละครทำให้ผู้ชมเห็นสิ่งที่ตัวละครเห็นโดยตรง",
       "url": "https://en.wikipedia.org/wiki/Point-of-view_shot",
       "title": "Point-of-view shot"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "story_director",
-      "topic": "non-human point of view as a story engine",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การเล่าเรื่องจากมุมมองช่วยให้ผู้ชมรู้สึกดื่มด่ำและมีส่วนร่วมมากขึ้น",
-      "url": "https://doi.org/10.14293/pr2199.000068.v1",
-      "title": "Narrative transportation, identification, and storytelling in environmental (science) communication: Immersing audiences in a story."
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "analytics",
-      "topic": "turning metrics into actions",
-      "reliability": "high",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การใช้กฎตัวแปรเดียวช่วยลดความสับสนในผลการทดลอง",
-      "url": "https://doi.org/10.48550/arxiv.1710.08217",
-      "title": "Democratizing online controlled experiments at Booking.com"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "analytics",
-      "topic": "turning metrics into actions",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ความแตกต่างเล็กน้อยของเมตริก (ระดับเศษเปอร์เซ็นต์) อาจส่งผลต่อรายได้อย่างมหาศาล",
-      "url": "https://doi.org/10.1145/2433396.2433413",
-      "title": "Improving the sensitivity of online controlled experiments by utilizing pre-experiment data"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "analytics",
-      "topic": "turning metrics into actions",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การออกแบบเมตริกที่เหมาะสมและมีเกณฑ์ป้องกันเป็นพื้นฐานของการทดลองที่เชื่อถือได้",
-      "url": "https://doi.org/10.1145/3366424.3383117",
-      "title": "Challenges, Best Practices and Pitfalls in Evaluating Results of Online Controlled Experiments"
-    },
-    {
-      "date": "2026-12-30",
-      "agent": "research",
-      "topic": "source verification and lateral reading",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การสอนให้นักเรียนประเมินแหล่งข้อมูลช่วยลดการแชร์ข้อมูลเท็จ",
-      "url": "https://openalex.org/W7160365328",
-      "title": "Digital Citizenship in the Age of Misinformation: Teaching Students to Think Before Sharing"
-    },
-    {
-      "date": "2026-12-30",
-      "agent": "research",
-      "topic": "source verification and lateral reading",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ผลลัพธ์จาก AI อาจมีความไม่ถูกต้องและต้องตรวจสอบ",
-      "url": "https://doi.org/10.17605/osf.io/d76eg",
-      "title": "Checked the facts? A qualitative observational and guided-interview study on fact-checking behavior regarding AI-generated outputs"
-    },
-    {
-      "date": "2026-12-30",
-      "agent": "research",
-      "topic": "source verification and lateral reading",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การเข้าถึงข้อมูลง่ายไม่ได้หมายความว่าข้อมูลถูกต้อง",
-      "url": "https://doi.org/10.5281/zenodo.23963660",
-      "title": "Teaching Young People to Evaluate Information in the Digital Age"
     }
   ],
   "pending": [
@@ -811,6 +811,46 @@
         "https://openalex.org/W7222370305"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-052",
+      "role": "learning",
+      "created": "2027-01-01",
+      "lesson_en": "Add a mandatory sound‑level note to the script prompt template",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้ทีมผลิตตรวจสอบระดับเสียงได้ง่ายและสอดคล้องกับเกณฑ์ตรวจสอบ",
+      "evidence": [
+        "https://arxiv.org/pdf/2612.46110v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-053",
+      "role": "editing_sound",
+      "created": "2027-01-01",
+      "lesson_en": "Use multi‑stem audio generation to separate key sounds before mixing",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ควบคุมระดับเสียงสำคัญได้ง่ายขึ้นและลดความเสี่ยงของเสียงสำคัญถูกบดบัง",
+      "evidence": [
+        "https://arxiv.org/pdf/2610.00691v3",
+        "https://arxiv.org/pdf/2610.11361v1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-054",
+      "role": "post_production_review",
+      "created": "2027-01-01",
+      "lesson_en": "Integrate an AI‑based perceptual quality check into the post‑production workflow.",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยกรองวิดีโอที่คุณภาพต่ำก่อนการตรวจสอบคน ลดภาระและความผิดพลาด",
+      "evidence": [
+        "https://doi.org/10.1109/icicnis66685.2025.11315593"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -1022,39 +1062,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-055",
-      "role": "story_director",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a concrete protagonist sound cue in the opening 3‑5 s makes the story feel less generic AI‑sounding",
-      "metric": "average viewer rating of natural language (1‑5)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-056",
-      "role": "visual_design",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a persistent anchor frame reduces identity drift and increases color contrast (ΔE) for key events.",
-      "metric": "ΔE of color change, VMAF score for visual quality",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-057",
-      "role": "final_qc",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "A mobile‑optimized QC checklist will reduce review time by at least 20%",
-      "metric": "Average QC review time (minutes)",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-058",
       "role": "editing_sound",
       "status": "designed",
@@ -1127,6 +1134,39 @@
       "type": "design_only",
       "hypothesis": "Low-angle POV (camera height 2 cm above ground) makes octopus color change more noticeable than eye‑level POV",
       "metric": "Measured ΔE contrast of color change and viewer recall score",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-065",
+      "role": "learning",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "เพิ่มโน้ตใน prompt ว่า \"เสียงหลักต้องดังอย่างน้อย 3 dB เหนือพื้นหลัง\" จะทำให้เปอร์เซ็นต์เรื่องที่ผ่านการตรวจสอบเสียงในครั้งแรกเพิ่มขึ้น",
+      "metric": "อัตราการผ่านการตรวจสอบเสียงในรอบแรก (%)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-066",
+      "role": "editing_sound",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "If we isolate the diver bubble sound as a separate stem and boost it by +3 dB, listeners will hear it clearly above the bed sound",
+      "metric": "average listener rating of bubble audibility (1‑5)",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-067",
+      "role": "post_production_review",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Reducing test clip length to 5 seconds does not significantly lower correlation with full‑length MOS scores.",
+      "metric": "Pearson correlation of MOS between short and full clips",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1290,7 +1330,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

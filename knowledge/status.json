@@ -1,39 +1,39 @@
 {
-  "updated": "2027-01-01 02:29 (Asia/Bangkok)",
-  "last_daily": "2027-01-01",
+  "updated": "2027-01-02 02:29 (Asia/Bangkok)",
+  "last_daily": "2027-01-02",
   "agents": {
     "head_producer": {
       "name": "Head Producer / Orchestrator",
       "topic": "team quality standards and review loops",
-      "last": "2026-12-30",
+      "last": "2027-01-02",
       "mode": "learned",
       "why": null,
-      "entries": 23,
+      "entries": 26,
       "by_reliability": {
         "low": 0,
         "medium": 1,
-        "high": 22
+        "high": 25
       },
       "topics_covered": 8,
       "topics_total": 8,
-      "proposals": 6,
+      "proposals": 7,
       "applied": 2
     },
     "research": {
       "name": "Research Agent",
-      "topic": "source verification and lateral reading",
-      "last": "2026-12-30",
+      "topic": "finding primary sources for animal behaviour",
+      "last": "2027-01-02",
       "mode": "learned",
       "why": null,
-      "entries": 24,
+      "entries": 27,
       "by_reliability": {
         "low": 0,
-        "medium": 1,
-        "high": 23
+        "medium": 3,
+        "high": 24
       },
       "topics_covered": 7,
       "topics_total": 7,
-      "proposals": 6,
+      "proposals": 7,
       "applied": 2
     },
     "story_director": {
@@ -106,19 +106,19 @@
     },
     "final_qc": {
       "name": "Final Quality Control Agent",
-      "topic": "QC checklist design",
-      "last": "2026-12-29",
+      "topic": "Meta AI-generated content labels",
+      "last": "2027-01-02",
       "mode": "learned",
       "why": null,
-      "entries": 13,
+      "entries": 15,
       "by_reliability": {
         "low": 0,
         "medium": 7,
-        "high": 6
+        "high": 8
       },
       "topics_covered": 6,
       "topics_total": 6,
-      "proposals": 4,
+      "proposals": 5,
       "applied": 1
     },
     "publishing": {
@@ -173,8 +173,88 @@
       "applied": 1
     }
   },
-  "kb_total": 185,
+  "kb_total": 193,
   "kb_recent": [
+    {
+      "date": "2027-01-02",
+      "agent": "research",
+      "topic": "finding primary sources for animal behaviour",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "วิกิพีเดียเป็นจุดเริ่มต้นที่ดี แต่ต้องตามด้วยแหล่งข้อมูลเชิงทดลอง",
+      "url": "https://en.wikipedia.org/wiki/Ethology",
+      "title": "Ethology"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "research",
+      "topic": "finding primary sources for animal behaviour",
+      "reliability": "medium",
+      "evidence_type": "fact",
+      "key_point_th": "การประเมินแหล่งข้อมูลต้องตรวจสอบความเชื่อถือและความเกี่ยวข้อง",
+      "url": "https://en.wikipedia.org/wiki/Source_criticism",
+      "title": "Source criticism"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "research",
+      "topic": "finding primary sources for animal behaviour",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การเข้าใจการรับรู้ของสัตว์ฟาร์มช่วยให้เลือกแหล่งข้อมูลที่เป็นการศึกษาเชิงทดลอง",
+      "url": "https://doi.org/10.1515/aoas-2015-0031",
+      "title": "Perception of environment in farm animals – A review"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "head_producer",
+      "topic": "team quality standards and review loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "การจัดกรอบภาพที่ดีเพิ่มการมีส่วนร่วมของผู้ชม",
+      "url": "https://doi.org/10.18690/um.epf.7.2026.53",
+      "title": "Audience Engagement With Electric, Hybrid and Internal Combustion Vehicle Content Among Automotive Creators"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "head_producer",
+      "topic": "team quality standards and review loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "มาตรฐานคอนเทนต์ที่เข้มงวดช่วยปกป้องผู้ชมและเพิ่มความน่าเชื่อถือ",
+      "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "head_producer",
+      "topic": "team quality standards and review loops",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Gen Z ให้ความสำคัญกับการตรวจสอบแหล่งข้อมูลและความชัดเจนของเนื้อหา",
+      "url": "https://openalex.org/W7216721563",
+      "title": "SHORT-FORM VIDEO CONTENT STRATEGY AS A CUSTOMER ACQUISITION TOOL FOR GEN-Z LEARNERS IN EDTECH"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "final_qc",
+      "topic": "Meta AI-generated content labels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Meta เปิดฟีเจอร์ Muse Image 2 และ Muse Video 2 สำหรับสร้างสื่อ AI",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "title": "Tell Your Story With New Muse Image and Video Features"
+    },
+    {
+      "date": "2027-01-02",
+      "agent": "final_qc",
+      "topic": "Meta AI-generated content labels",
+      "reliability": "high",
+      "evidence_type": "fact",
+      "key_point_th": "Meta เปิดตัว Muse เป็นเอเจนต์ AI ส่วนบุคคล",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
+    },
     {
       "date": "2027-01-01",
       "agent": "post_production_review",
@@ -214,86 +294,6 @@
       "key_point_th": "Match cut ช่วยให้การตัดต่อต่อเนื่องและไม่ขัดจังหวะการรับรู้เสียง",
       "url": "https://en.wikipedia.org/wiki/Match_cut",
       "title": "Match cut"
-    },
-    {
-      "date": "2027-01-01",
-      "agent": "editing_sound",
-      "topic": "AI video and audio generation tools",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "SepGen รองรับการแยกและสร้างหลายสเตมเสียง‑วิดีโอในโมเดลเดียว",
-      "url": "https://arxiv.org/pdf/2610.11361v1",
-      "title": "SepGen: Multi-Stem Audio-Video Separation and Generation in a Single Model"
-    },
-    {
-      "date": "2027-01-01",
-      "agent": "editing_sound",
-      "topic": "AI video and audio generation tools",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "Soundwich สามารถแยกเสียงเป็นหลายแทร็กเพื่อควบคุมระดับได้",
-      "url": "https://arxiv.org/pdf/2610.00691v3",
-      "title": "Soundwich: Video Generation with Layered and Controllable Audio"
-    },
-    {
-      "date": "2027-01-01",
-      "agent": "learning",
-      "topic": "prompt changes that measurably help",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การให้เกณฑ์การประเมินชัดเจนช่วยให้ผลการตรวจสอบสอดคล้องกัน",
-      "url": "https://arxiv.org/pdf/2612.46110v1",
-      "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "visual_design",
-      "topic": "low-angle and small-creature POV framing",
-      "reliability": "medium",
-      "evidence_type": "hypothesis",
-      "key_point_th": "การควบคุมกล้องในโมเดลโลกเสมือนทำให้มุมมองคงที่และเพิ่มการมองเห็นของวัตถุขนาดเล็ก",
-      "url": "https://arxiv.org/pdf/2608.29910v1",
-      "title": "Matrix-Game 3.5: Enhancing Real-Time Streaming Interactive World Models with Patch Memory"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "visual_design",
-      "topic": "low-angle and small-creature POV framing",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "ช่วง Golden hour ให้แสงสีอุ่นและอ่อน ทำให้ความแตกต่างของสีเด่นขึ้น",
-      "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
-      "title": "Golden hour (photography)"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "visual_design",
-      "topic": "low-angle and small-creature POV framing",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "การจัดองค์ประกอบภาพโดยใช้มุมมองต่ำช่วยให้ผู้ชมมองไปที่วัตถุเล็ก ๆ อย่างชัดเจน",
-      "url": "https://openalex.org/W7222370305",
-      "title": "COMPOSING, FRAMING, SEQUENCING: HOW PALAEOART DIRECTED THE VIEWER'S EYE"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "story_director",
-      "topic": "non-human point of view as a story engine",
-      "reliability": "high",
-      "evidence_type": "fact",
-      "key_point_th": "ประสบการณ์การเดินทางในเรื่องราวขึ้นกับการกระตุ้นประสาทสัมผัสหลายแบบ",
-      "url": "https://openalex.org/W2615918254",
-      "title": "The Phenomenological Experience Of Narrative Transportation"
-    },
-    {
-      "date": "2026-12-31",
-      "agent": "story_director",
-      "topic": "non-human point of view as a story engine",
-      "reliability": "medium",
-      "evidence_type": "fact",
-      "key_point_th": "การถ่ายภาพจากมุมมองของตัวละครทำให้ผู้ชมเห็นสิ่งที่ตัวละครเห็นโดยตรง",
-      "url": "https://en.wikipedia.org/wiki/Point-of-view_shot",
-      "title": "Point-of-view shot"
     }
   ],
   "pending": [
@@ -851,6 +851,46 @@
         "https://doi.org/10.1109/icicnis66685.2025.11315593"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-055",
+      "role": "final_qc",
+      "created": "2027-01-02",
+      "lesson_en": "Add a prompt note to the publishing checklist to verify synthetic‑content disclosure before upload",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้สอดคล้องกับนโยบายของ Meta และป้องกันการละเมิดกฎของแพลตฟอร์ม",
+      "evidence": [
+        "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-056",
+      "role": "head_producer",
+      "created": "2027-01-02",
+      "lesson_en": "Add visual contrast check to post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อลดปัญหา P5 ที่สีของปลาหมึกไม่ชัดเจน",
+      "evidence": [
+        "https://openalex.org/W7216721563"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-057",
+      "role": "research",
+      "created": "2027-01-02",
+      "lesson_en": "Create a quick reference guide for primary animal behavior study criteria.",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมแยกแยะแหล่งข้อมูลเชิงทดลองได้เร็วขึ้น",
+      "evidence": [
+        "https://doi.org/10.1515/aoas-2015-0031",
+        "https://en.wikipedia.org/wiki/Source_criticism"
+      ],
+      "status": "pending"
     }
   ],
   "applied": [
@@ -1062,39 +1102,6 @@
   ],
   "experiments": [
     {
-      "id": "EXP-058",
-      "role": "editing_sound",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Larger subtitle height improves readability on phone screens",
-      "metric": "Average comprehension score from viewer quiz",
-      "min_n": 10,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-059",
-      "role": "post_production_review",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Key sound cues that are at least 3 dB louder than background are heard by >90% of viewers.",
-      "metric": "Percentage of viewers reporting hearing the cue",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
-      "id": "EXP-060",
-      "role": "head_producer",
-      "status": "designed",
-      "type": "design_only",
-      "hypothesis": "Adding a framing checklist at the start of each shoot will reduce P2 framing errors by at least 50%",
-      "metric": "Number of stories with P2 issues",
-      "min_n": 5,
-      "result": null,
-      "n": 0
-    },
-    {
       "id": "EXP-061",
       "role": "research",
       "status": "designed",
@@ -1167,6 +1174,39 @@
       "type": "design_only",
       "hypothesis": "Reducing test clip length to 5 seconds does not significantly lower correlation with full‑length MOS scores.",
       "metric": "Pearson correlation of MOS between short and full clips",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-068",
+      "role": "final_qc",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a synthetic‑content disclosure prompt to the publishing checklist will increase the rate of proper AI‑generated content labels",
+      "metric": "Percentage of videos with correct disclosure label",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-069",
+      "role": "head_producer",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มการตรวจสอบความคอนทราสต์อัตโนมัติจะลดจำนวนการแก้ไขสีของปลาหมึกลงอย่างน้อย 50%",
+      "metric": "Reviewer fixes for octopus color contrast per story",
+      "min_n": 5,
+      "result": null,
+      "n": 0
+    },
+    {
+      "id": "EXP-070",
+      "role": "research",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a visual reliability badge to each source in research docs will reduce verification time.",
+      "metric": "Average minutes per source verification",
       "min_n": 5,
       "result": null,
       "n": 0
@@ -1330,7 +1370,7 @@
     {
       "story": "STORY-004",
       "version": "v2",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "verdict": "REVISE",
       "revise_issues": 12,
       "notes": 0,

@@ -148,6 +148,10 @@
         {
           "date": "2027-01-01",
           "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2027-01-02",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
     },
@@ -379,6 +383,10 @@
         },
         {
           "date": "2027-01-01",
+          "why": "ModuleNotFoundError: No module named 'numpy'"
+        },
+        {
+          "date": "2027-01-02",
           "why": "ModuleNotFoundError: No module named 'numpy'"
         }
       ]
@@ -1108,6 +1116,48 @@
       "baseline": "10‑second clips",
       "variant": "5‑second clips",
       "metric": "Pearson correlation of MOS between short and full clips",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-068",
+      "role": "final_qc",
+      "created": "2027-01-02",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a synthetic‑content disclosure prompt to the publishing checklist will increase the rate of proper AI‑generated content labels",
+      "factor": "Presence of disclosure prompt",
+      "baseline": "Current compliance rate (no prompt)",
+      "variant": "Checklist includes mandatory prompt note",
+      "metric": "Percentage of videos with correct disclosure label",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-069",
+      "role": "head_producer",
+      "created": "2027-01-02",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "การเพิ่มการตรวจสอบความคอนทราสต์อัตโนมัติจะลดจำนวนการแก้ไขสีของปลาหมึกลงอย่างน้อย 50%",
+      "factor": "Automated visual contrast check",
+      "baseline": "Current workflow without contrast check",
+      "variant": "Workflow with contrast check",
+      "metric": "Reviewer fixes for octopus color contrast per story",
+      "min_n": 5,
+      "note": "Needs production change to run; waits for owner approval."
+    },
+    {
+      "id": "EXP-070",
+      "role": "research",
+      "created": "2027-01-02",
+      "status": "designed",
+      "type": "design_only",
+      "hypothesis": "Adding a visual reliability badge to each source in research docs will reduce verification time.",
+      "factor": "Presence of reliability badge",
+      "baseline": "Current average minutes spent verifying each source",
+      "variant": "Research docs with badge displayed next to each source",
+      "metric": "Average minutes per source verification",
       "min_n": 5,
       "note": "Needs production change to run; waits for owner approval."
     }

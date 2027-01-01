@@ -759,6 +759,46 @@
         "https://doi.org/10.1109/icicnis66685.2025.11315593"
       ],
       "status": "pending"
+    },
+    {
+      "id": "PROP-055",
+      "role": "final_qc",
+      "created": "2027-01-02",
+      "lesson_en": "Add a prompt note to the publishing checklist to verify synthetic‑content disclosure before upload",
+      "target": "prompt_note",
+      "risk": "low",
+      "why_th": "เพื่อให้สอดคล้องกับนโยบายของ Meta และป้องกันการละเมิดกฎของแพลตฟอร์ม",
+      "evidence": [
+        "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-056",
+      "role": "head_producer",
+      "created": "2027-01-02",
+      "lesson_en": "Add visual contrast check to post‑production checklist",
+      "target": "checklist",
+      "risk": "low",
+      "why_th": "เพื่อลดปัญหา P5 ที่สีของปลาหมึกไม่ชัดเจน",
+      "evidence": [
+        "https://openalex.org/W7216721563"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "PROP-057",
+      "role": "research",
+      "created": "2027-01-02",
+      "lesson_en": "Create a quick reference guide for primary animal behavior study criteria.",
+      "target": "workflow",
+      "risk": "high",
+      "why_th": "ช่วยให้ทีมแยกแยะแหล่งข้อมูลเชิงทดลองได้เร็วขึ้น",
+      "evidence": [
+        "https://doi.org/10.1515/aoas-2015-0031",
+        "https://en.wikipedia.org/wiki/Source_criticism"
+      ],
+      "status": "pending"
     }
   ]
 }

@@ -1909,6 +1909,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-036",
+      "title": "An owl watches the loudest midnight snack ever #Shorts",
+      "synopsis_th": "คนแอบลงไปหาของกินตอนเที่ยงคืนแต่เสียงดังจนรูมเมตตื่น นกฮูกบินผ่านหน้าต่างให้ดูแบบไม่มีเสียงเลย เกร็ด: ขนปีกนกฮูกนุ่มและขอบเป็นซี่ ทำให้บินเกือบเงียบสนิท",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "ccb19dd037bceef984767232708e741b1c0ca51730b044b7c07450d1381398fb",
+      "copy_hash": "a49ff6c03ac02097cd285750ccf29128abc1eb770cc9813a83393064cbd9765f",
+      "copy": {
+        "youtube": {
+          "title": "An owl watches the loudest midnight snack ever #Shorts",
+          "description": "Night Shift, report two: the human sneaks to the fridge at midnight. Everyone in the house hears it. The owl outside makes no sound at all.\n\nReal fact: Soft, comb-like feathers make owl flight almost silent.\nSources:\n• Jaworski, J. W. & Peake, N. (2020). Aeroacoustics of silent owl flight. Annual Review of Fluid Mechanics 52: 395-420. https://annualreviews.org/content/journals/10.1146/annurev-fluid-010518-040436\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Nightshift #owl #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "An owl watches the loudest midnight snack ever #Shorts\n\nNight Shift, report two: the human sneaks to the fridge at midnight. Everyone in the house hears it. The owl outside makes no sound at all.\n\nReal fact: Soft, comb-like feathers make owl flight almost silent.\nSources:\n• Jaworski, J. W. & Peake, N. (2020). Aeroacoustics of silent owl flight. Annual Review of Fluid Mechanics 52: 395-420. https://annualreviews.org/content/journals/10.1146/annurev-fluid-010518-040436\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Nightshift #owl #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.1 s, -15.5 LUFS, 11.6 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-036_16x9_v1.mp4",
+        "9x16": "CX-036_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "5a0253aae5cf0141a869a735b5cdb64cde341b5385a5e6542c28d7017522fc4b",
+        "9x16": "5a0253aae5cf0141a869a735b5cdb64cde341b5385a5e6542c28d7017522fc4b"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 18375071706,
+        "9x16": 18374293970
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2027-01-01T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-037",
+      "title": "My cat refused the milk and she was right #Shorts",
+      "synopsis_th": "คนเทนมใส่ชามให้แมวเหมือนในการ์ตูน แมวดมแล้วเดินหนีอย่างสุภาพ เกร็ด: แมวโตหลายตัวย่อยนมได้ไม่ดี อาจทำให้ท้องเสีย",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "3946452ca0e9b097bf8f9d8fa8bc51b86255263fb61c625bcd71bf489d68c6d6",
+      "copy_hash": "4aaaf1c3dee18af3850d96ee7c54c9e61fb2694b4f54401105c69b4ad3342922",
+      "copy": {
+        "youtube": {
+          "title": "My cat refused the milk and she was right #Shorts",
+          "description": "Field notes, day 430: the human pours a bowl of milk, just like in the cartoons. The cat has read the science.\n\nReal fact: Many adult cats can't digest milk well.\nSources:\n• Cats Protection. Giving your cat milk may not be safe. https://www.cats.org.uk/cats-blog/are-cats-lactose-intolerant\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Fieldnotes #cat #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My cat refused the milk and she was right #Shorts\n\nField notes, day 430: the human pours a bowl of milk, just like in the cartoons. The cat has read the science.\n\nReal fact: Many adult cats can't digest milk well.\nSources:\n• Cats Protection. Giving your cat milk may not be safe. https://www.cats.org.uk/cats-blog/are-cats-lactose-intolerant\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Fieldnotes #cat #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 29.07 s, -15.2 LUFS, 11.4 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-037_16x9_v1.mp4",
+        "9x16": "CX-037_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "32a9bd818233e5e28e966b72a9b5631190b1317b3ca8a7f590fb8572b66827c6",
+        "9x16": "32a9bd818233e5e28e966b72a9b5631190b1317b3ca8a7f590fb8572b66827c6"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 18375845412,
+        "9x16": 18374218822
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2027-01-01T12:00:00.000Z"
     }
   ]
 }

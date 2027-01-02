@@ -2013,6 +2013,110 @@
       },
       "status": "READY_FOR_APPROVAL",
       "proposed_slot": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "story_id": "CX-038",
+      "title": "A penguin solves my zookeeper's gift problem #Shorts",
+      "synopsis_th": "ผู้ดูแลสวนสัตว์เลือกของขวัญทั้งสัปดาห์ก็ยังไม่ถูกใจ เพนกวินเลยเอาก้อนกรวดที่สวยที่สุดมาให้ เกร็ด: เพนกวินอาเดลีและเจนทูเก็บก้อนกรวดมาสร้างรัง",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "2ef97a373dd5592485136bf7b7220d3059ec6f94d8a8465e304a2d6e277d2e08",
+      "copy_hash": "2361c6932447fc1bca252a5899607893f79d437139f98ef78e7b3dec32a03e0d",
+      "copy": {
+        "youtube": {
+          "title": "A penguin solves my zookeeper's gift problem #Shorts",
+          "description": "Zoo Report, day two: the zookeeper spends all week choosing a gift. The penguin knows exactly what to give.\n\nReal fact: Adelie and gentoo penguins collect pebbles for their nests.\nSources:\n• Australian Antarctic Division. Adelie penguin: nests built of small stones. https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Zooreport #penguin #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "A penguin solves my zookeeper's gift problem #Shorts\n\nZoo Report, day two: the zookeeper spends all week choosing a gift. The penguin knows exactly what to give.\n\nReal fact: Adelie and gentoo penguins collect pebbles for their nests.\nSources:\n• Australian Antarctic Division. Adelie penguin: nests built of small stones. https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Zooreport #penguin #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 32.35 s, -15.4 LUFS, 12.5 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-038_16x9_v1.mp4",
+        "9x16": "CX-038_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "55da318866dac0cf6310fadcc25a848bdf865c9fbd4493ea30f2822298dbc258",
+        "9x16": "55da318866dac0cf6310fadcc25a848bdf865c9fbd4493ea30f2822298dbc258"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 18438526951,
+        "9x16": 18437504175
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2027-01-02T11:50:00.000Z"
+    },
+    {
+      "story_id": "CX-033",
+      "title": "My dog can't see the red ball and here's why #Shorts",
+      "synopsis_th": "คนโยนลูกบอลสีแดงลงสนามหญ้าแล้วหงุดหงิดที่หมาหาไม่เจอ พอเปลี่ยนเป็นลูกสีฟ้า หมาเจอในวินาทีเดียว เกร็ด: หมาเห็นสีฟ้ากับเหลืองเป็นหลัก สีแดงกับเขียวดูคล้ายกัน",
+      "version": "v1",
+      "format": "comic 9x16 (YouTube Short + Facebook Reel, same file)",
+      "asset_hash": "4a6708fee0d46fde168f1d4074cf3cd7a0ff8231ba8eec31ea95ad2b53962c39",
+      "copy_hash": "d79795154fc7bc7487acb76c2ce8b1a16fbb28e93c55284a87c5a8d9d0ffd000",
+      "copy": {
+        "youtube": {
+          "title": "My dog can't see the red ball and here's why #Shorts",
+          "description": "Daily report from Agent Biscuit: the human throws a red ball onto green grass and expects it to be found. Science says good luck.\n\nReal fact: Dogs see mostly blue and yellow. Red and green look alike.\nSources:\n• Neitz, J., Geist, T. & Jacobs, G. H. (1989). Color vision in the dog. Visual Neuroscience 3(2): 119-125. https://www.cambridge.org/core/product/5A30E35A384D10B6A2B46B01C896D3D5\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Dailyreport #dog #animals #funnyanimals #Shorts"
+        },
+        "facebook": {
+          "description": "My dog can't see the red ball and here's why #Shorts\n\nDaily report from Agent Biscuit: the human throws a red ball onto green grass and expects it to be found. Science says good luck.\n\nReal fact: Dogs see mostly blue and yellow. Red and green look alike.\nSources:\n• Neitz, J., Geist, T. & Jacobs, G. H. (1989). Color vision in the dog. Visual Neuroscience 3(2): 119-125. https://www.cambridge.org/core/product/5A30E35A384D10B6A2B46B01C896D3D5\n\nStory and drawings are original. Narration voice is AI-generated (open-source Chatterbox). Music and sound effects are made in-house.\n\n#Dailyreport #dog #animals #funnyanimals #Shorts"
+        }
+      },
+      "review": "PASS",
+      "review_by_file": {
+        "16x9": "PASS (vertical Short)",
+        "9x16": "PASS"
+      },
+      "review_notes": [
+        {
+          "aspect": "9x16",
+          "timecode": "-",
+          "problem": "Rule QC: 31.96 s, -15.5 LUFS, 11.7 MB. Fact is from the episode's listed source.",
+          "owner": "Final QC",
+          "serious": false
+        }
+      ],
+      "review_notes_total": 1,
+      "qc": {
+        "youtube": "PASS",
+        "facebook": "PASS"
+      },
+      "files": {
+        "16x9": "CX-033_16x9_v1.mp4",
+        "9x16": "CX-033_9x16_v1.mp4"
+      },
+      "sha256": {
+        "16x9": "71db139bd85805b16ae288b6213690ae0aac893c813ff9a8ddd793b2dad2715b",
+        "9x16": "71db139bd85805b16ae288b6213690ae0aac893c813ff9a8ddd793b2dad2715b"
+      },
+      "credits": {},
+      "artifacts": {
+        "16x9": 18438512123,
+        "9x16": 18438073210
+      },
+      "status": "READY_FOR_APPROVAL",
+      "proposed_slot": "2027-01-02T12:00:00.000Z"
     }
   ]
 }
